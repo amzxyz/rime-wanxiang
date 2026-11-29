@@ -387,6 +387,9 @@ function wanxiang.get_input_method_type(env)
                 end
             end
         end
+        if selected == "zrm_14key" or selected == "zrm_18key" then
+            return "zrm"
+        end
         return selected
     end
 

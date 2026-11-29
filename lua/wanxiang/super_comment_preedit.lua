@@ -5,7 +5,7 @@ local SCHEME_CAPABILITIES = {
     wanxiang_pro = {tone = true, aux = true, pro = true, lite = false, t9 = false},
     wanxiang = {tone = true, aux = false, pro = false, lite = false, t9 = false},
     wanxiang_lite = {tone = false, aux = false, pro = false, lite = true, t9 = false},
-    wanxiang_t9 = {tone = true, aux = false, pro = false, lite = false, t9 = true},
+    wanxiang_9key = {tone = true, aux = false, pro = false, lite = false, t9 = true},
     wanxiang_t9i = {tone = true, aux = false, pro = false, lite = false, t9 = true},
 }
 
