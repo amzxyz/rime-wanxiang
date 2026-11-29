@@ -297,7 +297,7 @@ build:
     prism:
       $t9:
         __patch:
-          - wanxiang_algebra:/reverse/全拼
+          - wanxiang_algebra:/全拼
           - wanxiang_algebra:/reverse/hspzn
           - 9key_derive
 
