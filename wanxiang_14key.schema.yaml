@@ -9,7 +9,7 @@ schema:
     - amzxyz
   description: |
     本方案基于内核：https://github.com/amzxyz/librime-evo (进化版)制作，非官方rime内核
-    万象拼音14键方案，自然码输入，共用主词库、用户词及语言模型。
+    万象拼音14键方案，支持全拼及双拼，共用主词库、用户词及语言模型。
 
 
 # 开关
@@ -66,10 +66,24 @@ runtime_settings:
     label: 输入方式
     type: prism
     mode: single
-    default: $zrm_14key
-    fixed: $zrm_14key
+    default: $pinyin_14key
+    # fixed: $pinyin_14key  # 固定输入方式，例如 $zrm_14key 为自然码
     values:
+      - {value: $pinyin_14key, label: 全拼}
       - {value: $zrm_14key, label: 自然码}
+      - {value: $flypy_14key, label: 小鹤双拼}
+      - {value: $mspy_14key, label: 微软双拼}
+      - {value: $sogou_14key, label: 搜狗双拼}
+      - {value: $znabc_14key, label: 智能ABC}
+      - {value: $ziguang_14key, label: 紫光双拼}
+      - {value: $pyjj_14key, label: 拼音加加}
+      - {value: $gbpy_14key, label: 国标双拼}
+      - {value: $lxsq_14key, label: 乱序17}
+      - {value: $ltsp_14key, label: 蓝天双拼}
+      - {value: $sdpy_14key, label: 首道双拼}
+      - {value: $wxsp_14key, label: 万象双拼}
+      - {value: $zrlong_14key, label: 自然龙}
+      - {value: $hxlong_14key, label: 汉心龙}
 
   aux_types:
     label: 辅助码
@@ -233,7 +247,7 @@ translator:
 # 自定义短语，用来置顶
 custom_phrase:
   dictionary: $custom_phrase
-  prism: $zrm_14key
+  prism: $key14
   user_dict_mode: off
   enable_completion: false
   always_show_comments: true
@@ -242,7 +256,7 @@ custom_phrase:
 # 自定义简码，用来游走在候选任意位置
 abbrev_phrase:
   dictionary: $wanxiang_abbrev
-  prism: $zrm_14key
+  prism: $key14
   user_dict_mode: off
   enable_completion: false
   always_show_comments: true
@@ -365,29 +379,240 @@ build:
   $wanxiang:
     type: dictionary
     fuzzy: ${fuzzy_types}
+    # packs:
+    #   - extdicts  #引入自定义的少量词库
     prism:
+      $pinyin_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/全拼
+          - wanxiang_algebra:/14jian
       $zrm_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/自然码
           - wanxiang_algebra:/14jian
+      $flypy_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/小鹤双拼
+          - wanxiang_algebra:/14jian
+      $mspy_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/微软双拼
+          - wanxiang_algebra:/14jian
+      $sogou_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/搜狗双拼
+          - wanxiang_algebra:/14jian
+      $znabc_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/智能ABC
+          - wanxiang_algebra:/14jian
+      $ziguang_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/紫光双拼
+          - wanxiang_algebra:/14jian
+      $pyjj_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/拼音加加
+          - wanxiang_algebra:/14jian
+      $gbpy_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/国标双拼
+          - wanxiang_algebra:/14jian
+      $lxsq_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/乱序17
+          - wanxiang_algebra:/14jian
+      $ltsp_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/蓝天双拼
+          - wanxiang_algebra:/14jian
+      $sdpy_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/首道双拼
+          - wanxiang_algebra:/14jian
+      $wxsp_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/万象双拼
+          - wanxiang_algebra:/14jian
+      $zrlong_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/自然龙
+          - wanxiang_algebra:/14jian
+      $hxlong_14key:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - wanxiang_algebra:/汉心龙
+          - wanxiang_algebra:/14jian
   $wanxiang_mixedcode:
     type: dictionary
     prism:
+      $pinyin_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/全拼
+          - wanxiang_algebra:/14jian
       $zrm_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/自然码
           - wanxiang_algebra:/14jian
+      $flypy_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/小鹤双拼
+          - wanxiang_algebra:/14jian
+      $mspy_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/微软双拼
+          - wanxiang_algebra:/14jian
+      $sogou_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/搜狗双拼
+          - wanxiang_algebra:/14jian
+      $znabc_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/智能ABC
+          - wanxiang_algebra:/14jian
+      $ziguang_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/紫光双拼
+          - wanxiang_algebra:/14jian
+      $pyjj_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/拼音加加
+          - wanxiang_algebra:/14jian
+      $gbpy_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/国标双拼
+          - wanxiang_algebra:/14jian
+      $lxsq_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/乱序17
+          - wanxiang_algebra:/14jian
+      $ltsp_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/蓝天双拼
+          - wanxiang_algebra:/14jian
+      $sdpy_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/首道双拼
+          - wanxiang_algebra:/14jian
+      $wxsp_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/万象双拼
+          - wanxiang_algebra:/14jian
+      $zrlong_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/自然龙
+          - wanxiang_algebra:/14jian
+      $hxlong_14key:
+        __patch:
+          - wanxiang_algebra:/mixed/混合派生
+          - wanxiang_algebra:/mixed/汉心龙
+          - wanxiang_algebra:/14jian
   $wanxiang_reverse:
     type: dictionary
     prism:
+      $pinyin_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/全拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
       $zrm_14key:
         __patch:
           - wanxiang_algebra:/reverse/自然码
           - wanxiang_algebra:/reverse/hspzn
           - wanxiang_algebra:/14jian
-
+      $flypy_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/小鹤双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $mspy_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/微软双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $sogou_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/搜狗双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $znabc_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/智能ABC
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $ziguang_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/紫光双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $pyjj_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/拼音加加
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $gbpy_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/国标双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $lxsq_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/乱序17
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $ltsp_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/蓝天双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $sdpy_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/首道双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $wxsp_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/万象双拼
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $zrlong_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/自然龙
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
+      $hxlong_14key:
+        __patch:
+          - wanxiang_algebra:/reverse/汉心龙
+          - wanxiang_algebra:/reverse/hspzn
+          - wanxiang_algebra:/14jian
   $wanxiang_english:
     type: dictionary
     prism:
@@ -402,13 +627,13 @@ build:
   $wanxiang_abbrev:
     type: dictionary
     prism:
-      $zrm_14key:
+      $key14:
         __patch:
           - wanxiang_algebra:/14jian
   $custom_phrase:
     type: dictionary
     prism:
-      $zrm_14key:
+      $key14:
         __patch:
           - wanxiang_algebra:/14jian
 

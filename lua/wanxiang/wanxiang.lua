@@ -375,6 +375,8 @@ function wanxiang.get_input_method_type(env)
     local selected = group and env.engine.context:get_setting_value(group)
         or (not group and prism and prism:sub(1, 1) == "$" and config:get_resource("translator/prism")) or ""
     if selected ~= "" then
+        -- 共键 Prism 使用独立资源名，输入方式仍取原拼写类型。
+        local input_type = selected:gsub("_1[48]key$", "")
         local dictionary = config:get_resource("translator/dictionary")
         local algebra = dictionary and config:get_list("build/$" .. dictionary .. "/prism/$" .. selected)
         algebra = algebra or config:get_list("speller/algebra")
@@ -383,14 +385,11 @@ function wanxiang.get_input_method_type(env)
                 local value = algebra:get_value_at(i)
                 local rule = value and value:get_string()
                 if rule and rule:find(INPUT_METHOD_MD_MARKER, 1, true) then
-                    return selected, INPUT_METHOD_MD_MARKER
+                    return input_type, INPUT_METHOD_MD_MARKER
                 end
             end
         end
-        if selected == "zrm_14key" or selected == "zrm_18key" then
-            return "zrm"
-        end
-        return selected
+        return input_type
     end
 
     -- 未声明 input_types 的独立方案仍按其 speller/algebra 标记识别。
