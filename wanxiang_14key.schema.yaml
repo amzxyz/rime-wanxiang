@@ -78,7 +78,7 @@ runtime_settings:
       - {value: $ziguang_14key, label: 紫光双拼}
       - {value: $pyjj_14key, label: 拼音加加}
       - {value: $gbpy_14key, label: 国标双拼}
-      - {value: $lxsq_14key, label: 乱序17}
+
       - {value: $ltsp_14key, label: 蓝天双拼}
       - {value: $sdpy_14key, label: 首道双拼}
       - {value: $wxsp_14key, label: 万象双拼}
@@ -427,11 +427,7 @@ build:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/国标双拼
           - wanxiang_algebra:/14jian
-      $lxsq_14key:
-        __patch:
-          - wanxiang_algebra:/模糊音
-          - wanxiang_algebra:/乱序17
-          - wanxiang_algebra:/14jian
+
       $ltsp_14key:
         __patch:
           - wanxiang_algebra:/模糊音
@@ -505,11 +501,7 @@ build:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/国标双拼
           - wanxiang_algebra:/14jian
-      $lxsq_14key:
-        __patch:
-          - wanxiang_algebra:/mixed/混合派生
-          - wanxiang_algebra:/mixed/乱序17
-          - wanxiang_algebra:/14jian
+
       $ltsp_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
@@ -583,6 +575,7 @@ build:
           - wanxiang_algebra:/国标双拼
           - wanxiang_algebra:/reverse/hspzn
           - wanxiang_algebra:/14jian
+
       $ltsp_14key:
         __patch:
           - wanxiang_algebra:/蓝天双拼
