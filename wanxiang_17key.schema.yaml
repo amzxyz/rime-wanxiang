@@ -380,7 +380,7 @@ build:
     prism:
       $lxsq_17key:
         __patch:
-          - wanxiang_algebra:/reverse/乱序17
+          - wanxiang_algebra:/乱序17
           - wanxiang_algebra:/reverse/hslzy
 
   $wanxiang_english:
