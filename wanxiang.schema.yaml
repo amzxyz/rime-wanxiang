@@ -298,6 +298,7 @@ wanxiang_reverse:
   tag: wanxiang_reverse
   dictionary: $wanxiang_reverse
   prism: ${input_types}
+  syllable_lookup: true
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
@@ -509,63 +510,63 @@ build:
     prism:
       $pinyin:
         __patch:
-          - wanxiang_algebra:/reverse/全拼
+          - wanxiang_algebra:/全拼
           - wanxiang_algebra:/reverse/hspzn
       $zrm:
         __patch:
-          - wanxiang_algebra:/reverse/自然码
+          - wanxiang_algebra:/自然码
           - wanxiang_algebra:/reverse/hspzn
       $flypy:
         __patch:
-          - wanxiang_algebra:/reverse/小鹤双拼
+          - wanxiang_algebra:/小鹤双拼
           - wanxiang_algebra:/reverse/hspzn
       $mspy:
         __patch:
-          - wanxiang_algebra:/reverse/微软双拼
+          - wanxiang_algebra:/微软双拼
           - wanxiang_algebra:/reverse/hspzn
       $sogou:
         __patch:
-          - wanxiang_algebra:/reverse/搜狗双拼
+          - wanxiang_algebra:/搜狗双拼
           - wanxiang_algebra:/reverse/hspzn
       $znabc:
         __patch:
-          - wanxiang_algebra:/reverse/智能ABC
+          - wanxiang_algebra:/智能ABC
           - wanxiang_algebra:/reverse/hspzn
       $ziguang:
         __patch:
-          - wanxiang_algebra:/reverse/紫光双拼
+          - wanxiang_algebra:/紫光双拼
           - wanxiang_algebra:/reverse/hspzn
       $pyjj:
         __patch:
-          - wanxiang_algebra:/reverse/拼音加加
+          - wanxiang_algebra:/拼音加加
           - wanxiang_algebra:/reverse/hspzn
       $gbpy:
         __patch:
-          - wanxiang_algebra:/reverse/国标双拼
+          - wanxiang_algebra:/国标双拼
           - wanxiang_algebra:/reverse/hspzn
       $lxsq:
         __patch:
-          - wanxiang_algebra:/reverse/乱序17
+          - wanxiang_algebra:/乱序17
           - wanxiang_algebra:/reverse/hspzn
       $ltsp:
         __patch:
-          - wanxiang_algebra:/reverse/蓝天双拼
+          - wanxiang_algebra:/蓝天双拼
           - wanxiang_algebra:/reverse/hspzn
       $sdpy:
         __patch:
-          - wanxiang_algebra:/reverse/首道双拼
+          - wanxiang_algebra:/首道双拼
           - wanxiang_algebra:/reverse/hspzn
       $wxsp:
         __patch:
-          - wanxiang_algebra:/reverse/万象双拼
+          - wanxiang_algebra:/万象双拼
           - wanxiang_algebra:/reverse/hspzn
       $zrlong:
         __patch:
-          - wanxiang_algebra:/reverse/自然龙
+          - wanxiang_algebra:/自然龙
           - wanxiang_algebra:/reverse/hspzn
       $hxlong:
         __patch:
-          - wanxiang_algebra:/reverse/汉心龙
+          - wanxiang_algebra:/汉心龙
           - wanxiang_algebra:/reverse/hspzn
   $wanxiang_english:
     type: dictionary

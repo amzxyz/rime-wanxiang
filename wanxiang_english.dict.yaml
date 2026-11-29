@@ -1,10 +1,9 @@
 # Rime dictionary
 # encoding: utf-8
-
 # 英文输入方案的词库
 ---
 name: wanxiang_english
-version: "lts"
+version: "1"
 sort: by_weight
 ...
 'tis	'tis	37

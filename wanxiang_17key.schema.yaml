@@ -284,6 +284,7 @@ wanxiang_reverse:
   dictionary: $wanxiang_reverse
   prism: $lxsq_17key
   enable_completion: true
+  syllable_lookup: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
 wanxiang_lookup:  #设置归属于super_lookup.lua
@@ -362,7 +363,6 @@ t9_abbrev:
 build:
   $wanxiang:
     type: dictionary
-    fuzzy: ${fuzzy_types}
     prism:
       $lxsq:
         __patch:

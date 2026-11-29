@@ -299,6 +299,7 @@ wanxiang_reverse:
   tag: wanxiang_reverse
   dictionary: $wanxiang_reverse
   prism: ${input_types}
+  syllable_lookup: true
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
@@ -378,7 +379,6 @@ t9_abbrev:
 build:
   $wanxiang:
     type: dictionary
-    fuzzy: ${fuzzy_types}
     # packs:
     #   - extdicts  #引入自定义的少量词库
     prism:

@@ -125,8 +125,6 @@ engine:
   translators:
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
-    # - script_translator@user_dict_set
-    # - script_translator@add_user_dict  #自造词之制造词汇入口
     - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
     - lua_translator@*wanxiang.shijian  #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - lua_translator@*wanxiang.unicode_conversion*T  #通过输入大写U引导，并输入Unicode编码获得汉字输出
@@ -159,7 +157,7 @@ grammar:
   rear_penalty: -18
 
 keypad_processor:
-  mode: select  # 主键区数字参与拼写，小键盘交由原生选字
+  mode: select  # auto / compose / select
 
 # 按需提交
 partial_commit:
@@ -194,6 +192,7 @@ wanxiang_reverse:
   tag: wanxiang_reverse
   dictionary: $wanxiang_reverse
   prism: ${input_types}
+  syllable_lookup: true
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
@@ -288,7 +287,6 @@ t9_abbrev:
 build:
   $wanxiang:
     type: dictionary
-    fuzzy: ${fuzzy_types}
     prism:
       $t9:
         __patch:
