@@ -79,7 +79,7 @@ runtime_settings:
       - {value: $ziguang, label: 紫光双拼}
       - {value: $pyjj, label: 拼音加加}
       - {value: $gbpy, label: 国标双拼}
-      - {value: $lxsq, label: 乱序17}
+
       - {value: $ltsp, label: 蓝天双拼}
       - {value: $sdpy, label: 首道双拼}
       - {value: $wxsp, label: 万象双拼}
@@ -544,10 +544,7 @@ build:
         __patch:
           - wanxiang_algebra:/国标双拼
           - wanxiang_algebra:/reverse/hspzn
-      $lxsq:
-        __patch:
-          - wanxiang_algebra:/乱序17
-          - wanxiang_algebra:/reverse/hspzn
+
       $ltsp:
         __patch:
           - wanxiang_algebra:/蓝天双拼
