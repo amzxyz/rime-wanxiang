@@ -304,6 +304,32 @@ t9_abbrev:
   # 上游无候选时，是否释放全部简码兜底。
   fallback_on_empty: true
 
+# 九键的数字编码与原字母编码同时进入 Prism，供原生 Code Choice 收窄。
+# 不使用简拼描述符污染完整数字音节；声调由词表原始音节保留。
+9key_algebra:
+  __append:
+    - xform/ⅱ//
+    - xform/^(.*);.*$/$1/
+    - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜüńňǹ/aaaaooooeeeeiiiiuuuuvvvvvnnn/
+    - xform/^ḿ$/me/
+    - xform/^m̀$/me/
+    - xform/^m̄$/me/
+    - derive/^ng$/eng/
+    - xform/^n$/en/
+    - derive/^([nl])ve$/$1ue/
+    - derive/ong$/on/
+    - derive/iong$/ion/
+    - derive/^([jqxy])u/$1v/
+    - derive/^([jqxy])v/$1u/
+    - derive/^([a-z]+)$/\U$1/
+    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/
+
+# 反查等独立字母编码同样保留原编码，派生数字键入口。
+9key_derive:
+  __append:
+    - derive/^([a-z]+)$/\U$1/
+    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/
+
 build:
   $wanxiang:
     type: dictionary
@@ -312,7 +338,7 @@ build:
       $t9:
         __patch:
           - wanxiang_algebra:/模糊音
-          - wanxiang_algebra:/九键全拼
+          - 9key_algebra
   $wanxiang_reverse:
     type: dictionary
     prism:
@@ -320,7 +346,7 @@ build:
         __patch:
           - wanxiang_algebra:/reverse/全拼
           - wanxiang_algebra:/reverse/hspzn
-          - wanxiang_algebra:/9key_derive
+          - 9key_derive
 
 
   $charset:
