@@ -69,23 +69,6 @@ runtime_settings:
     values:
       - {value: $t9, label: 九键全拼}
 
-  aux_types:
-    label: 辅助码
-    type: auxiliary
-    mode: single
-    default: $aux_wanxiang
-    # fixed: $aux_wanxiang  # 固定辅助码类型
-    values:
-      - {value: $aux_wanxiang, label: 万象}
-      - {value: $aux_moqi, label: 墨奇}
-      - {value: $aux_yehe, label: 野鹤}
-      - {value: $aux_zrm, label: 自然码}
-      - {value: $aux_huma, label: 虎码首末}
-      - {value: $aux_wubi, label: 五笔前2}
-      - {value: $aux_hanxin, label: 汉心码}
-      - {value: $aux_shouyou, label: 首右}
-      - {value: $aux_shouyou_plus, label: 首右Plus}
-
   fuzzy_types:
     label: 模糊音
     mode: multiple
@@ -104,15 +87,6 @@ runtime_settings:
       - {value: en_eng, label: "en / eng"}
       - {value: in_ing, label: "in / ing"}
 
-  direct_aux_mode:
-    label: 直接辅助
-    mode: single
-    default: off
-    fixed: off  # 九键不启用字母直接辅助
-    values:
-      - {value: char, label: 逐字辅}
-      - {value: word, label: 词组辅}
-      - {value: off, label: 关闭}
   user_dict_mode:
     label: 用户词学习
     mode: single
@@ -144,7 +118,6 @@ engine:
   segmentors:
     - ascii_segmentor  #标识英文段落〔譬如在英文模式下〕字母直接上屛
     - matcher  #配合 recognizer 标识符合特定规则的段落，如网址、反查等，加上特定 tag
-    - auxiliary_suffix_segmentor  #拆分 ` 后的后置辅助码
     - abc_segmentor  #标识常规的文字段落，加上 abc 这个 tag
     - affix_segmentor@wanxiang_reverse  #反查 tag
     - punct_segmentor  #标识符号段落〔键入标点符号用〕加上 punct 这个 tag
@@ -164,9 +137,8 @@ engine:
     - lua_translator@*wanxiang.super_symbols  #超级符号库：/sym.arrow.r.double→⇒  /sym?arrow 或 /sym/arrow 模糊搜索  /emoji.xxx 同理
     - reverse_lookup_translator@wanxiang_reverse  #挂接部件组字和笔画反查
   filters:
-    #- lua_filter@*wanxiang.super_lookup  #字词输入中反查辅助筛选
     - lua_filter@*wanxiang.context_reorder*F  #用于输入编码后的上下文调频
-    - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、辅助码显示，部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
+    - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
@@ -196,17 +168,12 @@ partial_commit:
   last_key: "]"  # 以词定字后字
 
 
-auxiliary_suffix_segmentor:
-  trigger: "`"
-
 # 主翻译器，拼音
 translator:
   dictionary: $wanxiang
   charset: charset  # 原生单字准入，组句前过滤
-  aux: ${aux_types}
   fuzzy: ${fuzzy_types}
   user_dict: zc
-  direct_aux_mode: ${direct_aux_mode}
   user_dict_mode: ${user_dict_mode}  # auto / manual / off
   prism: ${input_types}
   enable_completion: true  # 启用候选词补全
@@ -221,7 +188,6 @@ translator:
   comment_format:  #将注释以词典字符串形式完全暴露，通过super_comment.lua完全接管，灵活配置。
 
 
-
 # 部件拆字反查
 
 wanxiang_reverse:
@@ -231,17 +197,6 @@ wanxiang_reverse:
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
-wanxiang_lookup:  #设置归属于super_lookup.lua
-  tags: [abc, add_user_dict]  # 检索当前tag的候选
-  key: "`"  # 输入中反查引导符，要添加到 speller/alphabet
-  lookup: [wanxiang_reverse]  #反查滤镜数据库，万象都合并为一个了
-  enable_tone: true  #启用声调反查
-  data_source: ['aux', 'db']
-  #data_source: ['db', 'aux']
-  #用来配置你的反查数据来自哪里，注释aux：即词库携带的辅助编码，数据库db：即反查方案携带的两分、多分、笔画
-  #谁在前哪种权重高比如 身db dian即dm，深aux dm 就能让相应的候选排在前面
-  #但注释在前有时候与笔画的感知会有一定冲突，可针对习惯使用一类数据库即可
-
 emoji:
   data: $emoji
   option: emoji
@@ -396,29 +351,6 @@ build:
   #     - data/t9_abbrev.txt
 
 
-  $aux_code:
-    type: auxiliary
-    aux:
-      $aux_wanxiang:
-        __include: wanxiang_auxiliary:/万象
-      $aux_moqi:
-        __include: wanxiang_auxiliary:/墨奇
-      $aux_yehe:
-        __include: wanxiang_auxiliary:/野鹤
-      $aux_zrm:
-        __include: wanxiang_auxiliary:/自然码
-      $aux_huma:
-        __include: wanxiang_auxiliary:/虎码首末
-      $aux_wubi:
-        __include: wanxiang_auxiliary:/五笔前2
-      $aux_hanxin:
-        __include: wanxiang_auxiliary:/汉心码
-      $aux_shouyou:
-        __include: wanxiang_auxiliary:/首右
-      $aux_shouyou_plus:
-        __include: wanxiang_auxiliary:/首右Plus
-
-
 speller:
   # table_translator翻译器，支持自动上屏。例如 “zmhu”可以自动上屏“怎么回事”
   #  auto_select: true
@@ -509,7 +441,6 @@ key_binder:
     - {when: has_menu, accept: "Control+e", toggle: english_chinese}
     # 使用快捷键Control+c拆分显示
     - {when: has_menu, accept: "Control+c", toggle: chaifen_switch}
-    # 使用快捷键Control+a开启和关闭辅助码显示
     # 通过快捷键Control+s使得输入码显示音调
     - {when: has_menu, accept: "Control+s", toggle: tone_display}
     # 通过快捷键Control+t开启超级tips
@@ -521,7 +452,6 @@ key_binder:
     # 使用 tab 在不同音节之间跳转
     - {when: has_menu, accept: "Tab", send: "Control+Right"}
     - {when: composing, accept: "Tab", send: "Control+Right"}
-    # 当tab第一个字补码正确后，可以使用Ctrl+tab进行上屏并依次补码
     # 当输入编码后发现没有词，则通过双击``进入造词模式而且不需要删除编码，这个功能与``直接引导相呼应相配合
     - {match: "^.*`$", accept: "`", send_sequence: '{BackSpace}{Home}{`}{`}{End}'}
     # 斜杠被占用引导符号，因此输入本身设置为双击
@@ -558,7 +488,7 @@ navigator:
     Shift+Right: right_by_syllable
 
 super_comment:  # 超级注释模块，子项配置 true 开启，false 关闭
-  candidate_length: 1  # 候选词辅助码提醒的生效长度，0为关闭  但同时清空其它，应当使用上面开关来处理
+  candidate_length: 1  # 候选词注释的生效长度，0 为关闭
   corrector_type: "comment"  # 随意更换左右括号，比如"〔comment〕" 不加括号为无括号，comment占位不能动
   tone_isolate: true  # 是否将数字声调从转换后拼音中隔离出来（true=隔离， false 直接参与转换）例如：nǐ3
   convert_abbrev_preedit: false  #单音节简码是否转换为全拼读音
@@ -615,10 +545,6 @@ super_symbols:
   max_candidates: 30         # 最大候选数
   data_sym: "lua/data/codex_sym.txt"
   data_emoji: "lua/data/codex_emoji.txt"
-
-force_upper_aux:
-  hotkey: "F1"  #用来固定候选的快捷键，原理是用双大写字母定字,能用组合键能用符号Tab等，按一下固定当前可见候选，按两下固定N-1个字状态下记录的字
-  symbol: "›"  #用来替代双大写字母辅助的preedit视觉拉长的问题
 
 #常规状态下数字转换成相应的字符，由超级preedit接管
 tone_preedit:
