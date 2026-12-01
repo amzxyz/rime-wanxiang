@@ -268,7 +268,7 @@ t9_abbrev:
     - xform/^ḿ$/me/
     - xform/^m̀$/me/
     - xform/^m̄$/me/
-    - derive/^ng$/eng/
+    - xform/^ng$/eng/
     - xform/^n$/en/
     - derive/^([nl])ve$/$1ue/
     - derive/ong$/on/
