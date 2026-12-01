@@ -386,73 +386,73 @@ build:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/全拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $zrm_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/自然码
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $flypy_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/小鹤双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $mspy_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/微软双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $sogou_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/搜狗双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $znabc_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/智能ABC
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $ziguang_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/紫光双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $pyjj_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/拼音加加
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $gbpy_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/国标双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
 
       $ltsp_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/蓝天双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $sdpy_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/首道双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $wxsp_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/万象双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $zrlong_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/自然龙
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
       $hxlong_14key:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/汉心龙
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_保留原码
   $wanxiang_mixedcode:
     type: dictionary
     prism:

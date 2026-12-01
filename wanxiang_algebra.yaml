@@ -1517,12 +1517,26 @@ mixed:
 26jian:
   __append:
     - xlit/abcdefghijklmnopqrstuvwxyz/abcdefghijklmnopqrstuvwxyz/
+# 主词库用 derive 保留共键前的原码。@@ 只在转写时保护副本。
+# 会与共键码重名的副本保留末字母大写，例如 bu 与 bU。
 18jian:
   __append:
-    - xlit/qwertyuiopasdfghjklzxcvbnm/qwwrryuiipassffhjjlzxxvbbm/
+    - &fold_18jian xlit/qwertyuiopasdfghjklzxcvbnm/qwwrryuiipassffhjjlzxxvbbm/
+18jian_保留原码:
+  __append:
+    - derive/^([a-z]+)([0789]?)$/@@\U$1\E$2/
+    - *fold_18jian
+    - xform/^@@([A-Z]*[ETODGKCN][A-Z]*)([0789]?)$/\L$1\E$2/
+    - xform/^@@([A-Z]*)([A-Z])([0789]?)$/\L$1\E$2$3/
 14jian:
   __append:
-    - xlit/qwertyuiopasdfghjklzxcvbnm/qqeettuuooaaddggjjlzzccbbm/
+    - &fold_14jian xlit/qwertyuiopasdfghjklzxcvbnm/qqeettuuooaaddggjjlzzccbbm/
+14jian_保留原码:
+  __append:
+    - derive/^([a-z]+)([0789]?)$/@@\U$1\E$2/
+    - *fold_14jian
+    - xform/^@@([A-Z]*[WRYIPSFHKXVN][A-Z]*)([0789]?)$/\L$1\E$2/
+    - xform/^@@([A-Z]*)([A-Z])([0789]?)$/\L$1\E$2$3/
 9jian:
   __append:
     - xlit/abcdefghijklmnopqrstuvwxyz/22233344455566677778889999/
