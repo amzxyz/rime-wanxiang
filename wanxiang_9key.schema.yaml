@@ -276,13 +276,13 @@ t9_abbrev:
     - derive/^([jqxy])u/$1v/
     - derive/^([jqxy])v/$1u/
     - derive/^([a-z]+)$/\U$1/
-    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/
+    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/shared_key/
 
 # 反查等独立字母编码同样保留原编码，派生数字键入口。
 9key_derive:
   __append:
     - derive/^([a-z]+)$/\U$1/
-    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/
+    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/shared_key/
 
 build:
   $wanxiang:
