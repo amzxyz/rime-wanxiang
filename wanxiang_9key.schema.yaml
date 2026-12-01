@@ -125,6 +125,7 @@ engine:
   translators:
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
+    - script_translator@t9jian_translator  # 九键数字与字母简拼
     - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
     - lua_translator@*wanxiang.shijian  #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - lua_translator@*wanxiang.unicode_conversion*T  #通过输入大写U引导，并输入Unicode编码获得汉字输出
@@ -185,6 +186,13 @@ translator:
   always_show_comments: true  # Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供super_comment_preedit.lua做判断用。
   comment_format:  #将注释以词典字符串形式完全暴露，通过super_comment.lua完全接管，灵活配置。
 
+
+# 与主翻译器共用词库及用户词，使用独立的简拼 Prism。
+t9jian_translator:
+  __include: translator
+  prism: $t9jian
+  initial_quality: 3.5
+  enable_completion: false
 
 # 部件拆字反查
 
@@ -258,11 +266,9 @@ t9_abbrev:
   # 上游无候选时，是否释放全部简码兜底。
   fallback_on_empty: true
 
-# 九键的数字编码与原字母编码同时进入 Prism，供原生 Code Choice 收窄。
-# 不使用简拼描述符污染完整数字音节；声调由词表原始音节保留。
-9key_algebra:
+# 九键全拼与简拼共用完整拼写阶段，声调由词表原始音节保留。
+9key_full_spelling:
   __append:
-    - xform/ⅱ//
     - xform/^(.*);.*$/$1/
     - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜüńňǹ/aaaaooooeeeeiiiiuuuuvvvvvnnn/
     - xform/^ḿ$/me/
@@ -275,10 +281,21 @@ t9_abbrev:
     - derive/iong$/ion/
     - derive/^([jqxy])u/$1v/
     - derive/^([jqxy])v/$1u/
-    - derive/^([a-z]+)$/\U$1/
-    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/shared_key/
 
-# 反查等独立字母编码同样保留原编码，派生数字键入口。
+# 完整数字码同时保留字母入口，供编码筛选收窄。
+9key_algebra:
+  __append:
+    __patch:
+      - 9key_full_spelling
+      - 9key_derive
+
+# 简拼作为普通派生保留，支持与完整音节混输。标记的短码仍参与查词。
+9key_initials:
+  __append:
+    - derive/^([zcs]h).+$/$1/shared_key/
+    - derive/^([a-z]).+$/$1/shared_key/
+
+# 字母和数字入口使用同一套九键映射。
 9key_derive:
   __append:
     - derive/^([a-z]+)$/\U$1/
@@ -292,6 +309,12 @@ build:
         __patch:
           - wanxiang_algebra:/模糊音
           - 9key_algebra
+      $t9jian:
+        __patch:
+          - wanxiang_algebra:/模糊音
+          - 9key_full_spelling
+          - 9key_initials
+          - 9key_derive
   $wanxiang_reverse:
     type: dictionary
     prism:
