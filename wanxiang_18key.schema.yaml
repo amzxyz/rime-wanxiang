@@ -695,7 +695,7 @@ build:
 
 speller:
   code_choice_format:
-    - xform/^([A-Za-z]+)$/\L$1\E/
+    __include: wanxiang_algebra:/编码筛选显示
   # table_translator翻译器，支持自动上屏。例如 “zmhu”可以自动上屏“怎么回事”
   #  auto_select: true
   #  auto_select_pattern: ^[a-z]+/|^[a-df-zA-DF-Z]\w{3}|^e\w{4}

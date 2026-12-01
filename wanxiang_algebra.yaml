@@ -1528,6 +1528,11 @@ mixed:
     - *fold_18jian
     - xform/^@@([A-Z]*[ETODGKCN][A-Z]*)([0789]?)$/\L$1\E$2/
     - xform/^@@([A-Z]*)([A-Z])([0789]?)$/\L$1\E$2$3/
+编码筛选显示:
+  - xlit/āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹḿ/aaaaeeeeiiiioooouuuuüüüünnnm/
+  - xform/[̄́̌̀]//
+  - xform/^([A-Za-z]+)$/\L$1\E/
+
 14jian:
   __append:
     - &fold_14jian xlit/qwertyuiopasdfghjklzxcvbnm/qqeettuuooaaddggjjlzzccbbm/shared_key/
