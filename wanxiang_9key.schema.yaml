@@ -293,7 +293,7 @@ t9_abbrev:
 9key_initials:
   __append:
     - derive/^([zcs]h).+$/$1/shared_key/
-    - derive/^([a-z]).+$/$1/shared_key/
+    - derive/^([a-z]).+$/$1/  # 单字母可用于较短前缀的编码筛选
 
 # 字母和数字入口使用同一套九键映射。
 9key_derive:
