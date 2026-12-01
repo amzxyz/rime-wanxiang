@@ -109,6 +109,18 @@
 
 local T = {}
 
+-- LuaJIT/Lua 5.1 expose unpack globally; Lua 5.2+ expose table.unpack.
+local unpack = table.unpack or unpack
+
+-- Seed the host PRNG once. Do not reseed inside each calculator invocation.
+local random_seeded = false
+local function ensure_random_seed()
+    if not random_seeded then
+        math.randomseed(os.time())
+        random_seeded = true
+    end
+end
+
 function T.init(env)
     local config = env.engine.schema.config
     env.name_space = env.name_space:gsub('^*', '')
@@ -152,6 +164,21 @@ local methods_desc = {
     ["g"] = "十亿"
 }
 
+-- 统一表达式编译入口：兼容 LuaJIT/Lua 5.1 与标准 Lua 5.2+。
+-- 表达式只在计算器函数表中求值，不继承宿主全局环境。
+local function compile_expression(source)
+    local chunk, err
+    if loadstring then
+        chunk, err = loadstring(source, "calculator")
+        if chunk and setfenv then
+            setfenv(chunk, calc_methods)
+        end
+    else
+        chunk, err = load(source, "calculator", "t", calc_methods)
+    end
+    return chunk, err
+end
+
 local function register_method(name, method, description)
     calc_methods[name] = method
     methods_desc[name] = description
@@ -159,7 +186,7 @@ end
 
 -- 实现计算输入
 local function replaceToFactorial(str)
-    return str:gsub("([0-9]+)!", "fact(%1)")
+    return (str:gsub("%f[%w_](%d+)!", "fact(%1)"))
 end
 
 -- 保留返回值的非零有效数字(返回结果为数字)
@@ -234,6 +261,13 @@ local function format_number_for_display(n)
     if type(n) ~= "number" then
         return tostring(n)
     end
+    if n ~= n then
+        return "NaN"
+    elseif n == math.huge then
+        return "∞"
+    elseif n == -math.huge then
+        return "-∞"
+    end
     -- 分离整数部分和小数部分
     local integer_part = math.floor(math.abs(n))
     local integer_digits = #tostring(integer_part)
@@ -293,6 +327,7 @@ register_method("gbs", lcm_multiple, "计算多个数的最小公倍数")
 
 -- random(m ,n) 返回m-n之间的随机数，n为空则返回1-m之间，都为空则返回0-1之间的小数
 local function random(...)
+    ensure_random_seed()
     return math.random(...)
 end
 -- 注册到函数表中
@@ -1298,6 +1333,21 @@ local function solveQuadraticEquation(a, b, c)
 end
 register_method("yyec", solveQuadraticEquation, "求解一元二次方程")
 
+-- 复数统一格式化：虚部单位 i 始终紧跟虚部数值，避免各求根分支重复拼接。
+local function format_complex(real, imag)
+    real, imag = fn(real), fn(imag)
+    if imag == 0 then
+        return tostring(real)
+    end
+
+    local abs_imag = math.abs(imag)
+    local imaginary = (abs_imag == 1 and "" or tostring(abs_imag)) .. "i"
+    if real == 0 then
+        return (imag < 0 and "-" or "") .. imaginary
+    end
+    return tostring(real) .. (imag < 0 and "-" or "+") .. imaginary
+end
+
 -- 求解一元三次方程ax³+bx²+cx+d=0
 local function solveCubicEquation(a, b, c, d)
     -- 检查参数正确性
@@ -1329,30 +1379,8 @@ local function solveCubicEquation(a, b, c, d)
         x1 = fn((-b - y1 - y2) / (3 * a))
         P = fn((-b + 0.5 * (y1 + y2)) / (3 * a))
         Q = fn((0.5 * math.sqrt(3) * (y1 - y2)) / (3 * a))
-        if P == 0 then
-            if Q == 1 then
-                x2 = "i"
-                x3 = "-i"
-            elseif Q == -1 then
-                x2 = "-i"
-                x3 = "i"
-            else
-                x2 = Q .. "i"
-                x3 = -Q .. "i"
-            end
-        elseif P ~= 0 and Q == 1 then
-            x2 = P .. "+i"
-            x3 = P .. "-i"
-        elseif P ~= 0 and Q == -1 then
-            x2 = P .. "-i"
-            x3 = P .. "+i"
-        elseif P ~= 0 and Q > 0 then
-            x2 = P .. "+" .. Q .. "i"
-            x3 = P .. "-" .. Q .. "i"
-        elseif P ~= 0 and Q < 0 then
-            x2 = P .. "-" .. -Q .. "i"
-            x3 = P .. "+" .. -Q .. "i"
-        end
+        x2 = format_complex(P, Q)
+        x3 = format_complex(P, -Q)
         return "x₁=" .. x1 .. "\nx₂=" .. x2 .. "\nx₃=" .. x3
         -- 情况3：Delta = 0，方程有三个实根，其中有一个两重根
     elseif Delta == 0 and A ~= 0 then
@@ -1426,32 +1454,8 @@ local function solveQuarticEquation(a, b, c, d, e)
         else
             P = fn(-b / (4 * a))
             Q = fn(math.sqrt(-D) / (4 * a))
-            if P == 0 then
-                if Q == 1 then
-                    x1 = "i"
-                    x2 = "-i"
-                elseif Q == -1 then
-                    x1 = "-i"
-                    x2 = "i"
-                else
-                    x1 = Q .. "i"
-                    x2 = -Q .. "i"
-                end
-            else
-                if Q == 1 then
-                    x1 = P .. "+i"
-                    x2 = P .. "-i"
-                elseif Q == -1 then
-                    x1 = P .. "-i"
-                    x2 = P .. "+i"
-                elseif Q > 0 then
-                    x1 = P .. "+" .. Q .. "i"
-                    x2 = P .. "-" .. Q .. "i"
-                else
-                    x1 = P .. "-" .. -Q .. "i"
-                    x2 = P .. "+" .. -Q .. "i"
-                end
-            end
+            x1 = format_complex(P, Q)
+            x2 = format_complex(P, -Q)
         end
         return "x₁=x₂=" .. x1 .. "\nx₃=x₄=" .. x2
     end
@@ -1468,32 +1472,8 @@ local function solveQuarticEquation(a, b, c, d, e)
             x3 = fn(P + Q - R)
         else
             R = fn(math.sqrt(-2 * B / A) / (4 * a))
-            if (P + Q) == 0 then
-                if R == 1 then
-                    x2 = "i"
-                    x3 = "-i"
-                elseif R == -1 then
-                    x2 = "-i"
-                    x3 = "i"
-                else
-                    x2 = R .. "i"
-                    x3 = -R .. "i"
-                end
-            else
-                if R == 1 then
-                    x2 = fn(P + Q) .. "+i"
-                    x3 = fn(P + Q) .. "-i"
-                elseif R == -1 then
-                    x2 = fn(P + Q) .. "-i"
-                    x3 = fn(P + Q) .. "+i"
-                elseif R > 0 then
-                    x2 = fn(P + Q) .. "+" .. R .. "i"
-                    x3 = fn(P + Q) .. "-" .. R .. "i"
-                else
-                    x2 = fn(P + Q) .. "-" .. -R .. "i"
-                    x3 = fn(P + Q) .. "+" .. -R .. "i"
-                end
-            end
+            x2 = format_complex(P + Q, R)
+            x3 = format_complex(P + Q, -R)
         end
         return "x₁=x₂=" .. x1 .. "\nx₃=" .. x2 .. "\nx₄=" .. x3
     end
@@ -1510,32 +1490,8 @@ local function solveQuarticEquation(a, b, c, d, e)
         R2 = fn(math.sqrt((-2 * D + z3 + 2 * math.sqrt(z)) / 3) / (4 * a))
         x1 = fn(P + Q + R1)
         x2 = fn(P + Q - R1)
-        if (P - Q) == 0 then
-            if R2 == 1 then
-                x3 = "i"
-                x4 = "-i"
-            elseif R2 == -1 then
-                x3 = "-i"
-                x4 = "i"
-            else
-                x3 = R2 .. "i"
-                x4 = -R2 .. "i"
-            end
-        else
-            if R2 == 1 then
-                x3 = fn(P - Q) .. "+i"
-                x4 = fn(P - Q) .. "-i"
-            elseif R2 == -1 then
-                x3 = fn(P - Q) .. "-i"
-                x4 = fn(P - Q) .. "+i"
-            elseif R2 > 0 then
-                x3 = fn(P - Q) .. "+" .. R2 .. "i"
-                x4 = fn(P - Q) .. "-" .. R2 .. "i"
-            else
-                x3 = fn(P - Q) .. "-" .. -R2 .. "i"
-                x4 = fn(P - Q) .. "+" .. -R2 .. "i"
-            end
-        end
+        x3 = format_complex(P - Q, R2)
+        x4 = format_complex(P - Q, -R2)
         return "x₁=" .. x1 .. "\nx₂=" .. x2 .. "\nx₃=" .. x3 .. "\nx₄=" .. x4
     end
     -- 情况6:当Δ<0时，若D与F均为正数，则方程有四个不等实根；否则方程有两对不等共轭虚根
@@ -1559,112 +1515,19 @@ local function solveQuarticEquation(a, b, c, d, e)
             P = fn(-b / (4 * a))
             Q1 = fn(math.sqrt(-D + 2 * math.sqrt(F)) / (4 * a))
             Q2 = fn(math.sqrt(-D - 2 * math.sqrt(F)) / (4 * a))
-            if P == 0 then
-                if Q1 == 1 then
-                    x1 = "i"
-                    x2 = "-i"
-                elseif Q1 == -1 then
-                    x1 = "-i"
-                    x2 = "i"
-                else
-                    x1 = Q1 .. "i"
-                    x2 = -Q1 .. "i"
-                end
-                if Q2 == 1 then
-                    x3 = "i"
-                    x4 = "-i"
-                elseif Q2 == -1 then
-                    x3 = "-i"
-                    x4 = "i"
-                else
-                    x3 = Q2 .. "i"
-                    x4 = -Q2 .. "i"
-                end
-            else
-                if Q1 == 1 then
-                    x1 = P .. "+i"
-                    x2 = P .. "-i"
-                elseif Q1 == -1 then
-                    x1 = P .. "-i"
-                    x2 = P .. "+i"
-                elseif Q1 > 0 then
-                    x1 = P .. "+" .. Q1 .. "i"
-                    x2 = P .. "-" .. Q1 .. "i"
-                else
-                    x1 = P .. "-" .. -Q1 .. "i"
-                    x2 = P .. "+" .. -Q1 .. "i"
-                end
-                if Q2 == 1 then
-                    x3 = P .. "+i"
-                    x4 = P .. "-i"
-                elseif Q2 == -1 then
-                    x3 = P .. "-i"
-                    x4 = P .. "+i"
-                elseif Q2 > 0 then
-                    x3 = P .. "+" .. Q2 .. "i"
-                    x4 = P .. "-" .. Q2 .. "i"
-                else
-                    x3 = P .. "-" .. -Q2 .. "i"
-                    x4 = P .. "+" .. -Q2 .. "i"
-                end
-            end
+            x1 = format_complex(P, Q1)
+            x2 = format_complex(P, -Q1)
+            x3 = format_complex(P, Q2)
+            x4 = format_complex(P, -Q2)
             -- 情况6.3:若E=0,F<0,方程有两对共轭虚根
         elseif E == 0 and F < 0 then
             P = -b / (4 * a)
             Q1 = math.sqrt(2 * D + 2 * math.sqrt(A - F)) / (8 * a)
             Q2 = fn(math.sqrt(-2 * D + 2 * math.sqrt(A - F)) / (8 * a))
-            if (P + Q1) == 0 then
-                if Q2 == 1 then
-                    x1 = "i"
-                    x2 = "-i"
-                elseif Q2 == -1 then
-                    x1 = "-i"
-                    x2 = "i"
-                else
-                    x1 = Q2 .. "i"
-                    x2 = -Q2 .. "i"
-                end
-            else
-                if Q2 == 1 then
-                    x1 = fn(P + Q1) .. "+i"
-                    x2 = fn(P + Q1) .. "-i"
-                elseif Q2 == -1 then
-                    x1 = fn(P + Q1) .. "-i"
-                    x2 = fn(P + Q1) .. "+i"
-                elseif Q2 > 0 then
-                    x1 = fn(P + Q1) .. "+" .. Q2 .. "i"
-                    x2 = fn(P + Q1) .. "-" .. Q2 .. "i"
-                else
-                    x1 = fn(P + Q1) .. "-" .. -Q2 .. "i"
-                    x2 = fn(P + Q1) .. "+" .. -Q2 .. "i"
-                end
-            end
-            if (P - Q1) == 0 then
-                if Q2 == 1 then
-                    x3 = "i"
-                    x4 = "-i"
-                elseif Q2 == -1 then
-                    x3 = "-i"
-                    x4 = "i"
-                else
-                    x3 = Q2 .. "i"
-                    x4 = -Q2 .. "i"
-                end
-            else
-                if Q2 == 1 then
-                    x3 = fn(P - Q1) .. "+i"
-                    x4 = fn(P - Q1) .. "-i"
-                elseif Q2 == -1 then
-                    x3 = fn(P - Q1) .. "-i"
-                    x4 = fn(P - Q1) .. "+i"
-                elseif Q2 > 0 then
-                    x3 = fn(P - Q1) .. "+" .. Q2 .. "i"
-                    x4 = fn(P - Q1) .. "-" .. Q2 .. "i"
-                else
-                    x3 = fn(P - Q1) .. "-" .. -Q2 .. "i"
-                    x4 = fn(P - Q1) .. "+" .. -Q2 .. "i"
-                end
-            end
+            x1 = format_complex(P + Q1, Q2)
+            x2 = format_complex(P + Q1, -Q2)
+            x3 = format_complex(P - Q1, Q2)
+            x4 = format_complex(P - Q1, -Q2)
             -- 情况6.4:若E≠0,当D与F均为正时，方程有四实根；否则方程有两对共轭虚根
         elseif E ~= 0 then
             if D > 0 and F > 0 then
@@ -1681,58 +1544,12 @@ local function solveQuarticEquation(a, b, c, d, e)
                 Q1 = math.sqrt(y2) / (4 * a)
                 Q2 = sgn(E) * math.sqrt(-y1) / (4 * a)
                 Q3 = math.sqrt(-y3) / (4 * a)
-                if (P - Q1) == 0 then
-                    if (Q2 + Q3) == 1 then
-                        x1 = "i"
-                        x2 = "-i"
-                    elseif (Q2 + Q3) == -1 then
-                        x1 = "-i"
-                        x2 = "i"
-                    else
-                        x1 = fn(Q2 + Q3) .. "i"
-                        x2 = -fn(Q2 + Q3) .. "i"
-                    end
-                else
-                    if fn(Q2 + Q3) == 1 then
-                        x1 = fn(P - Q1) .. "+i"
-                        x2 = fn(P - Q1) .. "-i"
-                    elseif fn(Q2 + Q3) == -1 then
-                        x1 = fn(P - Q1) .. "-i"
-                        x2 = fn(P - Q1) .. "+i"
-                    elseif fn(Q2 + Q3) > 0 then
-                        x1 = fn(P - Q1) .. "+" .. fn(Q2 + Q3) .. "i"
-                        x2 = fn(P - Q1) .. "-" .. fn(Q2 + Q3) .. "i"
-                    else
-                        x1 = fn(P - Q1) .. "-" .. -fn(Q2 + Q3) .. "i"
-                        x2 = fn(P - Q1) .. "+" .. -fn(Q2 + Q3) .. "i"
-                    end
-                end
-                if (P + Q1) == 0 then
-                    if fn(Q2 - Q3) == 1 then
-                        x3 = "i"
-                        x4 = "-i"
-                    elseif fn(Q2 - Q3) == -1 then
-                        x3 = "-i"
-                        x4 = "i"
-                    else
-                        x3 = fn(Q2 - Q3) .. "i"
-                        x4 = -fn(Q2 - Q3) .. "i"
-                    end
-                else
-                    if fn(Q2 - Q3) == 1 then
-                        x3 = fn(P + Q1) .. "+i"
-                        x4 = fn(P + Q1) .. "-i"
-                    elseif fn(Q2 - Q3) == -1 then
-                        x3 = fn(P + Q1) .. "-i"
-                        x4 = fn(P + Q1) .. "+i"
-                    elseif fn(Q2 - Q3) > 0 then
-                        x3 = fn(P + Q1) .. "+" .. fn(Q2 - Q3) .. "i"
-                        x4 = fn(P + Q1) .. "-" .. fn(Q2 - Q3) .. "i"
-                    else
-                        x3 = fn(P + Q1) .. "-" .. -fn(Q2 - Q3) .. "i"
-                        x4 = fn(P + Q1) .. "+" .. -fn(Q2 - Q3) .. "i"
-                    end
-                end
+                local imag_a = fn(Q2 + Q3)
+                local imag_b = fn(Q2 - Q3)
+                x1 = format_complex(P - Q1, imag_a)
+                x2 = format_complex(P - Q1, -imag_a)
+                x3 = format_complex(P + Q1, imag_b)
+                x4 = format_complex(P + Q1, -imag_b)
             end
         end
         return "x₁=" .. x1 .. "\nx₂=" .. x2 .. "\nx₃=" .. x3 .. "\nx₄=" .. x4
@@ -2392,6 +2209,7 @@ register_method("ggs", ggs, "求解勾股数")
 -- 参数模式1（3个参数）：digits（位数）、count（数量）、unique（是否唯一，0为true/1为false）
 -- 参数模式2（4个参数）：min（最小值）、max（最大值）、count（数量）、unique（是否唯一）
 local function generateRandomNumbers(...)
+    ensure_random_seed()
     local args = { ... }
     local min, max, count, unique
     -- 验证参数数量
@@ -2592,6 +2410,7 @@ register_method("zzs", sieve_of_eratosthenes, "找质数")
 
 -- 24点计算器（含去重逻辑）
 local function solve24(...)
+    ensure_random_seed()
     -- 检查表中是否包含某个值
     local function table_contains(tab, val)
         for _, value in ipairs(tab) do
@@ -2603,7 +2422,7 @@ local function solve24(...)
     end
     -- 生成随机数的函数
     local function generate_numbers()
-        math.randomseed(os.time())
+        ensure_random_seed()
         local numbers = {}
         local magic_numbers = {} -- 新增：魔术字数组
         for i = 1, 4 do
@@ -2668,10 +2487,10 @@ local function solve24(...)
         local result = {}
         local function permute_helper(current, remaining)
             if #remaining == 0 then
-                table.insert(result, { table.unpack(current) })
+                table.insert(result, { unpack(current) })
             else
                 for i = 1, #remaining do
-                    local new_current = { table.unpack(current) }
+                    local new_current = { unpack(current) }
                     table.insert(new_current, remaining[i])
                     local new_remaining = {}
                     for j = 1, #remaining do
@@ -3204,12 +3023,15 @@ register_method("P", permutation, "排列数")
 register_method("u", dwhs, "单位换算")
 register_method("base", convertBase, "进制转换")
 
+-- 表达式支持标准 Lua 数学表达式，包括嵌套调用：
+-- deg(asin(4/15))、sin(pi/2)、log(2, 8)。
+-- 免括号输入（如 avg1,2,3）仍由下方兼容解析器处理。
 -- 执行普通计算的辅助函数
 local function execute_normal_calculation(input, seg, express, env)
     if (string.len(express) < 2) and (not calc_methods[express]) then return end
     if (string.len(express) == 2) and (express:match("^%d[^%!]$")) then return end
     local code = replaceToFactorial(express)
-    local loaded_func, load_error = load("return " .. code, "calculate", "t", calc_methods)
+    local loaded_func, load_error = compile_expression("return " .. code)
     if loaded_func then
         local success, result = pcall(loaded_func)
         if success then
@@ -3238,32 +3060,9 @@ local function execute_function_call(input, seg, func_name, params, env)
     end
     local func = calc_methods[func_name]
 
-    -- 获取函数的参数数量
-    local function get_function_param_count(func)
-        if type(func) ~= "function" then
-            return nil  -- 不是函数，返回nil
-        end
-        -- 获取函数的字符串表示，从中提取参数信息
-        local func_str = string.dump(func)
-        if not func_str then return nil end
-        -- 从函数的调试信息中获取参数数量（更可靠的方法）
-        local info = debug.getinfo(func)
-        if info and info.nparams then
-            return info.nparams
-        end
-        return nil  -- 无法确定参数数量
-    end
-
-    -- 获取函数的参数数量
-    local expected_param_count = get_function_param_count(func)
-    -- 如果有明确的参数数量要求，进行验证
-    if expected_param_count and expected_param_count > 0 then
-        if #params ~= expected_param_count then
-            yield(Candidate("calculator", seg.start, seg._end, 
-                "错误: 函数 " .. func_name .. " 需要 " .. expected_param_count .. " 个参数，但提供了 " .. #params .. " 个", ""))
-            return
-        end
-    end
+    -- 参数数量不通过 string.dump/debug.getinfo 推断：
+    -- LuaJIT、Lua 5.4、C 函数及变参函数的调试元数据并不一致。
+    -- 统一交给受保护的函数调用处理，错误由 pcall 转为计算器提示。
 
     local function smart_quote_params(param_list, fn_name)
         -- 判断哪些函数需要特殊处理其字符串参数
@@ -3305,7 +3104,7 @@ local function execute_function_call(input, seg, func_name, params, env)
         local processed_params = smart_quote_params(params, func_name)
         local param_str = table.concat(processed_params, ", ")
         local call_str = func_name .. "(" .. param_str .. ")"
-        local loaded_func, load_error = load("return " .. call_str, "calculate", "t", calc_methods)
+        local loaded_func, load_error = compile_expression("return " .. call_str)
         if loaded_func then
             success, result = pcall(loaded_func)
         else
@@ -3362,7 +3161,7 @@ function T.func(input, seg, env)
         local express = input:gsub(T.prefix, ""):gsub("^/vs", "")
 
         local code = replaceToFactorial(express)
-        local loaded_func, load_error = load("return " .. code, "calculate", "t", calc_methods)
+        local loaded_func, load_error = compile_expression("return " .. code)
         if loaded_func and (type(methods_desc[code]) == "string") then
             yield(Candidate("calculator", seg.start, seg._end, express .. ":" .. methods_desc[code], ""))
         end
