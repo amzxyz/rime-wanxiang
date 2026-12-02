@@ -177,6 +177,7 @@ translator:
   enable_completion: true  # 启用候选词补全
   contextual_suggestions: false  #模型用来开启词组权重预测，效果一般关闭
   max_homophones: 8
+  max_sentences: 2  # 最多补一条整句，词库候选照常显示
   #  disable_user_dict_for_patterns:
   #    - "^[a-z]{1,6}"    #基本的6码3字不调频
   enable_correction: false  #是否开启自动纠错
