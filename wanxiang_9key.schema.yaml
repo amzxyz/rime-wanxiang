@@ -272,9 +272,10 @@ t9:
     - derive/iong$/ion/
     - derive/^([jqxy])u/$1v/
     - derive/^([jqxy])v/$1u/
-    - derive/^([zcs]h).+$/$1/shared_key/
-    - abbrev/^([a-z]).+$/$1/  # 单字母简拼降权，仍可用于编码筛选
-    - derive/^([a-z]+)$/\U$1/
+    - derive/^([zcs]h).+$/$1/shared_key,weak  # 声母简拼降权，保留完整音节点选
+    - abbrev/^([a-z]).*/$1  # 单字母简拼降权，仍可用于编码筛选
+    - derive/^(.*)$/\U$1
+    - abbrev/^([A-Z]).*/$1
     - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/shared_key/
 t9gongjian:
   __append:
