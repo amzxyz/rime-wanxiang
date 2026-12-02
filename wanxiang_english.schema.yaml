@@ -69,6 +69,7 @@ speller:
 translator:
   dictionary: $wanxiang_english
   initial_quality: 2
+  comment_type: original  # original 显示完整原码，remaining 仅显示补全的剩余编码
   comment_format:
     - xform/^~.+$//
   user_dict_mode: off

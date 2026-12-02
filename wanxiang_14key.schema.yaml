@@ -292,6 +292,7 @@ wanxiang_mixedcode:
   enable_completion: true
   enable_sentence: false
   initial_quality: 2
+  comment_type: original  # original 显示完整原码，remaining 仅显示补全的剩余编码
   comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
     - xform/.*//
 # 部件拆字反查
