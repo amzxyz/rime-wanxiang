@@ -258,42 +258,6 @@ t9_abbrev:
   # 上游无候选时，是否释放全部简码兜底。
   fallback_on_empty: true
 
-# 九键全拼与简拼共用完整拼写阶段，声调由词表原始音节保留。
-9key_full_spelling:
-  __append:
-    - xform/^(.*);.*$/$1/
-    - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜüńňǹ/aaaaooooeeeeiiiiuuuuvvvvvnnn/
-    - xform/^ḿ$/me/
-    - xform/^m̀$/me/
-    - xform/^m̄$/me/
-    - xform/^ng$/eng/
-    - xform/^n$/en/
-    - derive/^([nl])ve$/$1ue/
-    - derive/ong$/on/
-    - derive/iong$/ion/
-    - derive/^([jqxy])u/$1v/
-    - derive/^([jqxy])v/$1u/
-
-# 完整码与简拼共用主 Prism，均保留字母入口供编码筛选。
-9key_algebra:
-  __append:
-    __patch:
-      - 9key_full_spelling
-      - 9key_initials
-      - 9key_derive
-
-# 简拼作为普通派生保留，支持与完整音节混输。标记的短码仍参与查词。
-9key_initials:
-  __append:
-    - derive/^([zcs]h).+$/$1/shared_key/
-    - derive/^([a-z]).+$/$1/  # 单字母可用于较短前缀的编码筛选
-
-# 字母和数字入口使用同一套九键映射。
-9key_derive:
-  __append:
-    - derive/^([a-z]+)$/\U$1/
-    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/shared_key/
-
 build:
   $wanxiang:
     type: dictionary
@@ -301,7 +265,23 @@ build:
       $t9:
         __patch:
           - wanxiang_algebra:/模糊音
-          - 9key_algebra
+          - __append:
+              - xform/^(.*);.*$/$1/
+              - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜüńňǹ/aaaaooooeeeeiiiiuuuuvvvvvnnn/
+              - xform/^ḿ$/me/
+              - xform/^m̀$/me/
+              - xform/^m̄$/me/
+              - xform/^ng$/eng/
+              - xform/^n$/en/
+              - derive/^([nl])ve$/$1ue/
+              - derive/ong$/on/
+              - derive/iong$/ion/
+              - derive/^([jqxy])u/$1v/
+              - derive/^([jqxy])v/$1u/
+              - derive/^([zcs]h).+$/$1/shared_key/
+              - weak/^([a-z]).+$/$1/  # 单字母简拼降权，仍可用于编码筛选
+              - derive/^([a-z]+)$/\U$1/
+              - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/shared_key/
   $wanxiang_reverse:
     type: dictionary
     prism:
@@ -309,8 +289,9 @@ build:
         __patch:
           - wanxiang_algebra:/全拼
           - wanxiang_algebra:/reverse/hspzn
-          - 9key_derive
-
+          - __append:
+              - derive/^([a-z]+)$/\U$1/
+              - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/shared_key/
 
   $charset:
     type: rewrite
