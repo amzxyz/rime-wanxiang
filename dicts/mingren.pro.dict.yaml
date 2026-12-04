@@ -54,7 +54,7 @@ sort: by_weight
 贝瑞	bèi;br ruì;wg	333
 贝爷	bèi;br yé;bs	794
 比才	bǐ;hp cái;hp	245
-比干	bǐ;hp gàn;hf	508
+比干	bǐ;hp gān;hf	508
 边亮	biān;lz liàng;wj	238
 冰蛙	bīng;du wā;ot	760
 冰心	bīng;du xīn;xd	1196
@@ -198,6 +198,7 @@ sort: by_weight
 赤松	chì;td sōng;mb	91
 蚩尤	chī;vo yóu;hd	119
 种谔	chóng;ek è;ak	11
+重耳	chóng;ph ěr;hh	353
 崇祯	chóng;gx zhēn;ds	907
 楚王	chǔ;mr wáng;wh	178
 川普	chuān;ps pǔ;dl	4883
@@ -2501,7 +2502,6 @@ sort: by_weight
 治平	zhì;ui píng;hf	301
 仲达	zhòng;rk dá;lz	170
 中丁	zhōng;ks dīng;hs	673
-重耳	zhòng;ph ěr;hh	353
 钟华	zhōng;jk huá;rf	134
 仲景	zhòng;rk jǐng;lx	190
 仲康	zhòng;rk kāng;xu	44
@@ -3424,7 +3424,6 @@ sort: by_weight
 陈庆炎	chén;eh qìng;xl yán;qq	621
 陈庆之	chén;eh qìng;xl zhī;dd	392
 沉佺期	chén;ud quán;rr qī;cy	50
-陈省身	chén;eh shěng;xl shēn;pp	720
 陈世美	chén;eh shì;cv měi;dl	116
 陈时中	chén;eh shí;lc zhōng;ks	524
 陈叔宝	chén;eh shū;sy bǎo;bd	119
@@ -3441,6 +3440,7 @@ sort: by_weight
 陈小千	chén;eh xiǎo;xd qiān;pf	2631
 陈晓卿	chén;eh xiǎo;lh qīng;px	392
 陈孝正	chén;eh xiào;tz zhèng;hh	1470
+陈省身	chén;eh xǐng;xl shēn;pp	720
 陈幸同	chén;eh xìng;tf tóng;sk	10
 陈戌源	chén;eh xū;hd yuán;uh	860
 陈宣帝	chén;eh xuān;bh dì;wj	28
@@ -3914,7 +3914,7 @@ sort: by_weight
 翟方进	dí;vq fāng;wp jìn;hz	327
 迪戈里	dí;sz gē;hd lǐ;lt	572
 狄更生	dí;qq gēng;hd shēng;pq	518
-狄更斯	dí;qq gèng;hd sī;cp	1115
+狄更斯	dí;qq gēng;hd sī;cp	1115
 翟鸿燊	dí;vq hóng;un shēn;qm	13
 帝鸿氏	dì;wj hóng;un shì;pv	91
 帝皇侠	dì;wj huáng;pw xiá;rh	410
@@ -5016,7 +5016,7 @@ sort: by_weight
 葛守礼	gé;cv shǒu;bc lǐ;dv	133
 哥舒翰	gē;hs shū;rv hàn;fr	374
 戈塔特	gē;hd tǎ;tc tè;pt	113
-葛天氏	gé;cv tiān;hl shì;pv	31
+葛天氏	gě;cv tiān;hl shì;pv	31
 格瓦拉	gé;mw wǎ;hd lā;fw	848
 葛卫东	gé;cv wèi;vh dōng;hd	567
 葛文耀	gé;cv wén;wc yào;sv	531
@@ -6534,6 +6534,7 @@ sort: by_weight
 纪伯伦	jǐ;iv bó;rp lún;rr	236
 吉布斯	jí;tk bù;hj sī;cp	188
 冀朝鼎	jì;sb cháo;fy dǐng;lv	28
+姬重耳	jī;nh chóng;ph ěr;hh	279
 及川彻	jí;pd chuān;ps chè;rh	57
 季德胜	jì;ez dé;rf shèng;yp	3
 纪登奎	jǐ;iv dēng;vh kuí;lt	626
@@ -6590,7 +6591,6 @@ sort: by_weight
 纪云禾	jǐ;iv yún;hi hé;ed	72
 季振宜	jì;ez zhèn;fh yí;bh	3
 季芝昌	jì;ez zhī;cd chāng;ll	4
-姬重耳	jī;nh zhòng;ph ěr;hh	279
 吉中孚	jí;tk zhōng;ks fú;pz	189
 嵇中散	jī;eh zhōng;ks sàn;cw	414
 蓟子训	jì;co zǐ;zh xùn;ap	284
@@ -16476,7 +16476,7 @@ sort: by_weight
 彼尔金特	bǐ;rv ěr;gx jīn;jh tè;pt	4
 比尔罗特	bǐ;hp ěr;gx luó;sd tè;pt	153
 比尔詹德	bǐ;hp ěr;gx zhān;ga dé;rf	212
-比干丞相	bǐ;hp gàn;hf chéng;vh xiàng;ml	76
+比干丞相	bǐ;hp gān;hf chéng;vh xiàng;ml	76
 庇护九世	bì;xv hù;fd jiǔ;pv shì;cv	544
 庇护六世	bì;xv hù;fd liù;wb shì;cv	356
 比卡戴珊	bǐ;hp kǎ;sd dài;fb shān;wp	207
@@ -17532,9 +17532,9 @@ sort: by_weight
 宫下荣治	gōng;bk xià;hd róng;cm zhì;ui	324
 宫泽喜一	gōng;bk zé;uy xǐ;tk yī;hq	495
 宫泽贤治	gōng;bk zé;uy xián;sb zhì;ui	392
+公子重耳	gōng;bi zǐ;zh chóng;ph ěr;hh	500
 公子扶苏	gōng;bi zǐ;zh fú;fh sū;cd	549
 公子小白	gōng;bi zǐ;zh xiǎo;xd bái;pl	104
-公子重耳	gōng;bi zǐ;zh zhòng;ph ěr;hh	500
 钩弋夫人	gōu;jb yì;hd fū;hl rén;rd	179
 古比雪夫	gǔ;fk bǐ;hp xuě;yx fū;hl	35
 古代关羽	gǔ;fk dài;rh guān;dl yǔ;vv	50
@@ -17619,7 +17619,7 @@ sort: by_weight
 锅岛直茂	guō;jk dǎo;pg zhí;fh mào;cd	13
 国广一叶	guó;sd guǎng;xp yí;hq yè;kf	130
 虢国夫人	guó;ps guó;sd fū;hl rén;rd	31
-国相范雎	guó;sd xiāng;ml fàn;cu jū;sr	117
+国相范雎	guó;sd xiàng;ml fàn;cu jū;sr	117
 哈贝马斯	hǎ;kr bèi;br mǎ;vh sī;cp	151
 哈伯玛斯	hǎ;kr bó;rp mǎ;wv sī;cp	292
 哈伯马斯	hǎ;kr bó;rp mǎ;vh sī;cp	52
@@ -18186,7 +18186,7 @@ sort: by_weight
 今川义元	jīn;rv chuān;ps yì;dc yuán;hv	78
 今川义忠	jīn;rv chuān;ps yì;dc zhōng;kx	238
 今川贞世	jīn;rv chuān;ps zhēn;sb shì;cv	252
-晋侯重耳	jìn;hl hóu;rv zhòng;ph ěr;hh	76
+晋侯重耳	jìn;hl hóu;rv chóng;ph ěr;hh	76
 金花婆婆	jīn;jh huā;cv pó;un po;un	88
 金花张帅	jīn;jh huā;cv zhāng;gp shuài;sj	248
 金甲战士	jīn;jh jiǎ;ls zhàn;sh shì;th	310
@@ -18379,6 +18379,7 @@ sort: by_weight
 开漳圣王	kāi;hc zhāng;uw shèng;yt wáng;wh	19
 坎比亚索	kǎn;tg bǐ;hp yà;hh suǒ;fi	116
 坎帕内拉	kǎn;tg pà;jp nèi;sd lā;fw	234
+看杀卫玠	kàn;pl shā;cm wèi;vh jiè;wr	6
 坎特雷尔	kǎn;tg tè;pt léi;yt ěr;gx	266
 坎特威尔	kǎn;tg tè;pt wēi;hd ěr;gx	320
 康定斯基	kāng;xu dìng;br sī;cp jī;ct	663
@@ -19264,7 +19265,7 @@ sort: by_weight
 明石全登	míng;ly shí;bk quán;rw dēng;vh	324
 洺水之战	míng;up shuǐ;ud zhī;dd zhàn;sh	189
 鸣条之战	míng;kn tiáo;wm zhī;dd zhàn;sh	310
-名相管仲	míng;pk xiāng;ml guǎn;gh zhòng;rk	274
+名相管仲	míng;pk xiàng;ml guǎn;gh zhòng;rk	274
 名医扁鹊	míng;pk yī;hv biǎn;dc què;cn	356
 名医华佗	míng;pk yī;hv huà;rf tuó;rb	351
 明应政变	míng;ly yīng;xh zhèng;hw biàn;wy	117
@@ -21639,7 +21640,7 @@ sort: by_weight
 野岛昭生	yě;lv dǎo;pg zhāo;lo shēng;pq	356
 叶尔绍夫	yè;kf ěr;gx shào;io fū;hl	266
 叶尔扎提	yè;kf ěr;gx zhā;fv tí;fl	153
-叶飞将军	yè;kf fēi;vd jiàng;dp jūn;dc	243
+叶飞将军	yè;kf fēi;vd jiāng;dp jūn;dc	243
 叶菲莫夫	yè;kf fēi;ch mò;cl fū;hl	356
 叶菲莫娃	yè;kf fēi;ch mò;cl wá;nt	396
 叶夫盖尼	yè;kf fū;hl gài;dh ní;sv	54
