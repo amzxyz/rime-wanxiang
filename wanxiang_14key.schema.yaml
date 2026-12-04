@@ -189,6 +189,7 @@ engine:
     - lua_filter@*wanxiang.context_reorder*F  #用于输入编码后的上下文调频
     - lua_filter@*wanxiang.auto_phrase  #无感造词,英文造词
     - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、辅助码显示，部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
+    - rewriter@others
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
@@ -335,6 +336,12 @@ abbrev:
     - user_table
     - completion
   fallback_on_empty: true
+
+others:
+  data: $others
+  option: true
+  tags: [abc]
+  mode: derive
 
 sentence:
   data: $sentence
@@ -642,6 +649,11 @@ build:
     type: rewrite
     files:
       - data/abbrev.txt
+
+  $others:
+    type: rewrite
+    files:
+      - data/others.txt
 
   $sentence:
     type: rewrite

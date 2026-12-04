@@ -43,11 +43,22 @@ engine:
     - lua_translator@*wanxiang.super_english*T
     - punct_translator
   filters:
+    - rewriter@others
     - lua_filter@*wanxiang.super_english*F
     - lua_filter@*wanxiang.auto_phrase
     - lua_filter@*wanxiang.super_replacer
     - uniquifier
+others:
+  data: $others
+  option: true
+  tags: [abc]
+  mode: derive
+
 build:
+  $others:
+    type: rewrite
+    files:
+      - data/others.txt
   $wanxiang_english:
     type: dictionary
     prism:
