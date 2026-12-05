@@ -1,5 +1,31 @@
 # Changelog
 
+## [18.2.2](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.1...v18.2.2) (2026-12-05)
+
+
+### 📚 词库更新
+
+* 词库调整 ([9f70a99](https://github.com/amzxyz/rime-wanxiang/commit/9f70a9938b625739326214e03a76db6274133726))
+* 词库调整 ([b9ddcb3](https://github.com/amzxyz/rime-wanxiang/commit/b9ddcb3edbc59fdea986d2d4bb8016cf71c3bd95))
+* 词库调整 ([635e422](https://github.com/amzxyz/rime-wanxiang/commit/635e422c0090d58c78793e056724d9269745167f))
+* 词库调整 ([9153a6e](https://github.com/amzxyz/rime-wanxiang/commit/9153a6ebdfb13fe549aa61ac8f10aacfcdb35ee5))
+* 词库调整 ([68ef3f4](https://github.com/amzxyz/rime-wanxiang/commit/68ef3f44240acff040a5689b09dbc39cfd17ba6c))
+* 词库调整 ([acf1ccd](https://github.com/amzxyz/rime-wanxiang/commit/acf1ccda4592c26d5699b57861e6fa5fc9d65464))
+* 词库调整 ([4ead0b8](https://github.com/amzxyz/rime-wanxiang/commit/4ead0b84d5ef0cd1e47c6a09e74fb8b1fee16022))
+* 词库调整 ([119c081](https://github.com/amzxyz/rime-wanxiang/commit/119c081f37d942b83ae3a8d62b57b2cfe4826a92))
+
+
+### 🐛 Bug 修复
+
+* 优化 ([c4ea32b](https://github.com/amzxyz/rime-wanxiang/commit/c4ea32b265aaf8aa1175e2e12adc23ec4e2eebc4))
+* 优化计算器 ([9d64436](https://github.com/amzxyz/rime-wanxiang/commit/9d644369e4f8757843be3e062630f27230582bfa))
+* 词库调整 ([7931868](https://github.com/amzxyz/rime-wanxiang/commit/7931868d0102d74f14007dbd0c19dfc21c077e1c))
+
+
+### 🤖 持续集成
+
+* update ([0e715b5](https://github.com/amzxyz/rime-wanxiang/commit/0e715b553a74e365bb6e0f58105ebbe053a2500c))
+
 ## [18.2.1](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.0...v18.2.1) (2026-11-23)
 
 
