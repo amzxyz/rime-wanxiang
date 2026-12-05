@@ -2753,7 +2753,6 @@ sort: by_weight
 掰直	bāi zhí	136
 柏枝	bǎi zhī	133
 白值	bái zhí	30
-摆置	bǎi zhì	10
 摆制	bǎi zhì	10
 白种	bái zhǒng	232
 百种	bǎi zhǒng	138
@@ -3276,8 +3275,9 @@ sort: by_weight
 板刷	bǎn shuā	116
 半衰	bàn shuāi	25
 办税	bàn shuì	2050
+半睡	bàn shuì	848
+搬水	bān shuǐ	515
 版税	bǎn shuì	436
-半睡	bàn shuì	348
 半水	bàn shuǐ	278
 半死	bàn sǐ	1108
 拌蒜	bàn suàn	75
@@ -7347,7 +7347,6 @@ sort: by_weight
 边饰	biān shì	22
 变石	biàn shí	17
 辩识	biàn shí	13
-扁食	biǎn shí	10
 变瘦	biàn shòu	939
 辩手	biàn shǒu	536
 变数	biàn shù	3181
@@ -7570,7 +7569,6 @@ sort: by_weight
 编纂	biān zuǎn	1978
 扁钻	biǎn zuān	40
 扁嘴	biǎn zuǐ	44
-扁嘴	biǎn zuǐ	10
 边做	biān zuò	521
 变做	biàn zuò	398
 变作	biàn zuò	318
@@ -13510,7 +13508,6 @@ sort: by_weight
 长池	cháng chí	46
 长虫	cháng chóng	248
 肠虫	cháng chóng	223
-长虫	cháng chóng	10
 唱酬	chàng chóu	19
 长处	cháng chù	4418
 常出	cháng chū	3849
@@ -17611,6 +17608,7 @@ sort: by_weight
 出典	chū diǎn	160
 除掉	chú diào	3727
 出掉	chū diào	992
+楚调	chǔ diào	20
 出碟	chū dié	554
 初定	chū dìng	220
 触顶	chù dǐng	209
@@ -17941,7 +17939,6 @@ sort: by_weight
 除汽	chú qì	96
 出汽	chū qì	58
 除漆	chú qī	43
-出奇	chū qí	10
 出钱	chū qián	7206
 出前	chū qián	125
 出千	chū qiān	100
@@ -18182,7 +18179,6 @@ sort: by_weight
 初阳	chū yáng	77
 除氧	chú yǎng	61
 初样	chū yàng	43
-出样	chū yàng	10
 除妖	chú yāo	116
 出窑	chū yáo	110
 初夜	chū yè	273
@@ -19721,7 +19717,6 @@ sort: by_weight
 词调	cí diào	429
 瓷雕	cí diāo	386
 慈鲷	cí diāo	89
-次调	cì diào	84
 磁碟	cí dié	69
 瓷碟	cí dié	66
 雌蝶	cí dié	62
@@ -22956,7 +22951,6 @@ sort: by_weight
 殆尽	dài jìn	1774
 带进	dài jìn	876
 带筋	dài jīn	334
-带劲	dài jìn	10
 戴镜	dài jìng	367
 带酒	dài jiǔ	1120
 带句	dài jù	102
@@ -25137,7 +25131,6 @@ sort: by_weight
 得解	de jiě	1148
 得紧	dé jǐn	1300
 得劲	dé jìn	954
-得劲	dé jìn	10
 得救	dé jiù	1209
 得就	dé jiù	1088
 德军	dé jūn	6296
@@ -27219,12 +27212,9 @@ sort: by_weight
 电钻	diàn zuàn	537
 点钻	diǎn zuān	74
 屌啊	diǎo a	72
-调矮	diào ǎi	62
 掉把	diào bǎ	37
-调摆	diào bǎi	48
 雕版	diāo bǎn	264
 调班	diào bān	100
-调版	diào bǎn	43
 掉板	diào bǎn	10
 掉磅	diào bàng	52
 碉堡	diāo bǎo	1168
@@ -27249,10 +27239,8 @@ sort: by_weight
 貂蝉	diāo chán	7775
 钓场	diào chǎng	9
 吊车	diào chē	543
-调车	diào chē	489
 掉秤	diào chèng	342
 雕成	diāo chéng	106
-调秤	diào chèng	46
 吊秤	diào chèng	32
 雕虫	diāo chóng	711
 叼虫	diāo chóng	31
@@ -27272,12 +27260,10 @@ sort: by_weight
 掉袋	diào dài	43
 掉带	diào dài	30
 调档	diào dàng	392
-调挡	diào dǎng	62
 掉档	diào dàng	62
 掉到	diào dào	5737
 钓到	diào dào	3447
 吊到	diào dào	401
-调刀	diào dāo	40
 掉的	diào de	5231
 雕的	diāo de	690
 掉得	diào de	270
@@ -27312,7 +27298,6 @@ sort: by_weight
 钓费	diào fèi	54
 掉粉	diào fěn	631
 掉分	diào fēn	562
-调锋	diào fēng	29
 掉锋	diào fēng	29
 钓浮	diào fú	54
 掉盖	diào gài	37
@@ -27324,26 +27309,23 @@ sort: by_weight
 调岗	diào gǎng	813
 吊杠	diào gàng	131
 吊高	diào gāo	531
-调个	diào gè	1161
+调个	diào gè	1211
 掉个	diào gè	1103
-掉格	diào gé	1045
-钓个	diào gè	813
+掉格	diào gé	510
+钓个	diào gè	413
 刁哥	diāo gē	338
 掉跟	diào gēn	81
 雕工	diāo gōng	138
 雕弓	diāo gōng	124
-调攻	diào gōng	35
 钓钩	diào gōu	78
 吊钩	diào gōu	74
 掉沟	diào gōu	20
-调鼓	diào gǔ	72
 吊古	diào gǔ	22
 吊挂	diào guà	170
 掉光	diào guāng	270
 吊柜	diào guì	1495
 吊诡	diào guǐ	1117
 吊轨	diào guǐ	407
-调柜	diào guì	64
 掉过	diào guò	352
 吊锅	diào guō	334
 调过	diào guò	317
@@ -27360,11 +27342,9 @@ sort: by_weight
 掉换	diào huàn	328
 调回	diào huí	1130
 掉灰	diào huī	78
-调灰	diào huī	33
 掉魂	diào hún	35
 调货	diào huò	251
 钓获	diào huò	238
-调火	diào huǒ	226
 吊货	diào huò	64
 掉货	diào huò	38
 调集	diào jí	964
@@ -27377,7 +27357,6 @@ sort: by_weight
 吊架	diào jià	594
 掉甲	diào jiǎ	74
 雕件	diāo jiàn	885
-调碱	diào jiǎn	129
 掉肩	diào jiān	30
 掉桨	diào jiǎng	38
 掉角	diào jiǎo	896
@@ -27409,8 +27388,6 @@ sort: by_weight
 掉坑	diào kēng	543
 钓坑	diào kēng	54
 吊孔	diào kǒng	28
-调孔	diào kǒng	20
-调口	diào kǒu	62
 掉扣	diào kòu	43
 吊扣	diào kòu	3
 调库	diào kù	100
@@ -27419,7 +27396,6 @@ sort: by_weight
 吊兰	diào lán	232
 吊篮	diào lán	188
 雕栏	diāo lán	150
-调蓝	diào lán	129
 调栏	diào lán	63
 掉了	diào le	17078
 调了	diào le	1909
@@ -27429,7 +27405,6 @@ sort: by_weight
 掉泪	diào lèi	276
 调类	diào lèi	248
 调离	diào lí	659
-调历	diào lì	48
 吊粒	diào lì	43
 掉粒	diào lì	43
 掉链	diào liàn	135
@@ -27438,7 +27413,6 @@ sort: by_weight
 掉鳞	diào lín	100
 凋零	diāo líng	2948
 调令	diào lìng	213
-调零	diào líng	170
 雕翎	diāo líng	136
 钓灵	diào líng	54
 吊龙	diào lóng	914
@@ -27452,10 +27426,7 @@ sort: by_weight
 凋落	diāo luò	386
 调氯	diào lǜ	46
 掉率	diào lǜ	28
-调麻	diào má	58
-调码	diào mǎ	30
 掉麦	diào mài	53
-调麦	diào mài	53
 刁蛮	diāo mán	229
 屌毛	diǎo máo	713
 掉毛	diào máo	113
@@ -27466,10 +27437,8 @@ sort: by_weight
 掉膜	diào mó	53
 掉墨	diào mò	36
 吊模	diào mó	32
-调模	diào mó	32
 吊幕	diào mù	580
 雕母	diāo mǔ	551
-调目	diào mù	54
 钓目	diào mù	54
 刁难	diāo nàn	1950
 叼泥	diāo ní	31
@@ -27482,7 +27451,6 @@ sort: by_weight
 貂皮	diāo pí	178
 掉片	diào piàn	53
 钓漂	diào piāo	54
-调漂	diào piāo	54
 钓票	diào piào	54
 掉频	diào pín	64
 吊瓶	diào píng	374
@@ -27499,16 +27467,12 @@ sort: by_weight
 调迁	diào qiān	335
 吊钳	diào qián	77
 钓浅	diào qiǎn	54
-调浅	diào qiǎn	33
-调强	diào qiáng	724
 吊桥	diào qiáo	509
-调桥	diào qiáo	37
 吊球	diào qiú	389
 貂裘	diāo qiú	350
 掉球	diào qiú	62
 调取	diào qǔ	2044
 调去	diào qù	744
-调圈	diào quān	135
 调任	diào rèn	904
 调人	diào rén	128
 吊人	diào rén	102
@@ -27521,11 +27485,8 @@ sort: by_weight
 吊丧	diào sāng	137
 掉色	diào sè	67
 吊纱	diào shā	103
-调刹	diào shā	64
-调砂	diào shā	57
 吊扇	diào shàn	371
 钓上	diào shàng	1062
-调上	diào shàng	1009
 吊射	diào shè	427
 钓深	diào shēn	54
 调深	diào shēn	33
@@ -27533,7 +27494,6 @@ sort: by_weight
 调式	diào shì	4139
 雕饰	diāo shì	266
 吊饰	diào shì	212
-调湿	diào shī	169
 吊式	diào shì	135
 掉石	diào shí	69
 掉饰	diào shì	53
@@ -27542,7 +27502,6 @@ sort: by_weight
 掉手	diào shǒu	54
 吊水	diào shuǐ	914
 调水	diào shuǐ	868
-调顺	diào shùn	662
 屌丝	diǎo sī	9335
 吊死	diào sǐ	948
 吊丝	diào sī	756
@@ -27555,19 +27514,16 @@ sort: by_weight
 调台	diào tái	778
 钓台	diào tái	739
 吊汤	diào tāng	62
-调汤	diào tāng	58
 钓艇	diào tǐng	54
 吊桶	diào tǒng	119
 掉头	diào tóu	3090
 调头	diào tóu	1149
-调弯	diào wān	72
 调往	diào wǎng	688
 凋亡	diāo wáng	496
 掉网	diào wǎng	83
 调为	diào wéi	1206
 钓位	diào wèi	1146
 凋萎	diāo wěi	1085
-调位	diào wèi	1001
 吊味	diào wèi	62
 雕纹	diāo wén	729
 雕文	diāo wén	693
@@ -27580,14 +27536,10 @@ sort: by_weight
 吊鲜	diào xiān	514
 吊弦	diào xián	83
 掉弦	diào xián	72
-调线	diào xiàn	64
-调鲜	diào xiān	58
 雕像	diāo xiàng	5150
-调相	diào xiāng	741
 钓箱	diào xiāng	551
 吊箱	diào xiāng	71
 掉向	diào xiàng	64
-调箱	diào xiāng	64
 吊销	diào xiāo	637
 吊孝	diào xiào	508
 雕鸮	diāo xiāo	31
@@ -27602,7 +27554,6 @@ sort: by_weight
 调研	diào yán	11882
 吊唁	diào yàn	257
 调演	diào yǎn	205
-调盐	diào yán	58
 调样	diào yàng	103
 屌样	diǎo yàng	50
 调药	diào yào	576
@@ -27618,7 +27569,6 @@ sort: by_weight
 雕有	diāo yǒu	216
 貂油	diāo yóu	81
 钓游	diào yóu	62
-调釉	diào yòu	37
 钓鱼	diào yú	7734
 鲷鱼	diāo yú	244
 钓誉	diào yù	195
@@ -27640,17 +27590,14 @@ sort: by_weight
 掉帧	diào zhēn	1121
 吊针	diào zhēn	200
 掉针	diào zhēn	48
-调针	diào zhēn	48
 调职	diào zhí	829
 调值	diào zhí	471
-调脂	diào zhī	128
 掉值	diào zhí	102
 叼纸	diāo zhǐ	94
 雕纸	diāo zhǐ	32
 叼枝	diāo zhī	31
 钓重	diào zhòng	54
 吊钟	diào zhōng	28
-调轴	diào zhóu	96
 叼住	diāo zhù	107
 吊柱	diào zhù	97
 吊住	diào zhù	96
@@ -27662,13 +27609,11 @@ sort: by_weight
 雕琢	diāo zhuó	2085
 调子	diào zi	2465
 吊子	diào zi	1017
-调字	diào zì	50
 雕字	diāo zì	40
 叼走	diāo zǒu	794
 调走	diào zǒu	232
 吊足	diào zú	792
 钓组	diào zǔ	752
-调阻	diào zǔ	713
 掉组	diào zǔ	100
 刁钻	diāo zuān	1689
 掉钻	diào zuān	69
@@ -38589,7 +38534,6 @@ sort: by_weight
 该点	gāi diǎn	371
 改电	gǎi diàn	334
 改掉	gǎi diào	3532
-该调	gāi diào	307
 盖掉	gài diào	245
 改调	gǎi diào	196
 改订	gǎi dìng	82
@@ -41369,7 +41313,6 @@ sort: by_weight
 各执	gè zhí	48
 格纸	gé zhǐ	38
 各指	gè zhǐ	30
-胳肢	gē zhi	10
 各种	gè zhǒng	426264
 个中	gè zhōng	1306
 歌中	gē zhōng	1045
@@ -47060,7 +47003,6 @@ sort: by_weight
 海甸	hǎi diàn	693
 还电	hái diàn	44
 海钓	hǎi diào	217
-还调	hái diào	195
 海雕	hǎi diāo	176
 海蝶	hǎi dié	97
 还懂	hái dǒng	1431
@@ -50890,7 +50832,6 @@ sort: by_weight
 红底	hóng dǐ	330
 红点	hóng diǎn	2408
 轰掉	hōng diào	135
-宏调	hóng diào	128
 红蝶	hóng dié	672
 红顶	hóng dǐng	163
 轰顶	hōng dǐng	147
@@ -51273,6 +51214,7 @@ sort: by_weight
 红提	hóng tí	110
 轰天	hōng tiān	724
 红条	hóng tiáo	837
+宏调	hóng tiáo	128
 红铜	hóng tóng	163
 洪洞	hóng tóng	155
 红瞳	hóng tóng	132
@@ -53312,7 +53254,6 @@ sort: by_weight
 话少	huà shǎo	361
 花少	huā shǎo	288
 花梢	huā shāo	230
-花哨	huā shao	10
 花舍	huā shě	1336
 划设	huà shè	1269
 花蛇	huā shé	434
@@ -60895,7 +60836,6 @@ sort: by_weight
 舰体	jiàn tǐ	342
 箭体	jiàn tǐ	273
 见天	jiàn tiān	173
-见天	jiàn tiān	10
 肩挑	jiān tiāo	94
 兼祧	jiān tiāo	85
 剪贴	jiǎn tiē	352
@@ -64257,7 +64197,6 @@ sort: by_weight
 金革	jīn gé	75
 进歌	jìn gē	43
 金歌	jīn gē	33
-今个	jīn gè	10
 今隔	jīn gé	10
 仅给	jǐn gěi	50
 紧跟	jǐn gēn	2942
@@ -66585,7 +66524,6 @@ sort: by_weight
 就点	jiù diǎn	741
 久点	jiǔ diǎn	175
 旧店	jiù diàn	140
-就调	jiù diào	135
 揪掉	jiū diào	128
 九叠	jiǔ dié	486
 就定	jiù dìng	1900
@@ -69557,7 +69495,6 @@ sort: by_weight
 看对	kàn duì	1426
 看多	kàn duō	1156
 坎儿	kǎn er	339
-坎儿	kǎn er	10
 看法	kàn fǎ	43546
 砍伐	kǎn fá	1042
 刊发	kān fā	706
@@ -69961,7 +69898,8 @@ sort: by_weight
 抗鼠	kàng shǔ	205
 抗衰	kàng shuāi	1064
 抗栓	kàng shuān	482
-抗水	kàng shuǐ	166
+抗水	kàng shuǐ	184
+扛水	káng shuǐ	166
 抗税	kàng shuì	106
 抗诉	kàng sù	254
 抗酸	kàng suān	91
@@ -70665,7 +70603,6 @@ sort: by_weight
 科贸	kē mào	13
 可没	kě méi	1243
 可美	kě měi	1181
-可美	kě měi	10
 可萌	kě méng	756
 客梦	kè mèng	509
 科蜜	kē mì	765
@@ -73600,7 +73537,6 @@ sort: by_weight
 来点	lái diǎn	2326
 来店	lái diàn	1105
 赖掉	lài diào	267
-来调	lái diào	240
 来定	lái dìng	2851
 来订	lái dìng	932
 来读	lái dú	1404
@@ -74745,7 +74681,6 @@ sort: by_weight
 唠唠	lào lào	640
 劳劳	láo láo	500
 捞捞	lāo lāo	62
-唠唠	lào lào	10
 老了	lǎo le	8538
 捞了	lāo le	766
 劳累	láo lèi	2151
@@ -75215,6 +75150,7 @@ sort: by_weight
 勒索	lè suǒ	1419
 了他	le tā	13646
 了她	le tā	6091
+乐泰	lè tài	143
 乐天	lè tiān	1589
 乐透	lè tòu	251
 乐土	lè tǔ	1881
@@ -80475,7 +80411,6 @@ sort: by_weight
 龙标	lóng biāo	377
 龙斌	lóng bīn	765
 笼布	lóng bù	118
-笼布	lóng bù	10
 龙藏	lóng cáng	13
 隆昌	lóng chāng	60
 龙场	lóng chǎng	57
@@ -84487,7 +84422,6 @@ sort: by_weight
 茅草	máo cǎo	357
 猫草	māo cǎo	285
 茅厕	máo cè	251
-茅厕	máo cè	10
 毛茬	máo chá	716
 毛茶	máo chá	680
 茂昌	mào chāng	41
@@ -85030,7 +84964,6 @@ sort: by_weight
 美点	měi diǎn	169
 每店	měi diàn	122
 没掉	méi diào	396
-没调	méi diào	356
 没爹	méi diē	734
 美爹	měi diē	697
 没跌	méi diē	562
@@ -85384,7 +85317,6 @@ sort: by_weight
 没练	méi liàn	471
 美莲	měi lián	424
 酶联	méi lián	57
-没脸	méi liǎn	10
 每辆	měi liàng	327
 每两	měi liǎng	106
 没亮	méi liàng	84
@@ -85699,6 +85631,7 @@ sort: by_weight
 每条	měi tiáo	3906
 镁条	měi tiáo	3711
 没挑	méi tiāo	824
+没调	méi tiáo	356
 没贴	méi tiē	132
 煤铁	méi tiě	125
 美铁	měi tiě	119
@@ -87942,7 +87875,6 @@ sort: by_weight
 名歌	míng gē	298
 明个	míng gè	238
 明阁	míng gé	190
-明个	míng gè	10
 明隔	míng gé	10
 命根	mìng gēn	116
 命宫	mìng gōng	16
@@ -88444,7 +88376,6 @@ sort: by_weight
 抹除	mǒ chú	1061
 摸出	mō chū	706
 磨杵	mó chǔ	292
-摸出	mō chū	10
 磨穿	mó chuān	66
 磨床	mó chuáng	41
 末次	mò cì	223
@@ -91792,7 +91723,6 @@ sort: by_weight
 能登	néng dēng	91
 能敌	néng dí	918
 能点	néng diǎn	44
-能调	néng diào	1413
 能顶	néng dǐng	603
 能定	néng dìng	175
 能订	néng dìng	140
@@ -91957,6 +91887,7 @@ sort: by_weight
 能弹	néng tán	1094
 能提	néng tí	330
 能替	néng tì	297
+能调	néng tiáo	1413
 能听	néng tīng	1077
 能通	néng tōng	298
 能同	néng tóng	97
@@ -92110,7 +92041,6 @@ sort: by_weight
 你儿	nǐ ér	122
 逆耳	nì ěr	97
 拟饵	nǐ ěr	54
-妮儿	nī ér	10
 你发	nǐ fā	634
 拟发	nǐ fā	602
 逆反	nì fǎn	728
@@ -92525,7 +92455,6 @@ sort: by_weight
 妮子	nī zi	175
 逆子	nì zǐ	100
 泥渍	ní zì	81
-妮子	nī zi	10
 你总	nǐ zǒng	1485
 匿踪	nì zōng	1411
 你走	nǐ zǒu	1281
@@ -93345,7 +93274,6 @@ sort: by_weight
 牛耳	niú ěr	137
 牛儿	niú ér	109
 牛尔	niú ěr	87
-妞儿	niū er	10
 牛反	niú fǎn	30
 牛肺	niú fèi	612
 牛粪	niú fèn	747
@@ -93666,7 +93594,6 @@ sort: by_weight
 农桑	nóng sāng	166
 浓色	nóng sè	531
 弄啥	nòng shá	138
-弄啥	nòng shá	10
 弄上	nòng shàng	424
 农商	nóng shāng	307
 弄伤	nòng shāng	279
@@ -98774,7 +98701,6 @@ sort: by_weight
 漆点	qī diǎn	73
 弃掉	qì diào	1062
 起吊	qǐ diào	1009
-气调	qì diào	956
 漆雕	qī diāo	881
 汽吊	qì diào	56
 起调	qǐ diào	43
@@ -99681,6 +99607,7 @@ sort: by_weight
 气田	qì tián	240
 启天	qǐ tiān	192
 起跳	qǐ tiào	3919
+气调	qì tiáo	956
 七条	qī tiáo	423
 启停	qǐ tíng	405
 汽艇	qì tǐng	364
@@ -100017,7 +99944,6 @@ sort: by_weight
 起征	qǐ zhēng	97
 七政	qī zhèng	77
 汽蒸	qì zhēng	61
-齐整	qí zhěng	10
 气质	qì zhì	27962
 旗帜	qí zhì	4600
 期指	qī zhǐ	1268
@@ -100337,7 +100263,6 @@ sort: by_weight
 前甸	qián diān	19
 前调	qián diào	1089
 浅雕	qiǎn diāo	77
-欠调	qiàn diào	50
 签订	qiān dìng	9351
 嵌顶	qiàn dǐng	323
 前定	qián dìng	113
@@ -104612,7 +104537,6 @@ sort: by_weight
 去秋	qù qiū	1049
 去球	qù qiú	103
 取球	qǔ qiú	20
-去球	qù qiú	10
 区区	qū qū	4851
 屈曲	qū qū	1406
 去取	qù qǔ	1155
@@ -107159,7 +107083,6 @@ sort: by_weight
 日凌	rì líng	30
 日龙	rì lóng	126
 日隆	rì lóng	120
-日龙	rì lóng	10
 日禄	rì lù	652
 日轮	rì lún	828
 日落	rì luò	3445
@@ -107227,7 +107150,6 @@ sort: by_weight
 日天	rì tiān	1436
 日通	rì tōng	1436
 日头	rì tou	386
-日头	rì tou	10
 日土	rì tǔ	22
 日团	rì tuán	958
 日托	rì tuō	69
@@ -110047,7 +109969,6 @@ sort: by_weight
 桑梓	sāng zǐ	705
 扫把	sào bǎ	961
 骚包	sāo bāo	242
-骚包	sāo bāo	10
 骚逼	sāo bī	6
 扫边	sǎo biān	54
 扫拨	sǎo bō	72
@@ -112189,7 +112110,6 @@ sort: by_weight
 上屋	shàng wū	155
 尚舞	shàng wǔ	142
 上坞	shàng wù	64
-晌午	shǎng wǔ	10
 赏析	shǎng xī	2242
 上戏	shàng xì	580
 上席	shàng xí	464
@@ -112403,7 +112323,6 @@ sort: by_weight
 烧包	shāo bāo	236
 少保	shǎo bǎo	141
 少报	shǎo bào	112
-烧包	shāo bāo	10
 烧杯	shāo bēi	669
 哨遍	shào biàn	261
 烧饼	shāo bing	2066
@@ -117848,7 +117767,6 @@ sort: by_weight
 受浸	shòu jìn	61
 瘦金	shòu jīn	48
 收尽	shōu jìn	38
-手巾	shǒu jīn	10
 受惊	shòu jīng	540
 受精	shòu jīng	449
 授精	shòu jīng	94
@@ -127936,7 +127854,6 @@ sort: by_weight
 添点	tiān diǎn	220
 填点	tián diǎn	176
 舔掉	tiǎn diào	53
-天调	tiān diào	32
 天顶	tiān dǐng	892
 添丁	tiān dīng	847
 天定	tiān dìng	803
@@ -127963,7 +127880,6 @@ sort: by_weight
 天法	tiān fǎ	195
 添饭	tiān fàn	38
 甜饭	tián fàn	34
-甜饭	tián fàn	10
 天方	tiān fāng	88
 填方	tián fāng	84
 天放	tiān fàng	79
@@ -128681,13 +128597,16 @@ sort: by_weight
 天罪	tiān zuì	684
 天尊	tiān zūn	1212
 天作	tiān zuò	1184
+调矮	tiáo ǎi	62
 调暗	tiáo àn	251
 条案	tiáo àn	238
 跳吧	tiào ba	144
+调摆	tiáo bǎi	48
 跳板	tiào bǎn	3938
 条板	tiáo bǎn	80
 调拌	tiáo bàn	64
 挑板	tiāo bǎn	51
+调版	tiáo bǎn	43
 挑棒	tiāo bàng	28
 跳呗	tiào bei	288
 跳变	tiào biàn	1026
@@ -128709,8 +128628,10 @@ sort: by_weight
 条长	tiáo cháng	1287
 调畅	tiáo chàng	1223
 跳车	tiào chē	951
+调车	tiáo chē	489
 条陈	tiáo chén	28
 调成	tiáo chéng	2396
+调秤	tiáo chèng	46
 跳齿	tiào chǐ	135
 跳虫	tiào chóng	482
 挑出	tiāo chū	9794
@@ -128735,11 +128656,13 @@ sort: by_weight
 跳档	tiào dàng	558
 跳荡	tiào dàng	530
 跳挡	tiào dǎng	73
+调挡	tiáo dǎng	62
 调到	tiáo dào	7784
 跳到	tiào dào	5736
 挑到	tiāo dào	803
 跳岛	tiào dǎo	697
 跳刀	tiào dāo	557
+调刀	tiáo dāo	40
 挑的	tiāo de	3878
 跳的	tiào de	1705
 跳得	tiào de	1234
@@ -128771,6 +128694,7 @@ sort: by_weight
 调峰	tiáo fēng	801
 条缝	tiáo fèng	176
 跳缝	tiào fèng	37
+调锋	tiáo fēng	29
 调伏	tiáo fú	594
 条幅	tiáo fú	531
 挑夫	tiāo fū	191
@@ -128789,6 +128713,7 @@ sort: by_weight
 调羹	tiáo gēng	229
 跳弓	tiào gōng	72
 条狗	tiáo gǒu	904
+调鼓	tiáo gǔ	72
 调光	tiáo guāng	1083
 跳轨	tiào guǐ	1534
 条规	tiáo guī	1457
@@ -128811,6 +128736,8 @@ sort: by_weight
 调护	tiáo hù	595
 挑花	tiǎo huā	25
 跳回	tiào huí	383
+调灰	tiáo huī	33
+调火	tiáo huǒ	226
 挑货	tiāo huò	34
 调剂	tiáo jì	12510
 调机	tiáo jī	868
@@ -128818,13 +128745,13 @@ sort: by_weight
 条基	tiáo jī	371
 跳机	tiào jī	296
 调级	tiáo jí	236
-调机	tiáo jī	72
 调价	tiáo jià	842
 跳价	tiào jià	576
 跳甲	tiào jiǎ	58
 条件	tiáo jiàn	104468
 调减	tiáo jiǎn	932
 挑拣	tiāo jiǎn	351
+调碱	tiáo jiǎn	129
 跳剪	tiào jiǎn	64
 调酱	tiáo jiàng	954
 调降	tiáo jiàng	906
@@ -128844,6 +128771,7 @@ sort: by_weight
 跳井	tiào jǐng	95
 挑净	tiāo jìng	58
 调酒	tiáo jiǔ	2185
+调距	tiáo jù	430
 跳狙	tiào jū	30
 跳开	tiào kāi	414
 挑开	tiāo kāi	157
@@ -128852,6 +128780,7 @@ sort: by_weight
 调控	tiáo kòng	6337
 跳空	tiào kōng	565
 挑空	tiāo kōng	452
+调孔	tiáo kǒng	20
 条口	tiáo kǒu	9
 调快	tiáo kuài	1242
 条块	tiáo kuài	116
@@ -128867,6 +128796,7 @@ sort: by_weight
 条例	tiáo lì	4286
 条理	tiáo lǐ	1924
 跳离	tiào lí	560
+调历	tiáo lì	48
 跳历	tiào lì	48
 跳脸	tiào liǎn	62
 调亮	tiáo liàng	864
@@ -128876,6 +128806,7 @@ sort: by_weight
 跳料	tiào liào	40
 条列	tiáo liè	760
 条令	tiáo lìng	195
+调零	tiáo líng	170
 条龙	tiáo lóng	1269
 跳楼	tiào lóu	4057
 条路	tiáo lù	1836
@@ -128884,7 +128815,10 @@ sort: by_weight
 调律	tiáo lǜ	27
 条码	tiáo mǎ	772
 跳马	tiào mǎ	238
+调麻	tiáo má	58
+调码	tiáo mǎ	30
 挑码	tiāo mǎ	30
+调麦	tiáo mài	53
 条漫	tiáo màn	333
 跳满	tiào mǎn	300
 条帽	tiáo mào	51
@@ -128892,8 +128826,10 @@ sort: by_weight
 跳秒	tiào miǎo	48
 挑明	tiǎo míng	732
 条命	tiáo mìng	474
+调模	tiáo mó	32
 调墨	tiáo mò	29
 条目	tiáo mù	3815
+调目	tiáo mù	54
 条幕	tiáo mù	53
 挑你	tiāo nǐ	261
 调浓	tiáo nóng	58
@@ -128907,6 +128843,7 @@ sort: by_weight
 挑片	tiāo piàn	43
 跳票	tiào piào	1774
 挑漂	tiāo piāo	67
+调漂	tiáo piāo	54
 调频	tiáo pín	738
 跳频	tiào pín	100
 条屏	tiáo píng	742
@@ -128917,9 +128854,12 @@ sort: by_weight
 跳起	tiào qǐ	282
 调气	tiáo qì	225
 调漆	tiáo qī	69
+调浅	tiáo qiǎn	33
+调强	tiáo qiáng	724
 跳墙	tiào qiáng	195
 跳枪	tiào qiāng	30
 跳桥	tiào qiáo	163
+调桥	tiáo qiáo	37
 跳切	tiào qiè	50
 调琴	tiáo qín	179
 调情	tiáo qíng	1325
@@ -128927,6 +128867,7 @@ sort: by_weight
 跳球	tiào qiú	178
 挑去	tiāo qù	855
 挑取	tiāo qǔ	812
+调圈	tiáo quān	135
 跳圈	tiào quān	69
 挑染	tiāo rǎn	113
 挑人	tiāo rén	750
@@ -128937,6 +128878,8 @@ sort: by_weight
 调色	tiáo sè	7165
 跳色	tiào sè	486
 跳杀	tiào shā	210
+调刹	tiáo shā	64
+调砂	tiáo shā	57
 跳纱	tiào shā	43
 跳闪	tiào shǎn	490
 跳山	tiào shān	466
@@ -128956,15 +128899,18 @@ sort: by_weight
 调适	tiáo shì	888
 挑事	tiǎo shì	251
 条石	tiáo shí	200
+调湿	tiáo shī	169
 调时	tiáo shí	48
 条施	tiáo shī	42
 条数	tiáo shù	474
 跳鼠	tiào shǔ	427
 挑书	tiāo shū	384
 跳数	tiào shù	83
+调数	tiáo shù	64
 跳水	tiào shuǐ	5285
 挑水	tiāo shuǐ	492
 挑谁	tiāo shuí	393
+调顺	tiáo shùn	662
 跳丝	tiào sī	103
 跳四	tiào sì	35
 调速	tiáo sù	584
@@ -128975,6 +128921,7 @@ sort: by_weight
 挑她	tiāo tā	42
 跳台	tiào tái	895
 挑台	tiāo tái	43
+调汤	tiáo tāng	58
 挑剔	tiāo ti	3875
 调甜	tiáo tián	58
 跳跳	tiào tiào	951
@@ -128991,8 +128938,10 @@ sort: by_weight
 挑土	tiāo tǔ	16
 跳脱	tiào tuō	1827
 挑完	tiāo wán	706
+调弯	tiáo wān	72
 眺望	tiào wàng	1780
 调味	tiáo wèi	5997
+调位	tiáo wèi	1001
 条纹	tiáo wén	3580
 条文	tiáo wén	1852
 调温	tiáo wēn	433
@@ -129000,6 +128949,7 @@ sort: by_weight
 调戏	tiáo xì	3237
 调稀	tiáo xī	612
 调息	tiáo xī	345
+调隙	tiáo xì	310
 跳戏	tiào xì	276
 跳下	tiào xià	1630
 挑下	tiāo xià	213
@@ -129010,10 +128960,13 @@ sort: by_weight
 调弦	tiáo xián	160
 调馅	tiáo xiàn	128
 跳纤	tiào xiān	94
+调线	tiáo xiàn	64
 挑线	tiāo xiàn	62
+调鲜	tiáo xiān	58
 调咸	tiáo xián	58
 调香	tiáo xiāng	927
 跳箱	tiào xiāng	881
+调相	tiáo xiàng	741
 跳响	tiào xiǎng	82
 调小	tiáo xiǎo	487
 调笑	tiáo xiào	392
@@ -129034,6 +128987,7 @@ sort: by_weight
 挑檐	tiāo yán	639
 挑眼	tiāo yǎn	607
 跳岩	tiào yán	270
+调盐	tiáo yán	58
 调养	tiáo yǎng	1036
 迢遥	tiáo yáo	16
 挑一	tiāo yī	204
@@ -129042,6 +128996,7 @@ sort: by_weight
 跳音	tiào yīn	540
 调优	tiáo yōu	1658
 条友	tiáo yǒu	603
+调釉	tiáo yòu	37
 跳釉	tiào yòu	37
 条鱼	tiáo yú	383
 鲦鱼	tiáo yú	364
@@ -129065,6 +129020,7 @@ sort: by_weight
 调着	tiáo zhe	349
 跳帧	tiào zhēn	113
 跳针	tiào zhēn	107
+调针	tiáo zhēn	48
 挑针	tiāo zhēn	42
 调整	tiáo zhěng	66920
 调正	tiáo zhèng	106
@@ -129072,6 +129028,7 @@ sort: by_weight
 调至	tiáo zhì	828
 调汁	tiáo zhī	226
 条支	tiáo zhī	150
+调脂	tiáo zhī	128
 调治	tiáo zhì	120
 跳至	tiào zhì	96
 调质	tiáo zhì	76
@@ -129080,6 +129037,7 @@ sort: by_weight
 挑中	tiāo zhòng	440
 调中	tiáo zhōng	396
 笤帚	tiáo zhou	182
+调轴	tiáo zhóu	96
 跳蛛	tiào zhū	657
 跳抓	tiào zhuā	25
 跳转	tiào zhuǎn	5445
@@ -129091,6 +129049,7 @@ sort: by_weight
 调资	tiáo zī	737
 挑走	tiāo zǒu	113
 跳走	tiào zǒu	97
+调阻	tiáo zǔ	713
 挑嘴	tiāo zuǐ	28
 调座	tiáo zuò	36
 铁案	tiě àn	122
@@ -132897,7 +132856,6 @@ sort: by_weight
 挖断	wā duàn	648
 娃儿	wá er	1068
 蛙饵	wā ěr	54
-娃儿	wá er	10
 娃发	wá fā	54
 瓦房	wǎ fáng	185
 挖方	wā fāng	166
@@ -137123,7 +137081,6 @@ sort: by_weight
 我奶	wǒ nǎi	477
 我乃	wǒ nǎi	270
 窝囊	wō nang	1297
-窝囊	wō nang	10
 我呢	wǒ ne	2776
 窝内	wō nèi	53
 我能	wǒ néng	23889
@@ -138024,7 +137981,6 @@ sort: by_weight
 乌拉	wù lā	518
 无辣	wú là	73
 雾蜡	wù là	67
-乌拉	wù lā	10
 无赖	wú lài	2901
 乌来	wū lái	770
 诬赖	wū lài	630
@@ -139247,7 +139203,6 @@ sort: by_weight
 洗法	xǐ fǎ	311
 细发	xì fà	308
 稀发	xī fā	228
-细发	xì fà	10
 稀饭	xī fàn	1300
 西番	xī fān	864
 西蕃	xī fān	424
@@ -144520,7 +144475,6 @@ sort: by_weight
 小巧	xiǎo qiǎo	3099
 小瞧	xiǎo qiáo	882
 小桥	xiǎo qiáo	348
-小巧	xiǎo qiǎo	10
 小妾	xiǎo qiè	999
 小琴	xiǎo qín	427
 小芹	xiǎo qín	406
@@ -148385,7 +148339,6 @@ sort: by_weight
 虚电	xū diàn	1202
 蓄电	xù diàn	1142
 虚点	xū diǎn	1082
-需调	xū diào	35
 续貂	xù diāo	33
 续跌	xù diē	932
 续订	xù dìng	509
@@ -153661,7 +153614,6 @@ sort: by_weight
 冶河	yě hé	51
 夜合	yè hé	40
 夜黑	yè hēi	66
-夜黑	yè hēi	10
 也很	yě hěn	31400
 叶痕	yè hén	62
 野猴	yě hóu	53
@@ -160705,7 +160657,6 @@ sort: by_weight
 瘀点	yū diǎn	226
 语调	yǔ diào	4836
 玉雕	yù diāo	257
-预调	yù diào	205
 雨蝶	yǔ dié	16
 玉蝶	yù dié	15
 玉牒	yù dié	14
@@ -161594,6 +161545,7 @@ sort: by_weight
 御天	yù tiān	46
 鱼条	yú tiáo	990
 余条	yú tiáo	940
+预调	yù tiáo	205
 鱼跳	yú tiào	54
 熨帖	yù tiē	188
 熨贴	yù tiē	179
@@ -164036,7 +163988,6 @@ sort: by_weight
 咋能	zǎ néng	842
 杂念	zá niàn	1441
 咋弄	zǎ nòng	236
-咋弄	zǎ nòng	10
 杂牌	zá pái	2154
 砸盘	zá pán	804
 咋跑	zǎ pǎo	13
@@ -164232,7 +164183,6 @@ sort: by_weight
 再点	zài diǎn	942
 在店	zài diàn	895
 灾点	zāi diǎn	61
-再调	zài diào	1058
 再跌	zài diē	487
 再定	zài dìng	267
 再订	zài dìng	240
@@ -165112,7 +165062,6 @@ sort: by_weight
 早婚	zǎo hūn	129
 糟货	zāo huò	770
 灶火	zào huǒ	732
-灶火	zào huǒ	10
 皂基	zào jī	823
 遭际	zāo jì	106
 凿击	záo jī	84
@@ -166790,7 +166739,6 @@ sort: by_weight
 长吏	zhǎng lì	43
 瘴疠	zhàng lì	34
 长脸	zhǎng liǎn	794
-长脸	zhǎng liǎn	10
 丈量	zhàng liáng	653
 张量	zhāng liàng	522
 章料	zhāng liào	77
@@ -167444,7 +167392,6 @@ sort: by_weight
 招招	zhāo zhāo	408
 昭昭	zhāo zhāo	248
 朝朝	zhāo zhāo	138
-昭昭	zhāo zhāo	10
 照着	zhào zhe	11291
 照这	zhào zhè	832
 罩着	zhào zhe	822
@@ -168884,7 +168831,6 @@ sort: by_weight
 争点	zhēng diǎn	69
 征调	zhēng diào	396
 正钓	zhèng diào	130
-整调	zhěng diào	72
 整碟	zhěng dié	450
 正定	zhèng dìng	276
 征订	zhēng dìng	109
@@ -173294,7 +173240,6 @@ sort: by_weight
 主点	zhǔ diǎn	53
 竹簟	zhú diàn	22
 主调	zhǔ diào	1272
-助调	zhù diào	1044
 竹雕	zhú diāo	533
 助跌	zhù diē	567
 注定	zhù dìng	15207
@@ -175809,7 +175754,6 @@ sort: by_weight
 字典	zì diǎn	7037
 紫癜	zǐ diàn	153
 紫电	zǐ diàn	122
-自调	zì diào	904
 紫貂	zǐ diāo	859
 字调	zì diào	814
 自定	zì dìng	1017
@@ -176247,6 +176191,7 @@ sort: by_weight
 子体	zǐ tǐ	536
 自题	zì tí	428
 自填	zì tián	35
+自调	zì tiáo	904
 字条	zì tiáo	700
 字帖	zì tiè	4666
 子艇	zǐ tǐng	64
@@ -184907,7 +184852,6 @@ sort: by_weight
 把货车	bǎ huò chē	31
 把活的	bǎ huó de	526
 把获得	bǎ huò dé	331
-把火调	bǎ huǒ diào	446
 把活动	bǎ huó dòng	702
 把火堆	bǎ huǒ duī	320
 把活儿	bǎ huó er	504
@@ -188314,8 +188258,6 @@ sort: by_weight
 把她的	bǎ tā de	1098
 把它的	bǎ tā de	567
 把她抵	bǎ tā dǐ	414
-把他调	bǎ tā diào	621
-把它调	bǎ tā diào	448
 把他吊	bǎ tā diào	242
 把他爹	bǎ tā diē	486
 把她爹	bǎ tā diē	289
@@ -189165,7 +189107,6 @@ sort: by_weight
 把握的	bǎ wò de	1053
 把握得	bǎ wò dé	502
 把我点	bǎ wǒ diǎn	531
-把我调	bǎ wǒ diào	657
 把我爹	bǎ wǒ diē	482
 把我丢	bǎ wǒ diū	698
 把我冻	bǎ wǒ dòng	454
@@ -190641,7 +190582,6 @@ sort: by_weight
 把丈夫	bǎ zhàng fū	675
 把长官	bǎ zhǎng guān	382
 把账号	bǎ zhàng hào	630
-把账号	bǎ zhàng hào	505
 把账户	bǎ zhàng hù	544
 把帐结	bǎ zhàng jié	428
 把章节	bǎ zhāng jié	300
@@ -215877,7 +215817,6 @@ sort: by_weight
 不得劲	bù dé jìn	367
 不得进	bù dé jìn	85
 不得近	bù dé jìn	76
-不得劲	bù dé jìn	10
 不得开	bù dé kāi	878
 不得空	bù dé kòng	60
 不得哭	bù dé kū	486
@@ -259469,7 +259408,6 @@ sort: by_weight
 大恐怖	dà kǒng bù	684
 大孔布	dà kǒng bù	65
 打空当	dǎ kōng dāng	52
-打空调	dǎ kōng diào	423
 大空洞	dà kōng dòng	432
 大空港	dà kōng gǎng	446
 大空号	dà kōng hào	356
@@ -259493,6 +259431,7 @@ sort: by_weight
 打孔石	dǎ kǒng shí	209
 打空手	dǎ kōng shǒu	414
 大控诉	dà kòng sù	297
+打空调	dǎ kōng tiáo	423
 大孔土	dà kǒng tǔ	50
 大空位	dà kōng wèi	518
 大孔隙	dà kǒng xì	288
@@ -286896,6 +286835,7 @@ sort: by_weight
 电工程	diàn gōng chéng	1125
 电工刀	diàn gōng dāo	230
 电工钢	diàn gōng gāng	3
+电工胶	diàn gōng jiāo	30
 点工具	diǎn gōng jù	639
 电工科	diàn gōng kē	405
 电工类	diàn gōng lèi	531
@@ -287969,7 +287909,6 @@ sort: by_weight
 电视带	diàn shì dài	536
 电石灯	diàn shí dēng	252
 电势低	diàn shì dī	324
-电视调	diàn shì diào	616
 电视端	diàn shì duān	648
 电石法	diàn shí fǎ	396
 电视房	diàn shì fáng	396
@@ -288929,12 +288868,9 @@ sort: by_weight
 调包了	diào bāo le	93
 掉宝率	diào bǎo lǜ	540
 碉堡群	diāo bǎo qún	428
-调宝瑟	diào bǎo sè	99
 碉堡山	diāo bǎo shān	540
 碉堡上	diāo bǎo shàng	306
 碉堡岩	diāo bǎo yán	76
-调倍数	diào bèi shù	31
-调比例	diào bǐ lì	33
 钓边角	diào biān jiǎo	54
 钓鳊鱼	diào biān yú	54
 掉膘了	diào biāo le	63
@@ -288965,7 +288901,6 @@ sort: by_weight
 钓草边	diào cǎo biān	68
 钓草洞	diào cǎo dòng	68
 钓草鱼	diào cǎo yú	472
-调测费	diào cè fèi	83
 掉厕所	diào cè suǒ	486
 掉层皮	diào céng pí	432
 调查啊	diào chá a	423
@@ -289011,17 +288946,11 @@ sort: by_weight
 貂蝉冠	diāo chán guān	9
 掉长竿	diào cháng gān	4
 钓鲳鱼	diào chāng yú	54
-调车场	diào chē chǎng	662
 吊车工	diào chē gōng	288
-调车机	diào chē jī	644
 吊车梁	diào chē liáng	238
-调撤率	diào chè lǜ	315
 吊车尾	diào chē wěi	936
-调车员	diào chē yuán	315
 雕成了	diāo chéng le	374
-调尺寸	diào chǐ cùn	42
 掉齿了	diào chǐ le	81
-调抽绳	diào chōu shéng	30
 调出来	diào chū lái	1193
 掉出来	diào chū lái	587
 吊出来	diào chū lái	563
@@ -289032,11 +288961,8 @@ sort: by_weight
 掉出了	diào chū le	456
 调出量	diào chū liàng	31
 调出去	diào chū qù	47
-调床高	diào chuáng gāo	42
-调床头	diào chuáng tóu	42
 调床位	diào chuáng wèi	42
 调错了	diào cuò le	201
-调错味	diào cuò wèi	58
 吊打了	diào dǎ le	537
 刁大明	diāo dà míng	486
 钓大鱼	diào dà yú	141
@@ -289075,7 +289001,6 @@ sort: by_weight
 吊的是	diào de shì	28
 刁德一	diāo dé yī	116
 钓的鱼	diào de yú	997
-调灯光	diào dēng guāng	34
 吊灯花	diào dēng huā	378
 吊灯晃	diào dēng huǎng	53
 吊灯笼	diào dēng lóng	171
@@ -289086,7 +289011,6 @@ sort: by_weight
 掉点儿	diào diǎn er	9
 掉电快	diào diàn kuài	44
 掉电了	diào diàn le	39
-调电流	diào diàn liú	43
 吊点图	diào diǎn tú	64
 吊点位	diào diǎn wèi	64
 调调啊	diào diào a	360
@@ -289097,8 +289021,6 @@ sort: by_weight
 吊顶吧	diào dǐng ba	207
 吊顶板	diào dǐng bǎn	274
 吊顶灯	diào dǐng dēng	482
-调定点	diào dìng diǎn	279
-调鼎集	diào dǐng jí	356
 吊顶机	diào dǐng jī	68
 吊顶里	diào dǐng lǐ	428
 吊顶内	diào dǐng nèi	464
@@ -289126,11 +289048,9 @@ sort: by_weight
 调度站	diào dù zhàn	31
 调度长	diào dù zhǎng	346
 掉肚子	diào dù zi	598
-调对比	diào duì bǐ	33
 掉对方	diào duì fāng	796
 掉队了	diào duì le	626
 调队形	diào duì xíng	53
-调耳压	diào ěr yā	30
 掉发量	diào fà liàng	374
 钓烦了	diào fán le	54
 吊放式	diào fàng shì	212
@@ -289138,22 +289058,15 @@ sort: by_weight
 掉粪坑	diào fèn kēng	410
 掉粉了	diào fěn le	74
 掉粉率	diào fěn lǜ	72
-调风量	diào fēng liàng	93
-调风速	diào fēng sù	103
-调浮力	diào fú lì	30
-调扶手	diào fú shǒu	42
 吊杆机	diào gān jī	64
 吊杆式	diào gān shì	117
 吊钢丝	diào gāng sī	44
 调个班	diào gè bān	42
-调个漂	diào gè piāo	54
 吊个汤	diào gè tāng	99
 掉个头	diào gè tóu	432
 钓个鱼	diào gè yú	82
 叼根烟	diāo gēn yān	400
-调功率	diào gōng lǜ	32
 掉公司	diào gōng sī	576
-调工作	diào gōng zuò	9
 吊钩秤	diào gōu chèng	99
 钓够了	diào gòu le	54
 掉沟里	diào gōu lǐ	500
@@ -289164,7 +289077,6 @@ sort: by_weight
 吊挂在	diào guà zài	35
 吊挂着	diào guà zhe	22
 吊瓜子	diào guā zǐ	482
-调拐杖	diào guǎi zhàng	42
 吊管架	diào guǎn jià	45
 吊管井	diào guǎn jǐng	45
 掉光光	diào guāng guāng	369
@@ -289182,7 +289094,6 @@ sort: by_weight
 钓海鲈	diào hǎi lú	54
 掉孩子	diào hái zi	891
 掉焊盘	diào hàn pán	49
-调行距	diào háng jù	68
 掉好了	diào hǎo le	590
 掉河里	diào hé lǐ	85
 钓黑坑	diào hēi kēng	266
@@ -289201,15 +289112,12 @@ sort: by_weight
 雕花楼	diāo huā lóu	472
 掉话率	diào huà lǜ	248
 雕花门	diāo huā mén	446
-调画面	diào huà miàn	103
-调画质	diào huà zhì	103
 掉换成	diào huàn chéng	594
 调换的	diào huàn de	603
 调换货	diào huàn huò	9
 调换了	diào huàn le	760
 掉换了	diào huàn le	426
 吊环式	diào huán shì	45
-调环酸	diào huán suān	52
 钓黄颡	diào huáng sǎng	54
 调回来	diào huí lái	286
 调回了	diào huí le	468
@@ -289217,7 +289125,6 @@ sort: by_weight
 掉回去	diào huí qù	49
 钓洄湾	diào huí wān	68
 钓回湾	diào huí wān	54
-调混响	diào hùn xiǎng	43
 调货了	diào huò le	52
 调货量	diào huò liàng	45
 调货去	diào huò qù	52
@@ -289229,13 +289136,9 @@ sort: by_weight
 掉价吧	diào jià ba	230
 掉价儿	diào jià er	16
 掉价了	diào jià le	693
-调肩带	diào jiān dài	30
 调监控	diào jiān kòng	352
-调间隙	diào jiàn xì	42
-调脚架	diào jiǎo jià	39
 吊脚楼	diào jiǎo lóu	188
 吊角楼	diào jiǎo lóu	169
-调脚刹	diào jiǎo shā	37
 掉节操	diào jié cāo	608
 钓结构	diào jié gòu	54
 钓接口	diào jiē kǒu	54
@@ -289251,7 +289154,6 @@ sort: by_weight
 调景岭	diào jǐng lǐng	13
 吊颈岭	diào jǐng lǐng	12
 吊颈线	diào jǐng xiàn	82
-调酒吧	diào jiǔ bā	356
 钓具店	diào jù diàn	54
 雕具座	diāo jù zuò	428
 调卷单	diào juàn dān	43
@@ -289260,7 +289162,6 @@ sort: by_weight
 吊凯子	diào kǎi zi	37
 调看了	diào kàn le	454
 钓坎位	diào kǎn wèi	68
-调靠背	diào kào bèi	93
 雕刻版	diāo kè bǎn	508
 雕刻般	diāo kè bān	369
 雕刻板	diāo kè bǎn	120
@@ -289313,7 +289214,6 @@ sort: by_weight
 掉了队	diào le duì	38
 掉泪了	diào lèi le	495
 钓累了	diào lèi le	54
-调冷暖	diào lěng nuǎn	33
 钓离底	diào lí dǐ	54
 调离了	diào lí le	490
 掉粒了	diào lì le	42
@@ -289361,33 +289261,23 @@ sort: by_weight
 掉眉毛	diào méi máo	576
 调门儿	diào mén er	25
 钓蒙了	diào méng le	54
-调面糊	diào miàn hù	234
-调面镜	diào miàn jìng	30
 掉棉絮	diào mián xù	52
 掉面子	diào miàn zi	513
 刁民多	diāo mín duō	490
-调明暗	diào míng àn	33
 掉名字	diào míng zì	464
-调磨垫	diào mó diàn	90
-调模厚	diào mó hòu	32
 刁难了	diāo nàn le	418
 刁难人	diāo nán rén	522
 吊男人	diào nán rén	236
 掉脑袋	diào nǎo dai	724
 叼你啊	diāo nǐ a	99
 钓泥鳅	diào ní qiu	54
-调扭矩	diào niǔ jǔ	64
 调派到	diào pài dào	19
 吊牌价	diào pái jià	598
 调派了	diào pài le	486
 叼盘狗	diāo pán gǒu	45
 钓螃蟹	diào páng xiè	396
 掉皮了	diào pí le	504
-调脾胃	diào pí wèi	477
 掉皮屑	diào pí xiè	342
-调平台	diào píng tái	472
-调剖剂	diào pōu jì	43
-调蹼带	diào pǔ dài	30
 掉期点	diào qī diǎn	446
 吊起来	diào qǐ lái	647
 调起来	diào qǐ lái	582
@@ -289397,7 +289287,6 @@ sort: by_weight
 吊钱儿	diào qián er	194
 调遣费	diào qiǎn fèi	45
 钓浅滩	diào qiǎn tān	68
-调铅坠	diào qiān zhuì	54
 掉墙皮	diào qiáng pí	374
 钓桥庵	diào qiáo ān	225
 吊桥路	diào qiáo lù	162
@@ -289408,11 +289297,9 @@ sort: by_weight
 调去了	diào qù le	452
 貂绒的	diāo róng de	279
 掉入了	diào rù le	734
-调软点	diào ruǎn diǎn	37
 吊嗓子	diào sǎng zi	60
 掉色啊	diào sè a	396
 掉色了	diào sè le	74
-调刹车	diào shā chē	135
 吊扇灯	diào shàn dēng	382
 钓上岸	diào shàng àn	54
 钓上的	diào shàng de	428
@@ -289430,8 +289317,6 @@ sort: by_weight
 钓深水	diào shēn shuǐ	68
 钓深潭	diào shēn tán	54
 钓石斑	diào shí bān	54
-调湿度	diào shī dù	103
-调视度	diào shì dù	31
 钓诗钩	diào shī gōu	189
 钓石九	diào shí jiǔ	54
 掉石岭	diào shí lǐng	76
@@ -289445,8 +289330,6 @@ sort: by_weight
 掉水里	diào shuǐ lǐ	824
 吊水楼	diào shuǐ lóu	392
 钓水皮	diào shuǐ pí	68
-调水平	diào shuǐ píng	31
-调水压	diào shuǐ yā	103
 吊水岩	diào shuǐ yán	202
 屌丝啊	diǎo sī a	490
 屌丝吧	diǎo sī ba	392
@@ -289456,7 +289339,6 @@ sort: by_weight
 吊丝们	diào sī men	270
 屌丝男	diǎo sī nán	828
 屌丝女	diǎo sī nǚ	603
-调送丝	diào sòng sī	43
 雕塑吧	diāo sù ba	279
 雕塑般	diāo sù bān	580
 雕塑刀	diāo sù dāo	37
@@ -289478,9 +289360,6 @@ sort: by_weight
 吊索具	diào suǒ jù	522
 掉太多	diào tài duō	73
 调太高	diào tài gāo	428
-调太浓	diào tài nóng	33
-调太稀	diào tài xī	33
-调胎压	diào tāi yā	135
 吊趟门	diào tàng mén	364
 掉体脂	diào tǐ zhī	51
 掉体重	diào tǐ zhòng	51
@@ -289500,11 +289379,8 @@ sort: by_weight
 掉完了	diào wán le	482
 吊完水	diào wán shuǐ	284
 钓位费	diào wèi fèi	54
-调委会	diào wěi huì	508
 吊胃口	diào wèi kǒu	119
 吊威亚	diào wēi yà	217
-调位置	diào wèi zhì	52
-调五脏	diào wǔ zàng	342
 钓溪哥	diào xī gē	54
 雕铣机	diāo xǐ jī	266
 掉下巴	diào xià ba	729
@@ -289528,7 +289404,6 @@ sort: by_weight
 掉线了	diào xiàn le	248
 掉线率	diào xiàn lǜ	302
 吊鲜味	diào xiān wèi	482
-调相机	diào xiàng jī	382
 雕像时	diāo xiàng shí	369
 钓小鲫	diào xiǎo jì	54
 钓小鲤	diào xiǎo lǐ	54
@@ -289545,7 +289420,6 @@ sort: by_weight
 掉雪票	diào xuě piào	71
 掉学校	diào xué xiào	405
 掉牙齿	diào yá chǐ	616
-调亚音	diào yà yīn	32
 调研吧	diào yán ba	302
 调研部	diào yán bù	3
 吊唁处	diào yàn chù	39
@@ -289578,7 +289452,6 @@ sort: by_weight
 掉页了	diào yè le	688
 掉叶子	diào yè zi	554
 掉一半	diào yí bàn	896
-调椅背	diào yǐ bèi	51
 调一次	diào yí cì	113
 掉一地	diào yí dì	88
 钓一钓	diào yī diào	52
@@ -289589,12 +289462,10 @@ sort: by_weight
 调仪器	diào yí qì	39
 调一下	diào yí xià	851
 掉一下	diào yí xià	428
-调一些	diào yì xiē	743
 掉一帧	diào yì zhēn	50
 调一帧	diào yì zhēn	50
 雕印辊	diāo yìn gǔn	45
 钓阴影	diào yīn yǐng	54
-调硬点	diào yìng diǎn	37
 调用方	diào yòng fāng	201
 掉泳镜	diào yǒng jìng	46
 调用了	diào yòng le	734
@@ -289604,7 +289475,6 @@ sort: by_weight
 调用栈	diào yòng zhàn	119
 调用者	diào yòng zhě	220
 钓鱿船	diào yóu chuán	52
-调油碟	diào yóu dié	144
 钓友们	diào yǒu men	585
 掉游戏	diào yóu xì	652
 钓鱿鱼	diào yóu yú	52
@@ -289666,11 +289536,7 @@ sort: by_weight
 吊炸天	diào zhà tiān	549
 掉渣渣	diào zhā zhā	446
 掉渣子	diào zhā zi	364
-调蘸碟	diào zhàn dié	50
-调蘸料	diào zhàn liào	333
 钓障碍	diào zhàng ài	54
-调帐法	diào zhàng fǎ	45
-调张力	diào zhāng lì	135
 吊着了	diào zháo le	320
 吊着打	diào zhe dǎ	433
 吊着脸	diào zhe liǎn	346
@@ -289682,8 +289548,6 @@ sort: by_weight
 吊着我	diào zhe wǒ	44
 叼着烟	diāo zhe yān	301
 掉帧了	diào zhēn le	52
-调针器	diào zhēn qì	43
-调针数	diào zhēn shù	42
 掉纸屑	diào zhǐ xiè	38
 吊钟花	diào zhōng huā	382
 掉重量	diào zhòng liàng	51
@@ -289698,7 +289562,6 @@ sort: by_weight
 掉转了	diào zhuǎn le	621
 调转了	diào zhuǎn le	327
 掉转身	diào zhuǎn shēn	3
-调转速	diào zhuàn sù	103
 掉转头	diào zhuǎn tóu	41
 掉装备	diào zhuāng bèi	626
 掉装逼	diào zhuāng bī	414
@@ -289711,8 +289574,6 @@ sort: by_weight
 吊坠模	diào zhuì mó	36
 吊坠托	diào zhuì tuō	36
 调子高	diào zi gāo	315
-调字号	diào zì hào	68
-调字体	diào zì tǐ	42
 叼走了	diāo zǒu le	698
 调走了	diào zǒu le	524
 吊足了	diào zú le	716
@@ -305309,7 +305170,6 @@ sort: by_weight
 发酵厂	fā jiào chǎng	144
 发酵池	fā jiào chí	25
 发酵床	fā jiào chuáng	454
-发酵调	fā jiào diào	235
 发酵度	fā jiào dù	47
 发酵饵	fā jiào ěr	68
 发酵法	fā jiào fǎ	138
@@ -322562,7 +322422,6 @@ sort: by_weight
 改掉了	gǎi diào le	819
 盖掉了	gài diào le	570
 该雕塑	gāi diāo sù	518
-钙调素	gài diào sù	266
 该雕像	gāi diāo xiàng	567
 该调研	gāi diào yán	392
 该订单	gāi dìng dān	576
@@ -324111,7 +323970,6 @@ sort: by_weight
 该湿地	gāi shī dì	378
 该试点	gāi shì diǎn	450
 该时点	gāi shí diǎn	293
-该师调	gāi shī diào	351
 该时段	gāi shí duàn	711
 该是多	gāi shì duō	1066
 该是个	gāi shì gè	1188
@@ -324354,6 +324212,7 @@ sort: by_weight
 该条款	gāi tiáo kuǎn	778
 该条例	gāi tiáo lì	801
 该条目	gāi tiáo mù	554
+钙调素	gài tiáo sù	266
 该条文	gāi tiáo wén	459
 该挑选	gāi tiāo xuǎn	558
 该条约	gāi tiáo yuē	82
@@ -325016,7 +324875,6 @@ sort: by_weight
 盖章垫	gài zhāng diàn	52
 盖章费	gài zhāng fèi	171
 该账号	gāi zhàng hào	724
-该账号	gāi zhàng hào	513
 盖章后	gài zhāng hòu	66
 该账户	gāi zhàng hù	801
 盖章件	gài zhāng jiàn	19
@@ -326043,7 +325901,6 @@ sort: by_weight
 干久了	gàn jiǔ le	472
 干就行	gàn jiù xíng	38
 甘菊茶	gān jú chá	504
-柑橘调	gān jú diào	82
 柑橘粉	gān jú fěn	31
 甘桔湖	gān jú hú	50
 干菊花	gān jú huā	450
@@ -326087,7 +325944,7 @@ sort: by_weight
 感觉吗	gǎn jué ma	1008
 感觉没	gǎn jué méi	1665
 感觉美	gǎn jué měi	730
-感觉呢	gǎn jué ne	0
+感觉呢	gǎn jué ne	90
 感觉你	gǎn jué nǐ	889
 感觉区	gǎn jué qū	47
 感觉热	gǎn jué rè	63
@@ -327473,7 +327330,6 @@ sort: by_weight
 刚刚到	gāng gāng dào	981
 刚刚的	gāng gāng de	1242
 杠杠的	gàng gàng de	916
-刚刚的	gāng gāng de	331
 杠杠滴	gàng gàng dī	783
 杠杠地	gàng gàng dì	357
 刚刚给	gāng gāng gěi	824
@@ -331361,8 +331217,8 @@ sort: by_weight
 割掉吧	gē diào ba	356
 格调吧	gé diào ba	175
 格调高	gé diào gāo	85
+格调蓝	gé diào lán	50
 割掉了	gē diào le	621
-个调税	gè diào shuì	306
 格调网	gé diào wǎng	225
 戈丁根	gē dīng gēn	76
 割动脉	gē dòng mài	6
@@ -332519,6 +332375,7 @@ sort: by_weight
 隔天做	gé tiān zuò	500
 隔条道	gé tiáo dào	51
 隔条街	gé tiáo jiē	51
+个调税	gè tiáo shuì	306
 各条线	gè tiáo xiàn	616
 个调整	gè tiáo zhěng	832
 个贴吧	gè tiē ba	783
@@ -342489,9 +342346,7 @@ sort: by_weight
 怪好啊	guài hǎo a	220
 怪好的	guài hǎo de	369
 怪好看	guài hǎo kàn	526
-怪好看	guài hǎo kàn	10
 怪好嘞	guài hǎo lei	45
-怪好嘞	guài hǎo lei	10
 怪好玩	guài hǎo wán	392
 怪化猫	guài huà māo	500
 拐回家	guǎi huí jiā	513
@@ -361543,7 +361398,6 @@ sort: by_weight
 很多店	hěn duō diàn	1166
 很多电	hěn duō diàn	973
 很多点	hěn duō diǎn	575
-很多调	hěn duō diào	796
 很多碟	hěn duō dié	446
 很多顶	hěn duō dǐng	670
 很多懂	hěn duō dǒng	500
@@ -377159,7 +377013,6 @@ sort: by_weight
 会被盗	huì bèi dào	742
 会被点	huì bèi diǎn	734
 会被电	huì bèi diàn	490
-会被调	huì bèi diào	675
 会被钉	huì bèi dīng	464
 会被动	huì bèi dòng	760
 会被冻	huì bèi dòng	551
@@ -383508,7 +383361,6 @@ sort: by_weight
 会伤到	huì shāng dào	882
 会上的	huì shàng de	1408
 会伤得	huì shāng de	376
-会上调	huì shàng diào	603
 会上浮	huì shàng fú	518
 会上副	huì shàng fù	410
 会伤感	huì shāng gǎn	549
@@ -383550,6 +383402,7 @@ sort: by_weight
 会上谈	huì shàng tán	616
 会商讨	huì shāng tǎo	652
 会上天	huì shàng tiān	626
+会上调	huì shàng tiáo	55
 会上头	huì shàng tóu	504
 会上网	huì shàng wǎng	837
 会伤胃	huì shāng wèi	554
@@ -400105,7 +399958,6 @@ sort: by_weight
 建国钞	jiàn guó chāo	392
 建国初	jiàn guó chū	914
 建国道	jiàn guó dào	531
-坚果调	jiān guǒ diào	235
 减过肥	jiǎn guò féi	450
 建国公	jiàn guó gōng	410
 见过鬼	jiàn guò guǐ	634
@@ -405217,7 +405069,6 @@ sort: by_weight
 将货车	jiāng huò chē	418
 将获得	jiāng huò dé	1542
 降火的	jiàng huǒ de	716
-将火调	jiāng huǒ diào	648
 将火堆	jiāng huǒ duī	297
 将火关	jiāng huǒ guān	405
 将火锅	jiāng huǒ guō	522
@@ -407507,7 +407358,6 @@ sort: by_weight
 将起到	jiāng qǐ dào	135
 将其倒	jiāng qí dào	122
 将起点	jiāng qǐ diǎn	414
-将其调	jiāng qí diào	666
 将其定	jiāng qí dìng	824
 将启动	jiāng qǐ dòng	1094
 将其对	jiāng qí duì	670
@@ -411177,7 +411027,6 @@ sort: by_weight
 将账簿	jiāng zhàng bù	288
 将丈夫	jiāng zhàng fū	598
 将账号	jiāng zhàng hào	594
-将账号	jiāng zhàng hào	342
 将账户	jiāng zhàng hù	603
 将涨价	jiāng zhǎng jià	495
 将蟑螂	jiāng zhāng láng	374
@@ -413032,7 +412881,6 @@ sort: by_weight
 交了钱	jiāo le qián	1272
 叫了声	jiào le shēng	154
 交了税	jiāo le shuì	254
-胶乐泰	jiāo lè tài	43
 缴了械	jiǎo le xiè	13
 较冷门	jiào lěng mén	878
 浇冷水	jiāo lěng shuǐ	60
@@ -418205,7 +418053,7 @@ sort: by_weight
 金粉轴	jīn fěn zhóu	96
 金凤钗	jīn fèng chāi	333
 金丰城	jīn fēng chéng	310
-金凤调	jīn fèng diào	50
+金风调	jīn fēng diào	50
 金凤蝶	jīn fèng dié	288
 金凤钩	jīn fèng gōu	76
 进风管	jìn fēng guǎn	243
@@ -420203,7 +420051,6 @@ sort: by_weight
 禁书单	jìn shū dān	43
 金属的	jīn shǔ de	1274
 金属垫	jīn shǔ diàn	73
-金属调	jīn shǔ diào	84
 金属钉	jīn shǔ dīng	410
 金属锭	jīn shǔ dìng	190
 金属度	jīn shǔ dù	423
@@ -424879,7 +424726,6 @@ sort: by_weight
 旧碉堡	jiù diāo bǎo	50
 就掉了	jiù diào le	999
 揪掉了	jiū diào le	312
-酒调散	jiǔ diào sàn	45
 就掉线	jiù diào xiàn	734
 就跌了	jiù diē le	598
 九叠篆	jiǔ dié zhuàn	436
@@ -426901,6 +426747,7 @@ sort: by_weight
 就调了	jiù tiáo le	257
 九条龙	jiǔ tiáo lóng	450
 九条命	jiǔ tiáo mìng	644
+酒调散	jiǔ tiáo sǎn	45
 九条巷	jiǔ tiáo xiàng	230
 就贴吧	jiù tiē ba	270
 就贴了	jiù tiē le	567
@@ -430126,7 +429973,6 @@ sort: by_weight
 菌袋机	jūn dài jī	28
 均等化	jūn děng huà	100
 军地河	jūn dì hé	189
-军调部	jūn diào bù	518
 军都山	jūn dōu shān	526
 骏豆线	jùn dòu xiàn	351
 军都督	jūn dū dū	6
@@ -430427,6 +430273,7 @@ sort: by_weight
 军天湖	jūn tiān hú	230
 君天下	jūn tiān xià	374
 均田制	jūn tián zhì	182
+军调部	jūn tiáo bù	518
 军调处	jūn tiáo chǔ	279
 军统局	jūn tǒng jú	3
 均同意	jūn tóng yì	19
@@ -431876,6 +431723,7 @@ sort: by_weight
 开花弹	kāi huā dàn	57
 开化党	kāi huà dǎng	53
 开花店	kāi huā diàn	608
+开花调	kāi huā diào	20
 开花多	kāi huā duō	432
 开花儿	kāi huā er	9
 开花后	kāi huā hòu	644
@@ -441746,6 +441594,7 @@ sort: by_weight
 空调风	kōng tiáo fēng	75
 空调格	kōng tiáo gé	9
 空调管	kōng tiáo guǎn	16
+空调柜	kōng tiáo guì	50
 空调季	kōng tiáo jì	68
 空调机	kōng tiáo jī	63
 空调架	kōng tiáo jià	6
@@ -445606,7 +445455,6 @@ sort: by_weight
 狂舞吧	kuáng wǔ ba	202
 矿物包	kuàng wù bāo	472
 矿务处	kuàng wù chù	189
-矿物调	kuàng wù diào	84
 矿物对	kuàng wù duì	212
 矿物粉	kuàng wù fěn	428
 矿物黑	kuàng wù hēi	130
@@ -459219,7 +459067,6 @@ sort: by_weight
 亮度大	liàng dù dà	6
 亮度灯	liàng dù dēng	288
 亮度低	liàng dù dī	72
-亮度调	liàng dù diào	882
 两都赋	liǎng dū fù	324
 亮度高	liàng dù gāo	148
 亮度计	liàng dù jì	9
@@ -477133,7 +476980,6 @@ sort: by_weight
 没点着	méi diǎn zháo	16
 没电子	méi diàn zǐ	374
 煤电钻	méi diàn zuàn	76
-没调查	méi diào chá	612
 没掉出	méi diào chū	38
 没钓到	méi diào dào	526
 没掉过	méi diào guò	603
@@ -477142,7 +476988,6 @@ sort: by_weight
 没掉下	méi diào xià	580
 没掉线	méi diào xiàn	432
 没屌用	méi diǎo yòng	28
-没调用	méi diào yòng	25
 没爹的	méi diē de	410
 没爹娘	méi diē niáng	328
 没订单	méi dìng dān	192
@@ -481491,6 +481336,7 @@ sort: by_weight
 每天早	měi tiān zǎo	1652
 每天做	měi tiān zuò	1161
 没跳槽	méi tiào cáo	346
+没调查	méi tiáo chá	612
 没跳出	méi tiào chū	486
 每条船	měi tiáo chuán	22
 没挑的	méi tiāo de	374
@@ -481507,6 +481353,7 @@ sort: by_weight
 脢条肉	méi tiáo ròu	52
 没调试	méi tiáo shì	378
 每条线	měi tiáo xiàn	311
+没调用	méi tiáo yòng	25
 每条鱼	měi tiáo yú	508
 没挑战	méi tiǎo zhàn	31
 没调整	méi tiáo zhěng	35
@@ -482557,7 +482404,6 @@ sort: by_weight
 没有店	méi yǒu diàn	304
 没有垫	méi yǒu diàn	274
 没有掉	méi yǒu diào	1089
-没有调	méi yǒu diào	775
 没有跌	méi yǒu diē	806
 没有爹	méi yǒu diē	513
 没有定	méi yǒu dìng	85
@@ -484943,7 +484789,6 @@ sort: by_weight
 梦周公	mèng zhōu gōng	3
 蒙住了	méng zhù le	182
 懵住了	měng zhù le	164
-蒙住了	méng zhù le	10
 孟主任	mèng zhǔ rèn	414
 蒙住头	méng zhù tóu	544
 蒙住眼	méng zhù yǎn	52
@@ -494961,7 +494806,6 @@ sort: by_weight
 奶油白	nǎi yóu bái	567
 奶油般	nǎi yóu bān	522
 奶油杯	nǎi yóu bēi	522
-奶油调	nǎi yóu diào	84
 奶油风	nǎi yóu fēng	204
 奶油感	nǎi yóu gǎn	84
 奶油黄	nǎi yóu huáng	688
@@ -515120,7 +514964,6 @@ sort: by_weight
 你掌管	nǐ zhǎng guǎn	410
 你长官	nǐ zhǎng guān	144
 你账号	nǐ zhàng hào	558
-你账号	nǐ zhàng hào	433
 你账户	nǐ zhàng hù	626
 你张家	nǐ zhāng jiā	297
 你长姐	nǐ zhǎng jiě	392
@@ -519849,6 +519692,7 @@ sort: by_weight
 暖场灯	nuǎn chǎng dēng	103
 暖橙色	nuǎn chéng sè	342
 暖到了	nuǎn dào le	608
+暖调蓝	nuǎn diào lán	50
 暖碟柜	nuǎn dié guì	92
 暖冬吧	nuǎn dōng ba	243
 暖肚子	nuǎn dù zi	472
@@ -528810,7 +528654,6 @@ sort: by_weight
 频率比	pín lǜ bǐ	842
 频率表	pín lǜ biǎo	544
 频率低	pín lǜ dī	747
-频率调	pín lǜ diào	608
 频率段	pín lǜ duàn	423
 频率高	pín lǜ gāo	963
 频率计	pín lǜ jì	639
@@ -532523,6 +532366,7 @@ sort: by_weight
 七点钟	qī diǎn zhōng	295
 起吊机	qǐ diào jī	225
 起吊前	qǐ diào qián	117
+起调整	qǐ diào zhěng	16
 起跌点	qǐ diē diǎn	464
 启定帝	qǐ dìng dì	459
 齐鼎鸡	qí dǐng jī	432
@@ -532842,6 +532686,7 @@ sort: by_weight
 起疙瘩	qǐ gē da	25
 七个大	qī gè dà	22
 七个点	qī gè diǎn	38
+起个调	qǐ gè diào	52
 齐格菲	qí gé fēi	43
 其哥哥	qí gē ge	594
 七格格	qī gé gé	433
@@ -534664,7 +534509,6 @@ sort: by_weight
 起跳台	qǐ tiào tái	6
 起跳线	qǐ tiào xiàn	16
 气调箱	qì tiáo xiāng	84
-起调整	qǐ tiáo zhěng	16
 其贴吧	qí tiē ba	207
 旗亭客	qí tíng kè	45
 气停了	qì tíng le	55
@@ -537706,6 +537550,7 @@ sort: by_weight
 前田松	qián tián sōng	212
 前田亚	qián tián yà	513
 牵条狗	qiān tiáo gǒu	256
+欠调教	qiàn tiáo jiào	50
 千条路	qiān tiáo lù	400
 欠条是	qiàn tiáo shì	518
 欠条时	qiàn tiáo shí	274
@@ -541750,6 +541595,7 @@ sort: by_weight
 轻点走	qīng diǎn zǒu	46
 情调啊	qíng diào a	572
 情调吧	qíng diào ba	585
+情调蓝	qíng diào lán	50
 轻吊球	qīng diào qiú	52
 请动了	qǐng dòng le	315
 氢动力	qīng dòng lì	544
@@ -573548,7 +573394,6 @@ sort: by_weight
 什么店	shén me diàn	94
 什么点	shén me diǎn	85
 什么吊	shén me diào	940
-什么调	shén me diào	471
 什么动	shén me dòng	5
 什么都	shén me dōu	12362
 什么多	shén me duō	1094
@@ -594490,7 +594335,6 @@ sort: by_weight
 谁过得	shuí guò de	300
 水果店	shuǐ guǒ diàn	1152
 睡过点	shuì guò diǎn	46
-水果调	shuǐ guǒ diào	235
 水果丁	shuǐ guǒ dīng	558
 水果冻	shuǐ guǒ dòng	482
 水果多	shuǐ guǒ duō	873
@@ -595438,7 +595282,7 @@ sort: by_weight
 水明漾	shuǐ míng yàng	459
 水明月	shuǐ míng yuè	310
 谁名字	shuí míng zì	382
-水磨调	shuǐ mò diào	52
+水磨调	shuǐ mó diào	52
 水魔法	shuǐ mó fǎ	423
 水魔方	shuǐ mó fāng	122
 谁模仿	shuí mó fǎng	110
@@ -603186,7 +603030,6 @@ sort: by_weight
 苏蒂岩	sū dì yán	76
 速递易	sù dì yì	518
 速递员	sù dì yuán	531
-速调管	sù diào guǎn	180
 酥掉了	sū diào le	464
 速动比	sù dòng bǐ	6
 速冻法	sù dòng fǎ	99
@@ -603742,6 +603585,7 @@ sort: by_weight
 苏滕湖	sū téng hú	50
 俗体字	sú tǐ zì	72
 素填土	sù tián tǔ	117
+速调管	sù tiáo guǎn	180
 素贴山	sù tiē shān	648
 速通党	sù tōng dǎng	72
 速通卡	sù tōng kǎ	328
@@ -629836,7 +629680,6 @@ sort: by_weight
 特藏部	tè cáng bù	52
 特藏室	tè cáng shì	52
 特查拉	tè chá lā	88
-忒差了	tè chà le	504
 特产啊	tè chǎn a	490
 特产吧	tè chǎn ba	504
 特产店	tè chǎn diàn	107
@@ -629903,7 +629746,6 @@ sort: by_weight
 特懂事	tè dǒng shì	342
 特逗的	tè dòu de	324
 特恶心	tè ě xīn	190
-忒恶心	tè ě xīn	80
 特恩区	tè ēn qū	274
 特尔佳	tè ěr jiā	364
 特尔纳	tè ěr nà	634
@@ -629925,7 +629767,6 @@ sort: by_weight
 特稿部	tè gǎo bù	3
 特高级	tè gāo jí	544
 特高课	tè gāo kè	446
-忒高了	tè gāo le	9
 特高频	tè gāo pín	482
 特高兴	tè gāo xìng	63
 特高压	tè gāo yā	245
@@ -630491,9 +630332,35 @@ sort: by_weight
 特自豪	tè zì háo	19
 特自恋	tè zì liàn	52
 特自然	tè zì rán	626
+忒差了	tēi chà le	504
+忒长了	tēi cháng le	297
 忒大了	tēi dà le	53
 忒多了	tēi duō le	25
+忒恶心	tēi ě xīn	80
+忒高了	tēi gāo le	9
 忒贵了	tēi guì le	31
+忒过瘾	tēi guò yǐn	266
+忒好吃	tēi hǎo chī	436
+忒好看	tēi hǎo kàn	239
+忒好了	tēi hǎo le	391
+忒看的	tēi kàn de	90
+忒可爱	tēi kě ài	369
+忒快了	tēi kuài le	500
+忒冷了	tēi lěng le	284
+忒麻烦	tēi má fan	346
+忒慢了	tēi màn le	472
+忒美了	tēi měi le	266
+忒难看	tēi nán kàn	297
+忒牛逼	tēi niú bī	261
+忒便宜	tēi pián yi	374
+忒强了	tēi qiáng le	6
+忒少了	tēi shǎo le	429
+忒甜了	tēi tián le	396
+忒喜欢	tēi xǐ huan	356
+忒吓人	tēi xià rén	338
+忒小了	tēi xiǎo le	6
+忒有才	tēi yǒu cái	306
+忒早了	tēi zǎo le	288
 疼爱你	téng ài nǐ	35
 疼爱我	téng ài wǒ	756
 熥包子	tēng bāo zi	52
@@ -634198,19 +634065,38 @@ sort: by_weight
 天做了	tiān zuò le	986
 天作孽	tiān zuò niè	53
 跳啊跳	tiào a tiào	549
+调暗部	tiáo àn bù	32
 跳芭蕾	tiào bā lěi	129
+调白场	tiáo bái chǎng	24
 跳板机	tiào bǎn jī	356
 跳半天	tiào bàn tiān	53
+调版位	tiáo bǎn wèi	24
+调曝光	tiáo bào guāng	64
+调饱和	tiáo bǎo hé	64
+调保护	tiáo bǎo hù	32
+调宝瑟	tiáo bǎo sè	99
+调倍率	tiáo bèi lǜ	32
+调倍数	tiáo bèi shù	31
+调背隙	tiáo bèi xì	32
 挑本书	tiāo běn shū	68
+调本振	tiáo běn zhèn	24
+调泵速	tiáo bèng sù	32
+调泵压	tiáo bèng yā	32
+调比例	tiáo bǐ lì	33
 挑扁担	tiāo biǎn dàn	364
+调变量	tiáo biàn liàng	51
 调变式	tiáo biàn shì	256
 调变速	tiáo biàn sù	135
 调表车	tiáo biǎo chē	50
+调标尺	tiáo biāo chǐ	32
+调并发	tiáo bìng fā	32
 条并卷	tiáo bìng juǎn	103
 挑拨吧	tiǎo bō ba	274
+调波长	tiáo bō cháng	32
 条播机	tiáo bō jī	230
 挑拨了	tiǎo bō le	450
 挑拨性	tiǎo bō xìng	274
+调波形	tiáo bō xíng	32
 挑拨者	tiǎo bō zhě	25
 挑不出	tiāo bù chū	986
 跳不出	tiào bù chū	562
@@ -634233,8 +634119,10 @@ sort: by_weight
 挑不完	tiāo bù wán	13
 跳不稳	tiào bù wěn	53
 跳不远	tiào bù yuǎn	6
+调采样	tiáo cǎi yàng	64
 调参板	tiáo cān bǎn	38
 调参表	tiáo cān biǎo	38
+调参考	tiáo cān kǎo	32
 调参器	tiáo cān qì	38
 调参时	tiáo cān shí	423
 调参数	tiáo cān shù	487
@@ -634250,10 +634138,28 @@ sort: by_weight
 跳槽吗	tiào cáo ma	468
 跳槽时	tiào cáo shí	608
 跳槽者	tiào cáo zhě	50
+调测费	tiáo cè fèi	83
+调策略	tiáo cè lüè	64
+调层温	tiáo céng wēn	32
 跳岔了	tiào chà le	53
 跳长绳	tiào cháng shéng	3
+调超参	tiáo chāo cān	32
+调超时	tiáo chāo shí	32
+调车场	tiáo chē chǎng	662
+调车机	tiáo chē jī	644
 跳车了	tiào chē le	446
+调车轮	tiáo chē lún	32
+调撤率	tiáo chè lǜ	315
+调车员	tiáo chē yuán	315
 调成了	tiáo chéng le	616
+调程序	tiáo chéng xù	64
+调齿侧	tiáo chǐ cè	24
+调尺寸	tiáo chǐ cùn	42
+调齿轮	tiáo chǐ lún	64
+调齿隙	tiáo chǐ xì	32
+调重试	tiáo chóng shì	32
+调抽绳	tiáo chōu shéng	30
+调触发	tiáo chù fā	32
 跳出坑	tiào chū kēng	28
 挑出来	tiāo chū lái	9875
 跳出来	tiào chū lái	2157
@@ -634263,11 +634169,18 @@ sort: by_weight
 跳出去	tiào chū qù	832
 挑出去	tiāo chū qù	526
 挑出有	tiāo chū yǒu	315
+调串口	tiáo chuàn kǒu	64
+调床高	tiáo chuáng gāo	42
 跳窗户	tiào chuāng hu	50
+调床头	tiáo chuáng tóu	42
+调垂直	tiáo chuí zhí	32
+调磁场	tiáo cí chǎng	32
 挑刺儿	tiāo cì er	100
+调淬火	tiáo cuì huǒ	32
 跳错行	tiào cuò háng	42
 挑错了	tiāo cuò le	436
 跳错了	tiào cuò le	53
+调错味	tiáo cuò wèi	58
 挑大的	tiāo dà de	34
 调大点	tiáo dà diǎn	68
 挑大粪	tiāo dà fèn	432
@@ -634280,11 +634193,23 @@ sort: by_weight
 跳大绳	tiào dà shéng	35
 调大小	tiáo dà xiǎo	33
 条带化	tiáo dài huà	96
+调带宽	tiáo dài kuān	32
+调怠速	tiáo dài sù	32
 条带图	tiáo dài tú	212
 条带状	tiáo dài zhuàng	567
 挑担子	tiāo dàn zi	63
+调刀补	tiáo dāo bǔ	32
+调刀长	tiáo dāo cháng	32
+调刀高	tiáo dāo gāo	24
+调导轨	tiáo dǎo guǐ	32
+调刀架	tiáo dāo jià	32
+调刀尖	tiáo dāo jiān	32
+调刀径	tiáo dāo jìng	32
+调刀具	tiáo dāo jù	32
 跳到了	tiào dào le	737
 挑到了	tiāo dào le	302
+调刀位	tiáo dāo wèi	32
+调导向	tiáo dǎo xiàng	32
 跳岛游	tiào dǎo yóu	28
 跳得棒	tiào de bàng	52
 跳得比	tiào de bǐ	25
@@ -634299,15 +634224,33 @@ sort: by_weight
 挑得起	tiāo de qǐ	16
 跳的舞	tiào de wǔ	590
 跳得像	tiào de xiàng	13
+调灯光	tiáo dēng guāng	34
 调低到	tiáo dī dào	490
 调低点	tiáo dī diǎn	55
 挑地方	tiāo dì fāng	35
 调低了	tiáo dī le	706
 跳低了	tiào dī le	53
 调低些	tiáo dī xiē	9
+调低音	tiáo dī yīn	64
+调电场	tiáo diàn chǎng	32
+调电导	tiáo diàn dǎo	32
+调电感	tiáo diàn gǎn	64
+调电弧	tiáo diàn hú	32
+调点火	tiáo diǎn huǒ	32
+调电流	tiáo diàn liú	43
+调电平	tiáo diàn píng	64
+调电桥	tiáo diàn qiáo	32
+调电容	tiáo diàn róng	64
 调电压	tiáo diàn yā	346
+调电源	tiáo diàn yuán	64
+调电阻	tiáo diàn zǔ	64
 跳掉了	tiào diào le	338
+调迭代	tiáo dié dài	32
+调定点	tiáo dìng diǎn	279
+调鼎集	tiáo dǐng jí	356
 条丁目	tiáo dīng mù	630
+调定位	tiáo dìng wèi	32
+调定值	tiáo dìng zhí	32
 跳动吧	tiào dòng ba	207
 跳动的	tiào dòng de	1026
 跳动度	tiào dòng dù	73
@@ -634320,52 +634263,96 @@ sort: by_weight
 挑逗我	tiǎo dòu wǒ	585
 挑逗性	tiǎo dòu xìng	41
 挑逗着	tiǎo dòu zhe	66
+调端口	tiáo duān kǒu	64
 挑断了	tiāo duàn le	477
+调端跳	tiáo duān tiào	24
 条短信	tiáo duǎn xìn	311
+调对比	tiáo duì bǐ	33
 挑对手	tiāo duì shǒu	44
 挑对象	tiāo duì xiàng	405
 跳墩河	tiào dūn hé	238
 条顿人	tiáo dùn rén	454
+调耳压	tiáo ěr yā	30
+调阀门	tiáo fá mén	64
 跳发球	tiào fā qiú	13
+调发射	tiáo fā shè	32
 条法司	tiáo fǎ sī	41
+调阀位	tiáo fá wèi	32
+调反馈	tiáo fǎn kuì	34
 跳反了	tiào fǎn le	302
+调方向	tiáo fāng xiàng	32
 跳房子	tiào fáng zi	75
 跳飞机	tiào fēi jī	495
 挑飞了	tiāo fēi le	274
 条分法	tiáo fēn fǎ	45
+调分接	tiáo fēn jiē	24
+调分频	tiáo fēn pín	32
+调分散	tiáo fēn sàn	32
+调风阀	tiáo fēng fá	32
+调风口	tiáo fēng kǒu	32
+调风量	tiáo fēng liàng	93
+调风门	tiáo fēng mén	32
 条缝筛	tiáo fèng shāi	45
+调风速	tiáo fēng sù	103
 调风月	tiáo fēng yuè	207
+调幅波	tiáo fú bō	32
+调幅度	tiáo fú dù	32
 条幅机	tiáo fú jī	162
+调浮力	tiáo fú lì	30
+调覆膜	tiáo fù mó	32
+调幅器	tiáo fú qì	32
 调肤色	tiáo fū sè	103
 挑肤色	tiāo fū sè	30
+调扶手	tiáo fú shǒu	42
+调负载	tiáo fù zài	32
 条幅纸	tiáo fú zhǐ	29
+调伽马	tiáo gā mǎ	32
 挑盖头	tiāo gài tóu	103
+调刚度	tiáo gāng dù	32
 调高到	tiáo gāo dào	57
 调高点	tiáo gāo diǎn	55
 调高度	tiáo gāo dù	42
 跳高高	tiào gāo gāo	324
+调高光	tiáo gāo guāng	64
 调高了	tiáo gāo le	229
 挑高了	tiāo gāo le	206
 跳高了	tiào gāo le	53
 挑高球	tiāo gāo qiú	387
+调高音	tiáo gāo yīn	64
 挑蛤蜊	tiāo gé lí	25
+调个漂	tiáo gè piāo	54
 调格式	tiáo gé shì	38
 跳个舞	tiào gè wǔ	217
 跳格子	tiào gé zi	436
+调给定	tiáo gěi dìng	32
+调跟踪	tiáo gēn zōng	32
 调羹草	tiáo gēng cǎo	4
 调羹花	tiáo gēng huā	117
+调功放	tiáo gōng fàng	32
+调工件	tiáo gōng jiàn	32
+调功率	tiáo gōng lǜ	32
+调供油	tiáo gōng yóu	32
+调工装	tiáo gōng zhuāng	32
 挑工作	tiāo gōng zuò	432
 条狗啊	tiáo gǒu a	666
 条狗了	tiáo gǒu le	464
 条沟里	tiáo gōu lǐ	400
+调固件	tiáo gù jiàn	32
 跳骨片	tiào gǔ piàn	4
 挑骨头	tiāo gǔ tou	778
+调刮刀	tiáo guā dāo	32
+调拐杖	tiáo guǎi zhàng	42
 调光比	tiáo guāng bǐ	96
 调光柜	tiáo guāng guì	64
-调光器	tiáo guāng qì	13
+调光路	tiáo guāng lù	32
+调光器	tiáo guāng qì	32
+调光强	tiáo guāng qiáng	32
+调光圈	tiáo guāng quān	32
 调光室	tiáo guāng shì	189
 调光台	tiáo guāng tái	252
 条规定	tiáo guī dìng	2625
+调规矩	tiáo guī ju	24
+调辊缝	tiáo gǔn fèng	24
 跳过吧	tiào guò ba	450
 跳过程	tiào guò chéng	351
 跳过来	tiào guò lái	217
@@ -634373,7 +634360,14 @@ sort: by_weight
 跳过去	tiào guò qù	904
 跳过头	tiào guò tóu	53
 跳过舞	tiào guò wǔ	536
+调过压	tiáo guò yā	32
 跳海了	tiào hǎi le	392
+调焊缝	tiáo hàn fèng	32
+调焊机	tiáo hàn jī	32
+调焊流	tiáo hàn liú	24
+调焊速	tiáo hàn sù	24
+调焊压	tiáo hàn yā	24
+调行距	tiáo háng jù	68
 调好的	tiáo hǎo de	52
 挑好的	tiāo hǎo de	52
 调好后	tiáo hǎo hòu	53
@@ -634391,22 +634385,37 @@ sort: by_weight
 调和液	tiáo hé yè	121
 调合页	tiáo hé yè	83
 调和油	tiáo hé yóu	141
+调黑场	tiáo hēi chǎng	24
 条痕板	tiáo hén bǎn	202
 挑后场	tiāo hòu chǎng	52
+调后倾	tiáo hòu qīng	24
+调虎钳	tiáo hǔ qián	32
 挑滑车	tiāo huá chē	356
 挑花蛤	tiāo huā gé	25
+调画面	tiáo huà miàn	103
 挑花眼	tiǎo huā yǎn	276
+调画质	tiáo huà zhì	103
+调缓存	tiáo huǎn cún	64
+调环酸	tiáo huán suān	52
 跳黄河	tiào huáng hé	436
+调回差	tiáo huí chà	24
 跳回到	tiào huí dào	266
+调回风	tiáo huí fēng	32
+调回火	tiáo huí huǒ	32
 跳回来	tiào huí lái	286
 跳回了	tiào huí le	387
+调回零	tiáo huí líng	24
+调回流	tiáo huí liú	32
 跳回去	tiào huí qù	122
 挑婚纱	tiāo hūn shā	446
+调混响	tiáo hùn xiǎng	43
 跳火坑	tiào huǒ kēng	63
+调火力	tiáo huǒ lì	55
 调剂吧	tiáo jì ba	351
 挑几本	tiāo jǐ běn	428
 挑鸡蛋	tiāo jī dàn	63
 调剂到	tiáo jì dào	1683
+调积分	tiáo jī fēn	32
 挑几个	tiāo jǐ gè	832
 调剂金	tiáo jì jīn	16
 跳级了	tiào jí le	459
@@ -634415,19 +634424,26 @@ sort: by_weight
 调剂群	tiáo jì qún	44
 调剂生	tiáo jì shēng	1102
 调剂时	tiáo jì shí	482
+调基线	tiáo jī xiàn	32
 调剂学	tiáo jì xué	544
 调剂员	tiáo jì yuán	297
 调机员	tiáo jī yuán	32
+调基准	tiáo jī zhǔn	64
+调夹持	tiáo jiā chí	32
 调价单	tiáo jià dān	207
 跳加官	tiào jiā guān	310
 调价后	tiáo jià hòu	47
+调夹紧	tiáo jiā jǐn	32
+调夹具	tiáo jiā jù	32
 调价了	tiáo jià le	536
 挑加针	tiāo jiā zhēn	42
 条件啊	tiáo jiàn a	675
 条件吧	tiáo jiàn ba	657
 条件差	tiáo jiàn chà	1044
 挑拣出	tiāo jiǎn chū	19
+调肩带	tiáo jiān dài	30
 条件单	tiáo jiàn dān	567
+调碱度	tiáo jiǎn dù	32
 条件多	tiáo jiàn duō	724
 条件二	tiáo jiàn èr	608
 条件高	tiáo jiàn gāo	594
@@ -634445,30 +634461,40 @@ sort: by_weight
 条件式	tiáo jiàn shì	512
 条件数	tiáo jiàn shù	72
 条件说	tiáo jiàn shuō	657
+调监听	tiáo jiān tīng	32
 条件图	tiáo jiàn tú	468
+调间隙	tiáo jiàn xì	42
 条件下	tiáo jiàn xià	20250
 条件性	tiáo jiàn xìng	126
 条件一	tiáo jiàn yī	1228
 条件再	tiáo jiàn zài	896
 条件者	tiáo jiàn zhě	72
+调减震	tiáo jiǎn zhèn	32
 条件中	tiáo jiàn zhōng	361
 调浆阀	tiáo jiāng fá	45
 挑将军	tiāo jiāng jūn	374
+调浆料	tiáo jiāng liào	32
+调降噪	tiáo jiàng zào	32
 调酱汁	tiáo jiàng zhī	44
 调教吧	tiáo jiào ba	274
+调搅拌	tiáo jiǎo bàn	64
 调胶棒	tiáo jiāo bàng	36
 调胶杯	tiáo jiāo bēi	36
 调教成	tiáo jiào chéng	110
 调胶刀	tiáo jiāo dāo	31
+调角度	tiáo jiǎo dù	32
 调教过	tiáo jiào guò	82
 调教好	tiáo jiào hǎo	110
 调焦环	tiáo jiāo huán	234
+调脚架	tiáo jiǎo jià	39
 调焦镜	tiáo jiāo jìng	130
-调焦距	tiáo jiāo jù	28
+调焦距	tiáo jiāo jù	32
 调教了	tiáo jiào le	72
 跳脚了	tiào jiǎo le	65
+调交流	tiáo jiāo liú	32
 调焦轮	tiáo jiāo lún	31
 调焦钮	tiáo jiāo niǔ	39
+调脚刹	tiáo jiǎo shā	37
 调教师	tiáo jiào shī	157
 调教时	tiáo jiào shí	141
 调教下	tiáo jiào xià	264
@@ -634486,18 +634512,21 @@ sort: by_weight
 调解法	tiáo jiě fǎ	59
 调节法	tiáo jié fǎ	53
 调节费	tiáo jié fèi	63
-调节杆	tiáo jié gān	41
+调节杆	tiáo jié gǎn	41
 调结构	tiáo jié gòu	104
 调节罐	tiáo jié guàn	117
 调节辊	tiáo jié gǔn	50
 调节好	tiáo jié hǎo	408
 调解后	tiáo jiě hòu	78
 调节后	tiáo jié hòu	70
+调节环	tiáo jié huán	32
 调解会	tiáo jiě huì	6
 调节剂	tiáo jié jì	223
 调节键	tiáo jié jiàn	13
 调节脚	tiáo jié jiǎo	69
+调接口	tiáo jiē kǒu	64
 调节扣	tiáo jié kòu	22
+调节块	tiáo jié kuài	32
 调解了	tiáo jiě le	670
 调节了	tiáo jié le	521
 调节力	tiáo jié lì	270
@@ -634516,6 +634545,7 @@ sort: by_weight
 调节室	tiáo jié shì	36
 调节时	tiáo jié shí	32
 调节式	tiáo jié shì	29
+调接收	tiáo jiē shōu	32
 调解书	tiáo jiě shū	273
 调节税	tiáo jié shuì	41
 调节水	tiáo jié shuǐ	37
@@ -634535,11 +634565,15 @@ sort: by_weight
 调解中	tiáo jiě zhōng	28
 调节子	tiáo jiē zǐ	284
 调节嘴	tiáo jié zuǐ	30
+调节座	tiáo jié zuò	32
 跳进来	tiào jìn lái	135
 跳进了	tiào jìn le	810
+调进料	tiáo jìn liào	32
 挑筋膜	tiāo jīn mó	58
 跳进去	tiào jìn qù	480
+调精度	tiáo jīng dù	64
 跳井了	tiào jǐng le	266
+调径跳	tiáo jìng tiào	24
 调静音	tiáo jìng yīn	31
 调酒棒	tiáo jiǔ bàng	6
 调酒器	tiáo jiǔ qì	436
@@ -634548,6 +634582,8 @@ sort: by_weight
 调酒员	tiáo jiǔ yuán	248
 挑剧本	tiāo jù běn	495
 挑角色	tiāo jué sè	25
+调均衡	tiáo jūn héng	64
+调开度	tiáo kāi dù	32
 跳开了	tiào kāi le	504
 挑开了	tiāo kāi le	388
 调侃啊	tiáo kǎn a	356
@@ -634559,12 +634595,15 @@ sort: by_weight
 调侃了	tiáo kǎn le	783
 调侃时	tiáo kǎn shí	428
 调侃式	tiáo kǎn shì	334
+调靠背	tiáo kào bèi	93
+调刻度	tiáo kè dù	64
 跳科技	tiào kē jì	288
 跳坑了	tiào kēng le	68
 调控区	tiáo kòng qū	378
 调控时	tiáo kòng shí	477
 调空调	tiáo kōng tiáo	46
 调控中	tiáo kòng zhōng	16
+调口感	tiáo kǒu gǎn	58
 调口味	tiáo kǒu wèi	536
 条口穴	tiáo kǒu xué	212
 跳快点	tiào kuài diǎn	53
@@ -634580,6 +634619,7 @@ sort: by_weight
 条款项	tiáo kuǎn xiàng	360
 条款中	tiáo kuǎn zhōng	864
 跳拉丁	tiào lā dīng	522
+调拉速	tiáo lā sù	24
 挑来的	tiāo lái de	392
 挑老公	tiāo lǎo gōng	405
 跳了吧	tiào le ba	356
@@ -634588,13 +634628,20 @@ sort: by_weight
 挑了挑	tiāo le tiāo	135
 跳了跳	tiào le tiào	122
 跳累了	tiào lèi le	53
+调冷量	tiáo lěng liàng	32
+调冷媒	tiáo lěng méi	24
+调冷暖	tiáo lěng nuǎn	33
 调理啊	tiáo lǐ a	351
 调理吧	tiáo lǐ ba	418
 条例吧	tiáo lì ba	201
+调励磁	tiáo lì cí	32
+调粒度	tiáo lì dù	32
 调理好	tiáo lǐ hǎo	333
+调离合	tiáo lí hé	64
 条理化	tiáo lǐ huà	148
 调理机	tiáo lǐ jī	78
 调理剂	tiáo lǐ jì	70
+调粒径	tiáo lì jìng	32
 调理了	tiáo lǐ le	621
 调理露	tiáo lǐ lù	428
 调理品	tiáo lǐ pǐn	6
@@ -634609,7 +634656,10 @@ sort: by_weight
 调理型	tiáo lǐ xíng	320
 调理液	tiáo lǐ yè	13
 条例中	tiáo lì zhōng	932
+调离子	tiáo lí zǐ	32
+调链条	tiáo liàn tiáo	32
 跳两遍	tiào liǎng biàn	53
+调量程	tiáo liáng chéng	32
 调亮点	tiáo liàng diǎn	33
 调亮度	tiáo liàng dù	53
 调料啊	tiáo liào a	482
@@ -634631,6 +634681,11 @@ sort: by_weight
 调料味	tiáo liào wèi	53
 调料汁	tiáo liào zhī	69
 调料中	tiáo liào zhōng	35
+调零点	tiáo líng diǎn	32
+调零位	tiáo líng wèi	32
+调流阀	tiáo liú fá	32
+调流量	tiáo liú liàng	32
+调流速	tiáo liú sù	32
 跳龙门	tiào lóng mén	44
 跳楼啊	tiào lóu a	446
 跳楼吧	tiào lóu ba	306
@@ -634642,9 +634697,15 @@ sort: by_weight
 跳楼者	tiào lóu zhě	495
 条路啊	tiáo lù a	472
 条路吧	tiáo lù ba	522
+调露点	tiáo lù diǎn	32
 条路了	tiáo lù le	760
 跳芦笙	tiào lú shēng	297
+调炉膛	tiáo lú táng	32
+调炉温	tiáo lú wēn	32
+调炉压	tiáo lú yā	32
+调路由	tiáo lù yóu	64
 跳乱了	tiào luàn le	53
+调滤波	tiáo lǜ bō	64
 调律师	tiáo lǜ shī	72
 调律毡	tiáo lǜ zhān	72
 条码秤	tiáo mǎ chèng	84
@@ -634653,17 +634714,32 @@ sort: by_weight
 条码卡	tiáo mǎ kǎ	230
 条码枪	tiáo mǎ qiāng	230
 条码纸	tiáo mǎ zhǐ	270
+调脉宽	tiáo mài kuān	32
 跳慢点	tiào màn diǎn	53
+调满度	tiáo mǎn dù	24
 挑毛病	tiāo máo bìng	757
 挑眉道	tiāo méi dào	19
 挑眉看	tiāo méi kàn	832
 挑眉毛	tiāo méi máo	621
 挑眉问	tiāo méi wèn	702
 挑眉笑	tiāo méi xiào	9
+调门限	tiáo mén xiàn	32
+调面糊	tiáo miàn hù	234
+调面镜	tiáo miàn jìng	30
 跳秒针	tiào miǎo zhēn	48
+调明暗	tiáo míng àn	33
 挑明了	tiǎo míng le	760
 条明路	tiáo míng lù	53
 调墨刀	tiáo mò dāo	45
+调磨垫	tiáo mó diàn	90
+调墨辊	tiáo mò gǔn	24
+调模厚	tiáo mó hòu	32
+调墨量	tiáo mò liàng	32
+调模切	tiáo mó qiē	32
+调墨色	tiáo mò sè	32
+调模式	tiáo mó shì	64
+调模型	tiáo mó xíng	41
+调目镜	tiáo mù jìng	32
 条目数	tiáo mù shù	554
 调难度	tiáo nán dù	13
 挑男人	tiāo nán rén	477
@@ -634671,67 +634747,105 @@ sort: by_weight
 挑嫩的	tiāo nèn de	34
 跳泥坑	tiào ní kēng	57
 挑泥去	tiāo ní qù	42
+调黏度	tiáo nián dù	32
+调啮合	tiáo niè hé	32
+调扭矩	tiáo niǔ jǔ	64
+调浓度	tiáo nóng dù	32
 挑女婿	tiāo nǚ xu	378
+调排风	tiáo pái fēng	32
 跳排舞	tiào pái wǔ	53
 挑泡针	tiāo pào zhēn	36
+调配比	tiáo pèi bǐ	32
 调配出	tiáo pèi chū	163
 调配法	tiáo pèi fǎ	3
+调配方	tiáo pèi fāng	64
 调配好	tiáo pèi hǎo	107
 调配了	tiáo pèi le	513
 调配器	tiáo pèi qì	346
-调配重	tiáo pèi zhòng	30
+调配置	tiáo pèi zhì	64
+调配重	tiáo pèi zhòng	32
+调喷油	tiáo pēn yóu	32
 调皮吧	tiáo pí ba	243
+调皮带	tiáo pí dài	32
 调皮蛋	tiáo pí dàn	19
 调皮的	tiáo pí de	732
 调皮地	tiáo pí dì	765
 调皮鬼	tiáo pí guǐ	31
 跳皮筋	tiào pí jīn	132
 调皮了	tiáo pí le	41
+调批量	tiáo pī liàng	32
+调匹配	tiáo pǐ pèi	32
+调脾胃	tiáo pí wèi	477
 跳偏了	tiào piān le	53
 跳片头	tiào piān tóu	72
 跳片尾	tiào piàn wěi	72
+调偏心	tiáo piān xīn	32
 挑便宜	tiāo pián yi	141
+调偏置	tiáo piān zhì	32
 条片状	tiáo piàn zhuàng	270
 调频波	tiáo pín bō	310
 调频道	tiáo pín dào	32
+调频率	tiáo pín lǜ	32
 调频器	tiáo pín qì	288
 调频台	tiáo pín tái	324
+调平衡	tiáo píng héng	32
 调平夹	tiáo píng jiā	69
 调平脚	tiáo píng jiǎo	43
 调平了	tiáo píng le	39
 调平水	tiáo píng shuǐ	68
+调平行	tiáo píng xíng	32
 挑破了	tiāo pò le	410
+调剖剂	tiáo pōu jì	43
+调蹼带	tiáo pǔ dài	30
 条谱线	tiáo pǔ xiàn	400
 调气法	tiáo qì fǎ	144
+调气氛	tiáo qì fēn	32
 跳起来	tiào qǐ lái	3366
 挑起来	tiāo qǐ lái	307
 挑起了	tiāo qǐ le	430
 跳起了	tiào qǐ le	387
 调气量	tiáo qì liàng	43
+调气门	tiáo qì mén	32
 跳起攀	tiào qǐ pān	25
 跳起时	tiào qǐ shí	428
+调气体	tiáo qì tǐ	32
 跳起舞	tiào qǐ wǔ	706
 调气血	tiáo qì xuè	16
 调气压	tiáo qì yā	103
 跳恰恰	tiào qià qià	320
+调前馈	tiáo qián kuì	24
+调前束	tiáo qián shù	24
+调欠压	tiáo qiàn yā	32
+调铅坠	tiáo qiān zhuì	54
 调琴师	tiáo qín shī	22
 调情吧	tiáo qíng ba	279
 调情志	tiáo qíng zhì	328
 跳球杆	tiào qiú gān	43
+调驱动	tiáo qū dòng	64
+调屈光	tiáo qū guāng	24
+调曲线	tiáo qū xiàn	64
+调权重	tiáo quán zhòng	64
 挑染发	tiāo rǎn fà	67
 挑染帽	tiāo rǎn mào	67
 挑染针	tiāo rǎn zhēn	67
+调热量	tiáo rè liàng	32
 跳热舞	tiào rè wǔ	500
 调日期	tiáo rì qī	392
+调日志	tiáo rì zhì	64
 挑日子	tiāo rì zi	536
+调溶剂	tiáo róng jì	32
+调乳化	tiáo rǔ huà	32
 跳入了	tiào rù le	608
 调入盐	tiáo rù yán	765
+调软点	tiáo ruǎn diǎn	37
+调锐度	tiáo ruì dù	64
 跳伞后	tiào sǎn hòu	428
 挑三金	tiāo sān jīn	103
 跳伞时	tiào sǎn shí	482
 跳伞塔	tiào sǎn tǎ	13
 跳伞员	tiào sǎn yuán	16
 跳伞者	tiào sǎn zhě	9
+调扫描	tiáo sǎo miáo	32
 调色吧	tiáo sè ba	202
 调色板	tiáo sè bǎn	669
 调色杯	tiáo sè bēi	54
@@ -634742,6 +634856,7 @@ sort: by_weight
 调色机	tiáo sè jī	69
 调色剂	tiáo sè jì	16
 跳色甲	tiào sè jiǎ	74
+调色阶	tiáo sè jiē	32
 调色盘	tiáo sè pán	728
 调色片	tiáo sè piàn	64
 调色勺	tiáo sè sháo	31
@@ -634750,7 +634865,9 @@ sort: by_weight
 调色台	tiáo sè tái	10
 调色碗	tiáo sè wǎn	31
 调色温	tiáo sè wēn	103
+调色相	tiáo sè xiàng	32
 调色油	tiáo sè yóu	306
+调刹车	tiáo shā chē	135
 挑山工	tiāo shān gōng	91
 条山街	tiáo shān jiē	207
 跳山羊	tiào shān yáng	16
@@ -634764,21 +634881,29 @@ sort: by_weight
 挑上了	tiāo shàng le	319
 跳上去	tiào shàng qù	292
 跳上台	tiào shàng tái	22
+调烧结	tiáo shāo jié	32
+调设定	tiáo shè dìng	64
+调设置	tiáo shè zhì	64
 挑身材	tiāo shēn cái	783
 跳什么	tiào shén me	97
 调什么	tiáo shén me	94
 挑什么	tiāo shén me	78
 跳绳啊	tiào shéng a	238
 跳绳吧	tiào shéng ba	266
+调声道	tiáo shēng dào	64
 跳绳队	tiào shéng duì	356
 跳绳时	tiào shéng shí	590
 挑剩下	tiāo shèng xià	236
+调声像	tiáo shēng xiàng	32
 调声音	tiáo shēng yīn	16
 调试吧	tiáo shì ba	238
 挑食吧	tiāo shí ba	186
 调试板	tiáo shì bǎn	26
+调视场	tiáo shì chǎng	32
 调试车	tiáo shì chē	83
 条石鲷	tiáo shí diāo	99
+调湿度	tiáo shī dù	103
+调视度	tiáo shì dù	31
 挑事儿	tiǎo shì er	232
 调试法	tiáo shì fǎ	43
 调试费	tiáo shì fèi	3
@@ -634787,6 +634912,7 @@ sort: by_weight
 调试过	tiáo shì guò	53
 调试好	tiáo shì hǎo	261
 调试后	tiáo shì hòu	41
+调时基	tiáo shí jī	24
 挑时间	tiāo shí jiān	828
 调时间	tiáo shí jiān	490
 调试了	tiáo shì le	585
@@ -634795,22 +634921,36 @@ sort: by_weight
 跳失率	tiào shī lǜ	495
 调试器	tiáo shì qì	424
 调试期	tiáo shì qī	382
+调湿器	tiáo shī qì	32
 跳石区	tiào shí qū	68
 调试时	tiáo shì shí	97
 调试完	tiáo shì wán	16
+调室温	tiáo shì wēn	64
 调试员	tiáo shì yuán	13
+调时钟	tiáo shí zhōng	64
 调试中	tiáo shì zhōng	31
+调手刹	tiáo shǒu shā	32
+调收纸	tiáo shōu zhǐ	32
+调输出	tiáo shū chū	64
+调输入	tiáo shū rù	64
+调数值	tiáo shù zhí	64
+调衰减	tiáo shuāi jiǎn	32
 跳水吧	tiào shuǐ ba	202
+调水泵	tiáo shuǐ bèng	64
 挑水吃	tiāo shuǐ chī	518
 跳水池	tiào shuǐ chí	338
 挑水的	tiāo shuǐ de	580
 跳水队	tiào shuǐ duì	257
+调水分	tiáo shuǐ fèn	64
 跳水馆	tiào shuǐ guǎn	28
+调水辊	tiáo shuǐ gǔn	24
 挑水果	tiāo shuǐ guǒ	513
 挑水喝	tiāo shuǐ hē	9
 跳水价	tiào shuǐ jià	342
 跳水界	tiào shuǐ jiè	356
 挑水了	tiāo shuǐ le	400
+调水墨	tiáo shuǐ mò	32
+调水平	tiáo shuǐ píng	32
 跳水赛	tiào shuǐ sài	16
 跳水时	tiào shuǐ shí	526
 跳水式	tiào shuǐ shì	388
@@ -634818,27 +634958,47 @@ sort: by_weight
 跳水台	tiào shuǐ tái	22
 跳水蛙	tiào shuǐ wā	554
 跳水王	tiào shuǐ wáng	464
+调水位	tiáo shuǐ wèi	32
 调水温	tiáo shuǐ wēn	55
+调水压	tiáo shuǐ yā	103
 跳水者	tiào shuǐ zhě	3
+调丝杠	tiáo sī gàng	32
+调送风	tiáo sòng fēng	32
+调松紧	tiáo sōng jǐn	32
+调送丝	tiáo sòng sī	43
 调速度	tiáo sù dù	103
 调速阀	tiáo sù fá	3
 调速器	tiáo sù qì	72
+调酸度	tiáo suān dù	32
+调算法	tiáo suàn fǎ	64
+调酸碱	tiáo suān jiǎn	32
 挑唆了	tiǎo suō le	284
 条索状	tiáo suǒ zhuàng	567
+调塔温	tiáo tǎ wēn	24
+调塔压	tiáo tǎ yā	24
 跳汰比	tiào tài bǐ	45
 跳汰厂	tiào tài chǎng	45
 跳汰机	tiào tài jī	234
 跳台阶	tiào tái jiē	57
 跳太快	tiào tài kuài	53
+调太浓	tiáo tài nóng	33
+调太稀	tiáo tài xī	33
 跳汰选	tiào tài xuǎn	50
+调胎压	tiáo tāi yā	135
 跳探戈	tiào tàn gē	482
+调探头	tiáo tàn tóu	64
 条膛线	tiáo táng xiàn	261
+调烫印	tiáo tàng yìn	32
+调套印	tiáo tào yìn	24
+调套准	tiáo tào zhǔn	24
 挑剔啊	tiāo ti a	436
 挑剔吧	tiāo ti ba	513
 挑剔了	tiāo ti le	914
+调天线	tiáo tiān xiàn	32
 挑挑吧	tiāo tiāo ba	297
 跳跳板	tiào tiào bǎn	6
 跳跳床	tiào tiào chuáng	356
+调跳动	tiáo tiào dòng	32
 跳跳虎	tiào tiào hǔ	69
 条条街	tiáo tiáo jiē	392
 挑挑看	tiāo tiāo kàn	410
@@ -634856,18 +635016,27 @@ sort: by_weight
 跳跳鱼	tiào tiào yú	531
 调停人	tiáo tíng rén	28
 调停者	tiáo tíng zhě	63
+调同步	tiáo tóng bù	64
+调瞳距	tiáo tóng jù	32
 调通了	tiáo tōng le	50
+调同心	tiáo tóng xīn	32
 条头糕	tiáo tóu gāo	670
+调涂布	tiáo tú bù	32
 调图后	tiáo tú hòu	540
+调退火	tiáo tuì huǒ	32
 跳脱出	tiào tuō chū	590
 跳脱了	tiào tuō le	513
+调外倾	tiáo wài qīng	24
 挑玩具	tiāo wán jù	54
 跳完了	tiào wán le	495
 挑完了	tiāo wán le	414
 跳晚了	tiào wǎn le	53
 跳完舞	tiào wán wǔ	518
 跳完整	tiào wán zhěng	274
+调网点	tiáo wǎng diǎn	32
+调网角	tiáo wǎng jiǎo	24
 眺望了	tiào wàng le	392
+调网络	tiáo wǎng luò	64
 跳王棋	tiào wáng qí	171
 眺望台	tiào wàng tái	19
 眺望着	tiào wàng zhe	157
@@ -634879,9 +635048,11 @@ sort: by_weight
 调味碟	tiáo wèi dié	13
 调味饭	tiáo wèi fàn	320
 调味粉	tiáo wèi fěn	135
+调微分	tiáo wēi fēn	32
 调味罐	tiáo wèi guàn	35
 调味盒	tiáo wèi hé	3
 调味后	tiáo wèi hòu	75
+调委会	tiáo wěi huì	508
 调味剂	tiáo wèi jì	339
 调味架	tiáo wèi jià	69
 调味酱	tiáo wèi jiàng	148
@@ -634898,29 +635069,38 @@ sort: by_weight
 调味用	tiáo wèi yòng	41
 调味油	tiáo wèi yóu	16
 调味汁	tiáo wèi zhī	251
+调位置	tiáo wèi zhì	52
+调纹波	tiáo wén bō	32
 条纹布	tiáo wén bù	6
-调温度	tiáo wēn dù	31
+调稳定	tiáo wěn dìng	24
+调温度	tiáo wēn dù	32
 条文化	tiáo wén huà	504
 条纹裤	tiáo wén kù	486
 条纹款	tiáo wén kuǎn	482
+调稳流	tiáo wěn liú	32
 条纹码	tiáo wén mǎ	256
 条纹模	tiáo wén mó	130
-调温器	tiáo wēn qì	3
+调温器	tiáo wēn qì	32
 条纹球	tiáo wén qiú	43
 条纹裙	tiáo wén qún	486
 条纹衫	tiáo wén shān	734
 条纹袜	tiáo wén wà	364
+调稳压	tiáo wěn yā	32
 条纹状	tiáo wén zhuàng	536
 条纹装	tiáo wén zhuāng	395
 跳舞啊	tiào wǔ a	608
 跳舞吧	tiào wǔ ba	644
 跳舞草	tiào wǔ cǎo	315
+调误差	tiáo wù chā	32
 跳舞场	tiào wǔ chǎng	432
 跳舞蹈	tiào wǔ dǎo	423
+调无功	tiáo wú gōng	32
 跳舞好	tiào wǔ hǎo	572
 跳舞会	tiào wǔ huì	572
 跳舞机	tiào wǔ jī	154
 跳舞街	tiào wǔ jiē	6
+调物镜	tiáo wù jìng	32
+调物距	tiáo wù jù	32
 跳舞课	tiào wǔ kè	374
 跳舞兰	tiào wǔ lán	410
 跳舞了	tiào wǔ le	239
@@ -634931,6 +635111,7 @@ sort: by_weight
 跳舞毯	tiào wǔ tǎn	91
 跳舞厅	tiào wǔ tīng	302
 跳舞鞋	tiào wǔ xié	324
+调五脏	tiáo wǔ zàng	342
 跳舞者	tiào wǔ zhě	450
 调戏吧	tiáo xì ba	288
 挑媳妇	tiāo xí fù	356
@@ -634953,16 +635134,30 @@ sort: by_weight
 跳下去	tiào xià qù	2462
 跳下水	tiào xià shuǐ	662
 挑虾线	tiāo xiā xiàn	6
+调线程	tiáo xiàn chéng	64
 调馅儿	tiáo xiàn ér	13
+调限幅	tiáo xiàn fú	32
 挑线杆	tiāo xiàn gān	43
 挑线簧	tiāo xiàn huáng	43
+调限流	tiáo xiàn liú	32
 跳线帽	tiào xiàn mào	423
+调线速	tiáo xiàn sù	32
 条线图	tiáo xiàn tú	302
+调限位	tiáo xiàn wèi	32
+调限压	tiáo xiàn yā	32
 跳线针	tiào xiàn zhēn	96
 挑线针	tiāo xiàn zhēn	42
 跳线座	tiào xiàn zuò	49
 调香表	tiáo xiāng biǎo	84
+调像差	tiáo xiàng chà	24
+调相机	tiáo xiàng jī	382
+调像距	tiáo xiàng jù	32
+调相器	tiáo xiàng qì	32
 调香师	tiáo xiāng shī	807
+调香水	tiáo xiāng shuǐ	64
+调相位	tiáo xiàng wèi	32
+调相序	tiáo xiàng xù	24
+调响应	tiáo xiǎng yìng	32
 调香油	tiáo xiāng yóu	28
 跳箱子	tiào xiāng zi	346
 挑小的	tiāo xiǎo de	34
@@ -634972,8 +635167,13 @@ sort: by_weight
 调笑了	tiáo xiào le	312
 调笑令	tiáo xiào lìng	3
 调小声	tiáo xiǎo shēng	54
+调谐点	tiáo xié diǎn	32
 调谐器	tiáo xié qì	60
+调协议	tiáo xié yì	64
+调信道	tiáo xìn dào	32
 挑衅的	tiǎo xìn de	540
+调新风	tiáo xīn fēng	32
+调信号	tiáo xìn hào	64
 挑衅了	tiǎo xìn le	585
 挑新拍	tiāo xīn pāi	52
 挑衅时	tiǎo xìn shí	418
@@ -634982,6 +635182,7 @@ sort: by_weight
 挑新鲜	tiāo xīn xiān	34
 挑衅性	tiǎo xìn xìng	50
 挑衅者	tiǎo xìn zhě	522
+调行程	tiáo xíng chéng	32
 条形灯	tiáo xíng dēng	328
 条形码	tiáo xíng mǎ	942
 条形屏	tiáo xíng píng	387
@@ -634997,29 +635198,37 @@ sort: by_weight
 挑选到	tiāo xuǎn dào	474
 挑选过	tiāo xuǎn guò	652
 挑选好	tiāo xuǎn hǎo	806
+调悬架	tiáo xuán jià	32
 挑选了	tiāo xuǎn le	1824
 挑选时	tiāo xuǎn shí	742
 跳悬崖	tiào xuán yá	35
 挑选中	tiāo xuǎn zhōng	558
 挑学校	tiāo xué xiào	113
 调血脂	tiáo xuè zhī	25
+调压差	tiáo yā chā	32
 调压阀	tiáo yā fá	320
 调压柜	tiáo yā guì	55
 调牙合	tiáo yá hé	446
+调压痕	tiáo yā hén	32
 调压井	tiáo yā jǐng	189
 跳崖了	tiào yá le	351
 调压力	tiáo yā lì	103
-调压器	tiáo yā qì	3
+调压器	tiáo yā qì	32
 调压区	tiáo yā qū	4
 跳崖式	tiào yá shì	35
 调压室	tiáo yā shì	32
+调压缩	tiáo yā suō	32
+调压下	tiáo yā xià	24
 调压箱	tiáo yā xiāng	55
+调亚音	tiáo yà yīn	32
 调压站	tiáo yā zhàn	55
+调盐度	tiáo yán dù	32
 挑檐沟	tiāo yán gōu	45
 调颜料	tiáo yán liào	33
 挑檐檩	tiāo yán lǐn	130
 挑颜色	tiāo yán sè	621
 调颜色	tiáo yán sè	460
+调延时	tiáo yán shí	64
 挑檐石	tiāo yán shí	50
 跳艳舞	tiào yàn wǔ	500
 挑演员	tiāo yǎn yuán	410
@@ -635028,8 +635237,11 @@ sort: by_weight
 调养好	tiáo yǎng hǎo	35
 调养了	tiáo yǎng le	482
 挑阳台	tiāo yáng tái	306
+调药量	tiáo yào liàng	32
 跳页了	tiào yè le	68
+调液位	tiáo yè wèi	32
 挑一板	tiāo yì bǎn	52
+调椅背	tiáo yǐ bèi	51
 跳一边	tiào yì biān	454
 跳一遍	tiào yí biàn	53
 跳一步	tiào yí bù	32
@@ -635055,6 +635267,7 @@ sort: by_weight
 挑一张	tiāo yì zhāng	26
 调音叉	tiáo yīn chā	72
 调音锤	tiáo yīn chuí	72
+调音高	tiáo yīn gāo	64
 调音管	tiáo yīn guǎn	72
 调音量	tiáo yīn liàng	72
 调音帽	tiáo yīn mào	72
@@ -635066,10 +635279,21 @@ sort: by_weight
 调音室	tiáo yīn shì	53
 调音台	tiáo yīn tái	427
 调音效	tiáo yīn xiào	103
+调印压	tiáo yìn yā	24
 调阴阳	tiáo yīn yáng	540
+调阴影	tiáo yīn yǐng	32
 调音准	tiáo yīn zhǔn	103
+调硬点	tiáo yìng diǎn	37
+调油碟	tiáo yóu dié	144
+调油压	tiáo yóu yā	64
 条鱼吧	tiáo yú ba	414
+调预紧	tiáo yù jǐn	32
 条鱼了	tiáo yú le	459
+调预热	tiáo yù rè	32
+调预载	tiáo yù zài	24
+调阈值	tiáo yù zhí	32
+调原点	tiáo yuán diǎn	32
+调圆跳	tiáo yuán tiào	24
 跳跃吧	tiào yuè ba	504
 条约吧	tiáo yuē ba	198
 跳跃表	tiào yuè biǎo	41
@@ -635093,17 +635317,24 @@ sort: by_weight
 跳跃者	tiào yuè zhě	164
 条约中	tiáo yuē zhōng	922
 调匀后	tiáo yún hòu	19
+调载波	tiáo zài bō	32
+调载荷	tiáo zài hè	32
+调载频	tiáo zài pín	24
 跳蚤会	tiào zao huì	324
 跳蚤街	tiào zao jiē	288
 跳早了	tiào zǎo le	53
+调噪声	tiáo zào shēng	32
 跳蚤摊	tiào zao tān	34
+调增益	tiáo zēng yì	32
 跳闸后	tiào zhá hòu	374
 跳闸了	tiào zhá le	536
+调轧制	tiáo zhá zhì	32
 跳宅舞	tiào zhái wǔ	38
 挑战啊	tiǎo zhàn a	522
 挑战吧	tiǎo zhàn ba	742
 挑战杯	tiǎo zhàn bēi	634
 挑战大	tiǎo zhàn dà	806
+调蘸碟	tiáo zhàn dié	50
 挑战度	tiǎo zhàn dù	28
 挑战多	tiǎo zhàn duō	567
 挑战二	tiǎo zhàn èr	513
@@ -635115,6 +635346,7 @@ sort: by_weight
 挑战了	tiǎo zhàn le	990
 挑战类	tiǎo zhàn lèi	446
 挑战力	tiǎo zhàn lì	454
+调蘸料	tiáo zhàn liào	333
 挑战令	tiǎo zhàn lìng	369
 挑战权	tiǎo zhàn quán	50
 挑战券	tiǎo zhàn quàn	45
@@ -635135,7 +635367,9 @@ sort: by_weight
 挑战状	tiǎo zhàn zhuàng	392
 挑战组	tiǎo zhàn zǔ	6
 跳障碍	tiào zhàng ài	37
+调帐法	tiáo zhàng fǎ	45
 跳章节	tiào zhāng jié	68
+调张力	tiáo zhāng lì	135
 挑着吃	tiāo zhe chī	31
 跳着脚	tiào zhe jiǎo	144
 跳着看	tiào zhe kàn	327
@@ -635144,6 +635378,10 @@ sort: by_weight
 挑着买	tiāo zhe mǎi	34
 跳着舞	tiào zhe wǔ	163
 跳着走	tiào zhe zǒu	50
+调振幅	tiáo zhèn fú	32
+调真空	tiáo zhēn kōng	64
+调针器	tiáo zhēn qì	43
+调针数	tiáo zhēn shù	42
 调整啊	tiáo zhěng a	477
 调整吧	tiáo zhěng ba	544
 调整表	tiáo zhěng biǎo	580
@@ -635167,6 +635405,7 @@ sort: by_weight
 调整前	tiáo zhěng qián	195
 调整人	tiáo zhěng rén	842
 调整时	tiáo zhěng shí	195
+调正时	tiáo zhèng shí	32
 调整数	tiáo zhěng shù	6
 调整术	tiáo zhěng shù	5
 调整完	tiáo zhěng wán	157
@@ -635175,6 +635414,7 @@ sort: by_weight
 调整线	tiáo zhěng xiàn	652
 调整型	tiáo zhěng xíng	25
 调整性	tiáo zhěng xìng	22
+调正则	tiáo zhèng zé	32
 调整者	tiáo zhěng zhě	19
 调整至	tiáo zhěng zhì	1022
 调整值	tiáo zhěng zhí	505
@@ -635182,12 +635422,16 @@ sort: by_weight
 调整子	tiáo zhěng zǐ	490
 调制波	tiáo zhì bō	297
 调制出	tiáo zhì chū	144
+调制动	tiáo zhì dòng	64
 调汁儿	tiáo zhī ér	52
 调制法	tiáo zhì fǎ	220
 调质钢	tiáo zhì gāng	3
 调制好	tiáo zhì hǎo	119
+调滞环	tiáo zhì huán	24
 调制剂	tiáo zhì jì	50
 调制了	tiáo zhì le	500
+调直流	tiáo zhí liú	32
+调纸路	tiáo zhǐ lù	24
 调制器	tiáo zhì qì	100
 调制乳	tiáo zhì rǔ	91
 调制时	tiáo zhì shí	374
@@ -635195,21 +635439,38 @@ sort: by_weight
 挑重担	tiāo zhòng dàn	9
 挑重点	tiāo zhòng diǎn	534
 挑中了	tiāo zhòng le	670
+调中频	tiáo zhōng pín	32
+调中音	tiáo zhōng yīn	32
 挑种子	tiāo zhǒng zi	42
+调轴承	tiáo zhóu chéng	32
+调周期	tiáo zhōu qī	32
+调驻波	tiáo zhù bō	24
+调主轴	tiáo zhǔ zhóu	32
 跳转到	tiào zhuǎn dào	3093
+调转速	tiáo zhuàn sù	103
 跳转条	tiào zhuǎn tiáo	117
 挑专业	tiāo zhuān yè	72
 跳转页	tiào zhuǎn yè	65
 挑装备	tiāo zhuāng bèi	66
 条状物	tiáo zhuàng wù	567
+调准直	tiáo zhǔn zhí	32
+调字号	tiáo zì hào	68
 条子河	tiáo zi hé	230
+调字距	tiáo zì jù	42
+调字幕	tiáo zì mù	58
 条子泥	tiáo zi ní	171
+调字体	tiáo zì tǐ	42
 挑字眼	tiāo zì yǎn	16
+调总线	tiáo zǒng xiàn	32
 挑走啦	tiāo zǒu la	288
 挑走了	tiāo zǒu le	549
+调走纸	tiáo zǒu zhǐ	32
+调阻抗	tiáo zǔ kàng	32
+调阻尼	tiáo zǔ ní	32
 调最大	tiáo zuì dà	109
 挑最大	tiāo zuì dà	43
 调最高	tiáo zuì gāo	531
+调坐标	tiáo zuò biāo	32
 调座位	tiáo zuò wèi	536
 挑座位	tiāo zuò wèi	51
 调座椅	tiáo zuò yǐ	103
@@ -635336,7 +635597,6 @@ sort: by_weight
 贴点钱	tiē diǎn qián	405
 铁电体	tiě diàn tǐ	302
 铁电性	tiě diàn xìng	351
-铁调素	tiě diào sù	360
 铁定会	tiě dìng huì	594
 铁鼎石	tiě dǐng shí	50
 铁钉鞋	tiě dīng xié	35
@@ -635791,6 +636051,7 @@ sort: by_weight
 铁特河	tiě tè hé	171
 铁蹄下	tiě tí xià	464
 贴条了	tiē tiáo le	468
+铁调素	tiě tiáo sù	360
 贴条子	tiē tiáo zi	324
 贴贴吧	tiē tiē ba	320
 贴贴画	tiē tiē huà	495
@@ -642796,15 +643057,11 @@ sort: by_weight
 推过去	tuī guò qù	295
 退过群	tuì guò qún	45
 推过头	tuī guò tóu	38
-忒过瘾	tuī guò yǐn	266
 推行业	tuī háng yè	554
 腿好长	tuǐ hǎo cháng	28
-忒好吃	tuī hǎo chī	436
 腿好粗	tuǐ hǎo cū	22
 腿好看	tuǐ hǎo kàn	594
-忒好看	tuī hǎo kàn	239
 腿好了	tuǐ hǎo le	567
-忒好了	tuī hǎo le	391
 腿好酸	tuǐ hǎo suān	328
 腿好痛	tuǐ hǎo tòng	297
 腿和脚	tuǐ hé jiǎo	666
@@ -643063,14 +643320,12 @@ sort: by_weight
 推开时	tuī kāi shí	428
 推开他	tuī kāi tā	201
 推开我	tuī kāi wǒ	702
-忒可爱	tuī kě ài	369
 退课费	tuì kè fèi	53
 退可守	tuì kě shǒu	502
 推空门	tuī kōng mén	52
 褪裤子	tuì kù zi	52
 退快递	tuì kuài dì	83
 推块机	tuī kuài jī	91
-忒快了	tuī kuài le	500
 退款吧	tuì kuǎn ba	82
 退宽带	tuì kuān dài	83
 退款单	tuì kuǎn dān	13
@@ -643103,7 +643358,6 @@ sort: by_weight
 推了推	tuī le tuī	421
 推了我	tuī le wǒ	630
 退了休	tuì le xiū	69
-忒冷了	tuī lěng le	284
 推理吧	tuī lǐ ba	396
 推力板	tuī lì bǎn	234
 推理本	tuī lǐ běn	482
@@ -643146,13 +643400,10 @@ sort: by_weight
 退路了	tuì lù le	657
 推论吧	tuī lùn ba	220
 推轮椅	tuī lún yǐ	567
-忒麻烦	tuī má fan	346
 腿麻了	tuǐ má le	28
-忒慢了	tuī màn le	472
 腿毛长	tuǐ máo cháng	9
 煺毛了	tuì máo le	52
 褪毛了	tuì máo le	52
-忒美了	tuī měi le	266
 推门进	tuī mén jìn	198
 退门卡	tuì mén kǎ	32
 退门票	tuì mén piào	103
@@ -643169,10 +643420,8 @@ sort: by_weight
 推拿时	tuī ná shí	598
 推拿师	tuī ná shī	331
 推拿学	tuī ná xué	6
-忒难看	tuī nán kàn	297
 腿内侧	tuǐ nèi cè	972
 推你的	tuī nǐ de	78
-忒牛逼	tuī niú bī	261
 推女神	tuī nǚ shén	410
 推牌杆	tuī pái gān	26
 推牌九	tuī pái jiǔ	19
@@ -643182,7 +643431,6 @@ sort: by_weight
 蜕皮时	tuì pí shí	364
 蜕皮素	tuì pí sù	117
 蜕皮酮	tuì pí tóng	284
-忒便宜	tuī pián yi	374
 退票吧	tuì piào ba	212
 退票窗	tuì piào chuāng	42
 退票费	tuì piào fèi	116
@@ -643201,7 +643449,6 @@ sort: by_weight
 退钱吧	tuì qián ba	16
 退钱了	tuì qián le	526
 推铅球	tuī qiān qiú	31
-忒强了	tuī qiáng le	6
 退亲了	tuì qīn le	342
 退秦师	tuì qín shī	9
 退去吧	tuì qù ba	234
@@ -643251,7 +643498,6 @@ sort: by_weight
 推上去	tuī shàng qù	433
 退烧后	tuì shāo hòu	490
 退烧了	tuì shāo le	670
-忒少了	tuī shǎo le	429
 退少了	tuì shǎo le	36
 退烧贴	tuì shāo tiē	459
 退烧药	tuì shāo yào	1042
@@ -643330,7 +643576,6 @@ sort: by_weight
 推特中	tuī tè zhōng	31
 腿疼不	tuǐ téng bù	364
 腿疼了	tuǐ téng le	71
-忒甜了	tuī tián le	396
 推筒子	tuī tǒng zi	234
 推土板	tuī tǔ bǎn	4
 推土铲	tuī tǔ chǎn	3
@@ -643379,7 +643624,6 @@ sort: by_weight
 退伍时	tuì wǔ shí	446
 退伍证	tuì wǔ zhèng	558
 腿细长	tuǐ xì cháng	6
-忒喜欢	tuī xǐ huan	356
 腿细了	tuǐ xì le	459
 退下吧	tuì xià ba	110
 退下场	tuì xià chǎng	53
@@ -643395,7 +643639,6 @@ sort: by_weight
 推下坡	tuī xià pō	42
 推下去	tuī xià qù	462
 退下去	tuì xià qù	416
-忒吓人	tuī xià rén	338
 推下水	tuī xià shuǐ	536
 退现金	tuì xiàn jīn	495
 推想出	tuī xiǎng chū	9
@@ -643410,7 +643653,6 @@ sort: by_weight
 推销到	tuī xiāo dào	450
 推销会	tuī xiāo huì	585
 推销卡	tuī xiāo kǎ	544
-忒小了	tuī xiǎo le	6
 推销了	tuī xiāo le	5
 推销商	tuī xiāo shāng	25
 推销时	tuī xiāo shí	513
@@ -643502,7 +643744,6 @@ sort: by_weight
 退役证	tuì yì zhèng	279
 推移质	tuī yí zhì	274
 推移座	tuī yí zuò	4
-忒有才	tuī yǒu cái	306
 腿又长	tuǐ yòu cháng	486
 腿有点	tuǐ yǒu diǎn	770
 推优惠	tuī yōu huì	436
@@ -643513,11 +643754,9 @@ sort: by_weight
 退运仓	tuì yùn cāng	91
 退运费	tuì yùn fèi	50
 推在了	tuī zài le	468
-忒早了	tuī zǎo le	288
 推责任	tuī zé rèn	477
 腿沾泥	tuǐ zhān ní	42
 腿张开	tuǐ zhāng kāi	536
-忒长了	tuī zhǎng le	297
 退张票	tuì zhāng piào	103
 推着车	tuī zhe chē	229
 推着跑	tuī zhe pǎo	16
@@ -645585,7 +645824,6 @@ sort: by_weight
 歪头看	wāi tóu kàn	66
 外头了	wài tou le	374
 外头人	wài tou rén	450
-外头人	wài tou rén	10
 歪头杀	wāi tóu shā	356
 歪头山	wāi tóu shān	234
 歪头笑	wāi tóu xiào	52
@@ -664469,7 +664707,6 @@ sort: by_weight
 我们店	wǒ men diàn	1678
 我们点	wǒ men diǎn	878
 我们掉	wǒ men diào	932
-我们调	wǒ men diào	433
 我们钓	wǒ men diào	283
 我们订	wǒ men dìng	1089
 我们定	wǒ men dìng	787
@@ -672992,7 +673229,6 @@ sort: by_weight
 我长个	wǒ zhǎng gè	320
 我掌管	wǒ zhǎng guǎn	378
 我账号	wǒ zhàng hào	644
-我账号	wǒ zhàng hào	521
 我账户	wǒ zhàng hù	576
 我张家	wǒ zhāng jiā	382
 我长姐	wǒ zhǎng jiě	356
@@ -674828,7 +675064,6 @@ sort: by_weight
 五大道	wǔ dà dào	72
 舞大刀	wǔ dà dāo	52
 武大的	wǔ dà de	855
-五大调	wǔ dà diào	382
 五大队	wǔ dà duì	729
 无答复	wú dá fù	6
 五大夫	wǔ dà fū	5
@@ -675093,6 +675328,7 @@ sort: by_weight
 五点整	wǔ diǎn zhěng	369
 五点钟	wǔ diǎn zhōng	364
 无吊顶	wú diào dǐng	342
+无调号	wú diào hào	43
 无调性	wú diào xìng	630
 屋顶板	wū dǐng bǎn	3
 屋顶窗	wū dǐng chuāng	423
@@ -678370,10 +678606,12 @@ sort: by_weight
 无条件	wú tiáo jiàn	3303
 五条街	wǔ tiáo jiē	486
 无条理	wú tiáo lǐ	508
+无调料	wú tiáo liào	52
 五条龙	wǔ tiáo lóng	28
 五条路	wǔ tiáo lù	450
 五条人	wǔ tiáo rén	1253
 无调色	wú tiáo sè	234
+无调味	wú tiáo wèi	36
 五条悟	wǔ tiáo wù	69
 五条线	wǔ tiáo xiàn	518
 无铁路	wú tiě lù	513
@@ -686585,7 +686823,6 @@ sort: by_weight
 现场单	xiàn chǎng dān	490
 现场的	xiàn chǎng de	1534
 现场点	xiàn chǎng diǎn	675
-现场调	xiàn chǎng diào	1004
 线长度	xiàn cháng dù	104
 现场二	xiàn chǎng èr	508
 现场发	xiàn chǎng fā	36
@@ -686620,6 +686857,7 @@ sort: by_weight
 现场时	xiàn chǎng shí	779
 县长时	xiàn cháng shí	446
 现场送	xiàn chǎng sòng	562
+现场调	xiàn chǎng tiáo	1004
 现场听	xiàn chǎng tīng	868
 现场图	xiàn chǎng tú	148
 现场退	xiàn chǎng tuì	34
@@ -686920,8 +687158,13 @@ sort: by_weight
 线电压	xiàn diàn yā	72
 线电阻	xiàn diàn zǔ	522
 线掉磅	xiàn diào bàng	52
+先调好	xiān diào hǎo	33
 先调货	xiān diào huò	52
+先调胶	xiān diào jiāo	36
+先调解	xiān diào jiě	68
 掀掉了	xiān diào le	436
+先调味	xiān diào wèi	58
+先调整	xiān diào zhěng	119
 蚬蝶科	xiǎn dié kē	43
 限跌令	xiàn diē lìng	57
 仙蝶蜕	xiān dié tuì	414
@@ -688769,12 +689012,9 @@ sort: by_weight
 线条法	xiàn tiáo fǎ	33
 线条感	xiàn tiáo gǎn	814
 线条好	xiàn tiáo hǎo	513
-先调好	xiān tiáo hǎo	33
 线条画	xiàn tiáo huà	594
 先调剂	xiān tiáo jì	6
 线条胶	xiàn tiáo jiāo	74
-先调胶	xiān tiáo jiāo	36
-先调解	xiān tiáo jiě	68
 先挑了	xiān tiāo le	450
 线条乱	xiàn tiáo luàn	33
 线条眉	xiàn tiáo méi	675
@@ -688786,11 +689026,9 @@ sort: by_weight
 线条是	xiàn tiáo shì	724
 线条时	xiàn tiáo shí	380
 线条图	xiàn tiáo tú	31
-先调味	xiān tiáo wèi	58
 线条细	xiàn tiáo xì	33
 现挑现	xiàn tiāo xiàn	400
 线条硬	xiàn tiáo yìng	33
-先调整	xiān tiáo zhěng	119
 线条状	xiàn tiáo zhuàng	464
 纤铁矿	xiān tiě kuàng	207
 先停车	xiān tíng chē	43
@@ -695302,7 +695540,6 @@ sort: by_weight
 小吊带	xiǎo diào dài	135
 小吊灯	xiǎo diào dēng	436
 小调调	xiǎo diào diào	500
-小调羹	xiǎo diào gēng	459
 消掉了	xiāo diào le	652
 销掉了	xiāo diào le	410
 笑掉了	xiào diào le	278
@@ -695948,7 +696185,6 @@ sort: by_weight
 小工厂	xiǎo gōng chǎng	515
 萧拱宸	xiāo gǒng chén	288
 小工程	xiǎo gōng chéng	129
-小工调	xiǎo gōng diào	6
 小工坊	xiǎo gōng fāng	418
 小功夫	xiǎo gōng fu	342
 小公共	xiǎo gōng gòng	13
@@ -700099,6 +700335,7 @@ sort: by_weight
 萧条吧	xiāo tiáo ba	194
 小跳步	xiǎo tiào bù	468
 小条的	xiǎo tiáo de	504
+小调羹	xiǎo tiáo gēng	459
 小条件	xiǎo tiáo jiàn	464
 小调侃	xiǎo tiáo kǎn	369
 萧条了	xiāo tiáo le	594
@@ -724233,7 +724470,6 @@ sort: by_weight
 页掉了	yè diào le	680
 也掉了	yě diào le	388
 野钓人	yě diào rén	54
-夜调瑟	yè diào sè	45
 野钓时	yě diào shí	266
 也跌了	yě diē le	432
 也定了	yě dìng le	598
@@ -725570,6 +725806,7 @@ sort: by_weight
 夜天子	yè tiān zǐ	220
 也挑了	yě tiāo le	558
 也跳了	yě tiào le	426
+夜调瑟	yè tiáo sè	45
 夜迢迢	yè tiáo tiáo	256
 也贴了	yě tiē le	544
 冶铁业	yě tiě yè	400
@@ -733611,7 +733848,6 @@ sort: by_weight
 一垧地	yī shǎng dì	194
 一上电	yí shàng diàn	436
 一商店	yī shāng diàn	201
-已上调	yǐ shàng diào	441
 已商定	yǐ shāng dìng	369
 一上冻	yí shàng dòng	76
 以上都	yǐ shàng dōu	901
@@ -733646,6 +733882,7 @@ sort: by_weight
 已上诉	yǐ shàng sù	306
 已上锁	yǐ shàng suǒ	3
 一上台	yí shàng tái	402
+已上调	yǐ shàng tiáo	441
 一上头	yí shàng tóu	405
 已上图	yǐ shàng tú	374
 一上网	yí shàng wǎng	53
@@ -750188,6 +750425,7 @@ sort: by_weight
 玉雕件	yù diāo jiàn	69
 玉雕界	yù diāo jiè	418
 玉雕龙	yù diāo lóng	369
+羽调曲	yǔ diào qǔ	10
 玉雕师	yù diāo shī	598
 玉吊坠	yù diào zhuì	405
 预定啊	yù dìng a	486
@@ -752246,7 +752484,6 @@ sort: by_weight
 榆树人	yú shù rén	3
 与舒适	yǔ shū shì	119
 玉蜀黍	yù shǔ shǔ	31
-玉蜀黍	yù shǔ shǔ	10
 俞树酸	yú shù suān	4
 榆树台	yú shù tái	333
 榆树屯	yú shù tún	333
@@ -767499,9 +767736,7 @@ sort: by_weight
 涨过价	zhǎng guò jià	38
 涨过了	zhǎng guò le	504
 账号啊	zhàng hào a	576
-账号啊	zhàng hào a	388
 账号吧	zhàng hào ba	464
-账号吧	zhàng hào ba	300
 掌好舵	zhǎng hǎo duò	234
 账号和	zhàng hào hé	1004
 长好了	zhǎng hǎo le	242
@@ -814782,11 +815017,11 @@ sort: by_weight
 半睡半醒	bàn shuì bàn xǐng	236
 半水成土	bàn shuǐ chéng tǔ	99
 半水调标	bàn shuǐ diào biāo	4
-半水调漂	bàn shuǐ diào piāo	10
 办税服务	bàn shuì fú wù	873
 半水截杀	bàn shuǐ jié shā	99
 半睡眠状	bàn shuì mián zhuàng	441
 版税收入	bǎn shuì shōu rù	526
+半水调漂	bàn shuǐ tiáo piāo	10
 半说半唱	bàn shuō bàn chàng	16
 半死半活	bàn sǐ bàn huó	44
 半丝半缕	bàn sī bàn lǚ	418
@@ -827622,9 +827857,9 @@ sort: by_weight
 边走边笑	biān zǒu biān xiào	9
 便走掉了	biàn zǒu diào le	52
 变奏曲式	biàn zòu qǔ shì	31
-编组调车	biān zǔ diào chē	180
 编组练习	biān zǔ liàn xí	45
 编组列车	biān zǔ liè chē	760
+编组调车	biān zǔ tiáo chē	180
 编纂工作	biān zuǎn gōng zuò	567
 编纂史书	biān zuǎn shǐ shū	252
 边做边爱	biān zuò biān ài	6
@@ -877542,12 +877777,12 @@ sort: by_weight
 怠惰因循	dài duò yīn xún	6
 黛蛾长敛	dài é cháng liǎn	144
 戴尔猜想	dài ěr cāi xiǎng	234
-带饵调标	dài ěr diào biāo	189
-带饵调漂	dài ěr diào piāo	36
 代尔夫特	dài ěr fū tè	236
 戴耳机的	dài ěr jī de	536
 戴尔蒙德	dài ěr méng dé	162
 戴尔试验	dài ěr shì yàn	45
+带饵调标	dài ěr tiáo biāo	189
+带饵调漂	dài ěr tiáo piāo	36
 殆而已矣	dài ér yǐ yǐ	266
 戴尔游匣	dài ěr yóu xiá	44
 代尔祖尔	dài ěr zǔ ěr	616
@@ -893456,12 +893691,6 @@ sort: by_weight
 貂蝉离间	diāo chán lí jiàn	180
 貂蝉艳史	diāo chán yàn shǐ	45
 吊车荷载	diào chē hè zài	76
-调车机车	diào chē jī chē	621
-调车绞车	diào chē jiǎo chē	45
-调车进路	diào chē jìn lù	99
-调车人员	diào chē rén yuán	171
-调车信号	diào chē xìn hào	252
-调车作业	diào chē zuò yè	549
 吊车作业	diào chē zuò yè	137
 钓成翘嘴	diào chéng qiào zuǐ	45
 雕虫末技	diāo chóng mò jì	45
@@ -893469,7 +893698,6 @@ sort: by_weight
 雕虫篆刻	diāo chóng zhuàn kè	9
 掉出来了	diào chū lái le	185
 掉床下了	diào chuáng xià le	180
-调粗一格	diào cū yì gé	10
 吊打一区	diào dǎ yī qū	45
 吊带背心	diào dài bèi xīn	652
 吊带打底	diào dài dǎ dǐ	270
@@ -893489,8 +893717,6 @@ sort: by_weight
 吊点偏移	diào diǎn piān yí	64
 吊顶龙骨	diào dǐng lóng gǔ	13
 吊顶面板	diào dǐng miàn bǎn	117
-调定温度	diào dìng wēn dù	189
-调定压力	diào dìng yā lì	99
 调动部队	diào dòng bù duì	16
 调动工作	diào dòng gōng zuò	38
 调动起来	diào dòng qǐ lái	615
@@ -893504,13 +893730,10 @@ sort: by_weight
 调度指挥	diào dù zhǐ huī	25
 调度中心	diào dù zhōng xīn	94
 钓钝一点	diào dùn yì diǎn	54
-调二钓二	diào èr diào èr	76
 吊儿郎当	diào er láng dāng	1134
 吊耳支架	diào ěr zhī jià	99
 调房处理	diào fáng chǔ lǐ	73
 吊放声纳	diào fàng shēng nà	180
-调改义齿	diào gǎi yì chǐ	45
-调肝和胃	diào gān hé wèi	76
 雕肝镂肾	diāo gān lòu shèn	45
 雕肝琢膂	diāo gān zhuó lǚ	90
 雕肝琢肾	diāo gān zhuó shèn	50
@@ -893536,18 +893759,14 @@ sort: by_weight
 雕花木床	diāo huā mù chuáng	236
 吊环螺栓	diào huán luó shuān	243
 调换座位	diào huàn zuò wèi	19
-调鸡尾酒	diào jī wěi jiǔ	630
 掉家里了	diào jiā lǐ le	144
-调饺子馅	diào jiǎo zi xiàn	252
 掉金豆子	diào jīn dòu zi	320
 钓金龟婿	diào jīn guī xù	400
 掉进河里	diào jìn hé lǐ	75
 掉进井里	diào jìn jǐng lǐ	369
-调紧轮子	diào jǐn lún zi	37
 掉进去了	diào jìn qù le	129
 掉进深渊	diào jìn shēn yuān	446
 掉进水里	diào jìn shuǐ lǐ	716
-调紧泄力	diào jǐn xiè lì	54
 吊拷绷扒	diào kǎo bēng bā	45
 雕刻刀具	diāo kè dāo jù	130
 雕刻而成	diāo kè ér chéng	706
@@ -893578,15 +893797,11 @@ sort: by_weight
 掉了一地	diào le yí dì	129
 调了一下	diào le yí xià	652
 钓了鱼了	diào le yú le	45
-调冷一点	diào lěng yì diǎn	47
-调里面的	diào lǐ miàn de	410
 掉链子的	diào liàn zi de	531
 雕梁画栋	diāo liáng huà dòng	126
 雕梁画柱	diāo liáng huà zhù	19
 凋零的花	diāo líng de huā	490
-调灵敏度	diào líng mǐn dù	103
 钓灵一点	diào líng yì diǎn	54
-调六钓三	diào liù diào sān	10
 雕龙画凤	diāo lóng huà fèng	35
 雕龙文卷	diāo lóng wén juàn	4
 雕龙文心	diāo lóng wén xīn	144
@@ -893622,9 +893837,6 @@ sort: by_weight
 调配资源	diào pèi zī yuán	612
 貂皮大衣	diāo pí dà yī	135
 貂皮披风	diāo pí pī fēng	360
-调偏装置	diào piān zhuāng zhì	91
-调漂方法	diào piāo fāng fǎ	288
-调漂技巧	diào piāo jì qiǎo	392
 掉期存款	diào qī cún kuǎn	171
 调起高了	diào qǐ gāo le	19
 掉期合约	diào qī hé yuē	9
@@ -893637,26 +893849,20 @@ sort: by_weight
 掉钱眼儿	diào qián yǎn er	274
 掉钱眼里	diào qián yǎn lǐ	482
 雕墙峻宇	diāo qiáng jùn yǔ	45
-调桥角度	diào qiáo jiǎo dù	37
-调桥松紧	diào qiáo sōng jǐn	37
 貂裘换酒	diāo qiú huàn jiǔ	202
 调取监控	diào qǔ jiān kòng	85
 吊屈原赋	diào qū yuán fù	297
-调热一点	diào rè yì diǎn	47
 吊人胃口	diào rén wèi kǒu	644
 貂绒大衣	diāo róng dà yī	243
 貂绒毛衣	diāo róng máo yī	270
 掉入深渊	diào rù shēn yuān	351
 掉三寸舌	diào sān cùn shé	50
-调三钓三	diào sān diào sān	10
 吊丧问疾	diào sāng wèn jí	230
-调刷新率	diào shuā xīn lǜ	103
 调睡参军	diào shuì cān jūn	50
 调水调度	diào shuǐ diào dù	37
 调水调沙	diào shuǐ diào shā	306
 调水工程	diào shuǐ gōng chéng	44
 掉水里了	diào shuǐ lǐ le	648
-调四钓二	diào sì diào èr	274
 吊死鬼儿	diào sǐ guǐ ér	207
 屌丝逆袭	diǎo sī nì xí	650
 屌丝气质	diǎo sī qì zhì	626
@@ -893664,8 +893870,6 @@ sort: by_weight
 屌丝是我	diǎo sī shì wǒ	76
 屌丝一枚	diǎo sī yì méi	630
 屌丝之城	diǎo sī zhī chéng	270
-调松轮子	diào sōng lún zi	37
-调松泄力	diào sōng xiè lì	54
 雕塑类型	diāo sù lèi xíng	99
 雕塑未来	diāo sù wèi lái	50
 雕塑学会	diāo sù xué huì	364
@@ -893685,16 +893889,10 @@ sort: by_weight
 吊娃娃机	diào wá wa jī	324
 吊袜腰带	diào wà yāo dài	4
 凋亡小体	diāo wáng xiǎo tǐ	189
-调胃舒肝	diào wèi shū gān	50
-调胃消滞	diào wèi xiāo zhì	45
-调卫星轴	diào wèi xīng zhóu	96
 钓位选择	diào wèi xuǎn zé	310
 钓位有鱼	diào wèi yǒu yú	54
 雕纹书柜	diāo wén shū guì	45
 吊我胃口	diào wǒ wèi kǒu	16
-调五钓二	diào wǔ diào èr	10
-调五钓五	diào wǔ diào wǔ	10
-调细一格	diào xì yì gé	10
 掉下来的	diào xià lái de	52
 掉下来了	diào xià lái le	992
 掉下去了	diào xià qù le	449
@@ -893703,7 +893901,6 @@ sort: by_weight
 钓线太粗	diào xiàn tài cū	54
 钓线太细	diào xiàn tài xì	54
 钓线直径	diào xiàn zhí jìng	99
-调相运行	diào xiāng yùn xíng	117
 吊销驾照	diào xiāo jià zhào	104
 掉小珍珠	diào xiǎo zhēn zhū	52
 吊销执照	diào xiāo zhí zhào	88
@@ -893770,7 +893967,6 @@ sort: by_weight
 钓鱼小猪	diào yú xiǎo zhū	99
 鲷鱼行动	diāo yú xíng dòng	130
 钓鱼渔具	diào yú yú jù	50
-调御丈夫	diào yù zhàng fū	351
 钓鱼执法	diào yú zhí fǎ	352
 钓鱼抓嫖	diào yú zhuā piáo	76
 钓月耕云	diào yuè gēng yún	4
@@ -893790,8 +893986,6 @@ sort: by_weight
 叼着烟斗	diāo zhe yān dǒu	35
 掉帧攻击	diào zhēn gōng jī	50
 掉帧严重	diào zhēn yán zhòng	28
-调脂抹粉	diào zhī mǒ fěn	180
-调脂药物	diào zhī yào wù	364
 掉转车头	diào zhuǎn chē tóu	630
 调转车头	diào zhuǎn chē tóu	372
 调转船头	diào zhuǎn chuán tóu	38
@@ -895056,7 +895250,7 @@ sort: by_weight
 定值校核	dìng zhí jiào hé	94
 定制酒柜	dìng zhì jiǔ guì	99
 定制开发	dìng zhì kāi fā	760
-顶置空调	dǐng zhì kōng diào	202
+顶置空调	dǐng zhì kōng tiáo	202
 订制礼物	dìng zhì lǐ wù	28
 定制旅行	dìng zhì lǚ xíng	621
 定制旅游	dìng zhì lǚ yóu	747
@@ -915414,7 +915608,6 @@ sort: by_weight
 放电速率	fàng diàn sù lǜ	338
 放电特性	fàng diàn tè xìng	279
 放刁把滥	fàng diāo bǎ làn	189
-访调对接	fǎng diào duì jiē	99
 防掉链器	fáng diào liàn qì	64
 放刁撒泼	fàng diāo sā pō	117
 房顶开门	fáng dǐng kāi mén	45
@@ -916754,6 +916947,7 @@ sort: by_weight
 方天画戟	fāng tiān huà jǐ	257
 方田六社	fāng tián liù shè	50
 方天水镜	fāng tiān shuǐ jìng	90
+访调对接	fǎng tiáo duì jiē	99
 防跳回路	fáng tiào huí lù	94
 芳烃抽提	fāng tīng chōu tí	225
 芳庭潘园	fāng tíng pān yuán	189
@@ -920048,7 +920242,7 @@ sort: by_weight
 非斯条约	fēi sī tiáo yuē	234
 费斯廷格	fèi sī tíng gé	396
 费斯汀格	fèi sī tīng gé	319
-肺司通调	fèi sī tōng diào	45
+肺司通调	fèi sī tōng tiáo	45
 肺司宣化	fèi sī xuān huà	45
 废死运动	fèi sǐ yùn dòng	117
 非讼案件	fēi sòng àn jiàn	3
@@ -921082,7 +921276,6 @@ sort: by_weight
 坟典丘索	fén diǎn qiū suǒ	90
 坟典邱索	fén diǎn qiū suǒ	4
 坟典索丘	fén diǎn suǒ qiū	45
-分调裁审	fēn diào cái shěn	45
 粉雕玉琢	fěn diāo yù zhuó	72
 粉蝶敌蛾	fěn dié dí é	90
 粉蝶霉素	fěn dié méi sù	76
@@ -922261,6 +922454,7 @@ sort: by_weight
 分天之仇	fēn tiān zhī chóu	90
 分田制禄	fēn tián zhì lù	144
 焚天煮海	fén tiān zhǔ hǎi	45
+分调裁审	fēn tiáo cái shěn	45
 粉条儿菜	fěn tiáo er cài	333
 粉条加工	fěn tiáo jiā gōng	189
 分条加工	fēn tiáo jiā gōng	42
@@ -927956,8 +928150,8 @@ sort: by_weight
 复片麻岩	fù piàn má yán	38
 负偏斜性	fù piān xié xìng	45
 负片正冲	fù piàn zhèng chōng	130
-浮漂调钓	fú piāo diào diào	202
 浮漂抖动	fú piāo dǒu dòng	54
+浮漂调钓	fú piāo tiáo diào	202
 浮漂下顿	fú piāo xià dùn	54
 扶贫搬迁	fú pín bān qiān	904
 扶贫帮困	fú pín bāng kùn	598
@@ -932737,7 +932931,7 @@ sort: by_weight
 肝脾不调	gān pí bù tiáo	144
 干皮救星	gān pí jiù xīng	74
 肝脾所主	gān pí suǒ zhǔ	76
-肝脾未调	gān pí wèi diào	50
+肝脾未调	gān pí wèi tiáo	50
 肝脾血虚	gān pí xuè xū	130
 肝脾异位	gān pí yì wèi	45
 肝脾肿大	gān pí zhǒng dà	31
@@ -934020,7 +934214,6 @@ sort: by_weight
 钢筋搭接	gāng jīn dā jiē	266
 刚进大学	gāng jìn dà xué	796
 刚进地铁	gāng jìn dì tiě	189
-钢筋调直	gāng jīn diào zhí	194
 钢筋翻样	gāng jīn fān yàng	256
 刚进公司	gāng jìn gōng sī	752
 钢筋骨架	gāng jīn gǔ jià	324
@@ -934037,6 +934230,7 @@ sort: by_weight
 钢筋连接	gāng jīn lián jiē	324
 钢筋切头	gāng jīn qiè tóu	45
 钢筋水泥	gāng jīn shuǐ ní	722
+钢筋调直	gāng jīn tiáo zhí	194
 钢筋铁骨	gāng jīn tiě gǔ	160
 钢筋网片	gāng jīn wǎng piàn	230
 钢筋锈蚀	gāng jīn xiù shí	328
@@ -943540,8 +943734,6 @@ sort: by_weight
 共点形式	gòng diǎn xíng shì	45
 供电制式	gōng diàn zhì shì	598
 供电中断	gōng diàn zhōng duàn	459
-公调对接	gōng diào duì jiē	288
-弓调马服	gōng diào mǎ fú	99
 公定价格	gōng dìng jià gé	162
 公定利率	gōng dìng lì lǜ	130
 公定重量	gōng dìng zhòng liàng	103
@@ -945819,6 +946011,8 @@ sort: by_weight
 供体角膜	gōng tǐ jiǎo mó	117
 共体时艰	gòng tǐ shí jiān	16
 供体受体	gōng tǐ shòu tǐ	212
+公调对接	gōng tiáo duì jiē	288
+弓调马服	gōng tiáo mǎ fú	99
 公铁合建	gōng tiě hé jiàn	288
 宫廷芭蕾	gōng tíng bā lěi	162
 公听并观	gōng tīng bìng guān	6
@@ -956932,7 +957126,6 @@ sort: by_weight
 国电南自	guó diàn nán zì	35
 过碘酸钾	guò diǎn suān jiǎ	45
 国电武仪	guó diàn wǔ yí	194
-国调基金	guó diào jī jīn	76
 过顶长传	guò dǐng cháng chuán	41
 过顶传球	guò dǐng chuán qiú	19
 国鼎家电	guó dǐng jiā diàn	4
@@ -959294,6 +959487,7 @@ sort: by_weight
 果糖血症	guǒ táng xuè zhèng	45
 果糖制剂	guǒ táng zhì jì	50
 国腾电子	guó téng diàn zǐ	207
+国调基金	guó tiáo jī jīn	76
 锅贴鸡片	guō tiē jī piàn	99
 国铁集团	guó tiě jí tuán	526
 过铁镁质	guò tiě měi zhì	90
@@ -969929,7 +970123,6 @@ sort: by_weight
 荷叶边裙	hé yè biān qún	423
 荷叶彩虹	hé yè cǎi hóng	45
 荷叶茶香	hé yè chá xiāng	4
-荷叶调脂	hé yè diào zhī	45
 合叶耳草	hé yè ěr cǎo	144
 荷叶凤脯	hé yè fèng pú	45
 荷叶盖罐	hé yè gài guàn	252
@@ -969947,6 +970140,7 @@ sort: by_weight
 合页松动	hé yè sōng dòng	78
 合页松了	hé yè sōng le	52
 荷叶田田	hé yè tián tián	306
+荷叶调脂	hé yè tiáo zhī	45
 河野通春	hé yě tōng chūn	144
 河野通宣	hé yě tōng xuān	212
 何夜无月	hé yè wú yuè	66
@@ -977065,7 +977259,6 @@ sort: by_weight
 呼吸代谢	hū xī dài xiè	351
 呼吸道病	hū xī dào bìng	662
 呼吸底物	hū xī dǐ wù	99
-呼吸调湿	hū xī diào shī	320
 呼吸短促	hū xī duǎn cù	63
 呼吸锻炼	hū xī duàn liàn	378
 呼吸二科	hū xī èr kē	180
@@ -977107,6 +977300,7 @@ sort: by_weight
 护惜身命	hù xī shēn mìng	180
 呼吸试验	hū xī shì yàn	234
 呼吸衰竭	hū xī shuāi jié	496
+呼吸调湿	hū xī tiáo shī	320
 湖西庭园	hú xī tíng yuán	45
 呼吸停止	hū xī tíng zhǐ	119
 呼吸通畅	hū xī tōng chàng	554
@@ -978865,7 +979059,7 @@ sort: by_weight
 华菱衡钢	huá líng héng gāng	45
 华菱集团	huá líng jí tuán	392
 华菱精工	huá líng jīng gōng	117
-华凌空调	huá líng kōng diào	356
+华凌空调	huá líng kōng tiáo	356
 华菱涟钢	huá líng lián gāng	189
 花龄盛会	huā líng shèng huì	9
 华领体检	huá lǐng tǐ jiǎn	50
@@ -990818,7 +991012,6 @@ sort: by_weight
 急扯白脸	jí chě bái liǎn	6
 机车车辆	jī chē chē liàng	50
 机车底架	jī chē dǐ jià	117
-机车调车	jī chē diào chē	189
 机车公司	jī chē gōng sī	562
 机车夹克	jī chē jiá kè	657
 机车交路	jī chē jiāo lù	738
@@ -990826,6 +991019,7 @@ sort: by_weight
 机车骑士	jī chē qí shì	490
 机车牵引	jī chē qiān yǐn	873
 机车台数	jī chē tái shù	202
+机车调车	jī chē tiáo chē	189
 记车位号	jì chē wèi hào	43
 机车医院	jī chē yī yuàn	234
 机车运输	jī chē yùn shū	238
@@ -1000063,7 +1000257,6 @@ sort: by_weight
 加点孜然	jiā diǎn zī rán	299
 家电资讯	jiā diàn zī xùn	50
 家电总汇	jiā diàn zǒng huì	45
-价调基金	jià diào jī jīn	207
 价跌量减	jià diē liàng jiǎn	351
 价跌量平	jià diē liàng píng	180
 价跌量缩	jià diē liàng suō	378
@@ -1002234,6 +1002427,7 @@ sort: by_weight
 假体置换	jiǎ tǐ zhì huàn	144
 加添加剂	jiā tiān jiā jì	518
 家天竺葵	jiā tiān zhú kuí	99
+价调基金	jià tiáo jī jīn	207
 加调味料	jiā tiáo wèi liào	28
 家庭爱情	jiā tíng ài qíng	688
 家庭搬家	jiā tíng bān jiā	230
@@ -1015124,7 +1015318,6 @@ sort: by_weight
 解题步骤	jiě tí bù zhòu	763
 解题策略	jiě tí cè lüè	472
 阶梯电价	jiē tī diàn jià	540
-解体调车	jiě tǐ diào chē	99
 阶梯迭代	jiē tī dié dài	45
 阶梯定价	jiē tī dìng jià	248
 借题发挥	jiè tí fā huī	750
@@ -1015157,6 +1015350,7 @@ sort: by_weight
 解题思路	jiě tí sī lù	1017
 解题思维	jiě tí sī wéi	522
 解题速度	jiě tí sù dù	389
+解体调车	jiě tǐ tiáo chē	99
 阶梯系列	jiē tī xì liè	76
 阶梯形状	jiē tī xíng zhuàng	162
 结题验收	jié tí yàn shōu	342
@@ -1015166,6 +1015360,10 @@ sort: by_weight
 解题状态	jiě tí zhuàng tài	130
 接天连地	jiē tiān lián dì	162
 接天莲叶	jiē tiān lián yè	626
+解调带宽	jiě tiáo dài kuān	32
+解调电平	jiě tiáo diàn píng	24
+解调精度	jiě tiáo jīng dù	32
+解调门限	jiě tiáo mén xiàn	32
 截铁斩钉	jié tiě zhǎn dìng	45
 接听电话	jiē tīng diàn huà	465
 阶庭兰玉	jiē tíng lán yù	50
@@ -1044161,7 +1044359,7 @@ sort: by_weight
 恐高情绪	kǒng gāo qíng xù	405
 空格替换	kòng gé tì huàn	405
 控根容器	kòng gēn róng qì	45
-空钩调漂	kōng gōu diào piāo	10
+空钩调漂	kōng gōu tiáo piāo	10
 空谷传声	kōng gǔ chuán shēng	288
 空谷传响	kōng gǔ chuán xiǎng	16
 控股地位	kòng gǔ dì wèi	60
@@ -1046258,6 +1046456,8 @@ sort: by_weight
 夸大宣传	kuā dà xuān chuán	383
 夸大之词	kuā dà zhī cí	315
 跨岛发展	kuà dǎo fā zhǎn	266
+跨店调拨	kuà diàn diào bō	10
+跨店调货	kuà diàn diào huò	10
 跨度很大	kuà dù hěn dà	261
 跨度太大	kuà dù tài dà	317
 跨度太远	kuà dù tài yuǎn	45
@@ -1047045,6 +1047245,9 @@ sort: by_weight
 快速道路	kuài sù dào lù	832
 快速登录	kuài sù dēng lù	446
 快速电梯	kuài sù diàn tī	356
+快速调节	kuài sù diào jié	225
+快速调解	kuài sù diào jiě	176
+快速调整	kuài sù diào zhěng	364
 快速定位	kuài sù dìng wèi	904
 快速发生	kuài sù fā shēng	369
 快速发展	kuài sù fā zhǎn	5102
@@ -1047184,10 +1047387,7 @@ sort: by_weight
 快速提升	kuài sù tí shēng	1058
 快速提现	kuài sù tí xiàn	302
 快速填装	kuài sù tián zhuāng	117
-快速调节	kuài sù tiáo jié	225
-快速调解	kuài sù tiáo jiě	176
 快速跳水	kuài sù tiào shuǐ	621
-快速调整	kuài sù tiáo zhěng	364
 快速铁路	kuài sù tiě lù	711
 快速通道	kuài sù tōng dào	414
 快速通行	kuài sù tōng xíng	22
@@ -1056585,13 +1056785,13 @@ sort: by_weight
 李双代数	lǐ shuāng dài shù	40
 梨双公路	lí shuāng gōng lù	230
 溧水道中	lì shuǐ dào zhōng	76
-沥水调脂	lì shuǐ diào zhī	90
 利税分流	lì shuì fēn liú	45
 澧水公司	lǐ shuǐ gōng sī	4
 离水火灾	lí shuǐ huǒ zāi	76
 黎水仁佳	lí shuǐ rén jiā	50
 里水沙涌	lǐ shuǐ shā yǒng	130
 利水渗湿	lì shuǐ shèn shī	41
+沥水调脂	lì shuǐ tiáo zhī	90
 利水通淋	lì shuǐ tōng lín	6
 利水退肿	lì shuǐ tuì zhǒng	252
 沥水碗架	lì shuǐ wǎn jià	99
@@ -1066170,7 +1066370,6 @@ sort: by_weight
 流芳百世	liú fāng bǎi shì	480
 六方扳手	liù fāng bān shǒu	99
 流放边疆	liú fàng biān jiāng	392
-溜放调车	liū fàng diào chē	238
 流芳后世	liú fāng hòu shì	16
 六方会谈	liù fāng huì tán	16
 六方基桩	liù fāng jī zhuāng	45
@@ -1066183,6 +1066382,7 @@ sort: by_weight
 留芳千古	liú fāng qiān gǔ	104
 流芳千载	liú fāng qiān zǎi	3
 六方双锥	liù fāng shuāng zhuī	144
+溜放调车	liū fàng tiáo chē	238
 流芳万古	liú fāng wàn gǔ	117
 流放夜郎	liú fàng yè láng	310
 流芳园路	liú fāng yuán lù	4
@@ -1072296,7 +1072496,6 @@ sort: by_weight
 缕缕炊烟	lǚ lǚ chuī yān	396
 绿绿葱葱	lǜ lǜ cōng cōng	297
 屡屡得手	lǚ lǚ dé shǒu	549
-律吕调阳	lǜ lǚ diào yáng	288
 屡屡发生	lǚ lǚ fā shēng	756
 捋捋胡子	lǚ lǚ hú zǐ	87
 铝绿泥石	lǚ lǜ ní shí	76
@@ -1072305,6 +1072504,7 @@ sort: by_weight
 缕缕青烟	lǚ lǚ qīng yān	396
 屡屡失手	lǚ lǚ shī shǒu	52
 屡屡受挫	lǚ lǚ shòu cuò	639
+律吕调阳	lǜ lǚ tiáo yáng	288
 缕缕阳光	lǚ lǚ yáng guāng	414
 绿蔓生物	lǜ màn shēng wù	320
 绿帽情结	lǜ mào qíng jié	194
@@ -1074347,7 +1074547,6 @@ sort: by_weight
 脉冲触发	mài chōng chù fā	194
 脉冲电流	mài chōng diàn liú	75
 脉冲电路	mài chōng diàn lù	243
-脉冲调宽	mài chōng diào kuān	99
 脉冲反吹	mài chōng fǎn chuī	153
 脉冲分形	mài chōng fēn xíng	45
 脉冲符合	mài chōng fú hé	45
@@ -1074366,6 +1074565,7 @@ sort: by_weight
 脉冲释药	mài chōng shì yào	45
 脉冲衰减	mài chōng shuāi jiǎn	76
 脉冲双星	mài chōng shuāng xīng	346
+脉冲调宽	mài chōng tiáo kuān	99
 脉冲调频	mài chōng tiáo pín	4
 脉冲响应	mài chōng xiǎng yìng	57
 脉冲信号	mài chōng xìn hào	276
@@ -1076698,7 +1076898,6 @@ sort: by_weight
 猫德学院	māo dé xué yuàn	118
 毛地出让	máo dì chū ràng	171
 毛地黄糖	máo dì huáng táng	50
-矛调中心	máo diào zhōng xīn	117
 耄耋老人	mào dié lǎo rén	603
 耄耋之年	mào dié zhī nián	242
 锚定蛋白	máo dìng dàn bái	207
@@ -1077054,6 +1077253,7 @@ sort: by_weight
 茅台习酒	máo tái xí jiǔ	225
 茅台镇的	máo tái zhèn de	486
 茅台镇酒	máo tái zhèn jiǔ	310
+矛调中心	máo tiáo zhōng xīn	117
 猫听不见	māo tīng bú jiàn	4
 貌同实异	mào tóng shí yì	50
 毛头毛脑	máo tóu máo nǎo	117
@@ -1077962,7 +1078162,6 @@ sort: by_weight
 梅店水库	méi diàn shuǐ kù	266
 煤电项目	méi diàn xiàng mù	562
 煤电油气	méi diàn yóu qì	423
-没调合适	méi diào hé shì	4
 没掉链子	méi diào liàn zi	333
 没钓着鱼	méi diào zhe yú	50
 没爹没妈	méi diē méi mā	13
@@ -1081741,6 +1081940,7 @@ sort: by_weight
 每天早上	měi tiān zǎo shàng	6173
 每天只能	měi tiān zhǐ néng	909
 每天中午	měi tiān zhōng wǔ	1094
+没调合适	méi tiáo hé shì	4
 没挑战性	méi tiǎo zhàn xìng	400
 没调整好	méi tiáo zhěng hǎo	78
 镁铁比值	měi tiě bǐ zhí	45
@@ -1097854,8 +1098054,6 @@ sort: by_weight
 内地支援	nèi dì zhī yuán	171
 内地资金	nèi dì zī jīn	19
 内点变换	nèi diǎn biàn huàn	45
-内调外养	nèi diào wài yǎng	19
-内调外治	nèi diào wài zhì	6
 内定硬点	nèi dìng yìng diǎn	76
 内耳充血	nèi ěr chōng xuè	45
 内耳道底	nèi ěr dào dǐ	50
@@ -1098220,6 +1098418,8 @@ sort: by_weight
 内酸诺龙	nèi suān nuò lóng	76
 内胎补片	nèi tāi bǔ piàn	135
 内弹性膜	nèi tán xìng mó	99
+内调外养	nèi tiáo wài yǎng	19
+内调外治	nèi tiáo wài zhì	6
 内桶底部	nèi tǒng dǐ bù	99
 内通透性	nèi tōng tòu xìng	99
 内透霉素	nèi tòu méi sù	45
@@ -1098605,7 +1098805,6 @@ sort: by_weight
 能等会儿	néng děng huì er	52
 能抵挡住	néng dǐ dǎng zhù	603
 能抵抗的	néng dǐ kàng de	44
-能调货吗	néng diào huò ma	30
 能顶得住	néng dǐng de zhù	129
 能动张量	néng dòng zhāng liàng	396
 能躲几时	néng duǒ jǐ shí	45
@@ -1099294,6 +1099493,7 @@ sort: by_weight
 能体会到	néng tǐ huì dào	1130
 能体现出	néng tǐ xiàn chū	1035
 能体验到	néng tǐ yàn dào	900
+能调货吗	néng tiáo huò ma	30
 能跳舞吗	néng tiào wǔ ma	153
 能听到不	néng tīng dào bù	6
 能听到吗	néng tīng dào ma	22
@@ -1103003,7 +1103203,9 @@ sort: by_weight
 你特别好	nǐ tè bié hǎo	540
 你特么的	nǐ tè me de	154
 你特娘的	nǐ tè niáng de	302
+你忒可爱	nǐ tēi kě ài	50
 你忒厉害	nǐ tēi lì hai	4
+你忒有才	nǐ tēi yǒu cái	50
 你疼不疼	nǐ téng bù téng	459
 你提到的	nǐ tí dào de	52
 你提的话	nǐ tí de huà	50
@@ -1103078,14 +1103280,12 @@ sort: by_weight
 泥土腥味	ní tǔ xīng wèi	52
 泥涂曳尾	ní tú yè wěi	52
 你退回的	nǐ tuì huí de	76
-你忒可爱	nǐ tuī kě ài	50
 你退了吧	nǐ tuì le ba	306
 你退群吧	nǐ tuì qún ba	9
 你推我让	nǐ tuī wǒ ràng	19
 你推我搡	nǐ tuī wǒ sǎng	378
 你退役后	nǐ tuì yì hòu	225
 你推一下	nǐ tuī yí xià	202
-你忒有才	nǐ tuī yǒu cái	50
 你拖后腿	nǐ tuō hòu tuǐ	100
 你娃不是	nǐ wá bú shì	4
 尼瓦尔人	ní wǎ ěr rén	382
@@ -1106732,8 +1106932,8 @@ sort: by_weight
 农发种业	nóng fā zhǒng yè	13
 浓放香时	nóng fàng xiāng shí	220
 农房整治	nóng fáng zhěng zhì	45
-弄粉调脂	nòng fěn diào zhī	45
 弄粉调朱	nòng fěn diào zhū	50
+弄粉调脂	nòng fěn tiáo zhī	45
 农妇柴房	nóng fù chái fáng	45
 农副产品	nóng fù chǎn pǐn	236
 农副公司	nóng fù gōng sī	144
@@ -1115491,7 +1115691,6 @@ sort: by_weight
 平面布置	píng miàn bù zhì	119
 平面导板	píng miàn dǎo bǎn	130
 平面点集	píng miàn diǎn jí	99
-平面调车	píng miàn diào chē	144
 平面对称	píng miàn duì chèn	292
 平面分布	píng miàn fēn bù	279
 平面刚架	píng miàn gāng jià	4
@@ -1115517,6 +1115716,7 @@ sort: by_weight
 平面曲线	píng miàn qū xiàn	47
 平面设计	píng miàn shè jì	6362
 平面视图	píng miàn shì tú	194
+平面调车	píng miàn tiáo chē	144
 平面图形	píng miàn tú xíng	60
 平面弯曲	píng miàn wān qū	171
 平面位移	píng miàn wèi yí	50
@@ -1118750,7 +1118950,6 @@ sort: by_weight
 气垫装置	qì diàn zhuāng zhì	76
 七点自造	qī diǎn zì zào	162
 七点左右	qī diǎn zuǒ yòu	107
-气调冷库	qì diào lěng kù	202
 起吊设备	qǐ diào shè bèi	248
 起吊重量	qǐ diào zhòng liàng	225
 起吊重物	qǐ diào zhòng wù	194
@@ -1122665,6 +1122864,7 @@ sort: by_weight
 气调包装	qì tiáo bāo zhuāng	207
 七条底线	qī tiáo dǐ xiàn	378
 起跳过晚	qǐ tiào guò wǎn	37
+气调冷库	qì tiáo lěng kù	202
 气调贮藏	qì tiáo zhù cáng	297
 齐铁齐段	qí tiě qí duàn	45
 起停过程	qǐ tíng guò chéng	99
@@ -1129986,8 +1130186,8 @@ sort: by_weight
 钦若昊天	qīn ruò hào tiān	212
 琴瑟不和	qín sè bù hé	3
 琴瑟不调	qín sè bù tiáo	171
-琴瑟和调	qín sè hé diào	45
 琴瑟和鸣	qín sè hé míng	179
+琴瑟和调	qín sè hé tiáo	45
 琴瑟和谐	qín sè hé xié	60
 琴瑟琵琶	qín sè pí pa	338
 琴瑟调和	qín sè tiáo hé	23
@@ -1130453,7 +1130653,7 @@ sort: by_weight
 轻便摩托	qīng biàn mó tuō	52
 轻便铁路	qīng biàn tiě lù	634
 轻便易带	qīng biàn yì dài	52
-清便自调	qīng biàn zì diào	4
+清便自调	qīng biàn zì tiáo	4
 请别那么	qǐng bié nà me	153
 请别伤害	qǐng bié shāng hài	410
 青鬓皓齿	qīng bìn hào chǐ	99
@@ -1137074,8 +1137274,8 @@ sort: by_weight
 去死皮膏	qù sǐ pí gāo	518
 去似微尘	qù sì wēi chén	234
 取死之道	qǔ sǐ zhī dào	374
-取送调车	qǔ sòng diào chē	117
 去送来迎	qù sòng lái yíng	45
+取送调车	qǔ sòng tiáo chē	117
 去酸作用	qù suān zuò yòng	45
 取随机数	qǔ suí jī shù	274
 曲随人意	qǔ suí rén yì	45
@@ -1163527,7 +1163727,6 @@ sort: by_weight
 上肢瘢痕	shàng zhī bān hén	50
 上直播课	shàng zhí bō kè	477
 上智大学	shàng zhì dà xué	612
-上智大学	shàng zhì dà xué	10
 上肢带骨	shàng zhī dài gǔ	153
 上肢单瘫	shàng zhī dān tān	45
 上肢动脉	shàng zhī dòng mài	99
@@ -1177198,7 +1177397,6 @@ sort: by_weight
 石膏拆除	shí gāo chāi chú	153
 石膏产品	shí gāo chǎn pǐn	130
 石膏代型	shí gāo dài xíng	121
-石膏调刀	shí gāo diào dāo	45
 石膏吊顶	shí gāo diào dǐng	387
 石膏豆腐	shí gāo dòu fu	315
 石膏煅烧	shí gāo duàn shāo	50
@@ -1177219,6 +1177417,7 @@ sort: by_weight
 石膏试板	shí gāo shì bǎn	45
 时高时低	shí gāo shí dī	163
 石膏水泥	shí gāo shuǐ ní	171
+石膏调刀	shí gāo tiáo dāo	45
 石膏头像	shí gāo tóu xiàng	432
 石膏娃娃	shí gāo wá wa	220
 石膏外科	shí gāo wài kē	45
@@ -1190571,7 +1190770,6 @@ sort: by_weight
 收款银行	shōu kuǎn yín háng	19
 收款音箱	shōu kuǎn yīn xiāng	100
 收款账号	shōu kuǎn zhàng hào	495
-收款账号	shōu kuǎn zhàng hào	300
 收款账户	shōu kuǎn zhàng hù	585
 收款助手	shōu kuǎn zhù shǒu	45
 受拉部分	shòu lā bù fen	76
@@ -1197707,7 +1197905,6 @@ sort: by_weight
 水库测量	shuǐ kù cè liáng	4
 水库的水	shuǐ kù de shuǐ	616
 水库地震	shuǐ kù dì zhèn	306
-水库调洪	shuǐ kù diào hóng	59
 水库工程	shuǐ kù gōng chéng	603
 水库管理	shuǐ kù guǎn lǐ	652
 水库浸没	shuǐ kù jìn mò	45
@@ -1197721,6 +1197918,7 @@ sort: by_weight
 水枯石烂	shuǐ kū shí làn	45
 水库水面	shuǐ kù shuǐ miàn	400
 水库水位	shuǐ kù shuǐ wèi	644
+水库调洪	shuǐ kù tiáo hóng	59
 水库泄洪	shuǐ kù xiè hóng	603
 水库蓄水	shuǐ kù xù shuǐ	675
 水库养鱼	shuǐ kù yǎng yú	274
@@ -1205859,7 +1206057,6 @@ sort: by_weight
 苏德战争	sū dé zhàn zhēng	245
 窣地春袍	sū dì chūn páo	99
 宿敌之战	sù dí zhī zhàn	3
-诉调对接	sù diào duì jiē	621
 速动比率	sù dòng bǐ lǜ	814
 速动负债	sù dòng fù zhài	45
 速冻饺子	sù dòng jiǎo zi	670
@@ -1206220,7 +1206417,6 @@ sort: by_weight
 塑料滴管	sù liào dī guǎn	31
 塑料地面	sù liào dì miàn	144
 塑料地毯	sù liào dì tǎn	256
-塑料调刀	sù liào diào dāo	45
 塑料废料	sù liào fèi liào	279
 塑料风叶	sù liào fēng yè	117
 塑料复合	sù liào fù hé	400
@@ -1206273,6 +1206469,7 @@ sort: by_weight
 塑料水箱	sù liào shuǐ xiāng	194
 塑料台布	sù liào tái bù	256
 塑料痰盂	sù liào tán yú	162
+塑料调刀	sù liào tiáo dāo	45
 塑料涂层	sù liào tú céng	266
 塑料拖链	sù liào tuō liàn	144
 塑料托盘	sù liào tuō pán	9
@@ -1206585,6 +1206782,7 @@ sort: by_weight
 肃贪倡廉	sù tān chàng lián	279
 俗特谱带	sú tè pǔ dài	45
 速腾聚创	sù téng jù chuàng	234
+诉调对接	sù tiáo duì jiē	621
 素砼垫层	sù tóng diàn céng	45
 速通记录	sù tōng jì lù	16
 苏童小说	sū tóng xiǎo shuō	234
@@ -1215364,30 +1215562,18 @@ sort: by_weight
 特别资助	tè bié zī zhù	212
 特病待遇	tè bìng dài yù	85
 特病认定	tè bìng rèn dìng	85
-忒不方便	tè bù fāng biàn	225
 特不高兴	tè bù gāo xìng	256
-忒不给力	tè bù gěi lì	230
-忒不好看	tè bù hǎo kàn	84
-忒不好走	tè bù hǎo zǒu	4
-忒不讲究	tè bù jiǎng jiu	189
-忒不靠谱	tè bú kào pǔ	346
 特不靠谱	tè bú kào pǔ	75
 特不可能	tè bù kě néng	274
-忒不容易	tè bù róng yì	220
-忒不是人	tè bú shì rén	144
 特布他林	tè bù tā lín	19
 特不特别	tè bú tè bié	130
-忒不听话	tè bù tīng huà	4
 特不喜欢	tè bù xǐ huan	450
-忒不喜欢	tè bù xǐ huan	76
-忒不要脸	tè bú yào liǎn	328
 特不一样	tè bù yí yàng	328
 特不知道	tè bù zhī dào	482
 特产美食	tè chǎn měi shí	536
 特产食品	tè chǎn shí pǐn	490
 特长班的	tè cháng bān de	400
 特长班吗	tè cháng bān ma	4
-忒长了吧	tè cháng le ba	162
 特长隧道	tè cháng suì dào	6
 特长优势	tè cháng yōu shì	31
 特超巨星	tè chāo jù xīng	482
@@ -1215491,7 +1215677,6 @@ sort: by_weight
 特岗教师	tè gǎng jiào shī	855
 特岗考试	tè gǎng kǎo shì	306
 特钢铁路	tè gāng tiě lù	45
-忒高了吧	tè gāo le ba	3
 特高真空	tè gāo zhēn kōng	45
 特供车型	tè gōng chē xíng	428
 特供的水	tè gōng de shuǐ	4
@@ -1215502,15 +1215687,11 @@ sort: by_weight
 特工之王	tè gōng zhī wáng	230
 特供资料	tè gōng zī liào	45
 特工总部	tè gōng zǒng bù	454
-忒黑了吧	tè hēi le ba	130
-忒黑了点	tè hēi le diǎn	153
-忒黄了吧	tè huáng le ba	45
 特黄视频	tè huáng shì pín	45
 特黄特色	tè huáng tè sè	45
 特惠活动	tè huì huó dòng	720
 特回来了	tè huí lái le	248
 特惠税证	tè huì shuì zhèng	4
-忒会说话	tè huì shuō huà	59
 特惠专配	tè huì zhuān pèi	45
 特技表演	tè jì biǎo yǎn	63
 特技车手	tè jì chē shǒu	364
@@ -1215599,18 +1215780,16 @@ sort: by_weight
 特罗姆瑟	tè luó mǔ sè	13
 特罗央群	tè luó yāng qún	45
 特懋克节	tè mào kè jié	76
-忒没出息	tè méi chū xi	130
 特没信心	tè méi xìn xīn	50
 特没意思	tè méi yì sī	504
-忒没意思	tè méi yì sī	252
 特米里克	tè mǐ lǐ kè	45
 特米斯科	tè mǐ sī kē	212
 特免血浆	tè miǎn xuè jiāng	45
 特莫尔斯	tè mò ěr sī	248
 特睦格图	tè mù gé tú	324
+忒木勒哥	tè mù lè gē	6
 特纳里夫	tè nà lǐ fū	202
 特奈罗昂	tè nài luó áng	351
-忒能折腾	tè néng zhē teng	59
 特尼斯特	tè ní sī tè	171
 特派督导	tè pài dū dǎo	50
 特派记者	tè pài jì zhě	44
@@ -1215998,7 +1216177,6 @@ sort: by_weight
 特约撰稿	tè yuē zhuàn gǎo	706
 特约作者	tè yuē zuò zhě	662
 特在路上	tè zài lù shàng	153
-忒脏了吧	tè zāng le ba	99
 特战部队	tè zhàn bù duì	35
 特战大队	tè zhàn dà duì	382
 特战队员	tè zhàn duì yuán	698
@@ -1216009,7 +1216187,6 @@ sort: by_weight
 特战小队	tè zhàn xiǎo duì	207
 特战行动	tè zhàn xíng dòng	230
 特战中队	tè zhàn zhōng duì	256
-忒折腾人	tè zhē teng rén	59
 特珍惜啊	tè zhēn xī a	45
 特征编码	tè zhēng biān mǎ	28
 特征部分	tè zhēng bù fen	333
@@ -1216103,15 +1216280,69 @@ sort: by_weight
 特种作战	tè zhǒng zuò zhàn	188
 特装展台	tè zhuāng zhǎn tái	252
 忒矮了吧	tēi ǎi le ba	45
+忒白了吧	tēi bái le ba	45
+忒薄了吧	tēi báo le ba	99
+忒不方便	tēi bù fāng biàn	225
+忒不给力	tēi bù gěi lì	230
+忒不好看	tēi bù hǎo kàn	84
+忒不好走	tēi bù hǎo zǒu	4
+忒不讲究	tēi bù jiǎng jiu	189
+忒不靠谱	tēi bú kào pǔ	346
+忒不容易	tēi bù róng yì	220
+忒不是人	tēi bú shì rén	144
+忒不听话	tēi bù tīng huà	4
+忒不喜欢	tēi bù xǐ huan	76
+忒不要脸	tēi bú yào liǎn	328
+忒长了吧	tēi cháng le ba	162
 忒丑了吧	tēi chǒu le ba	144
 忒大了吧	tēi dà le ba	25
 忒短了吧	tēi duǎn le ba	117
 忒对不起	tēi duì bù qǐ	130
 忒多了吧	tēi duō le ba	297
+忒高了吧	tēi gāo le ba	3
 忒贵了吧	tēi guì le ba	252
+忒好了吧	tēi hǎo le ba	234
+忒黑了吧	tēi hēi le ba	130
+忒黑了点	tēi hēi le diǎn	153
+忒红了吧	tēi hóng le ba	4
 忒厚了吧	tēi hòu le ba	117
 忒坏了吧	tēi huài le ba	45
+忒黄了吧	tēi huáng le ba	45
+忒会说话	tēi huì shuō huà	59
+忒贱了吧	tēi jiàn le ba	4
+忒近了吧	tēi jìn le ba	50
+忒旧了吧	tēi jiù le ba	45
+忒苦了吧	tēi kǔ le ba	45
+忒宽了吧	tēi kuān le ba	45
+忒懒了吧	tēi lǎn le ba	45
+忒蓝了吧	tēi lán le ba	38
+忒浪漫了	tēi làng màn le	130
+忒冷了吧	tēi lěng le ba	50
+忒厉害了	tēi lì hai le	297
+忒绿了吧	tēi lǜ le ba	45
+忒没出息	tēi méi chū xi	130
+忒美了吧	tēi měi le ba	50
+忒没意思	tēi méi yì sī	252
+忒能折腾	tēi néng zhē teng	59
+忒便宜了	tēi pián yi le	328
+忒浅了吧	tēi qiǎn le ba	50
+忒强了吧	tēi qiáng le ba	4
+忒轻了吧	tēi qīng le ba	45
+忒软了吧	tēi ruǎn le ba	4
+忒弱了吧	tēi ruò le ba	45
+忒少了吧	tēi shǎo le ba	252
+忒深了吧	tēi shēn le ba	4
+忒他妈的	tēi tā mā de	99
+忒甜了吧	tēi tián le ba	50
+忒小了吧	tēi xiǎo le ba	284
+忒新了吧	tēi xīn le ba	45
 忒硬了吧	tēi yìng le ba	4
+忒有意思	tēi yǒu yì sī	171
+忒远了吧	tēi yuǎn le ba	130
+忒脏了吧	tēi zāng le ba	99
+忒窄了吧	tēi zhǎi le ba	4
+忒折腾人	tēi zhē teng rén	59
+忒重了吧	tēi zhòng le ba	4
 疼爱有加	téng ài yǒu jiā	688
 疼爱自己	téng ài zì jǐ	778
 腾安基金	téng ān jī jīn	207
@@ -1219275,6 +1219506,7 @@ sort: by_weight
 天津人物	tiān jīn rén wù	76
 天津人艺	tiān jīn rén yì	374
 天津荣钢	tiān jīn róng gāng	374
+天津时调	tiān jīn shí diào	20
 天津市人	tiān jīn shì rén	3
 天津轧一	tiān jīn yà yī	4
 天津友联	tiān jīn yǒu lián	302
@@ -1221443,6 +1221675,9 @@ sort: by_weight
 天左右到	tiān zuǒ yòu dào	495
 天作之合	tiān zuò zhī hé	496
 跳芭蕾舞	tiào bā lěi wǔ	536
+调白场值	tiáo bái chǎng zhí	16
+调报警限	tiáo bào jǐng xiàn	24
+调比例度	tiáo bǐ lì dù	16
 挑兵挑将	tiāo bīng tiāo jiāng	117
 挑拨离间	tiǎo bō lí jiàn	568
 挑拨是非	tiǎo bō shì fēi	44
@@ -1221457,9 +1221692,20 @@ sort: by_weight
 调仓换股	tiáo cāng huàn gǔ	734
 调畅气机	tiáo chàng qì jī	16
 调畅情志	tiáo chàng qíng zhì	16
+调超时值	tiáo chāo shí zhí	24
+调超调量	tiáo chāo tiáo liàng	24
+调车机车	tiáo chē jī chē	621
+调车绞车	tiáo chē jiǎo chē	45
+调车进路	tiáo chē jìn lù	99
+调车人员	tiáo chē rén yuán	171
+调车信号	tiáo chē xìn hào	252
+调车作业	tiáo chē zuò yè	549
 调成糊状	tiáo chéng hú zhuàng	19
 跳齿现象	tiào chǐ xiàn xiàng	99
+调重试数	tiáo chóng shì shù	16
 挑出错误	tiāo chū cuò wù	252
+调触发沿	tiáo chù fā yán	32
+调触发源	tiáo chù fā yuán	32
 挑出方案	tiāo chū fāng àn	4
 挑出关键	tiāo chū guān jiàn	99
 挑出好坏	tiāo chū hǎo huài	4
@@ -1221489,8 +1221735,10 @@ sort: by_weight
 挑传禁区	tiāo chuán jìn qū	19
 跳窗而逃	tiào chuāng ér táo	279
 跳窗户跑	tiào chuāng hu pǎo	162
+调垂直档	tiáo chuí zhí dàng	16
 调唇弄舌	tiáo chún nòng shé	50
 调词架讼	tiáo cí jià sòng	4
+调粗一格	tiáo cū yì gé	10
 调大舵量	tiáo dà duò liàng	38
 条大号的	tiáo dà hào de	130
 跳大神儿	tiào dà shén ér	202
@@ -1221498,8 +1221746,12 @@ sort: by_weight
 调大音量	tiáo dà yīn liàng	63
 跳单人舞	tiào dān rén wǔ	130
 跳蛋自慰	tiào dàn zì wèi	117
+调刀补偿	tiáo dāo bǔ cháng	32
 跳到底部	tiào dào dǐ bù	162
 跳到对面	tiào dào duì miàn	356
+调刀具长	tiáo dāo jù cháng	16
+调刀具径	tiáo dāo jù jìng	16
+调刀位点	tiáo dāo wèi diǎn	16
 跳到一边	tiào dào yì biān	392
 跳到指定	tiào dào zhǐ dìng	76
 跳到终点	tiào dào zhōng diǎn	374
@@ -1221515,23 +1221767,36 @@ sort: by_weight
 跳迪斯科	tiào dí sī kē	396
 跳底搜索	tiào dǐ sōu suǒ	54
 跳低一点	tiào dī yì diǎn	37
+调电源档	tiáo diàn yuán dàng	16
+调定温度	tiáo dìng wēn dù	189
+调定压力	tiáo dìng yā lì	99
 跳动传导	tiào dòng chuán dǎo	45
 挑逗性的	tiǎo dòu xìng de	22
 挑逗意味	tiǎo dòu yì wèi	382
 跳肚皮舞	tiào dù pí wǔ	580
+调队列长	tiáo duì liè cháng	16
 条顿森林	tiáo dùn sēn lín	270
 条顿武士	tiáo dùn wǔ shì	284
+调二钓二	tiáo èr diào èr	76
 条法事类	tiáo fǎ shì lèi	266
+调反应温	tiáo fǎn yìng wēn	16
 挑肥拣瘦	tiāo féi jiǎn shòu	135
 挑肥嫌瘦	tiāo féi xián shòu	99
 条分缕析	tiáo fēn lǚ xī	612
 条分缕晰	tiáo fēn lǚ xī	65
 调峰储气	tiáo fēng chǔ qì	55
+调风阀位	tiáo fēng fá wèi	16
+调风口角	tiáo fēng kǒu jiǎo	16
+调幅电平	tiáo fú diàn píng	24
 调幅电台	tiáo fú diàn tái	212
 调幅广播	tiáo fú guǎng bō	459
 调伏其心	tiáo fú qí xīn	144
+调幅深度	tiáo fú shēn dù	32
+调幅系数	tiáo fú xì shù	32
 条辐向线	tiáo fú xiàng xiàn	212
+调改义齿	tiáo gǎi yì chǐ	45
 条干不匀	tiáo gàn bù yún	103
+调肝和胃	tiáo gān hé wèi	76
 挑杆话筒	tiāo gān huà tǒng	180
 跳钢管舞	tiào gāng guǎn wǔ	720
 跳高场地	tiào gāo chǎng dì	117
@@ -1221540,9 +1221805,11 @@ sort: by_weight
 挑高客厅	tiāo gāo kè tīng	234
 挑高空间	tiāo gāo kōng jiān	400
 跳高一点	tiào gāo yì diǎn	37
+调供水温	tiáo gōng shuǐ wēn	32
 跳广场舞	tiào guǎng chǎng wǔ	986
 调光硅箱	tiáo guāng guī xiāng	64
 跳鬼步舞	tiào guǐ bù wǔ	230
+调辊缝值	tiáo gǔn fèng zhí	16
 跳过广告	tiào guò guǎng gào	170
 跳过一针	tiào guò yì zhēn	42
 跳海自尽	tiào hǎi zì jìn	19
@@ -1221581,15 +1221848,21 @@ sort: by_weight
 调和主义	tiáo hé zhǔ yì	270
 跳河自尽	tiào hé zì jìn	31
 跳河自杀	tiào hé zì shā	107
+调黑场值	tiáo hēi chǎng zhí	16
 跳华尔兹	tiào huá ěr zī	482
 挑花结本	tiǎo huā jié běn	99
 挑花了眼	tiǎo huā le yǎn	182
 挑花眼了	tiǎo huā yǎn le	598
+调回差值	tiáo huí chà zhí	24
+调回风量	tiáo huí fēng liàng	32
+调回水温	tiáo huí shuǐ wēn	32
+调火花隙	tiáo huǒ huā xì	16
 调剂复试	tiáo jì fù shì	195
 调剂考生	tiáo jì kǎo shēng	477
 跳级考试	tiào jí kǎo shì	3
 髫髻山组	tiáo jì shān zǔ	320
 跳集体舞	tiào jí tǐ wǔ	9
+调鸡尾酒	tiáo jī wěi jiǔ	630
 调剂信息	tiáo jì xìn xī	559
 调剂意向	tiáo jì yì xiàng	16
 调剂余缺	tiáo jì yú quē	3
@@ -1221668,6 +1221941,7 @@ sort: by_weight
 跳江轻生	tiào jiāng qīng shēng	320
 调浆设备	tiáo jiāng shè bèi	4
 跳江事件	tiào jiāng shì jiàn	153
+调搅拌速	tiáo jiǎo bàn sù	16
 跳礁操作	tiào jiāo cāo zuò	62
 跳交际舞	tiào jiāo jì wǔ	396
 调焦距离	tiáo jiāo jù lí	189
@@ -1221675,6 +1221949,7 @@ sort: by_weight
 调焦系统	tiáo jiāo xì tǒng	207
 调焦旋钮	tiáo jiāo xuán niǔ	207
 跳交谊舞	tiào jiāo yì wǔ	22
+调饺子馅	tiáo jiǎo zi xiàn	252
 调解案件	tiáo jiě àn jiàn	410
 调解笔录	tiáo jiě bǐ lù	6
 调解别人	tiáo jiě bié rén	117
@@ -1221771,7 +1222046,9 @@ sort: by_weight
 调解组织	tiáo jiě zǔ zhī	6
 调节作用	tiáo jié zuò yòng	603
 跳进河里	tiào jìn hé lǐ	486
+调紧轮子	tiáo jǐn lún zi	37
 跳进水里	tiào jìn shuǐ lǐ	69
+调紧泄力	tiáo jǐn xiè lì	54
 调经白带	tiáo jīng bái dài	162
 调经补血	tiáo jīng bǔ xuè	333
 调经促孕	tiáo jīng cù yùn	436
@@ -1221815,6 +1222092,7 @@ sort: by_weight
 条块畅达	tiáo kuài chàng dá	45
 条块分割	tiáo kuài fēn gē	60
 条块结合	tiáo kuài jié hé	554
+调快门速	tiáo kuài mén sù	32
 条款费率	tiáo kuǎn fèi lǜ	634
 条款规定	tiáo kuǎn guī dìng	724
 条款内容	tiáo kuǎn nèi róng	594
@@ -1221834,6 +1222112,9 @@ sort: by_weight
 挑了一个	tiāo le yí gè	358
 挑了一件	tiāo le yí jiàn	25
 跳了一下	tiào le yí xià	132
+调冷凝温	tiáo lěng níng wēn	24
+调冷凝压	tiáo lěng níng yā	24
+调冷一点	tiáo lěng yì diǎn	47
 调理便秘	tiáo lǐ biàn mì	9
 条理不清	tiáo lǐ bù qīng	57
 条例草案	tiáo lì cǎo àn	981
@@ -1221878,8 +1222159,15 @@ sort: by_weight
 调理作用	tiáo lǐ zuò yòng	53
 挑帘裁衣	tiāo lián cái yī	153
 跳脸嘲讽	tiào liǎn cháo fěng	50
+调联锁值	tiáo lián suǒ zhí	24
+调量程档	tiáo liáng chéng dàng	16
+调量程点	tiáo liáng chéng diǎn	16
 跳踉大㘎	tiào liáng dà hǎn	52
 跳梁小丑	tiào liáng xiǎo chǒu	779
+调灵敏度	tiáo líng mǐn dù	103
+调零漂移	tiáo líng piāo yí	32
+调零位值	tiáo líng wèi zhí	16
+调六钓三	tiáo liù diào sān	10
 跳楼的吧	tiào lóu de ba	50
 跳楼轻生	tiào lóu qīng shēng	536
 跳楼身亡	tiào lóu shēn wáng	720
@@ -1221894,6 +1222182,7 @@ sort: by_weight
 挑毛拣刺	tiāo máo jiǎn cì	13
 挑毛剔刺	tiāo máo tī cì	45
 跳民族舞	tiào mín zú wǔ	378
+调墨黏度	tiáo mò nián dù	32
 条目帮助	tiáo mù bāng zhù	50
 条目保护	tiáo mù bǎo hù	99
 条目备份	tiáo mù bèi fèn	4
@@ -1221975,8 +1222264,17 @@ sort: by_weight
 调皮任性	tiáo pí rèn xìng	320
 调皮王妃	tiáo pí wáng fēi	180
 调皮小鬼	tiáo pí xiǎo guǐ	320
+调偏装置	tiáo piān zhuāng zhì	91
+调漂方法	tiáo piāo fāng fǎ	288
+调漂技巧	tiáo piāo jì qiǎo	392
+调频步进	tiáo pín bù jìn	16
+调频电压	tiáo pín diàn yā	24
+调频范围	tiáo pín fàn wéi	32
 调频广播	tiáo pín guǎng bō	28
 跳频技术	tiào pín jì shù	410
+调频精度	tiáo pín jīng dù	32
+调频偏差	tiáo pín piān chā	24
+调频速率	tiáo pín sù lǜ	24
 挑起此事	tiāo qǐ cǐ shì	3
 挑起大梁	tiāo qǐ dà liáng	585
 挑起担子	tiāo qǐ dàn zi	346
@@ -1221988,6 +1222286,7 @@ sort: by_weight
 跳起来吧	tiào qǐ lái ba	356
 跳起来了	tiào qǐ lái le	251
 跳起了舞	tiào qǐ le wǔ	60
+调气门隙	tiáo qì mén xì	24
 跳起身来	tiào qǐ shēn lái	549
 挑起事端	tiāo qǐ shì duān	135
 跳起舞蹈	tiào qǐ wǔ dǎo	324
@@ -1221996,9 +1222295,16 @@ sort: by_weight
 挑起战争	tiāo qǐ zhàn zhēng	239
 挑起争端	tiāo qǐ zhēng duān	477
 挑起重担	tiāo qǐ zhòng dān	28
+调桥角度	tiáo qiáo jiǎo dù	37
 跳桥轻生	tiào qiáo qīng shēng	382
+调桥松紧	tiáo qiáo sōng jǐn	37
 挑球过人	tiāo qiú guò rén	396
 跳球违例	tiào qiú wéi lì	153
+调燃气压	tiáo rán qì yā	24
+调燃烧量	tiáo rán shāo liàng	24
+调燃油压	tiáo rán yóu yā	24
+调热一点	tiáo rè yì diǎn	47
+调溶剂比	tiáo róng jì bǐ	24
 跳入大海	tiào rù dà hǎi	360
 调入蚝油	tiáo rù háo yóu	351
 跳入河中	tiào rù hé zhōng	531
@@ -1222008,6 +1222314,7 @@ sort: by_weight
 跳入水中	tiào rù shuǐ zhōng	85
 调入味精	tiáo rù wèi jīng	441
 挑三拨四	tiāo sān bō sì	4
+调三钓三	tiáo sān diào sān	10
 挑三豁四	tiāo sān huō sì	50
 挑三拣四	tiāo sān jiǎn sì	553
 调三窝四	tiáo sān wō sì	207
@@ -1222023,11 +1222330,13 @@ sort: by_weight
 跳绳减肥	tiào shéng jiǎn féi	603
 跳绳踢毽	tiào shéng tī jiàn	418
 调试报告	tiáo shì bào gào	99
+调视度差	tiáo shì dù chà	16
 调试符号	tiáo shì fú hào	52
 调试工作	tiáo shì gōng zuò	85
 调试过程	tiáo shì guò chéng	44
 跳是会跳	tiào shì huì tiào	20
 挑是会挑	tiāo shì huì tiāo	20
+调时基档	tiáo shí jī dàng	16
 调试记录	tiáo shì jì lù	261
 调试阶段	tiáo shì jiē duàn	50
 调试例程	tiáo shì lì chéng	45
@@ -1222036,17 +1222345,26 @@ sort: by_weight
 调试视频	tiáo shì shì pín	162
 调适心理	tiáo shì xīn lǐ	13
 挑食厌食	tiāo shí yàn shí	454
+调输出档	tiáo shū chū dàng	16
+调刷新率	tiáo shuā xīn lǜ	103
 跳水比赛	tiào shuǐ bǐ sài	796
 跳水幅度	tiào shuǐ fú dù	6
 跳水冠军	tiào shuǐ guàn jūn	88
 跳水教练	tiào shuǐ jiào liàn	324
 跳水救人	tiào shuǐ jiù rén	410
+调水平档	tiáo shuǐ píng dàng	16
 跳水赛事	tiào shuǐ sài shì	292
 跳水项目	tiào shuǐ xiàng mù	88
+调四钓二	tiáo sì diào èr	274
+调松轮子	tiáo sōng lún zi	37
+调松泄力	tiáo sōng xiè lì	54
 调速电机	tiáo sù diàn jī	310
 条索紧结	tiáo suǒ jǐn jié	459
 条索紧细	tiáo suǒ jǐn xì	333
 挑唆是非	tiǎo suō shì fēi	130
+调塔顶压	tiáo tǎ dǐng yā	24
+调塔釜温	tiáo tǎ fǔ wēn	32
+调塔釜液	tiáo tǎ fǔ yè	16
 挑他毛病	tiāo tā máo bìng	6
 跳汰分选	tiào tài fēn xuǎn	4
 跳台滑雪	tiào tái huá xuě	22
@@ -1222076,6 +1222394,7 @@ sort: by_weight
 挑挑选选	tiāo tiāo xuǎn xuǎn	482
 跳跳跃跃	tiào tiào yuè yuè	144
 跳跳扎扎	tiào tiào zhā zhā	130
+调瞳孔距	tiáo tóng kǒng jù	32
 跳投得手	tiào tóu de shǒu	6
 跳投命中	tiào tóu mìng zhòng	670
 跳脱行事	tiào tuō xíng shì	45
@@ -1222085,45 +1222404,67 @@ sort: by_weight
 调味出锅	tiáo wèi chū guō	6
 调味品厂	tiáo wèi pǐn chǎng	230
 调味食品	tiáo wèi shí pǐn	9
+调胃舒肝	tiáo wèi shū gān	50
 调味五花	tiáo wèi wǔ huā	500
+调胃消滞	tiáo wèi xiāo zhì	45
+调卫星轴	tiáo wèi xīng zhóu	96
+调纹波值	tiáo wén bō zhí	16
 条纹长石	tiáo wén cháng shí	225
 条纹衬衫	tiáo wén chèn shān	734
 条纹衬衣	tiáo wén chèn yī	418
-调温调湿	tiáo wēn diào shī	153
 条纹格子	tiáo wén gé zi	450
 条文规定	tiáo wén guī dìng	598
 条纹结构	tiáo wén jié gòu	202
 调温开关	tiáo wēn kāi guān	202
+调稳流值	tiáo wěn liú zhí	16
 条纹毛衣	tiáo wén máo yī	522
 条纹胖子	tiáo wén pàng zi	50
 条纹上衣	tiáo wén shàng yī	608
 条文释义	tiáo wén shì yì	194
 条文说明	tiáo wén shuō míng	464
+调温调湿	tiáo wēn tiáo shī	153
 条纹卫衣	tiáo wén wèi yī	346
 调温系统	tiáo wēn xì tǒng	130
+调稳压值	tiáo wěn yā zhí	16
 条文主义	tiáo wén zhǔ yì	50
 条纹状的	tiáo wén zhuàng de	396
 挑我毛病	tiāo wǒ máo bìng	9
 跳舞唱歌	tiào wǔ chàng gē	702
 跳舞搭子	tiào wǔ dā zi	53
 跳舞的人	tiào wǔ de rén	716
+调五钓二	tiáo wǔ diào èr	10
+调五钓五	tiáo wǔ diào wǔ	10
 跳舞毯的	tiào wǔ tǎn de	306
 挑兮达兮	tiāo xī dá xī	19
 调戏妇女	tiáo xì fù nǚ	472
 条析缕数	tiáo xī lǚ shù	45
 调戏我了	tiáo xì wǒ le	288
+调细一格	tiáo xì yì gé	10
 调息止纷	tiáo xī zhǐ fēn	99
 调戏之言	tiáo xì zhī yán	50
 跳线电阻	tiào xiàn diàn zǔ	45
 调弦理管	tiáo xián lǐ guǎn	45
+调限流值	tiáo xiàn liú zhí	24
 调弦弄管	tiáo xián nòng guǎn	45
+调限压值	tiáo xiàn yā zhí	16
+调相范围	tiáo xiàng fàn wéi	32
+调相精度	tiáo xiàng jīng dù	16
 跳橡皮筋	tiào xiàng pí jīn	410
+调相运行	tiáo xiàng yùn xíng	117
 调小舵量	tiáo xiǎo duò liàng	38
 调小一点	tiáo xiǎo yì diǎn	59
 调小音量	tiáo xiǎo yīn liàng	270
+调谐步进	tiáo xié bù jìn	16
+调谐电感	tiáo xié diàn gǎn	24
+调谐电流	tiáo xié diàn liú	32
 调谐电路	tiáo xié diàn lù	310
+调谐电压	tiáo xié diàn yā	32
 调协关系	tiáo xié guān xì	52
+调谐精度	tiáo xié jīng dù	32
 调谐曲线	tiáo xié qū xiàn	153
+调谐时间	tiáo xié shí jiān	24
+调谐速度	tiáo xié sù dù	24
+调谐网络	tiáo xié wǎng luò	24
 挑衅意味	tiǎo xìn yì wèi	522
 挑衅中国	tiǎo xìn zhōng guó	644
 调心轴承	tiáo xīn zhóu chéng	99
@@ -1222134,11 +1222475,13 @@ sort: by_weight
 挑选人才	tiāo xuǎn rén cái	423
 挑选一下	tiāo xuǎn yí xià	52
 挑选医院	tiāo xuǎn yī yuàn	234
+调压板位	tiáo yā bǎn wèi	16
 调压电源	tiáo yā diàn yuán	117
 调压方式	tiáo yā fāng shì	328
 跳崖明志	tiào yá míng zhì	99
 调压设备	tiáo yā shè bèi	76
 调压调速	tiáo yā tiáo sù	238
+调压下量	tiáo yā xià liàng	16
 调压装置	tiáo yā zhuāng zhì	315
 跳崖自尽	tiào yá zì jìn	400
 调养身体	tiáo yǎng shēn tǐ	126
@@ -1222154,6 +1222497,7 @@ sort: by_weight
 调音弦轴	tiáo yīn xián zhóu	72
 调优操作	tiáo yōu cāo zuò	130
 蜩与学鸠	tiáo yǔ xué jiū	302
+调御丈夫	tiáo yù zhàng fū	351
 跳跃传导	tiào yuè chuán dǎo	76
 跳跃的心	tiào yuè de xīn	270
 跳跃动作	tiào yuè dòng zuò	585
@@ -1222190,6 +1222534,7 @@ sort: by_weight
 跳蚤叮咬	tiào zao dīng yǎo	351
 跳蚤市场	tiào zao shì chǎng	402
 跳蚤实验	tiào zao shí yàn	153
+调轧制力	tiáo zhá zhì lì	32
 挑战成功	tiǎo zhàn chéng gōng	273
 挑战等级	tiǎo zhàn děng jí	279
 挑战环节	tiǎo zhàn huán jié	410
@@ -1222215,9 +1222560,6 @@ sort: by_weight
 跳着跳着	tiào zhe tiào zhe	137
 挑着挑着	tiāo zhe tiāo zhe	65
 调着调着	tiáo zhe tiáo zhe	33
-跳着跳着	tiào zhe tiào zhe
-挑着挑着	tiāo zhe tiāo zhe
-调着调着	tiáo zhe tiáo zhe
 挑针织边	tiāo zhēn zhī biān	42
 挑针织领	tiāo zhēn zhī lǐng	42
 调整办法	tiáo zhěng bàn fǎ	19
@@ -1222232,8 +1222574,9 @@ sort: by_weight
 调整垫圈	tiáo zhěng diàn quān	76
 调整垫铁	tiáo zhěng diàn tiě	4
 调整钓目	tiáo zhěng diào mù	54
-调整调目	tiáo zhěng diào mù	54
 调整舵量	tiáo zhěng duò liàng	38
+调蒸发温	tiáo zhēng fā wēn	24
+调蒸发压	tiáo zhēng fā yā	24
 调整范围	tiáo zhěng fàn wéi	160
 调整方案	tiáo zhěng fāng àn	248
 调整方向	tiáo zhěng fāng xiàng	383
@@ -1222274,6 +1222617,7 @@ sort: by_weight
 调整试验	tiáo zhěng shì yàn	13
 调整思路	tiáo zhěng sī lù	116
 调整台布	tiáo zhěng tái bù	43
+调整调目	tiáo zhěng tiáo mù	54
 调整调整	tiáo zhěng tiáo zhěng	100
 调整图层	tiáo zhěng tú céng	355
 调整完毕	tiáo zhěng wán bì	69
@@ -1222299,18 +1222643,25 @@ sort: by_weight
 调整座位	tiáo zhěng zuò wèi	69
 调整作息	tiáo zhěng zuò xī	207
 调整坐姿	tiáo zhěng zuò zī	126
+调制波形	tiáo zhì bō xíng	32
 调质处理	tiáo zhì chǔ lǐ	3
 调制蛋白	tiáo zhì dàn bái	76
+调制电平	tiáo zhì diàn píng	32
 调制而成	tiáo zhì ér chéng	129
 调质钢板	tiáo zhì gāng bǎn	4
 条之规定	tiáo zhī guī dìng	828
 调制阶数	tiáo zhì jiē shù	83
 调制解调	tiáo zhì jiě tiáo	85
+调制精度	tiáo zhì jīng dù	32
 挑痔疗法	tiāo zhì liáo fǎ	76
+调脂抹粉	tiáo zhī mǒ fěn	180
 调脂弄粉	tiáo zhī nòng fěn	130
 调制频率	tiáo zhì pín lǜ	320
+调制速率	tiáo zhì sù lǜ	32
+调制误差	tiáo zhì wù chā	24
 跳支舞吗	tiào zhī wǔ ma	261
 条直线上	tiáo zhí xiàn shàng	828
+调脂药物	tiáo zhī yào wù	364
 调中四消	tiáo zhōng sì xiāo	45
 跳忠字舞	tiào zhōng zì wǔ	22
 笤帚疙瘩	tiáo zhou gē da	315
@@ -1230347,9 +1230698,7 @@ sort: by_weight
 抟柱乘梁	tuán zhù chéng liáng	45
 团状花材	tuán zhuàng huā cái	41
 团子编辑	tuán zi biān jí	50
-忒白了吧	tuī bái le ba	45
 退保护瓣	tuì bǎo hù bàn	41
-忒薄了吧	tuī báo le ba	99
 推杯换盏	tuī bēi huàn zhǎn	364
 推本溯源	tuī běn sù yuán	6
 颓壁残垣	tuí bì cán yuán	117
@@ -1230714,9 +1231063,7 @@ sort: by_weight
 推广资源	tuī guǎng zī yuán	657
 退归林下	tuì guī lín xià	76
 腿还抽筋	tuǐ hái chōu jīn	144
-忒好了吧	tuī hǎo le ba	234
 褪黑激素	tuì hēi jī sù	765
-忒红了吧	tuī hóng le ba	4
 退后两步	tuì hòu liǎng bù	621
 退后一步	tuì hòu yí bù	814
 蜕化变质	tuì huà biàn zhì	13
@@ -1230791,7 +1231138,6 @@ sort: by_weight
 推荐几种	tuī jiàn jǐ zhǒng	801
 推荐加点	tuī jiàn jiā diǎn	410
 推荐景点	tuī jiàn jǐng diǎn	792
-忒贱了吧	tuī jiàn le ba	4
 推荐理由	tuī jiàn lǐ yóu	1404
 推荐六肖	tuī jiàn liù xiāo	45
 推荐美食	tuī jiàn měi shí	806
@@ -1230849,7 +1231195,6 @@ sort: by_weight
 推进机制	tuī jìn jī zhì	657
 推进教育	tuī jìn jiào yù	918
 腿筋拉伤	tuǐ jīn lā shāng	346
-忒近了吧	tuī jìn le ba	50
 推进力度	tuī jìn lì dù	9
 推进落实	tuī jìn luò shí	6
 推进民主	tuī jìn mín zhǔ	558
@@ -1230871,7 +1231216,6 @@ sort: by_weight
 推进整治	tuī jìn zhěng zhì	482
 推进智能	tuī jìn zhì néng	706
 推进装置	tuī jìn zhuāng zhì	621
-忒旧了吧	tuī jiù le ba	45
 腿就瘸了	tuǐ jiù qué le	144
 退居次席	tuì jū cì xí	400
 退居二线	tuì jū èr xiàn	628
@@ -1230883,8 +1231227,6 @@ sort: by_weight
 蜕壳激素	tuì ké jī sù	45
 退可以守	tuì kě yǐ shǒu	243
 腿控福利	tuǐ kòng fú lì	171
-忒苦了吧	tuī kǔ le ba	45
-忒宽了吧	tuī kuān le ba	45
 退款请求	tuì kuǎn qǐng qiú	400
 退款审批	tuì kuǎn shěn pī	45
 退款事宜	tuì kuǎn shì yí	446
@@ -1230895,10 +1231237,7 @@ sort: by_weight
 推拉摇移	tuī lā yáo yí	382
 推来推去	tuī lái tuī qù	214
 退来退去	tuì lái tuì qù	193
-忒懒了吧	tuī lǎn le ba	45
-忒蓝了吧	tuī lán le ba	38
 推澜助波	tuī lán zhù bō	153
-忒浪漫了	tuī làng màn le	130
 退了半步	tuì le bàn bù	52
 退了几步	tuì le jǐ bù	950
 推了进来	tuī le jìn lái	52
@@ -1230909,11 +1231248,9 @@ sort: by_weight
 推了一把	tuī le yì bǎ	220
 退了一步	tuì le yí bù	144
 推了一下	tuī le yí xià	52
-忒冷了吧	tuī lěng le ba	50
 推力不足	tuī lì bù zú	382
 推理规则	tuī lǐ guī zé	25
 推理过程	tuī lǐ guò chéng	625
-忒厉害了	tuī lì hai le	297
 推力结构	tuī lì jié gòu	76
 推理解谜	tuī lǐ jiě mí	414
 推理模型	tuī lǐ mó xíng	13
@@ -1230933,8 +1231270,6 @@ sort: by_weight
 推聋妆哑	tuī lóng zhuāng yǎ	117
 推聋做哑	tuī lóng zuò yǎ	45
 推轮捧毂	tuī lún pěng gǔ	4
-忒绿了吧	tuī lǜ le ba	45
-忒美了吧	tuī měi le ba	50
 腿没伸直	tuǐ méi shēn zhí	4
 推门而进	tuī mén ér jìn	544
 推门而入	tuī mén ér rù	641
@@ -1230949,18 +1231284,14 @@ sort: by_weight
 推捧而升	tuī pěng ér shēng	117
 蜕皮激素	tuì pí jī sù	279
 蜕皮甾酮	tuì pí zāi tóng	189
-忒便宜了	tuī pián yi le	328
 推坡换刃	tuī pō huàn rèn	71
 推泼助澜	tuī pō zhù lán	144
 推普废粤	tuī pǔ fèi yuè	234
 推气过宫	tuī qì guò gōng	144
-忒浅了吧	tuī qiǎn le ba	50
 推签名档	tuī qiān míng dàng	45
 退钱一事	tuì qián yí shì	76
-忒强了吧	tuī qiáng le ba	4
 推敲字句	tuī qiāo zì jù	162
 推切剥离	tuī qiè bō lí	45
-忒轻了吧	tuī qīng le ba	45
 褪去冬衣	tuì qù dōng yī	52
 褪去浮华	tuì qù fú huá	324
 腿屈伸机	tuǐ qū shēn jī	51
@@ -1230977,8 +1231308,6 @@ sort: by_weight
 推人犯规	tuī rén fàn guī	31
 退如山移	tuì rú shān yí	22
 推入深渊	tuī rù shēn yuān	432
-忒软了吧	tuī ruǎn le ba	4
-忒弱了吧	tuī ruò le ba	45
 退赛大礼	tuì sài dà lǐ	234
 推三推四	tuī sān tuī sì	9
 推三托四	tuī sān tuō sì	76
@@ -1230996,13 +1231325,11 @@ sort: by_weight
 腿上没劲	tuǐ shàng méi jìn	52
 腿上没力	tuǐ shàng méi lì	52
 推上神坛	tuī shàng shén tán	468
-忒少了吧	tuī shǎo le ba	252
 退烧止痛	tuì shāo zhǐ tòng	297
 推射得手	tuī shè de shǒu	19
 推射破门	tuī shè pò mén	644
 推射远角	tuī shè yuǎn jiǎo	441
 腿伸过来	tuǐ shēn guò lái	194
-忒深了吧	tuī shēn le ba	4
 推深做实	tuī shēn zuò shí	45
 退市博元	tuì shì bó yuán	266
 退食从容	tuì shí cóng róng	4
@@ -1231022,10 +1231349,10 @@ sort: by_weight
 退水曲线	tuì shuǐ qū xiàn	45
 退思补过	tuì sī bǔ guò	13
 推送补丁	tuī sòng bǔ dīng	212
-推送调车	tuī sòng diào chē	144
 推送服务	tuī sòng fú wù	493
 推送机制	tuī sòng jī zhì	500
 推送内容	tuī sòng nèi róng	684
+推送调车	tuī sòng tiáo chē	144
 推送通知	tuī sòng tōng zhī	179
 推送文章	tuī sòng wén zhāng	706
 推送消息	tuī sòng xiāo xi	358
@@ -1231034,7 +1231361,6 @@ sort: by_weight
 推算价格	tuī suàn jià gé	76
 退缩不前	tuì suō bù qián	16
 推塔节奏	tuī tǎ jié zòu	180
-忒他妈的	tuī tā mā de	99
 推塔能力	tuī tǎ néng lì	266
 推塔速度	tuī tǎ sù dù	6
 推涛作浪	tuī tāo zuò làng	99
@@ -1231043,7 +1231369,6 @@ sort: by_weight
 推特治国	tuī tè zhì guó	360
 退田还湖	tuì tián hái hú	302
 退田还湿	tuì tián hái shī	4
-忒甜了吧	tuī tián le ba	50
 推天抢地	tuī tiān qiǎng dì	45
 退团公演	tuì tuán gōng yǎn	464
 推推挤挤	tuī tuī jǐ jǐ	302
@@ -1231091,13 +1231416,11 @@ sort: by_weight
 推销产品	tuī xiāo chǎn pǐn	421
 推销电话	tuī xiāo diàn huà	756
 推销费用	tuī xiāo fèi yong	10
-忒小了吧	tuī xiǎo le ba	284
 推销人员	tuī xiāo rén yuán	657
 推销商品	tuī xiāo shāng pǐn	630
 推销自己	tuī xiāo zì jǐ	842
 推谢再三	tuī xiè zài sān	4
 推卸责任	tuī xiè zé rèn	1394
-忒新了吧	tuī xīn le ba	45
 推心置腹	tuī xīn zhì fù	509
 腿型不直	tuǐ xíng bù zhí	234
 推行汉法	tuī xíng hàn fǎ	234
@@ -1231161,19 +1231484,15 @@ sort: by_weight
 腿有点粗	tuǐ yǒu diǎn cū	468
 腿有点酸	tuǐ yǒu diǎn suān	52
 推优入党	tuī yōu rù dǎng	234
-忒有意思	tuī yǒu yì sī	171
 退渔还湖	tuì yú hái hú	243
 退渔还湿	tuì yú hái shī	52
 退渔还水	tuì yú hái shuǐ	52
 颓垣败壁	tuí yuán bài bì	4
 颓垣断壁	tuí yuán duàn bì	194
-忒远了吧	tuī yuǎn le ba	130
 退运返修	tuì yùn fǎn xiū	4
 推云童子	tuī yún tóng zǐ	171
-忒窄了吧	tuī zhǎi le ba	4
 腿站麻了	tuǐ zhàn má le	64
 退职人员	tuì zhí rén yuán	522
-忒重了吧	tuī zhòng le ba	4
 推舟于陆	tuī zhōu yú lù	50
 推子卡滞	tuī zi kǎ zhì	64
 退租保洁	tuì zū bǎo jié	79
@@ -1231354,7 +1231673,7 @@ sort: by_weight
 脱发植发	tuō fà zhí fā	274
 脱防护服	tuō fáng hù fú	189
 脱非入欧	tuō fēi rù ōu	418
-驼峰调车	tuó fēng diào chē	297
+驼峰调车	tuó fēng tiáo chē	297
 托福词汇	tuō fú cí huì	616
 托福答案	tuō fú dá àn	50
 托付给你	tuō fù gěi nǐ	97
@@ -1244247,8 +1244566,8 @@ sort: by_weight
 文景之治	wén jǐng zhī zhì	396
 刎颈自尽	wěn jǐng zì jìn	4
 问就不会	wèn jiù bú huì	270
-温酒调服	wēn jiǔ diào fú	310
 温灸疗法	wēn jiǔ liáo fǎ	194
+温酒调服	wēn jiǔ tiáo fú	310
 温旧知新	wēn jiù zhī xīn	45
 稳居榜首	wěn jū bǎng shǒu	562
 稳居第二	wěn jū dì èr	472
@@ -1247043,7 +1247362,6 @@ sort: by_weight
 我电脑上	wǒ diàn nǎo shàng	210
 我电瓶车	wǒ diàn píng chē	207
 窝点炸了	wō diǎn zhà le	54
-我调电脑	wǒ diào diàn nǎo	50
 我叼你妈	wǒ diāo nǐ mā	99
 我掉线了	wǒ diào xiàn le	9
 我顶不住	wǒ dǐng bú zhù	374
@@ -1250000,7 +1250318,6 @@ sort: by_weight
 我特娘的	wǒ tè niáng de	202
 我特佩服	wǒ tè pèi fú	243
 我特生气	wǒ tè shēng qì	256
-我忒无聊	wǒ tè wú liáo	4
 我特希望	wǒ tè xī wàng	306
 我特想吃	wǒ tè xiǎng chī	315
 我特想看	wǒ tè xiǎng kàn	266
@@ -1250008,6 +1250325,8 @@ sort: by_weight
 我特想说	wǒ tè xiǎng shuō	297
 我特意的	wǒ tè yì de	243
 我特自豪	wǒ tè zì háo	3
+我忒无聊	wǒ tēi wú liáo	4
+我忒喜欢	wǒ tēi xǐ huan	99
 我滕州的	wǒ téng zhōu de	50
 我提出的	wǒ tí chū de	837
 我踢后卫	wǒ tī hòu wèi	35
@@ -1250026,6 +1250345,7 @@ sort: by_weight
 我天天输	wǒ tiān tiān shū	50
 我田引水	wǒ tián yǐn shuǐ	180
 我调不了	wǒ tiáo bù liǎo	50
+我调电脑	wǒ tiáo diàn nǎo	50
 我听不懂	wǒ tīng bù dǒng	901
 我挺不懂	wǒ tǐng bù dǒng	315
 我听不见	wǒ tīng bú jiàn	132
@@ -1250092,7 +1250412,6 @@ sort: by_weight
 我推荐下	wǒ tuī jiàn xià	603
 我退了啊	wǒ tuì le a	153
 我退群了	wǒ tuì qún le	162
-我忒喜欢	wǒ tuī xǐ huan	99
 我退休了	wǒ tuì xiū le	22
 我拖不住	wǒ tuō bú zhù	4
 斡脱制度	wò tuō zhì dù	76
@@ -1252597,6 +1252916,7 @@ sort: by_weight
 物电学院	wù diàn xué yuàn	279
 污点艺人	wū diǎn yì rén	284
 污点证人	wū diǎn zhèng rén	119
+无调中转	wú diào zhōng zhuǎn	266
 无定风波	wú dìng fēng bō	45
 屋顶风机	wū dǐng fēng jī	144
 屋顶花园	wū dǐng huā yuán	135
@@ -1253441,8 +1253761,8 @@ sort: by_weight
 务工专列	wù gōng zhuān liè	76
 蜈蚣追风	wú gōng zhuī fēng	90
 污垢沉积	wū gòu chén jī	220
-无钩调漂	wú gōu diào piāo	36
 无垢少女	wú gòu shào nǚ	270
+无钩调漂	wú gōu tiáo piāo	36
 污垢系数	wū gòu xì shù	45
 五谷不登	wǔ gǔ bù dēng	130
 五谷不分	wǔ gǔ bù fēn	163
@@ -1257348,7 +1257668,6 @@ sort: by_weight
 五条禁令	wǔ tiáo jìn lìng	356
 五条老师	wǔ tiáo lǎo shī	45
 五条人命	wǔ tiáo rén mìng	13
-无调中转	wú tiáo zhōng zhuǎn	266
 乌铁中院	wū tiě zhōng yuàn	45
 武铁中院	wǔ tiě zhōng yuàn	38
 误听谗言	wù tīng chán yán	52
@@ -1265858,7 +1266177,6 @@ sort: by_weight
 现场导师	xiàn chǎng dǎo shī	288
 献唱电影	xiàn chàng diàn yǐng	382
 现场调查	xiàn chǎng diào chá	166
-现场调研	xiàn chǎng diào yán	78
 现场订车	xiàn chǎng dìng chē	590
 现场督察	xiàn chǎng dū chá	490
 现场督查	xiàn chǎng dū chá	323
@@ -1266004,6 +1266322,8 @@ sort: by_weight
 现场体验	xiàn chǎng tǐ yàn	864
 现场条件	xiàn chǎng tiáo jiàn	28
 现场调解	xiàn chǎng tiáo jiě	13
+现场调研	xiàn chǎng tiáo yán	78
+现场调音	xiàn chǎng tiáo yīn	50
 现场听漏	xiàn chǎng tīng lòu	37
 现场投票	xiàn chǎng tóu piào	828
 现场图集	xiàn chǎng tú jí	266
@@ -1266407,9 +1266727,9 @@ sort: by_weight
 咸的食物	xián de shí wù	670
 陷得太深	xiàn dé tài shēn	91
 显得特别	xiǎn de tè bié	1212
+陷得忒深	xiàn dé tēi shēn	45
 显得腿长	xiǎn de tuǐ cháng	57
 显得腿短	xiǎn de tuǐ duǎn	63
-陷得忒深	xiàn dé tuī shēn	45
 显得稳重	xiǎn de wěn zhòng	35
 先得我心	xiān dé wǒ xīn	3
 闲得无聊	xián de wú liáo	506
@@ -1272902,7 +1273222,6 @@ sort: by_weight
 像素尺寸	xiàng sù chǐ cùn	644
 香酥蛋挞	xiāng sū dàn tà	99
 像素电极	xiàng sù diàn jí	96
-香苏调胃	xiāng sū diào wèi	45
 像素风格	xiàng sù fēng gé	621
 橡塑海绵	xiàng sù hǎi mián	76
 橡塑行业	xiàng sù háng yè	76
@@ -1272920,6 +1273239,7 @@ sort: by_weight
 香酥苹果	xiāng sū píng guǒ	248
 香酥山药	xiāng sū shān yào	220
 橡塑设备	xiàng sù shè bèi	153
+香苏调胃	xiāng sū tiáo wèi	45
 乡苏维埃	xiāng sū wéi āi	405
 像素响应	xiàng sù xiǎng yìng	96
 香酥鸭腿	xiāng sū yā tuǐ	212
@@ -1294037,6 +1294357,7 @@ sort: by_weight
 迅速传播	xùn sù chuán bō	207
 迅速蹿红	xùn sù cuān hóng	662
 迅速打开	xùn sù dǎ kāi	716
+迅速调整	xùn sù diào zhěng	323
 迅速恶化	xùn sù è huà	264
 迅速发展	xùn sù fā zhǎn	1670
 迅速反弹	xùn sù fǎn tán	129
@@ -1294068,7 +1294389,6 @@ sort: by_weight
 迅速收款	xùn sù shōu kuǎn	45
 迅速提高	xùn sù tí gāo	891
 迅速提升	xùn sù tí shēng	873
-迅速调整	xùn sù tiáo zhěng	323
 迅速推进	xùn sù tuī jìn	616
 迅速完成	xùn sù wán chéng	236
 迅速下滑	xùn sù xià huá	598
@@ -1307570,7 +1307890,6 @@ sort: by_weight
 异地贷款	yì dì dài kuǎn	185
 一地蛋壳	yí dì dàn ké	50
 异地登录	yì dì dēng lù	85
-异地调车	yì dì diào chē	91
 易地而处	yì dì ér chǔ	50
 异地而处	yì dì ér chù	45
 移地发育	yí dì fā yù	4
@@ -1307617,6 +1307936,7 @@ sort: by_weight
 一滴水珠	yì dī shuǐ zhū	400
 一地碎片	yí dì suì piàn	35
 异地他乡	yì dì tā xiāng	57
+异地调车	yì dì tiáo chē	91
 异地通办	yì dì tōng bàn	45
 以地为床	yǐ dì wéi chuáng	6
 一滴污水	yì dī wū shuǐ	364
@@ -1324306,7 +1324626,6 @@ sort: by_weight
 银汞充填	yín gǒng chōng tián	180
 因公出差	yīn gōng chū chāi	28
 因公出国	yīn gōng chū guó	644
-银汞调缸	yín gǒng diào gāng	45
 因公负伤	yīn gōng fù shāng	25
 因工负伤	yīn gōng fù shāng	22
 银汞合金	yín gǒng hé jīn	97
@@ -1324316,6 +1324635,7 @@ sort: by_weight
 因工受伤	yīn gōng shòu shāng	308
 因工死亡	yīn gōng sǐ wáng	544
 因公死亡	yīn gōng sǐ wáng	312
+银汞调缸	yín gǒng tiáo gāng	45
 因公牺牲	yīn gōng xī shēng	711
 因公殉职	yīn gōng xùn zhí	63
 引弓欲射	yǐn gōng yù shè	144
@@ -1339478,7 +1339798,6 @@ sort: by_weight
 玉雕工艺	yù diāo gōng yì	400
 玉雕名家	yù diāo míng jiā	306
 语调模式	yǔ diào mó shì	202
-预调微调	yù diào wēi tiáo	590
 玉雕文化	yù diāo wén huà	279
 玉雕艺术	yù diāo yì shù	504
 玉雕作品	yù diāo zuò pǐn	572
@@ -1341882,6 +1342201,7 @@ sort: by_weight
 与天争锋	yǔ tiān zhēng fēng	50
 御天之剑	yù tiān zhī jiàn	13
 鱼跳龙门	yú tiào lóng mén	608
+预调微调	yù tiáo wēi tiáo	590
 雨条烟叶	yǔ tiáo yān yè	45
 玉铁铁路	yù tiě tiě lù	153
 雨停风在	yǔ tíng fēng zài	4
@@ -1356705,12 +1357025,10 @@ sort: by_weight
 账号等级	zhàng hào děng jí	382
 账号掉线	zhàng hào diào xiàn	103
 账号封锁	zhàng hào fēng suǒ	243
-账号封锁	zhàng hào fēng suǒ	42
 账号管理	zhàng hào guǎn lǐ	603
 账号类型	zhàng hào lèi xíng	333
 账号密码	zhàng hào mì mǎ	1476
 账号请求	zhàng hào qǐng qiú	153
-账号请求	zhàng hào qǐng qiú	4
 账号设置	zhàng hào shè zhì	616
 账号信息	zhàng hào xìn xī	765
 账号异常	zhàng hào yì cháng	531
@@ -1382971,10 +1383289,10 @@ sort: by_weight
 重要谋士	zhòng yào móu shì	31
 重要目标	zhòng yào mù biāo	314
 中药难喝	zhōng yào nán hē	99
-中药内调	zhōng yào nèi diào	3
 中药内服	zhōng yào nèi fú	558
 中腰内裤	zhōng yāo nèi kù	45
 重要内容	zhòng yào nèi róng	1382
+中药内调	zhōng yào nèi tiáo	3
 重要纽带	zhòng yào niǔ dài	57
 中药泡脚	zhōng yào pào jiǎo	554
 中药炮制	zhōng yào páo zhì	482
@@ -1389756,7 +1390074,6 @@ sort: by_weight
 专业的事	zhuān yè de shì	909
 专业等级	zhuān yè děng jí	387
 专业第一	zhuān yè dì yī	801
-专业调车	zhuān yè diào chē	45
 专业督导	zhuān yè dū dǎo	315
 专业度高	zhuān yè dù gāo	129
 专业对口	zhuān yè duì kǒu	2138
@@ -1389919,6 +1390236,7 @@ sort: by_weight
 专业所长	zhuān yè suǒ zhǎng	360
 专业特长	zhuān yè tè cháng	179
 专业提供	zhuān yè tí gōng	734
+专业调车	zhuān yè tiáo chē	45
 专业调剂	zhuān yè tiáo jì	141
 专业调解	zhuān yè tiáo jiě	387
 专业调配	zhuān yè tiáo pèi	338
@@ -1392386,7 +1392704,6 @@ sort: by_weight
 自动登录	zì dòng dēng lù	91
 自动电话	zì dòng diàn huà	423
 自动点胶	zì dòng diǎn jiāo	234
-自动调零	zì dòng diào líng	76
 自动定相	zì dòng dìng xiāng	45
 自动定心	zì dòng dìng xīn	153
 自动断电	zì dòng duàn diàn	760
@@ -1392618,6 +1392935,7 @@ sort: by_weight
 自动添加	zì dòng tiān jiā	684
 自动调焦	zì dòng tiáo jiāo	3
 自动调节	zì dòng tiáo jié	1287
+自动调零	zì dòng tiáo líng	76
 自动调频	zì dòng tiáo pín	261
 自动调平	zì dòng tiáo píng	274
 自动调温	zì dòng tiáo wēn	38
@@ -1407866,7 +1408184,6 @@ sort: by_weight
 卜朗克常数	bo lǎng kè cháng shù	10
 勃朗宁机枪	bó lǎng níng jī qiāng	10
 玻璃长绿斑	bō li cháng lǜ bān	10
-玻璃调合板	bō li diào hé bǎn	10
 波粒二重性	bō lì èr chóng xìng	10
 波粒二象性	bō lì èr xiàng xìng	12
 波利尼西亚	bō lì ní xī yà	10
@@ -1407874,6 +1408191,7 @@ sort: by_weight
 玻璃陶瓷冠	bō li táo cí guān	10
 玻璃体混浊	bō li tǐ hùn zhuó	10
 玻璃体积血	bō li tǐ jī xuè	10
+玻璃调合板	bō li tiáo hé bǎn	10
 玻利维亚国	bō lì wéi yà guó	10
 伯理玺天德	bó lǐ xǐ tiān dé	10
 玻璃纤维拍	bō lí xiān wéi pāi	10
@@ -1417374,12 +1417692,10 @@ sort: by_weight
 貂蝉和吕布	diāo chán hé lǚ bù	10
 雕虫非小技	diāo chóng fēi xiǎo jì	10
 吊带的设计	diào dài de shè jì	10
-调倒是调过	diào dào shì diào guò	10
 钓点的选择	diào diǎn de xuǎn zé	10
 吊顶的设计	diào dǐng de shè jì	10
 调度场算法	diào dù chǎng suàn fǎ	10
 调虎离山计	diào hǔ lí shān jì	10
-调疾饮食辨	diào jí yǐn shí biàn	10
 刁家坝水库	diāo jiā bà shuǐ kù	10
 凋零的牡丹	diāo líng de mǔ dān	10
 凋零的岁月	diāo líng de suì yuè	10
@@ -1417389,8 +1417705,6 @@ sort: by_weight
 雕牌洗洁精	diāo pái xǐ jié jīng	10
 雕牌洗手液	diāo pái xǐ shǒu yè	10
 雕牌洗衣液	diāo pái xǐ yī yè	10
-调脾清毒饮	diào pí qīng dú yǐn	10
-调荣活络饮	diào róng huó luò yǐn	10
 钓上来的鱼	diào shàng lái de yú	10
 吊水洞煤矿	diào shuǐ dòng méi kuàng	10
 屌丝的春天	diǎo sī de chūn tiān	10
@@ -1427357,7 +1427671,6 @@ sort: by_weight
 硅化构造岩	guī huà gòu zào yán	10
 规划和管理	guī huà hé guǎn lǐ	10
 规划和建设	guī huà hé jiàn shè	10
-规划和建设	guī huà hé jiàn shè	10
 规划和目标	guī huà hé mù biāo	10
 规划和设计	guī huà hé shè jì	10
 归化和异化	guī huà hé yì huà	10
@@ -1427368,7 +1427681,6 @@ sort: by_weight
 贵花田光司	guì huā tián guāng sī	10
 桂花条头糕	guì huā tiáo tóu gāo	10
 规划与建设	guī huà yǔ jiàn shè	10
-规划与设计	guī huà yǔ shè jì	10
 规划与设计	guī huà yǔ shè jì	10
 归化与异化	guī huà yǔ yì huà	10
 归化运动员	guī huà yùn dòng yuán	10
@@ -1427399,7 +1427711,6 @@ sort: by_weight
 规律的睡眠	guī lǜ de shuì mián	10
 规律的饮食	guī lǜ de yǐn shí	10
 规律的运动	guī lǜ de yùn dòng	10
-规律的作息	guī lǜ de zuò xī	10
 规律的作息	guī lǜ de zuò xī	10
 鬼马砵砵车	guǐ mǎ bō bō chē	10
 鬼马黄巴士	guǐ mǎ huáng bā shì	10
@@ -1429208,7 +1429519,6 @@ sort: by_weight
 合痕不变量	hé hén bú biàn liàng	10
 合痕不变式	hé hén bú biàn shì	10
 褐红背岩鹨	hè hóng bèi yán liù	10
-河湖管理处	hé hú guǎn lǐ chù	10
 河湖管理处	hé hú guǎn lǐ chù	10
 和呼和浩特	hé hū hé hào tè	10
 合乎经济原	hé hū jīng jì yuán	10
@@ -1440924,7 +1441234,6 @@ sort: by_weight
 课业负担重	kè yè fù dān zhòng	10
 可一不可再	kě yī bù kě zài	10
 刻意的安排	kè yì de ān pái	10
-可以调素琴	kě yǐ diào sù qín	10
 可移动磁盘	kě yí dòng cí pán	10
 可移动媒体	kě yí dòng méi tǐ	10
 可移动设备	kě yí dòng shè bèi	10
@@ -1440942,6 +1441251,7 @@ sort: by_weight
 可以收藏哦	kě yǐ shōu cáng ó	10
 可以说说吗	kě yǐ shuō shuō ma	10
 可以算的上	kě yǐ suàn de shàng	10
+可以调素琴	kě yǐ tiáo sù qín	10
 可以投稿的	kě yǐ tóu gǎo de	10
 可以慰风尘	kě yǐ wèi fēng chén	10
 可以为师矣	kě yǐ wèi shī yǐ	10
@@ -1447778,7 +1448088,7 @@ sort: by_weight
 民族主义党	mín zú zhǔ yì dǎng	10
 民族主义者	mín zú zhǔ yì zhě	10
 命案十三宗	mìng àn shí sān zōng	10
-明暗五调子	míng àn wǔ diào zi	10
+明暗五调子	míng àn wǔ diào zǐ	10
 明暗造型法	míng àn zào xíng fǎ	10
 明摆着的事	míng bǎi zhe de shì	10
 明报出版社	míng bào chū bǎn shè	10
@@ -1451205,7 +1451515,6 @@ sort: by_weight
 碰都不能碰	pèng dōu bù néng pèng	10
 鹏飞九万里	péng fēi jiǔ wàn lǐ	10
 澎湖北甲宫	péng hú běi jiǎ gōng	10
-棚户区改造	péng hù qū gǎi zào	10
 棚户区改造	péng hù qū gǎi zào	10
 彭加莱代数	péng jiā lái dài shù	12
 彭家山战斗	péng jiā shān zhàn dòu	10
@@ -1460962,7 +1461271,6 @@ sort: by_weight
 实干再冲锋	shí gàn zài chōng fēng	10
 实干者实惠	shí gàn zhě shí huì	10
 石膏打磨机	shí gāo dǎ mó jī	10
-石膏调切刀	shí gāo diào qiē dāo	10
 石膏各六两	shí gāo gè liù liǎng	10
 石膏几何体	shí gāo jǐ hé tǐ	10
 市高级中学	shì gāo jí zhōng xué	10
@@ -1460970,6 +1461278,7 @@ sort: by_weight
 式高射机枪	shì gāo shè jī qiāng	10
 石膏十二枚	shí gāo shí èr méi	10
 市高速公路	shì gāo sù gōng lù	10
+石膏调切刀	shí gāo tiáo qiē dāo	10
 石膏震荡机	shí gāo zhèn dàng jī	10
 史高治叔叔	shǐ gāo zhì shū shu	10
 诗歌爱好者	shī gē ài hào zhě	10
@@ -1461616,7 +1461925,6 @@ sort: by_weight
 适量的水分	shì liàng de shuǐ fèn	10
 适量的温水	shì liàng de wēn shuǐ	10
 适量的香油	shì liàng de xiāng yóu	10
-适量的运动	shì liàng de yùn dòng	10
 适量的运动	shì liàng de yùn dòng	10
 适量的脂肪	shì liàng de zhī fáng	10
 矢量发动机	shǐ liàng fā dòng jī	10
@@ -1467800,19 +1468108,31 @@ sort: by_weight
 天助自助者	tiān zhù zì zhù zhě	10
 天字第一号	tiān zì dì yī hào	10
 天子坐明堂	tiān zǐ zuò míng táng	10
+调保温时间	tiáo bǎo wēn shí jiān	10
 挑出合适的	tiāo chū hé shì de	10
 跳出五行外	tiào chū wǔ xíng wài	10
+调存储深度	tiáo cún chǔ shēn dù	10
+调大灯高度	tiáo dà dēng gāo dù	10
 跳到另一个	tiào dào lìng yí gè	10
+调倒是调过	tiáo dào shì tiáo guò	10
 跳倒是跳过	tiào dào shì tiào guò	10
 跳得很好啊	tiào de hěn hǎo a	10
 跳得很好吧	tiào de hěn hǎo ba	10
 条凳座谈会	tiáo dèng zuò tán huì	10
 挑逗的眼神	tiǎo dòu de yǎn shén	10
 条顿堡森林	tiáo dùn bǎo sēn lín	10
+调反应温度	tiáo fǎn yìng wēn dù	10
+调感光度值	tiáo gǎn guāng dù zhí	10
+调钢水温度	tiáo gāng shuǐ wēn dù	10
 跳高运动员	tiào gāo yùn dòng yuán	10
+调固化时间	tiáo gù huà shí jiān	10
+调固化温度	tiáo gù huà wēn dù	10
+调焊枪角度	tiáo hàn qiāng jiǎo dù	10
 调好的料汁	tiáo hǎo de liào zhī	10
 调和优函数	tiáo hé yōu hán shù	10
 跳火山的人	tiào huǒ shān de rén	10
+调机床原点	tiáo jī chuáng yuán diǎn	10
+调疾饮食辨	tiáo jí yǐn shí biàn	10
 条件反射般	tiáo jiàn fǎn shè bān	10
 跳涧虎陈达	tiào jiàn hǔ chén dá	10
 条件性事件	tiáo jiàn xìng shì jiàn	10
@@ -1467820,6 +1468140,7 @@ sort: by_weight
 条件允许时	tiáo jiàn yǔn xǔ shí	10
 调解过程中	tiáo jiě guò chéng zhōng	10
 调节和控制	tiáo jié hé kòng zhì	10
+调解码参数	tiáo jiě mǎ cān shù	10
 调解委员会	tiáo jiě wěi yuán huì	10
 调解协议书	tiáo jiě xié yì shū	10
 调解心理学	tiáo jiě xīn lǐ xué	10
@@ -1467827,35 +1468148,60 @@ sort: by_weight
 调经化瘀丸	tiáo jīng huà yū wán	10
 调经活血片	tiáo jīng huó xuè piàn	10
 调经健胃丸	tiáo jīng jiàn wèi wán	10
+调镜头焦距	tiáo jìng tóu jiāo jù	10
 调侃归调侃	tiáo kǎn guī tiáo kǎn	10
+调控制周期	tiáo kòng zhì zhōu qī	10
 条款和条件	tiáo kuǎn hé tiáo jiàn	10
 条款及条件	tiáo kuǎn jí tiáo jiàn	10
 条款及细则	tiáo kuǎn jí xì zé	10
 条款与条件	tiáo kuǎn yǔ tiáo jiàn	10
 跳了一支舞	tiào le yì zhī wǔ	10
+调冷冻水量	tiáo lěng dòng shuǐ liàng	10
+调冷凝温度	tiáo lěng níng wēn dù	10
+调冷凝压力	tiáo lěng níng yā lì	10
+调冷却水量	tiáo lěng què shuǐ liàng	10
+调冷却速度	tiáo lěng què sù dù	10
 调理性粘连	tiáo lǐ xìng zhān lián	10
+调连铸拉速	tiáo lián zhù lā sù	10
 条目的大小	tiáo mù dì dà xiǎo	10
+调喷淋水量	tiáo pēn lín shuǐ liàng	10
+调脾清毒饮	tiáo pí qīng dú yǐn	10
 调皮又灵敏	tiáo pí yòu líng mǐn	10
+调启动电压	tiáo qǐ dòng diàn yā	10
 挑起了大梁	tiāo qǐ le dà liáng	10
 跳棋类游戏	tiào qí lèi yóu xì	10
 条鳍鱼总纲	tiáo qí yú zǒng gāng	10
 调琴啜茗图	tiáo qín chuò míng tú	10
+调燃气压力	tiáo rán qì yā lì	10
+调燃油压力	tiáo rán yóu yā lì	10
+调热输入量	tiáo rè shū rù liàng	10
+调荣活络饮	tiáo róng huó luò yǐn	10
+调溶液浓度	tiáo róng yè nóng dù	10
 调入少许盐	tiáo rù shǎo xǔ yán	10
 挑软柿子捏	tiāo ruǎn shì zi niē	10
+调生成长度	tiáo shēng chéng cháng dù	10
 挑食的孩子	tiāo shí de hái zi	10
 调试和测试	tiáo shì hé cè shì	10
 调试和维护	tiáo shì hé wéi hù	10
+调损失权重	tiáo sǔn shī quán zhòng	10
+调塔顶压力	tiáo tǎ dǐng yā lì	10
+调塔釜温度	tiáo tǎ fǔ wēn dù	10
 挑剔的目光	tiāo ti de mù guāng	10
 挑剔的味蕾	tiāo ti de wèi lěi	10
 挑剔的眼光	tiāo ti de yǎn guāng	10
 条条大路通	tiáo tiáo dà lù tōng	10
 迢迢牵牛星	tiáo tiáo qiān niú xīng	10
+调通带宽度	tiáo tōng dài kuān dù	10
+调瞳孔距离	tiáo tóng kǒng jù lí	10
+调通信速率	tiáo tōng xìn sù lǜ	10
+调推理参数	tiáo tuī lǐ cān shù	10
 调味面制品	tiáo wèi miàn zhì pǐn	10
 条纹的衬衫	tiáo wén de chèn shān	10
 条纹的设计	tiáo wén de shè jì	10
 条纹二须鲃	tiáo wén èr xū bā	10
 条纹鸡笼鲳	tiáo wén jī lóng chāng	10
 条纹裸鱼丹	tiáo wén luǒ yú dān	10
+调稳态误差	tiáo wěn tài wù chā	10
 条纹原海豚	tiáo wén yuán hǎi tún	10
 条纹长斑岩	tiáo wén zhǎng bān yán	10
 条纹状苔藓	tiáo wén zhuàng tái xiǎn	10
@@ -1467874,6 +1468220,7 @@ sort: by_weight
 调谐放大器	tiáo xié fàng dà qì	10
 条修正议案	tiáo xiū zhèng yì àn	10
 挑选型抽检	tiāo xuǎn xíng chōu jiǎn	10
+调学习步长	tiáo xué xí bù cháng	10
 条叶弓翅芹	tiáo yè gōng chì qín	10
 跳也没跳过	tiào yě méi tiào guò	10
 条右旋膛线	tiáo yòu xuán táng xiàn	10
@@ -1467900,12 +1468247,18 @@ sort: by_weight
 调整的空间	tiáo zhěng de kōng jiān	10
 调整的原因	tiáo zhěng de yuán yīn	10
 调整饵水比	tiáo zhěng ěr shuǐ bǐ	10
+调蒸发温度	tiáo zhēng fā wēn dù	10
+调蒸发压力	tiáo zhēng fā yā lì	10
 调整粉水比	tiáo zhěng fěn shuǐ bǐ	10
 调整和升级	tiáo zhěng hé shēng jí	10
 调整和适应	tiáo zhěng hé shì yìng	10
 调整和优化	tiáo zhěng hé yōu huà	10
 调整型抽检	tiáo zhěng xíng chōu jiǎn	10
 调制与解调	tiáo zhì yǔ jiě tiáo	10
+调纸张张力	tiáo zhǐ zhāng zhāng lì	10
+调轴向间隙	tiáo zhóu xiàng jiàn xì	10
+调装配间隙	tiáo zhuāng pèi jiàn xì	10
+调阻带宽度	tiáo zǔ dài kuān dù	10
 铁板打翘嘴	tiě bǎn dǎ qiào zuǐ	10
 铁背山山城	tiě bèi shān shān chéng	10
 铁臂膊蔡福	tiě bì bó cài fú	10
@@ -1475085,7 +1475438,7 @@ sort: by_weight
 相对同淀论	xiāng duì tóng diàn lùn	10
 相对透射比	xiāng duì tòu shè bǐ	10
 相对重力值	xiāng duì zhòng lì zhí	10
-相对坐调笙	xiāng duì zuò diào shēng	10
+相对坐调笙	xiāng duì zuò tiáo shēng	10
 湘鄂赣边区	xiāng è gàn biān qū	10
 湘鄂西苏区	xiāng è xī sū qū	10
 香二翅豆木	xiāng èr chì dòu mù	10
@@ -1485247,7 +1485600,6 @@ sort: by_weight
 鱼店音乐人	yú diàn yīn yuè rén	10
 鱼钓岛灯塔	yú diào dǎo dēng tǎ	10
 玉雕工作室	yù diāo gōng zuò shì	10
-预调鸡尾酒	yù diào jī wěi jiǔ	10
 与订单不符	yǔ dìng dān bù fú	10
 预订的酒店	yù dìng de jiǔ diàn	10
 御定全唐诗	yù dìng quán táng shī	10
@@ -1485690,6 +1486042,7 @@ sort: by_weight
 羽田健太郎	yǔ tián jiàn tài láng	10
 羽田美智子	yǔ tián měi zhì zǐ	10
 羽田雄一郎	yǔ tián xióng yī láng	10
+预调鸡尾酒	yù tiáo jī wěi jiǔ	10
 欲跳楼轻生	yù tiào lóu qīng shēng	10
 虞廷十六字	yú tíng shí liù zì	10
 宇通工业园	yǔ tōng gōng yè yuán	10
@@ -1487676,7 +1488029,7 @@ sort: by_weight
 绽放的烟花	zhàn fàng de yān huā	10
 绽放的樱花	zhàn fàng de yīng huā	10
 战歌指挥官	zhàn gē zhǐ huī guān	10
-粘固粉调刀	zhān gù fěn diào dāo	10
+粘固粉调刀	zhān gù fěn tiáo dāo	10
 战国大合战	zhàn guó dà hé zhàn	10
 战国风云儿	zhàn guó fēng yún ér	10
 战国鬼才传	zhàn guó guǐ cái zhuàn	10
@@ -1489518,7 +1489871,7 @@ sort: by_weight
 指导和规范	zhǐ dǎo hé guī fàn	10
 指导和监督	zhǐ dǎo hé jiān dū	10
 指导和培训	zhǐ dǎo hé péi xùn	10
-指导和协调	zhǐ dǎo hé xié diào	10
+指导和协调	zhǐ dǎo hé xié tiáo	10
 指导和协助	zhǐ dǎo hé xié zhù	10
 指导和支持	zhǐ dǎo hé zhī chí	10
 知道和了解	zhī dào hú le jiě	10
@@ -1492652,7 +1493005,6 @@ sort: by_weight
 自己的孩子	zì jǐ de hái zi	10
 自己的计划	zì jǐ de jì huà	10
 自己的节奏	zì jǐ de jié zòu	10
-自己的节奏	zì jǐ de jié zòu	10
 自己的角色	zì jǐ de jué sè	10
 自己的军队	zì jǐ de jūn duì	10
 自己的空间	zì jǐ de kōng jiān	10
@@ -1493591,7 +1493943,7 @@ sort: by_weight
 组织和管理	zǔ zhī hé guǎn lǐ	10
 组织和企业	zǔ zhī hé qǐ yè	10
 组织和人员	zǔ zhī hé rén yuán	10
-组织和协调	zǔ zhī hé xié diào	10
+组织和协调	zǔ zhī hé xié tiáo	10
 组织和制度	zǔ zhī hé zhì dù	10
 组织化程度	zǔ zhī huà chéng dù	10
 组织培养油	zǔ zhī péi yǎng yóu	10
@@ -1502457,7 +1502809,7 @@ sort: by_weight
 冬季援助事业	dōng jì yuán zhù shì yè	10
 动机增强疗法	dòng jī zēng qiáng liáo fǎ	10
 东建世纪广场	dōng jiàn shì jì guǎng chǎng	10
-冻胶型调剖剂	dòng jiāo xíng diào pōu jì	12
+冻胶型调剖剂	dòng jiāo xíng tiáo pōu jì	12
 冻结被执行人	dòng jié bèi zhí xíng rén	10
 东京海上日动	dōng jīng hǎi shàng rì dòng	10
 动科动医学院	dòng kē dòng yī xué yuàn	10
@@ -1529368,7 +1529720,6 @@ sort: by_weight
 天气逐渐变凉	tiān qì zhú jiàn biàn liáng	10
 天青色等烟雨	tiān qīng sè děng yān yǔ	10
 天然本底辐射	tiān rán běn dǐ fú shè	10
-天然调湿因子	tiān rán diào shī yīn zǐ	10
 天然核反应堆	tiān rán hé fǎn yìng duī	10
 天然核反应炉	tiān rán hé fǎn yìng lú	10
 天然气处理厂	tiān rán qì chǔ lǐ chǎng	10
@@ -1529379,6 +1529730,7 @@ sort: by_weight
 天然气热裂解	tiān rán qì rè liè jiě	12
 天然气引射器	tiān rán qì yǐn shè qì	12
 天然热流量法	tiān rán rè liú liàng fǎ	10
+天然调湿因子	tiān rán tiáo shī yīn zǐ	10
 天然橡胶产业	tiān rán xiàng jiāo chǎn yè	10
 天然橡胶价格	tiān rán xiàng jiāo jià gé	10
 天然橡胶期货	tiān rán xiàng jiāo qī huò	10
@@ -1548810,8 +1549162,6 @@ sort: by_weight
 掉皮掉肉不掉队	diào pí diào ròu bú diào duì	10
 貂裘换酒也堪豪	diāo qiú huàn jiǔ yě kān háo	10
 吊死在一棵树上	diào sǐ zài yì kē shù shàng	10
-调胃承气硝黄草	diào wèi chéng qì xiāo huáng cǎo	10
-调胃和中此方宜	diào wèi hé zhōng cǐ fāng yí	10
 钓鱼岛撞船事件	diào yú dǎo zhuàng chuán shì jiàn	10
 跌宕起伏的故事	diē dàng qǐ fú de gù shi	10
 跌宕起伏的剧情	diē dàng qǐ fú de jù qíng	10
@@ -1550014,7 +1550364,7 @@ sort: by_weight
 肥瑞的疯狂日记	féi ruì de fēng kuáng rì jì	10
 飞上枝头变凤凰	fēi shàng zhī tóu biàn fèng huáng	10
 飞上枝头当凤凰	fēi shàng zhī tóu dāng fèng huáng	10
-肺肾两调金水生	fèi shèn liǎng diào jīn shuǐ shēng	10
+肺肾两调金水生	fèi shèn liǎng tiáo jīn shuǐ shēng	10
 非生物催眠喇叭	fēi shēng wù cuī mián lǎ bā	10
 废石堆形成方法	fèi shí duī xíng chéng fāng fǎ	10
 非首都功能疏解	fēi shǒu dū gōng néng shū jiě	10
@@ -1550729,7 +1551079,7 @@ sort: by_weight
 复兴科摩罗大会	fù xīng kē mó luó dà huì	10
 复兴路上工作室	fù xīng lù shàng gōng zuò shì	10
 阜兴泰高速公路	fù xīng tài gāo sù gōng lù	10
-夫婿调酥绮窗下	fū xù diào sū qǐ chuāng xià	10
+夫婿调酥绮窗下	fū xù tiáo sū qǐ chuāng xià	10
 富阳客运中心站	fù yáng kè yùn zhōng xīn zhàn	10
 趺阳脉紧为伤脾	fū yáng mài jǐn wéi shāng pí	10
 俯仰随人亦可怜	fǔ yǎng suí rén yì kě lián	10
@@ -1552891,7 +1553241,7 @@ sort: by_weight
 监护病房床位费	jiān hù bìng fáng chuáng wèi fèi	10
 煎加灯草痛淋蠲	jiān jiā dēng cǎo tòng lín juān	10
 煎加姜枣表兼里	jiān jiā jiāng zǎo biǎo jiān lǐ	10
-煎加姜枣调营卫	jiān jiā jiāng zǎo diào yíng wèi	10
+煎加姜枣调营卫	jiān jiā jiāng zǎo tiáo yíng wèi	10
 煎加姜枣益心脾	jiān jiā jiāng zǎo yì xīn pí	10
 煎加生姜与乌梅	jiān jiā shēng jiāng yǔ wū méi	10
 拣尽寒枝不肯栖	jiǎn jìn hán zhī bù kěn qī	10
@@ -1552933,7 +1553283,7 @@ sort: by_weight
 江上秋风动客情	jiāng shàng qiū fēng dòng kè qíng	10
 江水流春去欲尽	jiāng shuǐ liú chūn qù yù jìn	10
 江潭落月复西斜	jiāng tán luò yuè fù xī xié	10
-姜汤调服止嗽频	jiāng tāng diào fú zhǐ sòu pín	10
+姜汤调服止嗽频	jiāng tāng tiáo fú zhǐ sòu pín	10
 江天一色无纤尘	jiāng tiān yí sè wú xiān chén	10
 僵卧孤村不自哀	jiāng wò gū cūn bú zì āi	10
 酱油战士龟甲男	jiàng yóu zhàn shì guī jiǎ nán	10
@@ -1552979,7 +1553329,7 @@ sort: by_weight
 结合自己的经历	jié hé zì jǐ de jīng lì	10
 结合自己的兴趣	jié hé zì jǐ de xìng qù	10
 结婚是人生大事	jié hūn shì rén shēng dà shì	10
-解肌发表调营卫	jiě jī fā biǎo diào yíng wèi	10
+解肌发表调营卫	jiě jī fā biǎo tiáo yíng wèi	10
 接近角和离去角	jiē jìn jiǎo hé lí qù jiǎo	10
 接近角与离去角	jiē jìn jiǎo yǔ lí qù jiǎo	10
 接近天空的地方	jiē jìn tiān kōng de dì fāng	10
@@ -1554129,7 +1554479,7 @@ sort: by_weight
 农产品生产质量	nóng chǎn pǐn shēng chǎn zhì liàng	10
 浓氯化钠注射液	nóng lǜ huà nà zhù shè yè	10
 农民的生活质量	nóng mín de shēng huó zhì liàng	10
-浓磨煎服调滞气	nóng mó jiān fú diào zhì qì	10
+浓磨煎服调滞气	nóng mó jiān fú tiáo zhì qì	10
 农业转基因生物	nóng yè zhuǎn jī yīn shēng wù	10
 农业专业合作社	nóng yè zhuān yè hé zuò shè	10
 农银中小盘股票	nóng yín zhōng xiǎo pán gǔ piào	10
@@ -1555868,6 +1556218,8 @@ sort: by_weight
 调经解郁清热着	tiáo jīng jiě yù qīng rè zhe	10
 迢迢不断如春水	tiáo tiáo bú duàn rú chūn shuǐ	10
 条陀堡森林战役	tiáo tuó bǎo sēn lín zhàn yì	10
+调胃承气硝黄草	tiáo wèi chéng qì xiāo huáng cǎo	10
+调胃和中此方宜	tiáo wèi hé zhōng cǐ fāng yí	10
 铁达尼盐单胞菌	tiě dá ní yán dān bāo jūn	10
 铁骑突出刀枪鸣	tiě jì tū chū dāo qiāng míng	10
 铁甲长戈死未忘	tiě jiǎ cháng gē sǐ wèi wàng	10
@@ -1557649,7 +1558001,7 @@ sort: by_weight
 枣仁安神口服液	zǎo rén ān shén kǒu fú yè	10
 燥湿运脾除胀满	zào shī yùn pí chú zhàng mǎn	10
 早岁那知世事艰	zǎo suì nà zhī shì shì jiān	10
-枣汤调服益脾神	zǎo tāng diào fú yì pí shén	10
+枣汤调服益脾神	zǎo tāng tiáo fú yì pí shén	10
 早有蜻蜓立上头	zǎo yǒu qīng tíng lì shàng tóu	10
 则腹满肠鸣相逐	zé fù mǎn cháng míng xiāng zhú	10
 择其善者而从之	zé qí shàn zhě ér cóng zhī	10
@@ -1557677,7 +1558029,7 @@ sort: by_weight
 债券收益率曲线	zhài quàn shōu yì lǜ qū xiàn	10
 占察善恶业报经	zhàn chá shàn è yè bào jīng	10
 战地黄花分外香	zhàn dì huáng huā fèn wài xiāng	10
-粘固粉玻璃调板	zhān gù fěn bō li diào bǎn	10
+粘固粉玻璃调板	zhān gù fěn bō li tiáo bǎn	10
 战甲车发展中心	zhàn jiǎ chē fā zhǎn zhōng xīn	10
 詹诺托克罗斯蒂	zhān nuò tuō kè luó sī dì	10
 战士军前半死生	zhàn shì jūn qián bàn sǐ shēng	10
