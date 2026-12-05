@@ -268,6 +268,7 @@ abbrev_phrase:
 # 中文、英文、数字、符号等混合词汇
 wanxiang_english:
   dictionary: $wanxiang_english
+  prism: $key26
   user_dict: en
   enable_completion: true
   enable_sentence: false
@@ -576,14 +577,15 @@ build:
   $wanxiang_english:
     type: dictionary
     prism:
-      - derive|^(.{1,3})$|$1/|
-      - derive/[.]//
-      - derive/[+]//
-      - derive/[-]//
-      - derive/^.+$/\L$0/
-      - derive/^.+$/\U$0/
-      - derive/^./\U$0/
-      - derive/^([a-z]{2})/\U$1/
+      $key26:
+        - derive|^(.{1,3})$|$1/|
+        - derive/[.]//
+        - derive/[+]//
+        - derive/[-]//
+        - derive/^.+$/\L$0/
+        - derive/^.+$/\U$0/
+        - derive/^./\U$0/
+        - derive/^([a-z]{2})/\U$1/
   $wanxiang_abbrev:
     type: dictionary
     prism:
