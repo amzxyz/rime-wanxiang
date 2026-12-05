@@ -2753,7 +2753,6 @@ sort: by_weight
 掰直	bāi;fb zhí;fh	136
 柏枝	bǎi;mp zhī;mf	133
 白值	bái;pl zhí;rf	30
-摆置	bǎi;fs zhì;sh	10
 摆制	bǎi;fs zhì;po	10
 白种	bái;pl zhǒng;ek	232
 百种	bǎi;hl zhǒng;ek	138
@@ -3276,8 +3275,9 @@ sort: by_weight
 板刷	bǎn;mp shuā;so	116
 半衰	bàn;ds shuāi;wd	25
 办税	bàn;ld shuì;ed	2050
+半睡	bàn;ds shuì;lp	848
+搬水	bān;fv shuǐ;ud	515
 版税	bǎn;pp shuì;ed	436
-半睡	bàn;ds shuì;lp	348
 半水	bàn;ds shuǐ;ud	278
 半死	bàn;ds sǐ;hv	1108
 拌蒜	bàn;fd suàn;cx	75
@@ -7347,7 +7347,6 @@ sort: by_weight
 边饰	biān;lz shì;sp	22
 变石	biàn;wy shí;bk	17
 辩识	biàn;wa shí;ak	13
-扁食	biǎn;dc shí;rd	10
 变瘦	biàn;wy shòu;zy	939
 辩手	biàn;wa shǒu;fs	536
 变数	biàn;wy shù;jw	3181
@@ -7570,7 +7569,6 @@ sort: by_weight
 编纂	biān;id zuǎn;gi	1978
 扁钻	biǎn;dc zuān;js	40
 扁嘴	biǎn;dc zuǐ;ks	44
-扁嘴	biǎn;dc zuǐ;ks	10
 边做	biān;lz zuò;rf	521
 变做	biàn;wy zuò;rf	398
 变作	biàn;wy zuò;rp	318
@@ -13510,7 +13508,6 @@ sort: by_weight
 长池	cháng;pd chí;uv	46
 长虫	cháng;pd chóng;od	248
 肠虫	cháng;yv chóng;od	223
-长虫	cháng;pd chóng;od	10
 唱酬	chàng;kl chóu;sd	19
 长处	cháng;pd chù;wd	4418
 常出	cháng;sj chū;vs	3849
@@ -17611,6 +17608,7 @@ sort: by_weight
 出典	chū;vs diǎn;sb	160
 除掉	chú;er diào;fs	3727
 出掉	chū;vs diào;fs	992
+楚调	chǔ;mr diào;ap	20
 出碟	chū;vs dié;bc	554
 初定	chū;do dìng;br	220
 触顶	chù;go dǐng;hh	209
@@ -17941,7 +17939,6 @@ sort: by_weight
 除汽	chú;er qì;up	96
 出汽	chū;vs qì;up	58
 除漆	chú;er qī;um	43
-出奇	chū;vs qí;ls	10
 出钱	chū;vs qián;jh	7206
 出前	chū;vs qián;do	125
 出千	chū;vs qiān;pf	100
@@ -18182,7 +18179,6 @@ sort: by_weight
 初阳	chū;do yáng;el	77
 除氧	chú;er yǎng;ps	61
 初样	chū;do yàng;md	43
-出样	chū;vs yàng;md	10
 除妖	chú;er yāo;np	116
 出窑	chū;vs yáo;bg	110
 初夜	chū;do yè;wd	273
@@ -19721,7 +19717,6 @@ sort: by_weight
 词调	cí;av diào;ap	429
 瓷雕	cí;dd diāo;pr	386
 慈鲷	cí;dx diāo;gp	89
-次调	cì;dg diào;ap	84
 磁碟	cí;bd dié;bc	69
 瓷碟	cí;dd dié;bc	66
 雌蝶	cí;sr dié;oc	62
@@ -22956,7 +22951,6 @@ sort: by_weight
 殆尽	dài;hi jìn;sd	1774
 带进	dài;cj jìn;hz	876
 带筋	dài;cj jīn;gl	334
-带劲	dài;cj jìn;vl	10
 戴镜	dài;fb jìng;jw	367
 带酒	dài;cj jiǔ;us	1120
 带句	dài;cj jù;bk	102
@@ -25137,7 +25131,6 @@ sort: by_weight
 得解	de;rl jiě;go	1148
 得紧	dé;rl jǐn;si	1300
 得劲	dé;rl jìn;vl	954
-得劲	dé;rl jìn;vl	10
 得救	dé;rl jiù;hw	1209
 得就	dé;rl jiù;wh	1088
 德军	dé;rf jūn;dc	6296
@@ -27219,12 +27212,9 @@ sort: by_weight
 电钻	diàn;lv zuàn;js	537
 点钻	diǎn;sq zuān;js	74
 屌啊	diǎo;sj a;ke	72
-调矮	diào;ap ǎi;pe	62
 掉把	diào;fs bǎ;fv	37
-调摆	diào;ap bǎi;fs	48
 雕版	diāo;pr bǎn;pp	264
 调班	diào;ap bān;wd	100
-调版	diào;ap bǎn;pp	43
 掉板	diào;fs bǎn;mp	10
 掉磅	diào;fs bàng;bw	52
 碉堡	diāo;bp bǎo;rt	1168
@@ -27249,10 +27239,8 @@ sort: by_weight
 貂蝉	diāo;po chán;od	7775
 钓场	diào;jb chǎng;tv	9
 吊车	diào;kj chē;cs	543
-调车	diào;ap chē;cs	489
 掉秤	diào;fs chèng;eh	342
 雕成	diāo;pr chéng;hd	106
-调秤	diào;ap chèng;eh	46
 吊秤	diào;kj chèng;eh	32
 雕虫	diāo;pr chóng;od	711
 叼虫	diāo;kv chóng;od	31
@@ -27272,12 +27260,10 @@ sort: by_weight
 掉袋	diào;fs dài;rd	43
 掉带	diào;fs dài;cj	30
 调档	diào;ap dàng;ms	392
-调挡	diào;ap dǎng;fs	62
 掉档	diào;fs dàng;ms	62
 掉到	diào;fs dào;ho	5737
 钓到	diào;jb dào;ho	3447
 吊到	diào;kj dào;ho	401
-调刀	diào;ap dāo;oo	40
 掉的	diào;fs de;pb	5231
 雕的	diāo;pr de;pb	690
 掉得	diào;fs de;rl	270
@@ -27312,7 +27298,6 @@ sort: by_weight
 钓费	diào;jb fèi;gb	54
 掉粉	diào;fs fěn;jb	631
 掉分	diào;fs fēn;bo	562
-调锋	diào;ap fēng;jw	29
 掉锋	diào;fs fēng;jw	29
 钓浮	diào;jb fú;up	54
 掉盖	diào;fs gài;dh	37
@@ -27324,26 +27309,23 @@ sort: by_weight
 调岗	diào;ap gǎng;gc	813
 吊杠	diào;kj gàng;mh	131
 吊高	diào;kj gāo;wk	531
-调个	diào;ap gè;rs	1161
+调个	diào;ap gè;rs	1211
 掉个	diào;fs gè;rs	1103
-掉格	diào;fs gé;mw	1045
-钓个	diào;jb gè;rs	813
+掉格	diào;fs gé;mw	510
+钓个	diào;jb gè;rs	413
 刁哥	diāo;vh gē;hs	338
 掉跟	diào;fs gēn;zx	81
 雕工	diāo;pr gōng;hh	138
 雕弓	diāo;pr gōng;gv	124
-调攻	diào;ap gōng;hw	35
 钓钩	diào;jb gōu;jb	78
 吊钩	diào;kj gōu;jb	74
 掉沟	diào;fs gōu;ub	20
-调鼓	diào;ap gǔ;tf	72
 吊古	diào;kj gǔ;fk	22
 吊挂	diào;kj guà;ft	170
 掉光	diào;fs guāng;sv	270
 吊柜	diào;kj guì;mh	1495
 吊诡	diào;kj guǐ;ag	1117
 吊轨	diào;kj guǐ;cp	407
-调柜	diào;ap guì;mh	64
 掉过	diào;fs guò;cz	352
 吊锅	diào;kj guō;jk	334
 调过	diào;ap guò;cz	317
@@ -27360,11 +27342,9 @@ sort: by_weight
 掉换	diào;fs huàn;fg	328
 调回	diào;ap huí;sk	1130
 掉灰	diào;fs huī;hq	78
-调灰	diào;ap huī;hq	33
 掉魂	diào;fs hún;hp	35
 调货	diào;ap huò;rb	251
 钓获	diào;jb huò;cd	238
-调火	diào;ap huǒ;qr	226
 吊货	diào;kj huò;rb	64
 掉货	diào;fs huò;rb	38
 调集	diào;ap jí;rm	964
@@ -27377,7 +27357,6 @@ sort: by_weight
 吊架	diào;kj jià;lm	594
 掉甲	diào;fs jiǎ;ls	74
 雕件	diāo;pr jiàn;rp	885
-调碱	diào;ap jiǎn;bh	129
 掉肩	diào;fs jiān;dy	30
 掉桨	diào;fs jiǎng;dm	38
 掉角	diào;fs jiǎo;gs	896
@@ -27409,8 +27388,6 @@ sort: by_weight
 掉坑	diào;fs kēng;tw	543
 钓坑	diào;jb kēng;tw	54
 吊孔	diào;kj kǒng;zv	28
-调孔	diào;ap kǒng;zv	20
-调口	diào;ap kǒu;kh	62
 掉扣	diào;fs kòu;fk	43
 吊扣	diào;kj kòu;fk	3
 调库	diào;ap kù;xc	100
@@ -27419,7 +27396,6 @@ sort: by_weight
 吊兰	diào;kj lán;dh	232
 吊篮	diào;kj lán;gh	188
 雕栏	diāo;pr lán;md	150
-调蓝	diào;ap lán;ch	129
 调栏	diào;ap lán;md	63
 掉了	diào;fs le;vs	17078
 调了	diào;ap le;vs	1909
@@ -27429,7 +27405,6 @@ sort: by_weight
 掉泪	diào;fs lèi;ul	276
 调类	diào;ap lèi;jl	248
 调离	diào;ap lí;wd	659
-调历	diào;ap lì;hl	48
 吊粒	diào;kj lì;jw	43
 掉粒	diào;fs lì;jw	43
 掉链	diào;fs liàn;jc	135
@@ -27438,7 +27413,6 @@ sort: by_weight
 掉鳞	diào;fs lín;gj	100
 凋零	diāo;dp líng;yd	2948
 调令	diào;ap lìng;rd	213
-调零	diào;ap líng;yd	170
 雕翎	diāo;pr líng;rv	136
 钓灵	diào;jb líng;xq	54
 吊龙	diào;kj lóng;hd	914
@@ -27452,10 +27426,7 @@ sort: by_weight
 凋落	diāo;dp luò;cu	386
 调氯	diào;ap lǜ;pu	46
 掉率	diào;fs lǜ;wf	28
-调麻	diào;ap má;xm	58
-调码	diào;ap mǎ;bv	30
 掉麦	diào;fs mài;qw	53
-调麦	diào;ap mài;qw	53
 刁蛮	diāo;vh mán;wo	229
 屌毛	diǎo;sj máo;pv	713
 掉毛	diào;fs máo;pv	113
@@ -27466,10 +27437,8 @@ sort: by_weight
 掉膜	diào;fs mó;yc	53
 掉墨	diào;fs mò;st	36
 吊模	diào;kj mó;mc	32
-调模	diào;ap mó;mc	32
 吊幕	diào;kj mù;cj	580
 雕母	diāo;pr mǔ;vd	551
-调目	diào;ap mù;lh	54
 钓目	diào;jb mù;lh	54
 刁难	diāo;vh nàn;yr	1950
 叼泥	diāo;kv ní;us	31
@@ -27482,7 +27451,6 @@ sort: by_weight
 貂皮	diāo;po pí;vy	178
 掉片	diào;fs piàn;pv	53
 钓漂	diào;jb piāo;us	54
-调漂	diào;ap piāo;us	54
 钓票	diào;jb piào;sx	54
 掉频	diào;fs pín;sh	64
 吊瓶	diào;kj píng;dh	374
@@ -27499,16 +27467,12 @@ sort: by_weight
 调迁	diào;ap qiān;pz	335
 吊钳	diào;kj qián;jc	77
 钓浅	diào;jb qiǎn;uh	54
-调浅	diào;ap qiǎn;uh	33
-调强	diào;ap qiáng;gk	724
 吊桥	diào;kj qiáo;mp	509
-调桥	diào;ap qiáo;mp	37
 吊球	diào;kj qiú;wh	389
 貂裘	diāo;po qiú;hd	350
 掉球	diào;fs qiú;wh	62
 调取	diào;ap qǔ;hy	2044
 调去	diào;ap qù;ti	744
-调圈	diào;ap quān;sv	135
 调任	diào;ap rèn;rp	904
 调人	diào;ap rén;rd	128
 吊人	diào;kj rén;rd	102
@@ -27521,11 +27485,8 @@ sort: by_weight
 吊丧	diào;kj sāng;fd	137
 掉色	diào;fs sè;gv	67
 吊纱	diào;kj shā;ix	103
-调刹	diào;ap shā;co	64
-调砂	diào;ap shā;bx	57
 吊扇	diào;kj shàn;dh	371
 钓上	diào;jb shàng;sh	1062
-调上	diào;ap shàng;sh	1009
 吊射	diào;kj shè;pc	427
 钓深	diào;jb shēn;ud	54
 调深	diào;ap shēn;ud	33
@@ -27533,7 +27494,6 @@ sort: by_weight
 调式	diào;ap shì;hd	4139
 雕饰	diāo;pr shì;sp	266
 吊饰	diào;kj shì;sp	212
-调湿	diào;ap shī;ul	169
 吊式	diào;kj shì;hd	135
 掉石	diào;fs shí;bk	69
 掉饰	diào;fs shì;sp	53
@@ -27542,7 +27502,6 @@ sort: by_weight
 掉手	diào;fs shǒu;fs	54
 吊水	diào;kj shuǐ;ud	914
 调水	diào;ap shuǐ;ud	868
-调顺	diào;ap shùn;ph	662
 屌丝	diǎo;sj sī;ih	9335
 吊死	diào;kj sǐ;hv	948
 吊丝	diào;kj sī;ih	756
@@ -27555,19 +27514,16 @@ sort: by_weight
 调台	diào;ap tái;ik	778
 钓台	diào;jb tái;ik	739
 吊汤	diào;kj tāng;uv	62
-调汤	diào;ap tāng;uv	58
 钓艇	diào;jb tǐng;vp	54
 吊桶	diào;kj tǒng;mv	119
 掉头	diào;fs tóu;dl	3090
 调头	diào;ap tóu;dl	1149
-调弯	diào;ap wān;wg	72
 调往	diào;ap wǎng;rw	688
 凋亡	diāo;dp wáng;wv	496
 掉网	diào;fs wǎng;sc	83
 调为	diào;ap wéi;dd	1206
 钓位	diào;jb wèi;rw	1146
 凋萎	diāo;dp wěi;cn	1085
-调位	diào;ap wèi;rw	1001
 吊味	diào;kj wèi;kh	62
 雕纹	diāo;pr wén;iw	729
 雕文	diāo;pr wén;wc	693
@@ -27580,14 +27536,10 @@ sort: by_weight
 吊鲜	diào;kj xiān;gd	514
 吊弦	diào;kj xián;gw	83
 掉弦	diào;fs xián;gw	72
-调线	diào;ap xiàn;ih	64
-调鲜	diào;ap xiān;gd	58
 雕像	diāo;pr xiàng;rg	5150
-调相	diào;ap xiāng;ml	741
 钓箱	diào;jb xiāng;gl	551
 吊箱	diào;kj xiāng;gl	71
 掉向	diào;fs xiàng;pk	64
-调箱	diào;ap xiāng;gl	64
 吊销	diào;kj xiāo;js	637
 吊孝	diào;kj xiào;tz	508
 雕鸮	diāo;pr xiāo;kn	31
@@ -27602,7 +27554,6 @@ sort: by_weight
 调研	diào;ap yán;bh	11882
 吊唁	diào;kj yàn;ka	257
 调演	diào;ap yǎn;ub	205
-调盐	diào;ap yán;th	58
 调样	diào;ap yàng;md	103
 屌样	diǎo;sj yàng;md	50
 调药	diào;ap yào;cd	576
@@ -27618,7 +27569,6 @@ sort: by_weight
 雕有	diāo;pr yǒu;hy	216
 貂油	diāo;po yóu;us	81
 钓游	diào;jb yóu;uw	62
-调釉	diào;ap yòu;ps	37
 钓鱼	diào;jb yú;gh	7734
 鲷鱼	diāo;gp yú;gh	244
 钓誉	diào;jb yù;da	195
@@ -27640,17 +27590,14 @@ sort: by_weight
 掉帧	diào;fs zhēn;js	1121
 吊针	diào;kj zhēn;jf	200
 掉针	diào;fs zhēn;jf	48
-调针	diào;ap zhēn;jf	48
 调职	diào;ap zhí;hk	829
 调值	diào;ap zhí;rf	471
-调脂	diào;ap zhī;yp	128
 掉值	diào;fs zhí;rf	102
 叼纸	diāo;kv zhǐ;ip	94
 雕纸	diāo;pr zhǐ;ip	32
 叼枝	diāo;kv zhī;mf	31
 钓重	diào;jb zhòng;ph	54
 吊钟	diào;kj zhōng;jk	28
-调轴	diào;ap zhóu;cs	96
 叼住	diāo;kv zhù;rw	107
 吊柱	diào;kj zhù;mw	97
 吊住	diào;kj zhù;rw	96
@@ -27662,13 +27609,11 @@ sort: by_weight
 雕琢	diāo;pr zhuó;wh	2085
 调子	diào;ap zi;zh	2465
 吊子	diào;kj zi;zh	1017
-调字	diào;ap zì;bz	50
 雕字	diāo;pr zì;bz	40
 叼走	diāo;kv zǒu;tr	794
 调走	diào;ap zǒu;tr	232
 吊足	diào;kj zú;zr	792
 钓组	diào;jb zǔ;is	752
-调阻	diào;ap zǔ;es	713
 掉组	diào;fs zǔ;is	100
 刁钻	diāo;vh zuān;js	1689
 掉钻	diào;fs zuān;js	69
@@ -38589,7 +38534,6 @@ sort: by_weight
 该点	gāi;aw diǎn;sq	371
 改电	gǎi;vw diàn;lv	334
 改掉	gǎi;vw diào;fs	3532
-该调	gāi;aw diào;ap	307
 盖掉	gài;dh diào;fs	245
 改调	gǎi;vw diào;ap	196
 改订	gǎi;vw dìng;ah	82
@@ -41369,7 +41313,6 @@ sort: by_weight
 各执	gè;wk zhí;fp	48
 格纸	gé;mw zhǐ;ip	38
 各指	gè;wk zhǐ;fp	30
-胳肢	gē;yw zhi;yf	10
 各种	gè;wk zhǒng;ek	426264
 个中	gè;rs zhōng;ks	1306
 歌中	gē;hg zhōng;ks	1045
@@ -47060,7 +47003,6 @@ sort: by_weight
 海甸	hǎi;up diàn;bt	693
 还电	hái;hz diàn;lv	44
 海钓	hǎi;up diào;jb	217
-还调	hái;hz diào;ap	195
 海雕	hǎi;up diāo;pr	176
 海蝶	hǎi;up dié;oc	97
 还懂	hái;hz dǒng;xc	1431
@@ -50890,7 +50832,6 @@ sort: by_weight
 红底	hóng;ih dǐ;xd	330
 红点	hóng;ih diǎn;sq	2408
 轰掉	hōng;cy diào;fs	135
-宏调	hóng;bi diào;ap	128
 红蝶	hóng;ih dié;oc	672
 红顶	hóng;ih dǐng;hh	163
 轰顶	hōng;cy dǐng;hh	147
@@ -51273,6 +51214,7 @@ sort: by_weight
 红提	hóng;ih tí;fl	110
 轰天	hōng;cy tiān;hl	724
 红条	hóng;ih tiáo;wm	837
+宏调	hóng;bi tiáo;ap	128
 红铜	hóng;ih tóng;js	163
 洪洞	hóng;uc tóng;us	155
 红瞳	hóng;ih tóng;lw	132
@@ -53312,7 +53254,6 @@ sort: by_weight
 话少	huà;ap shǎo;xp	361
 花少	huā;cv shǎo;xp	288
 花梢	huā;cv shāo;ms	230
-花哨	huā;cv shao;ks	10
 花舍	huā;cv shě;rk	1336
 划设	huà;ho shè;aj	1269
 花蛇	huā;cv shé;ob	434
@@ -60895,7 +60836,6 @@ sort: by_weight
 舰体	jiàn;vs tǐ;rm	342
 箭体	jiàn;go tǐ;rm	273
 见天	jiàn;sv tiān;hl	173
-见天	jiàn;sv tiān;hl	10
 肩挑	jiān;dy tiāo;fp	94
 兼祧	jiān;dd tiāo;dp	85
 剪贴	jiǎn;do tiē;bs	352
@@ -64257,7 +64197,6 @@ sort: by_weight
 金革	jīn;jh gé;cs	75
 进歌	jìn;hz gē;hg	43
 金歌	jīn;jh gē;hg	33
-今个	jīn;rv gè;rs	10
 今隔	jīn;rv gé;eh	10
 仅给	jǐn;ry gěi;ir	50
 紧跟	jǐn;si gēn;zx	2942
@@ -66585,7 +66524,6 @@ sort: by_weight
 就点	jiù;wh diǎn;sq	741
 久点	jiǔ;pd diǎn;sq	175
 旧店	jiù;sl diàn;xk	140
-就调	jiù;wh diào;ap	135
 揪掉	jiū;fe diào;fs	128
 九叠	jiǔ;pv dié;yh	486
 就定	jiù;wh dìng;br	1900
@@ -69557,7 +69495,6 @@ sort: by_weight
 看对	kàn;pl duì;yc	1426
 看多	kàn;pl duō;pd	1156
 坎儿	kǎn;tg er;pv	339
-坎儿	kǎn;tg er;pv	10
 看法	kàn;pl fǎ;ut	43546
 砍伐	kǎn;bg fá;rh	1042
 刊发	kān;ho fā;vd	706
@@ -69961,7 +69898,8 @@ sort: by_weight
 抗鼠	kàng;fw shǔ;pv	205
 抗衰	kàng;fw shuāi;wd	1064
 抗栓	kàng;fw shuān;mr	482
-抗水	kàng;fw shuǐ;ud	166
+抗水	kàng;fw shuǐ;ud	184
+扛水	káng;fh shuǐ;ud	166
 抗税	kàng;fw shuì;ed	106
 抗诉	kàng;fw sù;ap	254
 抗酸	kàng;fw suān;si	91
@@ -70665,7 +70603,6 @@ sort: by_weight
 科贸	kē;ed mào;pb	13
 可没	kě;hs méi;uj	1243
 可美	kě;hs měi;dl	1181
-可美	kě;hs měi;dl	10
 可萌	kě;hs méng;cy	756
 客梦	kè;bk mèng;md	509
 科蜜	kē;ed mì;bo	765
@@ -73600,7 +73537,6 @@ sort: by_weight
 来点	lái;hj diǎn;sq	2326
 来店	lái;hj diàn;xk	1105
 赖掉	lài;hg diào;fs	267
-来调	lái;hj diào;ap	240
 来定	lái;hj dìng;br	2851
 来订	lái;hj dìng;ah	932
 来读	lái;hj dú;af	1404
@@ -74745,7 +74681,6 @@ sort: by_weight
 唠唠	lào;kc lào;kc	640
 劳劳	láo;cl láo;cl	500
 捞捞	lāo;fc lāo;fc	62
-唠唠	lào;kc lào;kc	10
 老了	lǎo;tv le;vs	8538
 捞了	lāo;fc le;vs	766
 劳累	láo;cl lèi;ti	2151
@@ -75215,6 +75150,7 @@ sort: by_weight
 勒索	lè;cl suǒ;fi	1419
 了他	le;vs tā;rv	13646
 了她	le;vs tā;nv	6091
+乐泰	lè;px tài;hu	143
 乐天	lè;px tiān;hl	1589
 乐透	lè;px tòu;ez	251
 乐土	lè;px tǔ;th	1881
@@ -80475,7 +80411,6 @@ sort: by_weight
 龙标	lóng;hd biāo;mh	377
 龙斌	lóng;hd bīn;wh	765
 笼布	lóng;gd bù;hj	118
-笼布	lóng;gd bù;hj	10
 龙藏	lóng;hd cáng;cd	13
 隆昌	lóng;ew chāng;ll	60
 龙场	lóng;hd chǎng;tv	57
@@ -84487,7 +84422,6 @@ sort: by_weight
 茅草	máo;cp cǎo;cf	357
 猫草	māo;qc cǎo;cf	285
 茅厕	máo;cp cè;ho	251
-茅厕	máo;cp cè;ho	10
 毛茬	máo;pv chá;ct	716
 毛茶	máo;pv chá;cm	680
 茂昌	mào;cd chāng;ll	41
@@ -85030,7 +84964,6 @@ sort: by_weight
 美点	měi;dl diǎn;sq	169
 每店	měi;pd diàn;xk	122
 没掉	méi;uj diào;fs	396
-没调	méi;uj diào;ap	356
 没爹	méi;uj diē;bd	734
 美爹	měi;dl diē;bd	697
 没跌	méi;uj diē;zp	562
@@ -85384,7 +85317,6 @@ sort: by_weight
 没练	méi;uj liàn;ih	471
 美莲	měi;dl lián;cz	424
 酶联	méi;sp lián;hd	57
-没脸	méi;uj liǎn;yr	10
 每辆	měi;pd liàng;ch	327
 每两	měi;pd liǎng;hd	106
 没亮	méi;uj liàng;wj	84
@@ -85699,6 +85631,7 @@ sort: by_weight
 每条	měi;pd tiáo;wm	3906
 镁条	měi;jd tiáo;wm	3711
 没挑	méi;uj tiāo;fp	824
+没调	méi;uj tiáo;ap	356
 没贴	méi;uj tiē;bs	132
 煤铁	méi;qc tiě;jp	125
 美铁	měi;dl tiě;jp	119
@@ -87942,7 +87875,6 @@ sort: by_weight
 名歌	míng;pk gē;hg	298
 明个	míng;ly gè;rs	238
 明阁	míng;ly gé;mk	190
-明个	míng;ly gè;rs	10
 明隔	míng;ly gé;eh	10
 命根	mìng;rs gēn;mx	116
 命宫	mìng;rs gōng;bk	16
@@ -88444,7 +88376,6 @@ sort: by_weight
 抹除	mǒ;fh chú;er	1061
 摸出	mō;fc chū;vs	706
 磨杵	mó;xb chǔ;mp	292
-摸出	mō;fc chū;vs	10
 磨穿	mó;xb chuān;bp	66
 磨床	mó;xb chuáng;xm	41
 末次	mò;hm cì;dg	223
@@ -91792,7 +91723,6 @@ sort: by_weight
 能登	néng;ip dēng;vh	91
 能敌	néng;ip dí;pw	918
 能点	néng;ip diǎn;sq	44
-能调	néng;ip diào;ap	1413
 能顶	néng;ip dǐng;hh	603
 能定	néng;ip dìng;br	175
 能订	néng;ip dìng;ah	140
@@ -91957,6 +91887,7 @@ sort: by_weight
 能弹	néng;ip tán;gd	1094
 能提	néng;ip tí;fl	330
 能替	néng;ip tì;hl	297
+能调	néng;ip tiáo;ap	1413
 能听	néng;ip tīng;kp	1077
 能通	néng;ip tōng;vz	298
 能同	néng;ip tóng;sk	97
@@ -92110,7 +92041,6 @@ sort: by_weight
 你儿	nǐ;rg ér;pv	122
 逆耳	nì;dz ěr;hh	97
 拟饵	nǐ;fv ěr;sh	54
-妮儿	nī;ns ér;pv	10
 你发	nǐ;rg fā;vd	634
 拟发	nǐ;fv fā;vd	602
 逆反	nì;dz fǎn;py	728
@@ -92525,7 +92455,6 @@ sort: by_weight
 妮子	nī;ns zi;zh	175
 逆子	nì;dz zǐ;zh	100
 泥渍	ní;us zì;uq	81
-妮子	nī;ns zi;zh	10
 你总	nǐ;rg zǒng;dx	1485
 匿踪	nì;hv zōng;zb	1411
 你走	nǐ;rg zǒu;tr	1281
@@ -93345,7 +93274,6 @@ sort: by_weight
 牛耳	niú;ps ěr;hh	137
 牛儿	niú;ps ér;pv	109
 牛尔	niú;ps ěr;gx	87
-妞儿	niū;nv er;pv	10
 牛反	niú;ps fǎn;py	30
 牛肺	niú;ps fèi;yh	612
 牛粪	niú;ps fèn;jb	747
@@ -93666,7 +93594,6 @@ sort: by_weight
 农桑	nóng;dd sāng;ym	166
 浓色	nóng;ud sè;gv	531
 弄啥	nòng;wc shá;kr	138
-弄啥	nòng;wc shá;kr	10
 弄上	nòng;wc shàng;sh	424
 农商	nóng;dd shāng;wk	307
 弄伤	nòng;wc shāng;rp	279
@@ -98774,7 +98701,6 @@ sort: by_weight
 漆点	qī;um diǎn;sq	73
 弃掉	qì;wc diào;fs	1062
 起吊	qǐ;tv diào;kj	1009
-气调	qì;pv diào;ap	956
 漆雕	qī;um diāo;pr	881
 汽吊	qì;up diào;kj	56
 起调	qǐ;tv diào;ap	43
@@ -99681,6 +99607,7 @@ sort: by_weight
 气田	qì;pv tián;ts	240
 启天	qǐ;dk tiān;hl	192
 起跳	qǐ;tv tiào;zp	3919
+气调	qì;pv tiáo;ap	956
 七条	qī;hv tiáo;wm	423
 启停	qǐ;dk tíng;rw	405
 汽艇	qì;up tǐng;vp	364
@@ -100017,7 +99944,6 @@ sort: by_weight
 起征	qǐ;tv zhēng;rh	97
 七政	qī;hv zhèng;hw	77
 汽蒸	qì;up zhēng;cq	61
-齐整	qí;ws zhěng;hh	10
 气质	qì;pv zhì;pb	27962
 旗帜	qí;wp zhì;jk	4600
 期指	qī;cy zhǐ;fp	1268
@@ -100337,7 +100263,6 @@ sort: by_weight
 前甸	qián;do diān;bt	19
 前调	qián;do diào;ap	1089
 浅雕	qiǎn;uh diāo;pr	77
-欠调	qiàn;gr diào;ap	50
 签订	qiān;gh dìng;ah	9351
 嵌顶	qiàn;gr dǐng;hh	323
 前定	qián;do dìng;br	113
@@ -104612,7 +104537,6 @@ sort: by_weight
 去秋	qù;ti qiū;eq	1049
 去球	qù;ti qiú;wh	103
 取球	qǔ;hy qiú;wh	20
-去球	qù;ti qiú;wh	10
 区区	qū;hv qū;hv	4851
 屈曲	qū;sg qū;sh	1406
 去取	qù;ti qǔ;hy	1155
@@ -107159,7 +107083,6 @@ sort: by_weight
 日凌	rì;lh líng;dt	30
 日龙	rì;lh lóng;hd	126
 日隆	rì;lh lóng;ew	120
-日龙	rì;lh lóng;hd	10
 日禄	rì;lh lù;dv	652
 日轮	rì;lh lún;cr	828
 日落	rì;lh luò;cu	3445
@@ -107227,7 +107150,6 @@ sort: by_weight
 日天	rì;lh tiān;hl	1436
 日通	rì;lh tōng;vz	1436
 日头	rì;lh tou;dl	386
-日头	rì;lh tou;dl	10
 日土	rì;lh tǔ;th	22
 日团	rì;lh tuán;sp	958
 日托	rì;lh tuō;fp	69
@@ -110047,7 +109969,6 @@ sort: by_weight
 桑梓	sāng;ym zǐ;mw	705
 扫把	sào;fx bǎ;fv	961
 骚包	sāo;vy bāo;bv	242
-骚包	sāo;vy bāo;bv	10
 骚逼	sāo;vy bī;hz	6
 扫边	sǎo;fx biān;lz	54
 扫拨	sǎo;fx bō;fv	72
@@ -112189,7 +112110,6 @@ sort: by_weight
 上屋	shàng;sh wū;st	155
 尚舞	shàng;sk wǔ;ps	142
 上坞	shàng;sh wù;tp	64
-晌午	shǎng;lp wǔ;pf	10
 赏析	shǎng;sb xī;mp	2242
 上戏	shàng;sh xì;yh	580
 上席	shàng;sh xí;xj	464
@@ -112403,7 +112323,6 @@ sort: by_weight
 烧包	shāo;qh bāo;bv	236
 少保	shǎo;xp bǎo;rk	141
 少报	shǎo;xp bào;fv	112
-烧包	shāo;qh bāo;bv	10
 烧杯	shāo;qh bēi;mh	669
 哨遍	shào;ks biàn;dz	261
 烧饼	shāo;qh bing;sd	2066
@@ -117848,7 +117767,6 @@ sort: by_weight
 受浸	shòu;py jìn;ux	61
 瘦金	shòu;zy jīn;jh	48
 收尽	shōu;vw jìn;sd	38
-手巾	shǒu;fs jīn;js	10
 受惊	shòu;py jīng;xw	540
 受精	shòu;py jīng;jq	449
 授精	shòu;fp jīng;jq	94
@@ -127936,7 +127854,6 @@ sort: by_weight
 添点	tiān;uh diǎn;sq	220
 填点	tián;tf diǎn;sq	176
 舔掉	tiǎn;ph diào;fs	53
-天调	tiān;hl diào;ap	32
 天顶	tiān;hl dǐng;hh	892
 添丁	tiān;uh dīng;hs	847
 天定	tiān;hl dìng;br	803
@@ -127963,7 +127880,6 @@ sort: by_weight
 天法	tiān;hl fǎ;ut	195
 添饭	tiān;uh fàn;sp	38
 甜饭	tián;pc fàn;sp	34
-甜饭	tián;pc fàn;sp	10
 天方	tiān;hl fāng;wp	88
 填方	tián;tf fāng;wp	84
 天放	tiān;hl fàng;ww	79
@@ -128681,13 +128597,16 @@ sort: by_weight
 天罪	tiān;hl zuì;sh	684
 天尊	tiān;hl zūn;dc	1212
 天作	tiān;hl zuò;rp	1184
+调矮	tiáo;ap ǎi;pe	62
 调暗	tiáo;ap àn;lw	251
 条案	tiáo;wm àn;bm	238
 跳吧	tiào;zp ba;kv	144
+调摆	tiáo;ap bǎi;fs	48
 跳板	tiào;zp bǎn;mp	3938
 条板	tiáo;wm bǎn;mp	80
 调拌	tiáo;ap bàn;fd	64
 挑板	tiāo;fp bǎn;mp	51
+调版	tiáo;ap bǎn;pp	43
 挑棒	tiāo;fp bàng;mh	28
 跳呗	tiào;zp bei;kb	288
 跳变	tiào;zp biàn;wy	1026
@@ -128709,8 +128628,10 @@ sort: by_weight
 条长	tiáo;wm cháng;pd	1287
 调畅	tiáo;ap chàng;lv	1223
 跳车	tiào;zp chē;cs	951
+调车	tiáo;ap chē;cs	489
 条陈	tiáo;wm chén;eh	28
 调成	tiáo;ap chéng;hd	2396
+调秤	tiáo;ap chèng;eh	46
 跳齿	tiào;zp chǐ;ss	135
 跳虫	tiào;zp chóng;od	482
 挑出	tiāo;fp chū;vs	9794
@@ -128735,11 +128656,13 @@ sort: by_weight
 跳档	tiào;zp dàng;ms	558
 跳荡	tiào;zp dàng;cu	530
 跳挡	tiào;zp dǎng;fs	73
+调挡	tiáo;ap dǎng;fs	62
 调到	tiáo;ap dào;ho	7784
 跳到	tiào;zp dào;ho	5736
 挑到	tiāo;fp dào;ho	803
 跳岛	tiào;zp dǎo;pg	697
 跳刀	tiào;zp dāo;oo	557
+调刀	tiáo;ap dāo;oo	40
 挑的	tiāo;fp de;pb	3878
 跳的	tiào;zp de;pb	1705
 跳得	tiào;zp de;rl	1234
@@ -128771,6 +128694,7 @@ sort: by_weight
 调峰	tiáo;ap fēng;gw	801
 条缝	tiáo;wm fèng;iw	176
 跳缝	tiào;zp fèng;iw	37
+调锋	tiáo;ap fēng;jw	29
 调伏	tiáo;ap fú;rl	594
 条幅	tiáo;wm fú;jh	531
 挑夫	tiāo;fp fū;hl	191
@@ -128789,6 +128713,7 @@ sort: by_weight
 调羹	tiáo;ap gēng;dl	229
 跳弓	tiào;zp gōng;gv	72
 条狗	tiáo;wm gǒu;qb	904
+调鼓	tiáo;ap gǔ;tf	72
 调光	tiáo;ap guāng;sv	1083
 跳轨	tiào;zp guǐ;cp	1534
 条规	tiáo;wm guī;hs	1457
@@ -128811,6 +128736,8 @@ sort: by_weight
 调护	tiáo;ap hù;fd	595
 挑花	tiǎo;fp huā;cv	25
 跳回	tiào;zp huí;sk	383
+调灰	tiáo;ap huī;hq	33
+调火	tiáo;ap huǒ;qr	226
 挑货	tiāo;fp huò;rb	34
 调剂	tiáo;ap jì;wo	12510
 调机	tiáo;ap jī;mj	868
@@ -128818,13 +128745,13 @@ sort: by_weight
 条基	tiáo;wm jī;ct	371
 跳机	tiào;zp jī;mj	296
 调级	tiáo;ap jí;ip	236
-调机	tiáo;ap jī;mj	72
 调价	tiáo;ap jià;rr	842
 跳价	tiào;zp jià;rr	576
 跳甲	tiào;zp jiǎ;ls	58
 条件	tiáo;wm jiàn;rp	104468
 调减	tiáo;ap jiǎn;dh	932
 挑拣	tiāo;fp jiǎn;fh	351
+调碱	tiáo;ap jiǎn;bh	129
 跳剪	tiào;zp jiǎn;do	64
 调酱	tiáo;ap jiàng;dh	954
 调降	tiáo;ap jiàng;ew	906
@@ -128844,6 +128771,7 @@ sort: by_weight
 跳井	tiào;zp jǐng;hc	95
 挑净	tiāo;fp jìng;dg	58
 调酒	tiáo;ap jiǔ;us	2185
+调距	tiáo;ap jù;zh	430
 跳狙	tiào;zp jū;qs	30
 跳开	tiào;zp kāi;hc	414
 挑开	tiāo;fp kāi;hc	157
@@ -128852,6 +128780,7 @@ sort: by_weight
 调控	tiáo;ap kòng;fb	6337
 跳空	tiào;zp kōng;bh	565
 挑空	tiāo;fp kōng;bh	452
+调孔	tiáo;ap kǒng;zv	20
 条口	tiáo;wm kǒu;kh	9
 调快	tiáo;ap kuài;xv	1242
 条块	tiáo;wm kuài;tv	116
@@ -128867,6 +128796,7 @@ sort: by_weight
 条例	tiáo;wm lì;rh	4286
 条理	tiáo;wm lǐ;wl	1924
 跳离	tiào;zp lí;wd	560
+调历	tiáo;ap lì;hl	48
 跳历	tiào;zp lì;hl	48
 跳脸	tiào;zp liǎn;yr	62
 调亮	tiáo;ap liàng;wj	864
@@ -128876,6 +128806,7 @@ sort: by_weight
 跳料	tiào;zp liào;jd	40
 条列	tiáo;wm liè;ho	760
 条令	tiáo;wm lìng;rd	195
+调零	tiáo;ap líng;yd	170
 条龙	tiáo;wm lóng;hd	1269
 跳楼	tiào;zp lóu;mj	4057
 条路	tiáo;wm lù;zw	1836
@@ -128884,7 +128815,10 @@ sort: by_weight
 调律	tiáo;ap lǜ;rv	27
 条码	tiáo;wm mǎ;bv	772
 跳马	tiào;zp mǎ;vh	238
+调麻	tiáo;ap má;xm	58
+调码	tiáo;ap mǎ;bv	30
 挑码	tiāo;fp mǎ;bv	30
+调麦	tiáo;ap mài;qw	53
 条漫	tiáo;wm màn;ul	333
 跳满	tiào;zp mǎn;uc	300
 条帽	tiáo;wm mào;jl	51
@@ -128892,8 +128826,10 @@ sort: by_weight
 跳秒	tiào;zp miǎo;ex	48
 挑明	tiǎo;fp míng;ly	732
 条命	tiáo;wm mìng;rs	474
+调模	tiáo;ap mó;mc	32
 调墨	tiáo;ap mò;st	29
 条目	tiáo;wm mù;lh	3815
+调目	tiáo;ap mù;lh	54
 条幕	tiáo;wm mù;cj	53
 挑你	tiāo;fp nǐ;rg	261
 调浓	tiáo;ap nóng;ud	58
@@ -128907,6 +128843,7 @@ sort: by_weight
 挑片	tiāo;fp piàn;pv	43
 跳票	tiào;zp piào;sx	1774
 挑漂	tiāo;fp piāo;us	67
+调漂	tiáo;ap piāo;us	54
 调频	tiáo;ap pín;sh	738
 跳频	tiào;zp pín;sh	100
 条屏	tiáo;wm píng;sc	742
@@ -128917,9 +128854,12 @@ sort: by_weight
 跳起	tiào;zp qǐ;tv	282
 调气	tiáo;ap qì;pv	225
 调漆	tiáo;ap qī;um	69
+调浅	tiáo;ap qiǎn;uh	33
+调强	tiáo;ap qiáng;gk	724
 跳墙	tiào;zp qiáng;th	195
 跳枪	tiào;zp qiāng;mr	30
 跳桥	tiào;zp qiáo;mp	163
+调桥	tiáo;ap qiáo;mp	37
 跳切	tiào;zp qiè;ho	50
 调琴	tiáo;ap qín;wv	179
 调情	tiáo;ap qíng;xq	1325
@@ -128927,6 +128867,7 @@ sort: by_weight
 跳球	tiào;zp qiú;wh	178
 挑去	tiāo;fp qù;ti	855
 挑取	tiāo;fp qǔ;hy	812
+调圈	tiáo;ap quān;sv	135
 跳圈	tiào;zp quān;sv	69
 挑染	tiāo;fp rǎn;um	113
 挑人	tiāo;fp rén;rd	750
@@ -128937,6 +128878,8 @@ sort: by_weight
 调色	tiáo;ap sè;gv	7165
 跳色	tiào;zp sè;gv	486
 跳杀	tiào;zp shā;cm	210
+调刹	tiáo;ap shā;co	64
+调砂	tiáo;ap shā;bx	57
 跳纱	tiào;zp shā;ix	43
 跳闪	tiào;zp shǎn;mr	490
 跳山	tiào;zp shān;gs	466
@@ -128956,15 +128899,18 @@ sort: by_weight
 调适	tiáo;ap shì;pz	888
 挑事	tiǎo;fp shì;hs	251
 条石	tiáo;wm shí;bk	200
+调湿	tiáo;ap shī;ul	169
 调时	tiáo;ap shí;lc	48
 条施	tiáo;wm shī;wp	42
 条数	tiáo;wm shù;jw	474
 跳鼠	tiào;zp shǔ;pv	427
 挑书	tiāo;fp shū;vd	384
 跳数	tiào;zp shù;jw	83
+调数	tiáo;ap shù;jw	64
 跳水	tiào;zp shuǐ;ud	5285
 挑水	tiāo;fp shuǐ;ud	492
 挑谁	tiāo;fp shuí;ar	393
+调顺	tiáo;ap shùn;ph	662
 跳丝	tiào;zp sī;ih	103
 跳四	tiào;zp sì;sv	35
 调速	tiáo;ap sù;hz	584
@@ -128975,6 +128921,7 @@ sort: by_weight
 挑她	tiāo;fp tā;nv	42
 跳台	tiào;zp tái;ik	895
 挑台	tiāo;fp tái;ik	43
+调汤	tiáo;ap tāng;uv	58
 挑剔	tiāo;fp ti;lo	3875
 调甜	tiáo;ap tián;pc	58
 跳跳	tiào;zp tiào;zp	951
@@ -128991,8 +128938,10 @@ sort: by_weight
 挑土	tiāo;fp tǔ;th	16
 跳脱	tiào;zp tuō;yd	1827
 挑完	tiāo;fp wán;bv	706
+调弯	tiáo;ap wān;wg	72
 眺望	tiào;lp wàng;ww	1780
 调味	tiáo;ap wèi;kh	5997
+调位	tiáo;ap wèi;rw	1001
 条纹	tiáo;wm wén;iw	3580
 条文	tiáo;wm wén;wc	1852
 调温	tiáo;ap wēn;ul	433
@@ -129000,6 +128949,7 @@ sort: by_weight
 调戏	tiáo;ap xì;yh	3237
 调稀	tiáo;ap xī;ec	612
 调息	tiáo;ap xī;px	345
+调隙	tiáo;ap xì;ex	310
 跳戏	tiào;zp xì;yh	276
 跳下	tiào;zp xià;hd	1630
 挑下	tiāo;fp xià;hd	213
@@ -129010,10 +128960,13 @@ sort: by_weight
 调弦	tiáo;ap xián;gw	160
 调馅	tiáo;ap xiàn;sg	128
 跳纤	tiào;zp xiān;ip	94
+调线	tiáo;ap xiàn;ih	64
 挑线	tiāo;fp xiàn;ih	62
+调鲜	tiáo;ap xiān;gd	58
 调咸	tiáo;ap xián;hd	58
 调香	tiáo;ap xiāng;el	927
 跳箱	tiào;zp xiāng;gl	881
+调相	tiáo;ap xiàng;ml	741
 跳响	tiào;zp xiǎng;kp	82
 调小	tiáo;ap xiǎo;xd	487
 调笑	tiáo;ap xiào;gl	392
@@ -129034,6 +128987,7 @@ sort: by_weight
 挑檐	tiāo;fp yán;mg	639
 挑眼	tiāo;fp yǎn;lx	607
 跳岩	tiào;zp yán;gb	270
+调盐	tiáo;ap yán;th	58
 调养	tiáo;ap yǎng;ds	1036
 迢遥	tiáo;oz yáo;pz	16
 挑一	tiāo;fp yī;hq	204
@@ -129042,6 +128996,7 @@ sort: by_weight
 跳音	tiào;zp yīn;wl	540
 调优	tiáo;ap yōu;rh	1658
 条友	tiáo;wm yǒu;hy	603
+调釉	tiáo;ap yòu;ps	37
 跳釉	tiào;zp yòu;ps	37
 条鱼	tiáo;wm yú;gh	383
 鲦鱼	tiáo;gw yú;gh	364
@@ -129065,6 +129020,7 @@ sort: by_weight
 调着	tiáo;ap zhe;dl	349
 跳帧	tiào;zp zhēn;js	113
 跳针	tiào;zp zhēn;jf	107
+调针	tiáo;ap zhēn;jf	48
 挑针	tiāo;fp zhēn;jf	42
 调整	tiáo;ap zhěng;hh	66920
 调正	tiáo;ap zhèng;hh	106
@@ -129072,6 +129028,7 @@ sort: by_weight
 调至	tiáo;ap zhì;ht	828
 调汁	tiáo;ap zhī;uf	226
 条支	tiáo;wm zhī;fy	150
+调脂	tiáo;ap zhī;yp	128
 调治	tiáo;ap zhì;ui	120
 跳至	tiào;zp zhì;ht	96
 调质	tiáo;ap zhì;pb	76
@@ -129080,6 +129037,7 @@ sort: by_weight
 挑中	tiāo;fp zhòng;ks	440
 调中	tiáo;ap zhōng;ks	396
 笤帚	tiáo;gk zhou;xj	182
+调轴	tiáo;ap zhóu;cs	96
 跳蛛	tiào;zp zhū;op	657
 跳抓	tiào;zp zhuā;fp	25
 跳转	tiào;zp zhuǎn;ch	5445
@@ -129091,6 +129049,7 @@ sort: by_weight
 调资	tiáo;ap zī;db	737
 挑走	tiāo;fp zǒu;tr	113
 跳走	tiào;zp zǒu;tr	97
+调阻	tiáo;ap zǔ;es	713
 挑嘴	tiāo;fp zuǐ;ks	28
 调座	tiáo;ap zuò;xt	36
 铁案	tiě;jp àn;bm	122
@@ -132897,7 +132856,6 @@ sort: by_weight
 挖断	wā;fb duàn;jp	648
 娃儿	wá;nt er;pv	1068
 蛙饵	wā;ot ěr;sh	54
-娃儿	wá;nt er;pv	10
 娃发	wá;nt fā;vd	54
 瓦房	wǎ;hd fáng;dp	185
 挖方	wā;fb fāng;wp	166
@@ -137123,7 +137081,6 @@ sort: by_weight
 我奶	wǒ;pd nǎi;nv	477
 我乃	wǒ;pd nǎi;vp	270
 窝囊	wō;bd nang;hd	1297
-窝囊	wō;bd nang;hd	10
 我呢	wǒ;pd ne;ks	2776
 窝内	wō;bd nèi;sd	53
 我能	wǒ;pd néng;ip	23889
@@ -138024,7 +137981,6 @@ sort: by_weight
 乌拉	wù;ph lā;fw	518
 无辣	wú;hv là;wh	73
 雾蜡	wù;yl là;oc	67
-乌拉	wù;ph lā;fw	10
 无赖	wú;hv lài;hg	2901
 乌来	wū;ph lái;hj	770
 诬赖	wū;ah lài;hg	630
@@ -139247,7 +139203,6 @@ sort: by_weight
 洗法	xǐ;up fǎ;ut	311
 细发	xì;it fà;vd	308
 稀发	xī;ec fā;vd	228
-细发	xì;it fà;vd	10
 稀饭	xī;ec fàn;sp	1300
 西番	xī;sh fān;pt	864
 西蕃	xī;sh fān;ct	424
@@ -144520,7 +144475,6 @@ sort: by_weight
 小巧	xiǎo;xd qiǎo;hh	3099
 小瞧	xiǎo;xd qiáo;lr	882
 小桥	xiǎo;xd qiáo;mp	348
-小巧	xiǎo;xd qiǎo;hh	10
 小妾	xiǎo;xd qiè;wn	999
 小琴	xiǎo;xd qín;wv	427
 小芹	xiǎo;xd qín;cs	406
@@ -148385,7 +148339,6 @@ sort: by_weight
 虚电	xū;sh diàn;lv	1202
 蓄电	xù;ct diàn;lv	1142
 虚点	xū;sh diǎn;sq	1082
-需调	xū;ys diào;ap	35
 续貂	xù;if diāo;po	33
 续跌	xù;if diē;zp	932
 续订	xù;if dìng;ah	509
@@ -153661,7 +153614,6 @@ sort: by_weight
 冶河	yě;di hé;uh	51
 夜合	yè;wd hé;rk	40
 夜黑	yè;wd hēi;sq	66
-夜黑	yè;wd hēi;sq	10
 也很	yě;vv hěn;rx	31400
 叶痕	yè;kf hén;zd	62
 野猴	yě;lv hóu;qr	53
@@ -160705,7 +160657,6 @@ sort: by_weight
 瘀点	yū;zd diǎn;sq	226
 语调	yǔ;ah diào;ap	4836
 玉雕	yù;wd diāo;pr	257
-预调	yù;vh diào;ap	205
 雨蝶	yǔ;yd dié;oc	16
 玉蝶	yù;wd dié;oc	15
 玉牒	yù;wd dié;pc	14
@@ -161594,6 +161545,7 @@ sort: by_weight
 御天	yù;rp tiān;hl	46
 鱼条	yú;gh tiáo;wm	990
 余条	yú;rm tiáo;wm	940
+预调	yù;vh tiáo;ap	205
 鱼跳	yú;gh tiào;zp	54
 熨帖	yù;sq tiē;js	188
 熨贴	yù;sq tiē;bs	179
@@ -164036,7 +163988,6 @@ sort: by_weight
 咋能	zǎ;kp néng;ip	842
 杂念	zá;pm niàn;rx	1441
 咋弄	zǎ;kp nòng;wc	236
-咋弄	zǎ;kp nòng;wc	10
 杂牌	zá;pm pái;pp	2154
 砸盘	zá;bh pán;vh	804
 咋跑	zǎ;kp pǎo;zb	13
@@ -164232,7 +164183,6 @@ sort: by_weight
 再点	zài;hh diǎn;sq	942
 在店	zài;ht diàn;xk	895
 灾点	zāi;bq diǎn;sq	61
-再调	zài;hh diào;ap	1058
 再跌	zài;hh diē;zp	487
 再定	zài;hh dìng;br	267
 再订	zài;hh dìng;ah	240
@@ -165112,7 +165062,6 @@ sort: by_weight
 早婚	zǎo;lf hūn;np	129
 糟货	zāo;jh huò;rb	770
 灶火	zào;qt huǒ;qr	732
-灶火	zào;qt huǒ;qr	10
 皂基	zào;pv jī;ct	823
 遭际	zāo;hz jì;eh	106
 凿击	záo;ss jī;hs	84
@@ -166790,7 +166739,6 @@ sort: by_weight
 长吏	zhǎng;pd lì;hd	43
 瘴疠	zhàng;zf lì;zp	34
 长脸	zhǎng;pd liǎn;yr	794
-长脸	zhǎng;pd liǎn;yr	10
 丈量	zhàng;hd liáng;lh	653
 张量	zhāng;gp liàng;lh	522
 章料	zhāng;wf liào;jd	77
@@ -167444,7 +167392,6 @@ sort: by_weight
 招招	zhāo;fo zhāo;fo	408
 昭昭	zhāo;lo zhāo;lo	248
 朝朝	zhāo;fy zhāo;fy	138
-昭昭	zhāo;lo zhāo;lo	10
 照着	zhào;lq zhe;dl	11291
 照这	zhào;lq zhè;wz	832
 罩着	zhào;sf zhe;dl	822
@@ -168884,7 +168831,6 @@ sort: by_weight
 争点	zhēng;gs diǎn;sq	69
 征调	zhēng;rh diào;ap	396
 正钓	zhèng;hh diào;jb	130
-整调	zhěng;hh diào;ap	72
 整碟	zhěng;hh dié;bc	450
 正定	zhèng;hh dìng;br	276
 征订	zhēng;rh dìng;ah	109
@@ -173294,7 +173240,6 @@ sort: by_weight
 主点	zhǔ;wt diǎn;sq	53
 竹簟	zhú;gs diàn;gf	22
 主调	zhǔ;wt diào;ap	1272
-助调	zhù;sl diào;ap	1044
 竹雕	zhú;gs diāo;pr	533
 助跌	zhù;sl diē;zp	567
 注定	zhù;uw dìng;br	15207
@@ -175809,7 +175754,6 @@ sort: by_weight
 字典	zì;bz diǎn;sb	7037
 紫癜	zǐ;si diàn;zy	153
 紫电	zǐ;si diàn;lv	122
-自调	zì;pl diào;ap	904
 紫貂	zǐ;si diāo;po	859
 字调	zì;bz diào;ap	814
 自定	zì;pl dìng;br	1017
@@ -176247,6 +176191,7 @@ sort: by_weight
 子体	zǐ;zh tǐ;rm	536
 自题	zì;pl tí;lb	428
 自填	zì;pl tián;tf	35
+自调	zì;pl tiáo;ap	904
 字条	zì;bz tiáo;wm	700
 字帖	zì;bz tiè;js	4666
 子艇	zǐ;zh tǐng;vp	64
@@ -184907,7 +184852,6 @@ sort: by_weight
 把货车	bǎ;fv huò;rb chē;cs	31
 把活的	bǎ;fv huó;up de;pb	526
 把获得	bǎ;fv huò;cd dé;rl	331
-把火调	bǎ;fv huǒ;qr diào;ap	446
 把活动	bǎ;fv huó;up dòng;hl	702
 把火堆	bǎ;fv huǒ;qr duī;tr	320
 把活儿	bǎ;fv huó;up er;pv	504
@@ -188314,8 +188258,6 @@ sort: by_weight
 把她的	bǎ;fv tā;nv de;pb	1098
 把它的	bǎ;fv tā;bv de;pb	567
 把她抵	bǎ;fv tā;nv dǐ;fp	414
-把他调	bǎ;fv tā;rv diào;ap	621
-把它调	bǎ;fv tā;bv diào;ap	448
 把他吊	bǎ;fv tā;rv diào;kj	242
 把他爹	bǎ;fv tā;rv diē;bd	486
 把她爹	bǎ;fv tā;nv diē;bd	289
@@ -189165,7 +189107,6 @@ sort: by_weight
 把握的	bǎ;fv wò;fs de;pb	1053
 把握得	bǎ;fv wò;fs dé;rl	502
 把我点	bǎ;fv wǒ;pd diǎn;sq	531
-把我调	bǎ;fv wǒ;pd diào;ap	657
 把我爹	bǎ;fv wǒ;pd diē;bd	482
 把我丢	bǎ;fv wǒ;pd diū;pi	698
 把我冻	bǎ;fv wǒ;pd dòng;dh	454
@@ -190641,7 +190582,6 @@ sort: by_weight
 把丈夫	bǎ;fv zhàng;hd fū;hl	675
 把长官	bǎ;fv zhǎng;pd guān;bh	382
 把账号	bǎ;fv zhàng;bp hào;kv	630
-把账号	bǎ;fv zhàng;bp hào;kv	505
 把账户	bǎ;fv zhàng;bp hù;ds	544
 把帐结	bǎ;fv zhàng;jp jié;it	428
 把章节	bǎ;fv zhāng;wf jié;cs	300
@@ -215877,7 +215817,6 @@ sort: by_weight
 不得劲	bù;hd dé;rl jìn;vl	367
 不得进	bù;hd dé;rl jìn;hz	85
 不得近	bù;hd dé;rl jìn;pz	76
-不得劲	bù;hd dé;rl jìn;vl	10
 不得开	bù;hd dé;rl kāi;hc	878
 不得空	bù;hd dé;rl kòng;bh	60
 不得哭	bù;hd dé;rl kū;kd	486
@@ -259469,7 +259408,6 @@ sort: by_weight
 大恐怖	dà;ld kǒng;hx bù;xh	684
 大孔布	dà;ld kǒng;zv bù;hj	65
 打空当	dǎ;fh kōng;bh dāng;sx	52
-打空调	dǎ;fh kōng;bh diào;ap	423
 大空洞	dà;ld kōng;bh dòng;us	432
 大空港	dà;ld kōng;bh gǎng;uc	446
 大空号	dà;ld kōng;bh hào;kv	356
@@ -259493,6 +259431,7 @@ sort: by_weight
 打孔石	dǎ;fh kǒng;zv shí;bk	209
 打空手	dǎ;fh kōng;bh shǒu;fs	414
 大控诉	dà;ld kòng;fb sù;ap	297
+打空调	dǎ;fh kōng;bh tiáo;ap	423
 大孔土	dà;ld kǒng;zv tǔ;th	50
 大空位	dà;ld kōng;bh wèi;rw	518
 大孔隙	dà;ld kǒng;zv xì;ex	288
@@ -286896,6 +286835,7 @@ sort: by_weight
 电工程	diàn;lv gōng;hh chéng;ek	1125
 电工刀	diàn;lv gōng;hh dāo;oo	230
 电工钢	diàn;lv gōng;hh gāng;js	3
+电工胶	diàn;lv gōng;hh jiāo;yw	30
 点工具	diǎn;sq gōng;hh jù;sb	639
 电工科	diàn;lv gōng;hh kē;ed	405
 电工类	diàn;lv gōng;hh lèi;jl	531
@@ -287969,7 +287909,6 @@ sort: by_weight
 电视带	diàn;lv shì;ds dài;cj	536
 电石灯	diàn;lv shí;bk dēng;qh	252
 电势低	diàn;lv shì;fl dī;rp	324
-电视调	diàn;lv shì;ds diào;ap	616
 电视端	diàn;lv shì;ds duān;wg	648
 电石法	diàn;lv shí;bk fǎ;ut	396
 电视房	diàn;lv shì;ds fáng;dp	396
@@ -288929,12 +288868,9 @@ sort: by_weight
 调包了	diào;ap bāo;bv le;vs	93
 掉宝率	diào;fs bǎo;bd lǜ;wf	540
 碉堡群	diāo;bp bǎo;rt qún;vd	428
-调宝瑟	diào;ap bǎo;bd sè;wd	99
 碉堡山	diāo;bp bǎo;rt shān;gs	540
 碉堡上	diāo;bp bǎo;rt shàng;sh	306
 碉堡岩	diāo;bp bǎo;rt yán;gb	76
-调倍数	diào;ap bèi;rw shù;jw	31
-调比例	diào;ap bǐ;hp lì;rh	33
 钓边角	diào;jb biān;lz jiǎo;gs	54
 钓鳊鱼	diào;jb biān;gd yú;gh	54
 掉膘了	diào;fs biāo;ys le;vs	63
@@ -288965,7 +288901,6 @@ sort: by_weight
 钓草边	diào;jb cǎo;cf biān;lz	68
 钓草洞	diào;jb cǎo;cf dòng;us	68
 钓草鱼	diào;jb cǎo;cf yú;gh	472
-调测费	diào;ap cè;ub fèi;gb	83
 掉厕所	diào;fs cè;ho suǒ;pp	486
 掉层皮	diào;fs céng;si pí;vy	432
 调查啊	diào;ap chá;mh a;ke	423
@@ -289011,17 +288946,11 @@ sort: by_weight
 貂蝉冠	diāo;po chán;od guān;dc	9
 掉长竿	diào;fs cháng;pd gān;gf	4
 钓鲳鱼	diào;jb chāng;gl yú;gh	54
-调车场	diào;ap chē;cs chǎng;tv	662
 吊车工	diào;kj chē;cs gōng;hh	288
-调车机	diào;ap chē;cs jī;mj	644
 吊车梁	diào;kj chē;cs liáng;um	238
-调撤率	diào;ap chè;fw lǜ;wf	315
 吊车尾	diào;kj chē;cs wěi;sv	936
-调车员	diào;ap chē;cs yuán;kb	315
 雕成了	diāo;pr chéng;hd le;vs	374
-调尺寸	diào;ap chǐ;sd cùn;cd	42
 掉齿了	diào;fs chǐ;ss le;vs	81
-调抽绳	diào;ap chōu;fs shéng;ik	30
 调出来	diào;ap chū;vs lái;hj	1193
 掉出来	diào;fs chū;vs lái;hj	587
 吊出来	diào;kj chū;vs lái;hj	563
@@ -289032,11 +288961,8 @@ sort: by_weight
 掉出了	diào;fs chū;vs le;vs	456
 调出量	diào;ap chū;vs liàng;lh	31
 调出去	diào;ap chū;vs qù;ti	47
-调床高	diào;ap chuáng;xm gāo;wk	42
-调床头	diào;ap chuáng;xm tóu;dl	42
 调床位	diào;ap chuáng;xm wèi;rw	42
 调错了	diào;ap cuò;jc le;vs	201
-调错味	diào;ap cuò;jc wèi;kh	58
 吊打了	diào;kj dǎ;fh le;vs	537
 刁大明	diāo;vh dà;ld míng;ly	486
 钓大鱼	diào;jb dà;ld yú;gh	141
@@ -289075,7 +289001,6 @@ sort: by_weight
 吊的是	diào;kj de;pb shì;lr	28
 刁德一	diāo;vh dé;rf yī;hq	116
 钓的鱼	diào;jb de;pb yú;gh	997
-调灯光	diào;ap dēng;qh guāng;sv	34
 吊灯花	diào;kj dēng;qh huā;cv	378
 吊灯晃	diào;kj dēng;qh huǎng;lv	53
 吊灯笼	diào;kj dēng;qh lóng;gd	171
@@ -289086,7 +289011,6 @@ sort: by_weight
 掉点儿	diào;fs diǎn;sq er;pv	9
 掉电快	diào;fs diàn;lv kuài;xv	44
 掉电了	diào;fs diàn;lv le;vs	39
-调电流	diào;ap diàn;lv liú;uw	43
 吊点图	diào;kj diǎn;sq tú;sd	64
 吊点位	diào;kj diǎn;sq wèi;rw	64
 调调啊	diào;ap diào;ap a;ke	360
@@ -289097,8 +289021,6 @@ sort: by_weight
 吊顶吧	diào;kj dǐng;hh ba;kv	207
 吊顶板	diào;kj dǐng;hh bǎn;mp	274
 吊顶灯	diào;kj dǐng;hh dēng;qh	482
-调定点	diào;ap dìng;br diǎn;sq	279
-调鼎集	diào;ap dǐng;lv jí;rm	356
 吊顶机	diào;kj dǐng;hh jī;mj	68
 吊顶里	diào;kj dǐng;hh lǐ;lt	428
 吊顶内	diào;kj dǐng;hh nèi;sd	464
@@ -289126,11 +289048,9 @@ sort: by_weight
 调度站	diào;ap dù;xy zhàn;ws	31
 调度长	diào;ap dù;xy zhǎng;pd	346
 掉肚子	diào;fs dù;yt zi;zh	598
-调对比	diào;ap duì;yc bǐ;hp	33
 掉对方	diào;fs duì;yc fāng;wp	796
 掉队了	diào;fs duì;er le;vs	626
 调队形	diào;ap duì;er xíng;hp	53
-调耳压	diào;ap ěr;hh yā;hd	30
 掉发量	diào;fs fà;vd liàng;lh	374
 钓烦了	diào;jb fán;qh le;vs	54
 吊放式	diào;kj fàng;ww shì;hd	212
@@ -289138,22 +289058,15 @@ sort: by_weight
 掉粪坑	diào;fs fèn;jb kēng;tw	410
 掉粉了	diào;fs fěn;jb le;vs	74
 掉粉率	diào;fs fěn;jb lǜ;wf	72
-调风量	diào;ap fēng;pc liàng;lh	93
-调风速	diào;ap fēng;pc sù;hz	103
-调浮力	diào;ap fú;up lì;lp	30
-调扶手	diào;ap fú;fh shǒu;fs	42
 吊杆机	diào;kj gān;mh jī;mj	64
 吊杆式	diào;kj gān;mh shì;hd	117
 吊钢丝	diào;kj gāng;js sī;ih	44
 调个班	diào;ap gè;rs bān;wd	42
-调个漂	diào;ap gè;rs piāo;us	54
 吊个汤	diào;kj gè;rs tāng;uv	99
 掉个头	diào;fs gè;rs tóu;dl	432
 钓个鱼	diào;jb gè;rs yú;gh	82
 叼根烟	diāo;kv gēn;mx yān;qs	400
-调功率	diào;ap gōng;hl lǜ;wf	32
 掉公司	diào;fs gōng;bi sī;vk	576
-调工作	diào;ap gōng;hh zuò;rp	9
 吊钩秤	diào;kj gōu;jb chèng;eh	99
 钓够了	diào;jb gòu;bp le;vs	54
 掉沟里	diào;fs gōu;ub lǐ;lt	500
@@ -289164,7 +289077,6 @@ sort: by_weight
 吊挂在	diào;kj guà;ft zài;ht	35
 吊挂着	diào;kj guà;ft zhe;dl	22
 吊瓜子	diào;kj guā;pd zǐ;zh	482
-调拐杖	diào;ap guǎi;fk zhàng;mh	42
 吊管架	diào;kj guǎn;gh jià;lm	45
 吊管井	diào;kj guǎn;gh jǐng;hc	45
 掉光光	diào;fs guāng;sv guāng;sv	369
@@ -289182,7 +289094,6 @@ sort: by_weight
 钓海鲈	diào;jb hǎi;up lú;gs	54
 掉孩子	diào;fs hái;zw zi;zh	891
 掉焊盘	diào;fs hàn;ql pán;vh	49
-调行距	diào;ap háng;rh jù;zh	68
 掉好了	diào;fs hǎo;nz le;vs	590
 掉河里	diào;fs hé;uh lǐ;lt	85
 钓黑坑	diào;jb hēi;sq kēng;tw	266
@@ -289201,15 +289112,12 @@ sort: by_weight
 雕花楼	diāo;pr huā;cv lóu;mj	472
 掉话率	diào;fs huà;ap lǜ;wf	248
 雕花门	diāo;pr huā;cv mén;mv	446
-调画面	diào;ap huà;hs miàn;hh	103
-调画质	diào;ap huà;hs zhì;pb	103
 掉换成	diào;fs huàn;fg chéng;hd	594
 调换的	diào;ap huàn;fg de;pb	603
 调换货	diào;ap huàn;fg huò;rb	9
 调换了	diào;ap huàn;fg le;vs	760
 掉换了	diào;fs huàn;fg le;vs	426
 吊环式	diào;kj huán;wh shì;hd	45
-调环酸	diào;ap huán;wh suān;si	52
 钓黄颡	diào;jb huáng;cb sǎng;yh	54
 调回来	diào;ap huí;sk lái;hj	286
 调回了	diào;ap huí;sk le;vs	468
@@ -289217,7 +289125,6 @@ sort: by_weight
 掉回去	diào;fs huí;sk qù;ti	49
 钓洄湾	diào;jb huí;us wān;uw	68
 钓回湾	diào;jb huí;sk wān;uw	54
-调混响	diào;ap hùn;ul xiǎng;kp	43
 调货了	diào;ap huò;rb le;vs	52
 调货量	diào;ap huò;rb liàng;lh	45
 调货去	diào;ap huò;rb qù;ti	52
@@ -289229,13 +289136,9 @@ sort: by_weight
 掉价吧	diào;fs jià;rr ba;kv	230
 掉价儿	diào;fs jià;rr er;pv	16
 掉价了	diào;fs jià;rr le;vs	693
-调肩带	diào;ap jiān;dy dài;cj	30
 调监控	diào;ap jiān;sh kòng;fb	352
-调间隙	diào;ap jiàn;ml xì;ex	42
-调脚架	diào;ap jiǎo;yt jià;lm	39
 吊脚楼	diào;kj jiǎo;yt lóu;mj	188
 吊角楼	diào;kj jiǎo;gs lóu;mj	169
-调脚刹	diào;ap jiǎo;yt shā;co	37
 掉节操	diào;fs jié;cs cāo;fk	608
 钓结构	diào;jb jié;it gòu;mb	54
 钓接口	diào;jb jiē;fw kǒu;kh	54
@@ -289251,7 +289154,6 @@ sort: by_weight
 调景岭	diào;ap jǐng;lx lǐng;gr	13
 吊颈岭	diào;kj jǐng;vh lǐng;gr	12
 吊颈线	diào;kj jǐng;vh xiàn;ih	82
-调酒吧	diào;ap jiǔ;us bā;kv	356
 钓具店	diào;jb jù;sb diàn;xk	54
 雕具座	diāo;pr jù;sb zuò;xt	428
 调卷单	diào;ap juàn;dv dān;ds	43
@@ -289260,7 +289162,6 @@ sort: by_weight
 吊凯子	diào;kj kǎi;gj zi;zh	37
 调看了	diào;ap kàn;pl le;vs	454
 钓坎位	diào;jb kǎn;tg wèi;rw	68
-调靠背	diào;ap kào;ph bèi;sy	93
 雕刻版	diāo;pr kè;wo bǎn;pp	508
 雕刻般	diāo;pr kè;wo bān;vj	369
 雕刻板	diāo;pr kè;wo bǎn;mp	120
@@ -289313,7 +289214,6 @@ sort: by_weight
 掉了队	diào;fs le;vs duì;er	38
 掉泪了	diào;fs lèi;ul le;vs	495
 钓累了	diào;jb lèi;ti le;vs	54
-调冷暖	diào;ap lěng;dr nuǎn;lp	33
 钓离底	diào;jb lí;wd dǐ;xd	54
 调离了	diào;ap lí;wd le;vs	490
 掉粒了	diào;fs lì;jw le;vs	42
@@ -289361,33 +289261,23 @@ sort: by_weight
 掉眉毛	diào;fs méi;vl máo;pv	576
 调门儿	diào;ap mén;mv er;pv	25
 钓蒙了	diào;jb méng;cd le;vs	54
-调面糊	diào;ap miàn;hh hù;jf	234
-调面镜	diào;ap miàn;hh jìng;jw	30
 掉棉絮	diào;fs mián;mp xù;ni	52
 掉面子	diào;fs miàn;hh zi;zh	513
 刁民多	diāo;vh mín;vv duō;pd	490
-调明暗	diào;ap míng;ly àn;lw	33
 掉名字	diào;fs míng;pk zì;bz	464
-调磨垫	diào;ap mó;xb diàn;ft	90
-调模厚	diào;ap mó;mc hòu;hz	32
 刁难了	diāo;vh nàn;yr le;vs	418
 刁难人	diāo;vh nán;yr rén;rd	522
 吊男人	diào;kj nán;tl rén;rd	236
 掉脑袋	diào;fs nǎo;yw dai;rd	724
 叼你啊	diāo;kv nǐ;rg a;ke	99
 钓泥鳅	diào;jb ní;us qiu;ge	54
-调扭矩	diào;ap niǔ;fv jǔ;ph	64
 调派到	diào;ap pài;up dào;ho	19
 吊牌价	diào;kj pái;pp jià;rr	598
 调派了	diào;ap pài;up le;vs	486
 叼盘狗	diāo;kv pán;vh gǒu;qb	45
 钓螃蟹	diào;jb páng;ow xiè;go	396
 掉皮了	diào;fs pí;vy le;vs	504
-调脾胃	diào;ap pí;yp wèi;ty	477
 掉皮屑	diào;fs pí;vy xiè;sy	342
-调平台	diào;ap píng;hf tái;ik	472
-调剖剂	diào;ap pōu;wo jì;wo	43
-调蹼带	diào;ap pǔ;zs dài;cj	30
 掉期点	diào;fs qī;cy diǎn;sq	446
 吊起来	diào;kj qǐ;tv lái;hj	647
 调起来	diào;ap qǐ;tv lái;hj	582
@@ -289397,7 +289287,6 @@ sort: by_weight
 吊钱儿	diào;kj qián;jh er;pv	194
 调遣费	diào;ap qiǎn;kz fèi;gb	45
 钓浅滩	diào;jb qiǎn;uh tān;uy	68
-调铅坠	diào;ap qiān;jj zhuì;et	54
 掉墙皮	diào;fs qiáng;th pí;vy	374
 钓桥庵	diào;jb qiáo;mp ān;xv	225
 吊桥路	diào;kj qiáo;mp lù;zw	162
@@ -289408,11 +289297,9 @@ sort: by_weight
 调去了	diào;ap qù;ti le;vs	452
 貂绒的	diāo;po róng;ih de;pb	279
 掉入了	diào;fs rù;pd le;vs	734
-调软点	diào;ap ruǎn;cg diǎn;sq	37
 吊嗓子	diào;kj sǎng;ky zi;zh	60
 掉色啊	diào;fs sè;gv a;ke	396
 掉色了	diào;fs sè;gv le;vs	74
-调刹车	diào;ap shā;co chē;cs	135
 吊扇灯	diào;kj shàn;dh dēng;qh	382
 钓上岸	diào;jb shàng;sh àn;gf	54
 钓上的	diào;jb shàng;sh de;pb	428
@@ -289430,8 +289317,6 @@ sort: by_weight
 钓深水	diào;jb shēn;ud shuǐ;ud	68
 钓深潭	diào;jb shēn;ud tán;us	54
 钓石斑	diào;jb shí;bk bān;ww	54
-调湿度	diào;ap shī;ul dù;xy	103
-调视度	diào;ap shì;ds dù;xy	31
 钓诗钩	diào;jb shī;at gōu;jb	189
 钓石九	diào;jb shí;bk jiǔ;pv	54
 掉石岭	diào;fs shí;bk lǐng;gr	76
@@ -289445,8 +289330,6 @@ sort: by_weight
 掉水里	diào;fs shuǐ;ud lǐ;lt	824
 吊水楼	diào;kj shuǐ;ud lóu;mj	392
 钓水皮	diào;jb shuǐ;ud pí;vy	68
-调水平	diào;ap shuǐ;ud píng;hf	31
-调水压	diào;ap shuǐ;ud yā;hd	103
 吊水岩	diào;kj shuǐ;ud yán;gb	202
 屌丝啊	diǎo;sj sī;ih a;ke	490
 屌丝吧	diǎo;sj sī;ih ba;kv	392
@@ -289456,7 +289339,6 @@ sort: by_weight
 吊丝们	diào;kj sī;ih men;rm	270
 屌丝男	diǎo;sj sī;ih nán;tl	828
 屌丝女	diǎo;sj sī;ih nǚ;nh	603
-调送丝	diào;ap sòng;dz sī;ih	43
 雕塑吧	diāo;pr sù;dt ba;kv	279
 雕塑般	diāo;pr sù;dt bān;vj	580
 雕塑刀	diāo;pr sù;dt dāo;oo	37
@@ -289478,9 +289360,6 @@ sort: by_weight
 吊索具	diào;kj suǒ;fi jù;sb	522
 掉太多	diào;fs tài;ld duō;pd	73
 调太高	diào;ap tài;ld gāo;wk	428
-调太浓	diào;ap tài;ld nóng;ud	33
-调太稀	diào;ap tài;ld xī;ec	33
-调胎压	diào;ap tāi;yi yā;hd	135
 吊趟门	diào;kj tàng;tk mén;mv	364
 掉体脂	diào;fs tǐ;rm zhī;yp	51
 掉体重	diào;fs tǐ;rm zhòng;ph	51
@@ -289500,11 +289379,8 @@ sort: by_weight
 掉完了	diào;fs wán;bv le;vs	482
 吊完水	diào;kj wán;bv shuǐ;ud	284
 钓位费	diào;jb wèi;rw fèi;gb	54
-调委会	diào;ap wěi;en huì;ri	508
 吊胃口	diào;kj wèi;ty kǒu;kh	119
 吊威亚	diào;kj wēi;hd yà;hh	217
-调位置	diào;ap wèi;rw zhì;sh	52
-调五脏	diào;ap wǔ;hh zàng;yx	342
 钓溪哥	diào;jb xī;up gē;hs	54
 雕铣机	diāo;pr xǐ;jp jī;mj	266
 掉下巴	diào;fs xià;hd ba;vv	729
@@ -289528,7 +289404,6 @@ sort: by_weight
 掉线了	diào;fs xiàn;ih le;vs	248
 掉线率	diào;fs xiàn;ih lǜ;wf	302
 吊鲜味	diào;kj xiān;gd wèi;kh	482
-调相机	diào;ap xiàng;ml jī;mj	382
 雕像时	diāo;pr xiàng;rg shí;lc	369
 钓小鲫	diào;jb xiǎo;xd jì;gx	54
 钓小鲤	diào;jb xiǎo;xd lǐ;gl	54
@@ -289545,7 +289420,6 @@ sort: by_weight
 掉雪票	diào;fs xuě;yx piào;sx	71
 掉学校	diào;fs xué;dz xiào;mw	405
 掉牙齿	diào;fs yá;hp chǐ;ss	616
-调亚音	diào;ap yà;hh yīn;wl	32
 调研吧	diào;ap yán;bh ba;kv	302
 调研部	diào;ap yán;bh bù;we	3
 吊唁处	diào;kj yàn;ka chù;wd	39
@@ -289578,7 +289452,6 @@ sort: by_weight
 掉页了	diào;fs yè;hb le;vs	688
 掉叶子	diào;fs yè;kf zi;zh	554
 掉一半	diào;fs yí;hq bàn;ds	896
-调椅背	diào;ap yǐ;ml bèi;sy	51
 调一次	diào;ap yí;hq cì;dg	113
 掉一地	diào;fs yí;hq dì;tv	88
 钓一钓	diào;jb yī;hq diào;jb	52
@@ -289589,12 +289462,10 @@ sort: by_weight
 调仪器	diào;ap yí;rd qì;kk	39
 调一下	diào;ap yí;hq xià;hd	851
 掉一下	diào;fs yí;hq xià;hd	428
-调一些	diào;ap yì;hq xiē;sh	743
 掉一帧	diào;fs yì;hq zhēn;js	50
 调一帧	diào;ap yì;hq zhēn;js	50
 雕印辊	diāo;pr yìn;pv gǔn;cl	45
 钓阴影	diào;jb yīn;ey yǐng;lp	54
-调硬点	diào;ap yìng;bh diǎn;sq	37
 调用方	diào;ap yòng;ys fāng;wp	201
 掉泳镜	diào;fs yǒng;ud jìng;jw	46
 调用了	diào;ap yòng;ys le;vs	734
@@ -289604,7 +289475,6 @@ sort: by_weight
 调用栈	diào;ap yòng;ys zhàn;mh	119
 调用者	diào;ap yòng;ys zhě;tl	220
 钓鱿船	diào;jb yóu;gh chuán;vj	52
-调油碟	diào;ap yóu;us dié;bc	144
 钓友们	diào;jb yǒu;hy men;rm	585
 掉游戏	diào;fs yóu;uw xì;yh	652
 钓鱿鱼	diào;jb yóu;gh yú;gh	52
@@ -289666,11 +289536,7 @@ sort: by_weight
 吊炸天	diào;kj zhà;qp tiān;hl	549
 掉渣渣	diào;fs zhā;um zhā;um	446
 掉渣子	diào;fs zhā;um zi;zh	364
-调蘸碟	diào;ap zhàn;cq dié;bc	50
-调蘸料	diào;ap zhàn;cq liào;jd	333
 钓障碍	diào;jb zhàng;ew ài;bl	54
-调帐法	diào;ap zhàng;jp fǎ;ut	45
-调张力	diào;ap zhāng;gp lì;lp	135
 吊着了	diào;kj zháo;dl le;vs	320
 吊着打	diào;kj zhe;dl dǎ;fh	433
 吊着脸	diào;kj zhe;dl liǎn;yr	346
@@ -289682,8 +289548,6 @@ sort: by_weight
 吊着我	diào;kj zhe;dl wǒ;pd	44
 叼着烟	diāo;kv zhe;dl yān;qs	301
 掉帧了	diào;fs zhēn;js le;vs	52
-调针器	diào;ap zhēn;jf qì;kk	43
-调针数	diào;ap zhēn;jf shù;jw	42
 掉纸屑	diào;fs zhǐ;ip xiè;sy	38
 吊钟花	diào;kj zhōng;jk huā;cv	382
 掉重量	diào;fs zhòng;ph liàng;lh	51
@@ -289698,7 +289562,6 @@ sort: by_weight
 掉转了	diào;fs zhuǎn;ch le;vs	621
 调转了	diào;ap zhuǎn;ch le;vs	327
 掉转身	diào;fs zhuǎn;ch shēn;pp	3
-调转速	diào;ap zhuàn;ch sù;hz	103
 掉转头	diào;fs zhuǎn;ch tóu;dl	41
 掉装备	diào;fs zhuāng;dd bèi;wt	626
 掉装逼	diào;fs zhuāng;dd bī;hz	414
@@ -289711,8 +289574,6 @@ sort: by_weight
 吊坠模	diào;kj zhuì;et mó;mc	36
 吊坠托	diào;kj zhuì;et tuō;fp	36
 调子高	diào;ap zi;zh gāo;wk	315
-调字号	diào;ap zì;bz hào;kv	68
-调字体	diào;ap zì;bz tǐ;rm	42
 叼走了	diāo;kv zǒu;tr le;vs	698
 调走了	diào;ap zǒu;tr le;vs	524
 吊足了	diào;kj zú;zr le;vs	716
@@ -305309,7 +305170,6 @@ sort: by_weight
 发酵厂	fā;vd jiào;st chǎng;hp	144
 发酵池	fā;vd jiào;st chí;uv	25
 发酵床	fā;vd jiào;st chuáng;xm	454
-发酵调	fā;vd jiào;st diào;ap	235
 发酵度	fā;vd jiào;st dù;xy	47
 发酵饵	fā;vd jiào;st ěr;sh	68
 发酵法	fā;vd jiào;st fǎ;ut	138
@@ -322562,7 +322422,6 @@ sort: by_weight
 改掉了	gǎi;vw diào;fs le;vs	819
 盖掉了	gài;dh diào;fs le;vs	570
 该雕塑	gāi;aw diāo;pr sù;dt	518
-钙调素	gài;jh diào;ap sù;qi	266
 该雕像	gāi;aw diāo;pr xiàng;rg	567
 该调研	gāi;aw diào;ap yán;bh	392
 该订单	gāi;aw dìng;ah dān;ds	576
@@ -324111,7 +323970,6 @@ sort: by_weight
 该湿地	gāi;aw shī;ul dì;tv	378
 该试点	gāi;aw shì;ah diǎn;sq	450
 该时点	gāi;aw shí;lc diǎn;sq	293
-该师调	gāi;aw shī;sh diào;ap	351
 该时段	gāi;aw shí;lc duàn;pj	711
 该是多	gāi;aw shì;lr duō;pd	1066
 该是个	gāi;aw shì;lr gè;rs	1188
@@ -324354,6 +324212,7 @@ sort: by_weight
 该条款	gāi;aw tiáo;wm kuǎn;tg	778
 该条例	gāi;aw tiáo;wm lì;rh	801
 该条目	gāi;aw tiáo;wm mù;lh	554
+钙调素	gài;jh tiáo;ap sù;qi	266
 该条文	gāi;aw tiáo;wm wén;wc	459
 该挑选	gāi;aw tiāo;fp xuǎn;pz	558
 该条约	gāi;aw tiáo;wm yuē;ib	82
@@ -325016,7 +324875,6 @@ sort: by_weight
 盖章垫	gài;dh zhāng;wf diàn;ft	52
 盖章费	gài;dh zhāng;wf fèi;gb	171
 该账号	gāi;aw zhàng;bp hào;kv	724
-该账号	gāi;aw zhàng;bp hào;kv	513
 盖章后	gài;dh zhāng;wf hòu;pk	66
 该账户	gāi;aw zhàng;bp hù;ds	801
 盖章件	gài;dh zhāng;wf jiàn;rp	19
@@ -326043,7 +325901,6 @@ sort: by_weight
 干久了	gàn;hf jiǔ;pd le;vs	472
 干就行	gàn;hf jiù;wh xíng;rh	38
 甘菊茶	gān;ch jú;cj chá;cm	504
-柑橘调	gān;mc jú;mv diào;ap	82
 柑橘粉	gān;mc jú;mv fěn;jb	31
 甘桔湖	gān;ch jú;mt hú;uf	50
 干菊花	gān;hf jú;cj huā;cv	450
@@ -326087,7 +325944,7 @@ sort: by_weight
 感觉吗	gǎn;hx jué;dv ma;kv	1008
 感觉没	gǎn;hx jué;dv méi;uj	1665
 感觉美	gǎn;hx jué;dv měi;dl	730
-感觉呢	gǎn;hx jué;dv ne;ks	0
+感觉呢	gǎn;hx jué;dv ne;ks	90
 感觉你	gǎn;hx jué;dv nǐ;rg	889
 感觉区	gǎn;hx jué;dv qū;hv	47
 感觉热	gǎn;hx jué;dv rè;fq	63
@@ -327473,7 +327330,6 @@ sort: by_weight
 刚刚到	gāng;so gāng;so dào;ho	981
 刚刚的	gāng;so gāng;so de;pb	1242
 杠杠的	gàng;mh gàng;mh de;pb	916
-刚刚的	gāng;so gāng;so de;pb	331
 杠杠滴	gàng;mh gàng;mh dī;uw	783
 杠杠地	gàng;mh gàng;mh dì;tv	357
 刚刚给	gāng;so gāng;so gěi;ir	824
@@ -331361,8 +331217,8 @@ sort: by_weight
 割掉吧	gē;bo diào;fs ba;kv	356
 格调吧	gé;mw diào;ap ba;kv	175
 格调高	gé;mw diào;ap gāo;wk	85
+格调蓝	gé;mw diào;ap lán;ch	50
 割掉了	gē;bo diào;fs le;vs	621
-个调税	gè;rs diào;ap shuì;ed	306
 格调网	gé;mw diào;ap wǎng;sc	225
 戈丁根	gē;hd dīng;hs gēn;mx	76
 割动脉	gē;bo dòng;hl mài;yd	6
@@ -332519,6 +332375,7 @@ sort: by_weight
 隔天做	gé;eh tiān;hl zuò;rf	500
 隔条道	gé;eh tiáo;wm dào;dz	51
 隔条街	gé;eh tiáo;wm jiē;rt	51
+个调税	gè;rs tiáo;ap shuì;ed	306
 各条线	gè;wk tiáo;wm xiàn;ih	616
 个调整	gè;rs tiáo;ap zhěng;hh	832
 个贴吧	gè;rs tiē;bs ba;kv	783
@@ -342489,9 +342346,7 @@ sort: by_weight
 怪好啊	guài;xy hǎo;nz a;ke	220
 怪好的	guài;xy hǎo;nz de;pb	369
 怪好看	guài;xy hǎo;nz kàn;pl	526
-怪好看	guài;xy hǎo;nz kàn;pl	10
 怪好嘞	guài;xy hǎo;nz lei;kc	45
-怪好嘞	guài;xy hǎo;nz lei;kc	10
 怪好玩	guài;xy hǎo;nz wán;wh	392
 怪化猫	guài;xy huà;rp māo;qc	500
 拐回家	guǎi;fk huí;sk jiā;bd	513
@@ -361543,7 +361398,6 @@ sort: by_weight
 很多店	hěn;rx duō;pd diàn;xk	1166
 很多电	hěn;rx duō;pd diàn;lv	973
 很多点	hěn;rx duō;pd diǎn;sq	575
-很多调	hěn;rx duō;pd diào;ap	796
 很多碟	hěn;rx duō;pd dié;bc	446
 很多顶	hěn;rx duō;pd dǐng;hh	670
 很多懂	hěn;rx duō;pd dǒng;xc	500
@@ -377159,7 +377013,6 @@ sort: by_weight
 会被盗	huì;ri bèi;dv dào;dh	742
 会被点	huì;ri bèi;dv diǎn;sq	734
 会被电	huì;ri bèi;dv diàn;lv	490
-会被调	huì;ri bèi;dv diào;ap	675
 会被钉	huì;ri bèi;dv dīng;jh	464
 会被动	huì;ri bèi;dv dòng;hl	760
 会被冻	huì;ri bèi;dv dòng;dh	551
@@ -383508,7 +383361,6 @@ sort: by_weight
 会伤到	huì;ri shāng;rp dào;ho	882
 会上的	huì;ri shàng;sh de;pb	1408
 会伤得	huì;ri shāng;rp de;rl	376
-会上调	huì;ri shàng;sh diào;ap	603
 会上浮	huì;ri shàng;sh fú;up	518
 会上副	huì;ri shàng;sh fù;ho	410
 会伤感	huì;ri shāng;rp gǎn;hx	549
@@ -383550,6 +383402,7 @@ sort: by_weight
 会上谈	huì;ri shàng;sh tán;aq	616
 会商讨	huì;ri shāng;wk tǎo;ac	652
 会上天	huì;ri shàng;sh tiān;hl	626
+会上调	huì;ri shàng;sh tiáo;ap	55
 会上头	huì;ri shàng;sh tóu;dl	504
 会上网	huì;ri shàng;sh wǎng;sc	837
 会伤胃	huì;ri shāng;rp wèi;ty	554
@@ -400105,7 +399958,6 @@ sort: by_weight
 建国钞	jiàn;vd guó;sd chāo;jx	392
 建国初	jiàn;vd guó;sd chū;do	914
 建国道	jiàn;vd guó;sd dào;dz	531
-坚果调	jiān;st guǒ;lm diào;ap	235
 减过肥	jiǎn;dh guò;cz féi;yv	450
 建国公	jiàn;vd guó;sd gōng;bi	410
 见过鬼	jiàn;sv guò;cz guǐ;pi	634
@@ -405217,7 +405069,6 @@ sort: by_weight
 将货车	jiāng;dp huò;rb chē;cs	418
 将获得	jiāng;dp huò;cd dé;rl	1542
 降火的	jiàng;ew huǒ;qr de;pb	716
-将火调	jiāng;dp huǒ;qr diào;ap	648
 将火堆	jiāng;dp huǒ;qr duī;tr	297
 将火关	jiāng;dp huǒ;qr guān;dl	405
 将火锅	jiāng;dp huǒ;qr guō;jk	522
@@ -407507,7 +407358,6 @@ sort: by_weight
 将起到	jiāng;dp qǐ;tv dào;ho	135
 将其倒	jiāng;dp qí;cb dào;rh	122
 将起点	jiāng;dp qǐ;tv diǎn;sq	414
-将其调	jiāng;dp qí;cb diào;ap	666
 将其定	jiāng;dp qí;cb dìng;br	824
 将启动	jiāng;dp qǐ;dk dòng;hl	1094
 将其对	jiāng;dp qí;cb duì;yc	670
@@ -411177,7 +411027,6 @@ sort: by_weight
 将账簿	jiāng;dp zhàng;bp bù;gc	288
 将丈夫	jiāng;dp zhàng;hd fū;hl	598
 将账号	jiāng;dp zhàng;bp hào;kv	594
-将账号	jiāng;dp zhàng;bp hào;kv	342
 将账户	jiāng;dp zhàng;bp hù;ds	603
 将涨价	jiāng;dp zhǎng;ug jià;rr	495
 将蟑螂	jiāng;dp zhāng;ow láng;od	374
@@ -413032,7 +412881,6 @@ sort: by_weight
 交了钱	jiāo;wc le;vs qián;jh	1272
 叫了声	jiào;kv le;vs shēng;tp	154
 交了税	jiāo;wc le;vs shuì;ed	254
-胶乐泰	jiāo;yw lè;px tài;hu	43
 缴了械	jiǎo;ip le;vs xiè;mh	13
 较冷门	jiào;cw lěng;dr mén;mv	878
 浇冷水	jiāo;uh lěng;dr shuǐ;ud	60
@@ -418205,7 +418053,7 @@ sort: by_weight
 金粉轴	jīn;jh fěn;jb zhóu;cs	96
 金凤钗	jīn;jh fèng;py chāi;jy	333
 金丰城	jīn;jh fēng;hs chéng;th	310
-金凤调	jīn;jh fèng;py diào;ap	50
+金风调	jīn;jh fēng;pc diào;ap	50
 金凤蝶	jīn;jh fèng;py dié;oc	288
 金凤钩	jīn;jh fèng;py gōu;jb	76
 进风管	jìn;hz fēng;pc guǎn;gh	243
@@ -420203,7 +420051,6 @@ sort: by_weight
 禁书单	jìn;mx shū;vd dān;ds	43
 金属的	jīn;jh shǔ;sd de;pb	1274
 金属垫	jīn;jh shǔ;sd diàn;ft	73
-金属调	jīn;jh shǔ;sd diào;ap	84
 金属钉	jīn;jh shǔ;sd dīng;jh	410
 金属锭	jīn;jh shǔ;sd dìng;jb	190
 金属度	jīn;jh shǔ;sd dù;xy	423
@@ -424879,7 +424726,6 @@ sort: by_weight
 旧碉堡	jiù;sl diāo;bp bǎo;rt	50
 就掉了	jiù;wh diào;fs le;vs	999
 揪掉了	jiū;fe diào;fs le;vs	312
-酒调散	jiǔ;us diào;ap sàn;cw	45
 就掉线	jiù;wh diào;fs xiàn;ih	734
 就跌了	jiù;wh diē;zp le;vs	598
 九叠篆	jiǔ;pv dié;yh zhuàn;gd	436
@@ -426901,6 +426747,7 @@ sort: by_weight
 就调了	jiù;wh tiáo;ap le;vs	257
 九条龙	jiǔ;pv tiáo;wm lóng;hd	450
 九条命	jiǔ;pv tiáo;wm mìng;rs	644
+酒调散	jiǔ;us tiáo;ap sǎn;cw	45
 九条巷	jiǔ;pv tiáo;wm xiàng;cv	230
 就贴吧	jiù;wh tiē;bs ba;kv	270
 就贴了	jiù;wh tiē;bs le;vs	567
@@ -430126,7 +429973,6 @@ sort: by_weight
 菌袋机	jūn;ch dài;rd jī;mj	28
 均等化	jūn;tb děng;gc huà;rp	100
 军地河	jūn;dc dì;tv hé;uh	189
-军调部	jūn;dc diào;ap bù;we	518
 军都山	jūn;dc dōu;te shān;gs	526
 骏豆线	jùn;vi dòu;hh xiàn;ih	351
 军都督	jūn;dc dū;te dū;sl	6
@@ -430427,6 +430273,7 @@ sort: by_weight
 军天湖	jūn;dc tiān;hl hú;uf	230
 君天下	jūn;vk tiān;hl xià;hd	374
 均田制	jūn;tb tián;ts zhì;po	182
+军调部	jūn;dc tiáo;ap bù;we	518
 军调处	jūn;dc tiáo;ap chǔ;wd	279
 军统局	jūn;dc tǒng;iw jú;sk	3
 均同意	jūn;tb tóng;sk yì;wx	19
@@ -431876,6 +431723,7 @@ sort: by_weight
 开花弹	kāi;hc huā;cv dàn;gd	57
 开化党	kāi;hc huà;rp dǎng;sv	53
 开花店	kāi;hc huā;cv diàn;xk	608
+开花调	kāi;hc huā;cv diào;ap	20
 开花多	kāi;hc huā;cv duō;pd	432
 开花儿	kāi;hc huā;cv er;pv	9
 开花后	kāi;hc huā;cv hòu;pk	644
@@ -441746,6 +441594,7 @@ sort: by_weight
 空调风	kōng;bh tiáo;ap fēng;pc	75
 空调格	kōng;bh tiáo;ap gé;mw	9
 空调管	kōng;bh tiáo;ap guǎn;gh	16
+空调柜	kōng;bh tiáo;ap guì;mh	50
 空调季	kōng;bh tiáo;ap jì;ez	68
 空调机	kōng;bh tiáo;ap jī;mj	63
 空调架	kōng;bh tiáo;ap jià;lm	6
@@ -445606,7 +445455,6 @@ sort: by_weight
 狂舞吧	kuáng;qw wǔ;ps ba;kv	202
 矿物包	kuàng;bx wù;pb bāo;bv	472
 矿务处	kuàng;bx wù;wl chù;wd	189
-矿物调	kuàng;bx wù;pb diào;ap	84
 矿物对	kuàng;bx wù;pb duì;yc	212
 矿物粉	kuàng;bx wù;pb fěn;jb	428
 矿物黑	kuàng;bx wù;pb hēi;sq	130
@@ -459219,7 +459067,6 @@ sort: by_weight
 亮度大	liàng;wj dù;xy dà;ld	6
 亮度灯	liàng;wj dù;xy dēng;qh	288
 亮度低	liàng;wj dù;xy dī;rp	72
-亮度调	liàng;wj dù;xy diào;ap	882
 两都赋	liǎng;hd dū;te fù;bh	324
 亮度高	liàng;wj dù;xy gāo;wk	148
 亮度计	liàng;wj dù;xy jì;af	9
@@ -477133,7 +476980,6 @@ sort: by_weight
 没点着	méi;uj diǎn;sq zháo;dl	16
 没电子	méi;uj diàn;lv zǐ;zh	374
 煤电钻	méi;qc diàn;lv zuàn;js	76
-没调查	méi;uj diào;ap chá;mh	612
 没掉出	méi;uj diào;fs chū;vs	38
 没钓到	méi;uj diào;jb dào;ho	526
 没掉过	méi;uj diào;fs guò;cz	603
@@ -477142,7 +476988,6 @@ sort: by_weight
 没掉下	méi;uj diào;fs xià;hd	580
 没掉线	méi;uj diào;fs xiàn;ih	432
 没屌用	méi;uj diǎo;sj yòng;ys	28
-没调用	méi;uj diào;ap yòng;ys	25
 没爹的	méi;uj diē;bd de;pb	410
 没爹娘	méi;uj diē;bd niáng;nd	328
 没订单	méi;uj dìng;ah dān;ds	192
@@ -481491,6 +481336,7 @@ sort: by_weight
 每天早	měi;pd tiān;hl zǎo;lf	1652
 每天做	měi;pd tiān;hl zuò;rf	1161
 没跳槽	méi;uj tiào;zp cáo;mh	346
+没调查	méi;uj tiáo;ap chá;mh	612
 没跳出	méi;uj tiào;zp chū;vs	486
 每条船	měi;pd tiáo;wm chuán;vj	22
 没挑的	méi;uj tiāo;fp de;pb	374
@@ -481507,6 +481353,7 @@ sort: by_weight
 脢条肉	méi; tiáo;wm ròu;sr	52
 没调试	méi;uj tiáo;ap shì;ah	378
 每条线	měi;pd tiáo;wm xiàn;ih	311
+没调用	méi;uj tiáo;ap yòng;ys	25
 每条鱼	měi;pd tiáo;wm yú;gh	508
 没挑战	méi;uj tiǎo;fp zhàn;sh	31
 没调整	méi;uj tiáo;ap zhěng;hh	35
@@ -482557,7 +482404,6 @@ sort: by_weight
 没有店	méi;uj yǒu;hy diàn;xk	304
 没有垫	méi;uj yǒu;hy diàn;ft	274
 没有掉	méi;uj yǒu;hy diào;fs	1089
-没有调	méi;uj yǒu;hy diào;ap	775
 没有跌	méi;uj yǒu;hy diē;zp	806
 没有爹	méi;uj yǒu;hy diē;bd	513
 没有定	méi;uj yǒu;hy dìng;br	85
@@ -484943,7 +484789,6 @@ sort: by_weight
 梦周公	mèng;md zhōu;pk gōng;bi	3
 蒙住了	méng;cd zhù;rw le;vs	182
 懵住了	měng;xc zhù;rw le;vs	164
-蒙住了	méng;cd zhù;rw le;vs	10
 孟主任	mèng;zh zhǔ;wt rèn;rp	414
 蒙住头	méng;cd zhù;rw tóu;dl	544
 蒙住眼	méng;cd zhù;rw yǎn;lx	52
@@ -494961,7 +494806,6 @@ sort: by_weight
 奶油白	nǎi;nv yóu;us bái;pl	567
 奶油般	nǎi;nv yóu;us bān;vj	522
 奶油杯	nǎi;nv yóu;us bēi;mh	522
-奶油调	nǎi;nv yóu;us diào;ap	84
 奶油风	nǎi;nv yóu;us fēng;pc	204
 奶油感	nǎi;nv yóu;us gǎn;hx	84
 奶油黄	nǎi;nv yóu;us huáng;cb	688
@@ -515120,7 +514964,6 @@ sort: by_weight
 你掌管	nǐ;rg zhǎng;sf guǎn;gh	410
 你长官	nǐ;rg zhǎng;pd guān;bh	144
 你账号	nǐ;rg zhàng;bp hào;kv	558
-你账号	nǐ;rg zhàng;bp hào;kv	433
 你账户	nǐ;rg zhàng;bp hù;ds	626
 你张家	nǐ;rg zhāng;gp jiā;bd	297
 你长姐	nǐ;rg zhǎng;pd jiě;ns	392
@@ -519849,6 +519692,7 @@ sort: by_weight
 暖场灯	nuǎn;lp chǎng;tv dēng;qh	103
 暖橙色	nuǎn;lp chéng;mv sè;gv	342
 暖到了	nuǎn;lp dào;ho le;vs	608
+暖调蓝	nuǎn;lp diào;ap lán;ch	50
 暖碟柜	nuǎn;lp dié;bc guì;mh	92
 暖冬吧	nuǎn;lp dōng;wd ba;kv	243
 暖肚子	nuǎn;lp dù;yt zi;zh	472
@@ -528810,7 +528654,6 @@ sort: by_weight
 频率比	pín;sh lǜ;wf bǐ;hp	842
 频率表	pín;sh lǜ;wf biǎo;qd	544
 频率低	pín;sh lǜ;wf dī;rp	747
-频率调	pín;sh lǜ;wf diào;ap	608
 频率段	pín;sh lǜ;wf duàn;pj	423
 频率高	pín;sh lǜ;wf gāo;wk	963
 频率计	pín;sh lǜ;wf jì;af	639
@@ -532523,6 +532366,7 @@ sort: by_weight
 七点钟	qī;hv diǎn;sq zhōng;jk	295
 起吊机	qǐ;tv diào;kj jī;mj	225
 起吊前	qǐ;tv diào;kj qián;do	117
+起调整	qǐ;tv diào;ap zhěng;hh	16
 起跌点	qǐ;tv diē;zp diǎn;sq	464
 启定帝	qǐ;dk dìng;br dì;wj	459
 齐鼎鸡	qí;ws dǐng;lv jī;yn	432
@@ -532842,6 +532686,7 @@ sort: by_weight
 起疙瘩	qǐ;tv gē;zv da;zk	25
 七个大	qī;hv gè;rs dà;ld	22
 七个点	qī;hv gè;rs diǎn;sq	38
+起个调	qǐ;tv gè;rs diào;ap	52
 齐格菲	qí;ws gé;mw fēi;ch	43
 其哥哥	qí;cb gē;hs ge;hs	594
 七格格	qī;hv gé;mw gé;mw	433
@@ -534664,7 +534509,6 @@ sort: by_weight
 起跳台	qǐ;tv tiào;zp tái;ik	6
 起跳线	qǐ;tv tiào;zp xiàn;ih	16
 气调箱	qì;pv tiáo;ap xiāng;gl	84
-起调整	qǐ;tv tiáo;ap zhěng;hh	16
 其贴吧	qí;cb tiē;bs ba;kv	207
 旗亭客	qí;wp tíng;ws kè;bk	45
 气停了	qì;pv tíng;rw le;vs	55
@@ -537706,6 +537550,7 @@ sort: by_weight
 前田松	qián;do tián;ts sōng;mb	212
 前田亚	qián;do tián;ts yà;hh	513
 牵条狗	qiān;ls tiáo;wm gǒu;qb	256
+欠调教	qiàn;gr tiáo;ap jiào;tw	50
 千条路	qiān;pf tiáo;wm lù;zw	400
 欠条是	qiàn;gr tiáo;wm shì;lr	518
 欠条时	qiàn;gr tiáo;wm shí;lc	274
@@ -541750,6 +541595,7 @@ sort: by_weight
 轻点走	qīng;cv diǎn;sq zǒu;tr	46
 情调啊	qíng;xq diào;ap a;ke	572
 情调吧	qíng;xq diào;ap ba;kv	585
+情调蓝	qíng;xq diào;ap lán;ch	50
 轻吊球	qīng;cv diào;kj qiú;wh	52
 请动了	qǐng;aq dòng;hl le;vs	315
 氢动力	qīng;ph dòng;hl lì;lp	544
@@ -573548,7 +573394,6 @@ sort: by_weight
 什么店	shén;rf me;pi diàn;xk	94
 什么点	shén;rf me;pi diǎn;sq	85
 什么吊	shén;rf me;pi diào;kj	940
-什么调	shén;rf me;pi diào;ap	471
 什么动	shén;rf me;pi dòng;hl	5
 什么都	shén;rf me;pi dōu;te	12362
 什么多	shén;rf me;pi duō;pd	1094
@@ -594490,7 +594335,6 @@ sort: by_weight
 谁过得	shuí;ar guò;cz de;rl	300
 水果店	shuǐ;ud guǒ;lm diàn;xk	1152
 睡过点	shuì;lp guò;cz diǎn;sq	46
-水果调	shuǐ;ud guǒ;lm diào;ap	235
 水果丁	shuǐ;ud guǒ;lm dīng;hs	558
 水果冻	shuǐ;ud guǒ;lm dòng;dh	482
 水果多	shuǐ;ud guǒ;lm duō;pd	873
@@ -595438,7 +595282,7 @@ sort: by_weight
 水明漾	shuǐ;ud míng;ly yàng;ud	459
 水明月	shuǐ;ud míng;ly yuè;yh	310
 谁名字	shuí;ar míng;pk zì;bz	382
-水磨调	shuǐ;ud mò;xb diào;ap	52
+水磨调	shuǐ;ud mó;xb diào;ap	52
 水魔法	shuǐ;ud mó;xi fǎ;ut	423
 水魔方	shuǐ;ud mó;xi fāng;wp	122
 谁模仿	shuí;ar mó;mc fǎng;rw	110
@@ -603186,7 +603030,6 @@ sort: by_weight
 苏蒂岩	sū;cd dì;cj yán;gb	76
 速递易	sù;hz dì;dz yì;lp	518
 速递员	sù;hz dì;dz yuán;kb	531
-速调管	sù;hz diào;ap guǎn;gh	180
 酥掉了	sū;se diào;fs le;vs	464
 速动比	sù;hz dòng;hl bǐ;hp	6
 速冻法	sù;hz dòng;dh fǎ;ut	99
@@ -603742,6 +603585,7 @@ sort: by_weight
 苏滕湖	sū;cd téng;yd hú;uf	50
 俗体字	sú;rb tǐ;rm zì;bz	72
 素填土	sù;qi tián;tf tǔ;th	117
+速调管	sù;hz tiáo;ap guǎn;gh	180
 素贴山	sù;qi tiē;bs shān;gs	648
 速通党	sù;hz tōng;vz dǎng;sv	72
 速通卡	sù;hz tōng;vz kǎ;sd	328
@@ -629836,7 +629680,6 @@ sort: by_weight
 特藏部	tè;pt cáng;cd bù;we	52
 特藏室	tè;pt cáng;cd shì;bt	52
 特查拉	tè;pt chá;mh lā;fw	88
-忒差了	tè;hd chà;dh le;vs	504
 特产啊	tè;pt chǎn;wp a;ke	490
 特产吧	tè;pt chǎn;wp ba;kv	504
 特产店	tè;pt chǎn;wp diàn;xk	107
@@ -629903,7 +629746,6 @@ sort: by_weight
 特懂事	tè;pt dǒng;xc shì;hs	342
 特逗的	tè;pt dòu;hz de;pb	324
 特恶心	tè;pt ě;hx xīn;xd	190
-忒恶心	tè;hd ě;hx xīn;xd	80
 特恩区	tè;pt ēn;sx qū;hv	274
 特尔佳	tè;pt ěr;gx jiā;rt	364
 特尔纳	tè;pt ěr;gx nà;is	634
@@ -629925,7 +629767,6 @@ sort: by_weight
 特稿部	tè;pt gǎo;ew bù;we	3
 特高级	tè;pt gāo;wk jí;ip	544
 特高课	tè;pt gāo;wk kè;al	446
-忒高了	tè;hd gāo;wk le;vs	9
 特高频	tè;pt gāo;wk pín;sh	482
 特高兴	tè;pt gāo;wk xìng;db	63
 特高压	tè;pt gāo;wk yā;hd	245
@@ -630491,9 +630332,35 @@ sort: by_weight
 特自豪	tè;pt zì;pl háo;wd	19
 特自恋	tè;pt zì;pl liàn;wx	52
 特自然	tè;pt zì;pl rán;pq	626
+忒差了	tēi;hd chà;dh le;vs	504
+忒长了	tēi;hd cháng;pd le;vs	297
 忒大了	tēi;hd dà;ld le;vs	53
 忒多了	tēi;hd duō;pd le;vs	25
+忒恶心	tēi;hd ě;hx xīn;xd	80
+忒高了	tēi;hd gāo;wk le;vs	9
 忒贵了	tēi;hd guì;kb le;vs	31
+忒过瘾	tēi;hd guò;cz yǐn;zx	266
+忒好吃	tēi;hd hǎo;nz chī;kp	436
+忒好看	tēi;hd hǎo;nz kàn;pl	239
+忒好了	tēi;hd hǎo;nz le;vs	391
+忒看的	tēi;hd kàn;pl de;pb	90
+忒可爱	tēi;hd kě;hs ài;py	369
+忒快了	tēi;hd kuài;xv le;vs	500
+忒冷了	tēi;hd lěng;dr le;vs	284
+忒麻烦	tēi;hd má;xm fan;qh	346
+忒慢了	tēi;hd màn;xl le;vs	472
+忒美了	tēi;hd měi;dl le;vs	266
+忒难看	tēi;hd nán;yr kàn;pl	297
+忒牛逼	tēi;hd niú;ps bī;hz	261
+忒便宜	tēi;hd pián;rh yi;bh	374
+忒强了	tēi;hd qiáng;gk le;vs	6
+忒少了	tēi;hd shǎo;xp le;vs	429
+忒甜了	tēi;hd tián;pc le;vs	396
+忒喜欢	tēi;hd xǐ;tk huan;yg	356
+忒吓人	tēi;hd xià;kh rén;rd	338
+忒小了	tēi;hd xiǎo;xd le;vs	6
+忒有才	tēi;hd yǒu;hy cái;hp	306
+忒早了	tēi;hd zǎo;lf le;vs	288
 疼爱你	téng;zd ài;py nǐ;rg	35
 疼爱我	téng;zd ài;py wǒ;pd	756
 熥包子	tēng;qv bāo;bv zi;zh	52
@@ -634198,19 +634065,38 @@ sort: by_weight
 天做了	tiān;hl zuò;rf le;vs	986
 天作孽	tiān;hl zuò;rp niè;cz	53
 跳啊跳	tiào;zp a;ke tiào;zp	549
+调暗部	tiáo;ap àn;lw bù;we	32
 跳芭蕾	tiào;zp bā;cv lěi;ct	129
+调白场	tiáo;ap bái;pl chǎng;tv	24
 跳板机	tiào;zp bǎn;mp jī;mj	356
 跳半天	tiào;zp bàn;ds tiān;hl	53
+调版位	tiáo;ap bǎn;pp wèi;rw	24
+调曝光	tiáo;ap bào;ll guāng;sv	64
+调饱和	tiáo;ap bǎo;sb hé;ek	64
+调保护	tiáo;ap bǎo;rk hù;fd	32
+调宝瑟	tiáo;ap bǎo;bd sè;wd	99
+调倍率	tiáo;ap bèi;rw lǜ;wf	32
+调倍数	tiáo;ap bèi;rw shù;jw	31
+调背隙	tiáo;ap bèi;sy xì;ex	32
 挑本书	tiāo;fp běn;mh shū;vd	68
+调本振	tiáo;ap běn;mh zhèn;fh	24
+调泵速	tiáo;ap bèng;bu sù;hz	32
+调泵压	tiáo;ap bèng;bu yā;hd	32
+调比例	tiáo;ap bǐ;hp lì;rh	33
 挑扁担	tiāo;fp biǎn;dc dàn;fl	364
+调变量	tiáo;ap biàn;wy liàng;lh	51
 调变式	tiáo;ap biàn;wy shì;hd	256
 调变速	tiáo;ap biàn;wy sù;hz	135
 调表车	tiáo;ap biǎo;qd chē;cs	50
+调标尺	tiáo;ap biāo;mh chǐ;sd	32
+调并发	tiáo;ap bìng;dc fā;vd	32
 条并卷	tiáo;wm bìng;dc juǎn;dv	103
 挑拨吧	tiǎo;fp bō;fv ba;kv	274
+调波长	tiáo;ap bō;uv cháng;pd	32
 条播机	tiáo;wm bō;fp jī;mj	230
 挑拨了	tiǎo;fp bō;fv le;vs	450
 挑拨性	tiǎo;fp bō;fv xìng;xp	274
+调波形	tiáo;ap bō;uv xíng;hp	32
 挑拨者	tiǎo;fp bō;fv zhě;tl	25
 挑不出	tiāo;fp bù;hd chū;vs	986
 跳不出	tiào;zp bù;hd chū;vs	562
@@ -634233,8 +634119,10 @@ sort: by_weight
 挑不完	tiāo;fp bù;hd wán;bv	13
 跳不稳	tiào;zp bù;hd wěn;eg	53
 跳不远	tiào;zp bù;hd yuǎn;hz	6
+调采样	tiáo;ap cǎi;pm yàng;md	64
 调参板	tiáo;ap cān;ip bǎn;mp	38
 调参表	tiáo;ap cān;ip biǎo;qd	38
+调参考	tiáo;ap cān;ip kǎo;tv	32
 调参器	tiáo;ap cān;ip qì;kk	38
 调参时	tiáo;ap cān;ip shí;lc	423
 调参数	tiáo;ap cān;ip shù;jw	487
@@ -634250,10 +634138,28 @@ sort: by_weight
 跳槽吗	tiào;zp cáo;mh ma;kv	468
 跳槽时	tiào;zp cáo;mh shí;lc	608
 跳槽者	tiào;zp cáo;mh zhě;tl	50
+调测费	tiáo;ap cè;ub fèi;gb	83
+调策略	tiáo;ap cè;gd lüè;tw	64
+调层温	tiáo;ap céng;si wēn;ul	32
 跳岔了	tiào;zp chà;bg le;vs	53
 跳长绳	tiào;zp cháng;pd shéng;ik	3
+调超参	tiáo;ap chāo;tk cān;ip	32
+调超时	tiáo;ap chāo;tk shí;lc	32
+调车场	tiáo;ap chē;cs chǎng;tv	662
+调车机	tiáo;ap chē;cs jī;mj	644
 跳车了	tiào;zp chē;cs le;vs	446
+调车轮	tiáo;ap chē;cs lún;cr	32
+调撤率	tiáo;ap chè;fw lǜ;wf	315
+调车员	tiáo;ap chē;cs yuán;kb	315
 调成了	tiáo;ap chéng;hd le;vs	616
+调程序	tiáo;ap chéng;ek xù;xs	64
+调齿侧	tiáo;ap chǐ;ss cè;rb	24
+调尺寸	tiáo;ap chǐ;sd cùn;cd	42
+调齿轮	tiáo;ap chǐ;ss lún;cr	64
+调齿隙	tiáo;ap chǐ;ss xì;ex	32
+调重试	tiáo;ap chóng;ph shì;ah	32
+调抽绳	tiáo;ap chōu;fs shéng;ik	30
+调触发	tiáo;ap chù;go fā;vd	32
 跳出坑	tiào;zp chū;vs kēng;tw	28
 挑出来	tiāo;fp chū;vs lái;hj	9875
 跳出来	tiào;zp chū;vs lái;hj	2157
@@ -634263,11 +634169,18 @@ sort: by_weight
 跳出去	tiào;zp chū;vs qù;ti	832
 挑出去	tiāo;fp chū;vs qù;ti	526
 挑出有	tiāo;fp chū;vs yǒu;hy	315
+调串口	tiáo;ap chuàn;ks kǒu;kh	64
+调床高	tiáo;ap chuáng;xm gāo;wk	42
 跳窗户	tiào;zp chuāng;bh hu;ds	50
+调床头	tiáo;ap chuáng;xm tóu;dl	42
+调垂直	tiáo;ap chuí;ph zhí;fh	32
+调磁场	tiáo;ap cí;bd chǎng;tv	32
 挑刺儿	tiāo;fp cì;ho er;pv	100
+调淬火	tiáo;ap cuì;uw huǒ;qr	32
 跳错行	tiào;zp cuò;jc háng;rh	42
 挑错了	tiāo;fp cuò;jc le;vs	436
 跳错了	tiào;zp cuò;jc le;vs	53
+调错味	tiáo;ap cuò;jc wèi;kh	58
 挑大的	tiāo;fp dà;ld de;pb	34
 调大点	tiáo;ap dà;ld diǎn;sq	68
 挑大粪	tiāo;fp dà;ld fèn;jb	432
@@ -634280,11 +634193,23 @@ sort: by_weight
 跳大绳	tiào;zp dà;ld shéng;ik	35
 调大小	tiáo;ap dà;ld xiǎo;xd	33
 条带化	tiáo;wm dài;cj huà;rp	96
+调带宽	tiáo;ap dài;cj kuān;bv	32
+调怠速	tiáo;ap dài;ix sù;hz	32
 条带图	tiáo;wm dài;cj tú;sd	212
 条带状	tiáo;wm dài;cj zhuàng;dl	567
 挑担子	tiāo;fp dàn;fl zi;zh	63
+调刀补	tiáo;ap dāo;oo bǔ;ds	32
+调刀长	tiáo;ap dāo;oo cháng;pd	32
+调刀高	tiáo;ap dāo;oo gāo;wk	24
+调导轨	tiáo;ap dǎo;vc guǐ;cp	32
+调刀架	tiáo;ap dāo;oo jià;lm	32
+调刀尖	tiáo;ap dāo;oo jiān;xl	32
+调刀径	tiáo;ap dāo;oo jìng;rv	32
+调刀具	tiáo;ap dāo;oo jù;sb	32
 跳到了	tiào;zp dào;ho le;vs	737
 挑到了	tiāo;fp dào;ho le;vs	302
+调刀位	tiáo;ap dāo;oo wèi;rw	32
+调导向	tiáo;ap dǎo;vc xiàng;pk	32
 跳岛游	tiào;zp dǎo;pg yóu;uw	28
 跳得棒	tiào;zp de;rl bàng;mh	52
 跳得比	tiào;zp de;rl bǐ;hp	25
@@ -634299,15 +634224,33 @@ sort: by_weight
 挑得起	tiāo;fp de;rl qǐ;tv	16
 跳的舞	tiào;zp de;pb wǔ;ps	590
 跳得像	tiào;zp de;rl xiàng;rg	13
+调灯光	tiáo;ap dēng;qh guāng;sv	34
 调低到	tiáo;ap dī;rp dào;ho	490
 调低点	tiáo;ap dī;rp diǎn;sq	55
 挑地方	tiāo;fp dì;tv fāng;wp	35
 调低了	tiáo;ap dī;rp le;vs	706
 跳低了	tiào;zp dī;rp le;vs	53
 调低些	tiáo;ap dī;rp xiē;sh	9
+调低音	tiáo;ap dī;rp yīn;wl	64
+调电场	tiáo;ap diàn;lv chǎng;tv	32
+调电导	tiáo;ap diàn;lv dǎo;vc	32
+调电感	tiáo;ap diàn;lv gǎn;hx	64
+调电弧	tiáo;ap diàn;lv hú;gp	32
+调点火	tiáo;ap diǎn;sq huǒ;qr	32
+调电流	tiáo;ap diàn;lv liú;uw	43
+调电平	tiáo;ap diàn;lv píng;hf	64
+调电桥	tiáo;ap diàn;lv qiáo;mp	32
+调电容	tiáo;ap diàn;lv róng;bk	64
 调电压	tiáo;ap diàn;lv yā;hd	346
+调电源	tiáo;ap diàn;lv yuán;uh	64
+调电阻	tiáo;ap diàn;lv zǔ;es	64
 跳掉了	tiào;zp diào;fs le;vs	338
+调迭代	tiáo;ap dié;pz dài;rh	32
+调定点	tiáo;ap dìng;br diǎn;sq	279
+调鼎集	tiáo;ap dǐng;lv jí;rm	356
 条丁目	tiáo;wm dīng;hs mù;lh	630
+调定位	tiáo;ap dìng;br wèi;rw	32
+调定值	tiáo;ap dìng;br zhí;rf	32
 跳动吧	tiào;zp dòng;hl ba;kv	207
 跳动的	tiào;zp dòng;hl de;pb	1026
 跳动度	tiào;zp dòng;hl dù;xy	73
@@ -634320,52 +634263,96 @@ sort: by_weight
 挑逗我	tiǎo;fp dòu;hz wǒ;pd	585
 挑逗性	tiǎo;fp dòu;hz xìng;xp	41
 挑逗着	tiǎo;fp dòu;hz zhe;dl	66
+调端口	tiáo;ap duān;wg kǒu;kh	64
 挑断了	tiāo;fp duàn;jp le;vs	477
+调端跳	tiáo;ap duān;wg tiào;zp	24
 条短信	tiáo;wm duǎn;ph xìn;ra	311
+调对比	tiáo;ap duì;yc bǐ;hp	33
 挑对手	tiāo;fp duì;yc shǒu;fs	44
 挑对象	tiāo;fp duì;yc xiàng;gd	405
 跳墩河	tiào;zp dūn;tw hé;uh	238
 条顿人	tiáo;wm dùn;hh rén;rd	454
+调耳压	tiáo;ap ěr;hh yā;hd	30
+调阀门	tiáo;ap fá;md mén;mv	64
 跳发球	tiào;zp fā;vd qiú;wh	13
+调发射	tiáo;ap fā;vd shè;pc	32
 条法司	tiáo;wm fǎ;ut sī;vk	41
+调阀位	tiáo;ap fá;md wèi;rw	32
+调反馈	tiáo;ap fǎn;py kuì;sk	34
 跳反了	tiào;zp fǎn;py le;vs	302
+调方向	tiáo;ap fāng;wp xiàng;pk	32
 跳房子	tiào;zp fáng;dp zi;zh	75
 跳飞机	tiào;zp fēi;vd jī;mj	495
 挑飞了	tiāo;fp fēi;vd le;vs	274
 条分法	tiáo;wm fēn;bo fǎ;ut	45
+调分接	tiáo;ap fēn;bo jiē;fw	24
+调分频	tiáo;ap fēn;bo pín;sh	32
+调分散	tiáo;ap fēn;bo sàn;cw	32
+调风阀	tiáo;ap fēng;pc fá;md	32
+调风口	tiáo;ap fēng;pc kǒu;kh	32
+调风量	tiáo;ap fēng;pc liàng;lh	93
+调风门	tiáo;ap fēng;pc mén;mv	32
 条缝筛	tiáo;wm fèng;iw shāi;gj	45
+调风速	tiáo;ap fēng;pc sù;hz	103
 调风月	tiáo;ap fēng;pc yuè;yh	207
+调幅波	tiáo;ap fú;jh bō;uv	32
+调幅度	tiáo;ap fú;jh dù;xy	32
 条幅机	tiáo;wm fú;jh jī;mj	162
+调浮力	tiáo;ap fú;up lì;lp	30
+调覆膜	tiáo;ap fù;sw mó;yc	32
+调幅器	tiáo;ap fú;jh qì;kk	32
 调肤色	tiáo;ap fū;yh sè;gv	103
 挑肤色	tiāo;fp fū;yh sè;gv	30
+调扶手	tiáo;ap fú;fh shǒu;fs	42
+调负载	tiáo;ap fù;gb zài;fc	32
 条幅纸	tiáo;wm fú;jh zhǐ;ip	29
+调伽马	tiáo;ap gā;rl mǎ;vh	32
 挑盖头	tiāo;fp gài;dh tóu;dl	103
+调刚度	tiáo;ap gāng;so dù;xy	32
 调高到	tiáo;ap gāo;wk dào;ho	57
 调高点	tiáo;ap gāo;wk diǎn;sq	55
 调高度	tiáo;ap gāo;wk dù;xy	42
 跳高高	tiào;zp gāo;wk gāo;wk	324
+调高光	tiáo;ap gāo;wk guāng;sv	64
 调高了	tiáo;ap gāo;wk le;vs	229
 挑高了	tiāo;fp gāo;wk le;vs	206
 跳高了	tiào;zp gāo;wk le;vs	53
 挑高球	tiāo;fp gāo;wk qiú;wh	387
+调高音	tiáo;ap gāo;wk yīn;wl	64
 挑蛤蜊	tiāo;fp gé;or lí;oe	25
+调个漂	tiáo;ap gè;rs piāo;us	54
 调格式	tiáo;ap gé;mw shì;hd	38
 跳个舞	tiào;zp gè;rs wǔ;ps	217
 跳格子	tiào;zp gé;mw zi;zh	436
+调给定	tiáo;ap gěi;ir dìng;br	32
+调跟踪	tiáo;ap gēn;zx zōng;zb	32
 调羹草	tiáo;ap gēng;dl cǎo;cf	4
 调羹花	tiáo;ap gēng;dl huā;cv	117
+调功放	tiáo;ap gōng;hl fàng;ww	32
+调工件	tiáo;ap gōng;hh jiàn;rp	32
+调功率	tiáo;ap gōng;hl lǜ;wf	32
+调供油	tiáo;ap gōng;rc yóu;us	32
+调工装	tiáo;ap gōng;hh zhuāng;dd	32
 挑工作	tiāo;fp gōng;hh zuò;rp	432
 条狗啊	tiáo;wm gǒu;qb a;ke	666
 条狗了	tiáo;wm gǒu;qb le;vs	464
 条沟里	tiáo;wm gōu;ub lǐ;lt	400
+调固件	tiáo;ap gù;sk jiàn;rp	32
 跳骨片	tiào;zp gǔ;sy piàn;pv	4
 挑骨头	tiāo;fp gǔ;sy tou;dl	778
+调刮刀	tiáo;ap guā;po dāo;oo	32
+调拐杖	tiáo;ap guǎi;fk zhàng;mh	42
 调光比	tiáo;ap guāng;sv bǐ;hp	96
 调光柜	tiáo;ap guāng;sv guì;mh	64
-调光器	tiáo;ap guāng;sv qì;kk	13
+调光路	tiáo;ap guāng;sv lù;zw	32
+调光器	tiáo;ap guāng;sv qì;kk	32
+调光强	tiáo;ap guāng;sv qiáng;gk	32
+调光圈	tiáo;ap guāng;sv quān;sv	32
 调光室	tiáo;ap guāng;sv shì;bt	189
 调光台	tiáo;ap guāng;sv tái;ik	252
 条规定	tiáo;wm guī;hs dìng;br	2625
+调规矩	tiáo;ap guī;hs ju;ph	24
+调辊缝	tiáo;ap gǔn;cl fèng;iw	24
 跳过吧	tiào;zp guò;cz ba;kv	450
 跳过程	tiào;zp guò;cz chéng;ek	351
 跳过来	tiào;zp guò;cz lái;hj	217
@@ -634373,7 +634360,14 @@ sort: by_weight
 跳过去	tiào;zp guò;cz qù;ti	904
 跳过头	tiào;zp guò;cz tóu;dl	53
 跳过舞	tiào;zp guò;cz wǔ;ps	536
+调过压	tiáo;ap guò;cz yā;hd	32
 跳海了	tiào;zp hǎi;up le;vs	392
+调焊缝	tiáo;ap hàn;ql fèng;iw	32
+调焊机	tiáo;ap hàn;ql jī;mj	32
+调焊流	tiáo;ap hàn;ql liú;uw	24
+调焊速	tiáo;ap hàn;ql sù;hz	24
+调焊压	tiáo;ap hàn;ql yā;hd	24
+调行距	tiáo;ap háng;rh jù;zh	68
 调好的	tiáo;ap hǎo;nz de;pb	52
 挑好的	tiāo;fp hǎo;nz de;pb	52
 调好后	tiáo;ap hǎo;nz hòu;pk	53
@@ -634391,22 +634385,37 @@ sort: by_weight
 调和液	tiáo;ap hé;ek yè;uw	121
 调合页	tiáo;ap hé;rk yè;hb	83
 调和油	tiáo;ap hé;ek yóu;us	141
+调黑场	tiáo;ap hēi;sq chǎng;tv	24
 条痕板	tiáo;wm hén;zd bǎn;mp	202
 挑后场	tiāo;fp hòu;pk chǎng;tv	52
+调后倾	tiáo;ap hòu;pk qīng;rh	24
+调虎钳	tiáo;ap hǔ;sj qián;jc	32
 挑滑车	tiāo;fp huá;us chē;cs	356
 挑花蛤	tiāo;fp huā;cv gé;or	25
+调画面	tiáo;ap huà;hs miàn;hh	103
 挑花眼	tiǎo;fp huā;cv yǎn;lx	276
+调画质	tiáo;ap huà;hs zhì;pb	103
+调缓存	tiáo;ap huǎn;ip cún;hz	64
+调环酸	tiáo;ap huán;wh suān;si	52
 跳黄河	tiào;zp huáng;cb hé;uh	436
+调回差	tiáo;ap huí;sk chà;dh	24
 跳回到	tiào;zp huí;sk dào;ho	266
+调回风	tiáo;ap huí;sk fēng;pc	32
+调回火	tiáo;ap huí;sk huǒ;qr	32
 跳回来	tiào;zp huí;sk lái;hj	286
 跳回了	tiào;zp huí;sk le;vs	387
+调回零	tiáo;ap huí;sk líng;yd	24
+调回流	tiáo;ap huí;sk liú;uw	32
 跳回去	tiào;zp huí;sk qù;ti	122
 挑婚纱	tiāo;fp hūn;np shā;ix	446
+调混响	tiáo;ap hùn;ul xiǎng;kp	43
 跳火坑	tiào;zp huǒ;qr kēng;tw	63
+调火力	tiáo;ap huǒ;qr lì;lp	55
 调剂吧	tiáo;ap jì;wo ba;kv	351
 挑几本	tiāo;fp jǐ;jv běn;mh	428
 挑鸡蛋	tiāo;fp jī;yn dàn;vo	63
 调剂到	tiáo;ap jì;wo dào;ho	1683
+调积分	tiáo;ap jī;ek fēn;bo	32
 挑几个	tiāo;fp jǐ;jv gè;rs	832
 调剂金	tiáo;ap jì;wo jīn;jh	16
 跳级了	tiào;zp jí;ip le;vs	459
@@ -634415,19 +634424,26 @@ sort: by_weight
 调剂群	tiáo;ap jì;wo qún;vd	44
 调剂生	tiáo;ap jì;wo shēng;pq	1102
 调剂时	tiáo;ap jì;wo shí;lc	482
+调基线	tiáo;ap jī;ct xiàn;ih	32
 调剂学	tiáo;ap jì;wo xué;dz	544
 调剂员	tiáo;ap jì;wo yuán;kb	297
 调机员	tiáo;ap jī;mj yuán;kb	32
+调基准	tiáo;ap jī;ct zhǔn;dr	64
+调夹持	tiáo;ap jiā;hd chí;ft	32
 调价单	tiáo;ap jià;rr dān;ds	207
 跳加官	tiào;zp jiā;lk guān;bh	310
 调价后	tiáo;ap jià;rr hòu;pk	47
+调夹紧	tiáo;ap jiā;hd jǐn;si	32
+调夹具	tiáo;ap jiā;hd jù;sb	32
 调价了	tiáo;ap jià;rr le;vs	536
 挑加针	tiāo;fp jiā;lk zhēn;jf	42
 条件啊	tiáo;wm jiàn;rp a;ke	675
 条件吧	tiáo;wm jiàn;rp ba;kv	657
 条件差	tiáo;wm jiàn;rp chà;dh	1044
 挑拣出	tiāo;fp jiǎn;fh chū;vs	19
+调肩带	tiáo;ap jiān;dy dài;cj	30
 条件单	tiáo;wm jiàn;rp dān;ds	567
+调碱度	tiáo;ap jiǎn;bh dù;xy	32
 条件多	tiáo;wm jiàn;rp duō;pd	724
 条件二	tiáo;wm jiàn;rp èr;hh	608
 条件高	tiáo;wm jiàn;rp gāo;wk	594
@@ -634445,30 +634461,40 @@ sort: by_weight
 条件式	tiáo;wm jiàn;rp shì;hd	512
 条件数	tiáo;wm jiàn;rp shù;jw	72
 条件说	tiáo;wm jiàn;rp shuō;ad	657
+调监听	tiáo;ap jiān;sh tīng;kp	32
 条件图	tiáo;wm jiàn;rp tú;sd	468
+调间隙	tiáo;ap jiàn;ml xì;ex	42
 条件下	tiáo;wm jiàn;rp xià;hd	20250
 条件性	tiáo;wm jiàn;rp xìng;xp	126
 条件一	tiáo;wm jiàn;rp yī;hq	1228
 条件再	tiáo;wm jiàn;rp zài;hh	896
 条件者	tiáo;wm jiàn;rp zhě;tl	72
+调减震	tiáo;ap jiǎn;dh zhèn;yd	32
 条件中	tiáo;wm jiàn;rp zhōng;ks	361
 调浆阀	tiáo;ap jiāng;du fá;md	45
 挑将军	tiāo;fp jiāng;dp jūn;dc	374
+调浆料	tiáo;ap jiāng;du liào;jd	32
+调降噪	tiáo;ap jiàng;ew zào;kk	32
 调酱汁	tiáo;ap jiàng;dh zhī;uf	44
 调教吧	tiáo;ap jiào;tw ba;kv	274
+调搅拌	tiáo;ap jiǎo;fd bàn;fd	64
 调胶棒	tiáo;ap jiāo;yw bàng;mh	36
 调胶杯	tiáo;ap jiāo;yw bēi;mh	36
 调教成	tiáo;ap jiào;tw chéng;hd	110
 调胶刀	tiáo;ap jiāo;yw dāo;oo	31
+调角度	tiáo;ap jiǎo;gs dù;xy	32
 调教过	tiáo;ap jiào;tw guò;cz	82
 调教好	tiáo;ap jiào;tw hǎo;nz	110
 调焦环	tiáo;ap jiāo;rq huán;wh	234
+调脚架	tiáo;ap jiǎo;yt jià;lm	39
 调焦镜	tiáo;ap jiāo;rq jìng;jw	130
-调焦距	tiáo;ap jiāo;rq jù;zh	28
+调焦距	tiáo;ap jiāo;rq jù;zh	32
 调教了	tiáo;ap jiào;tw le;vs	72
 跳脚了	tiào;zp jiǎo;yt le;vs	65
+调交流	tiáo;ap jiāo;wc liú;uw	32
 调焦轮	tiáo;ap jiāo;rq lún;cr	31
 调焦钮	tiáo;ap jiāo;rq niǔ;jv	39
+调脚刹	tiáo;ap jiǎo;yt shā;co	37
 调教师	tiáo;ap jiào;tw shī;sh	157
 调教时	tiáo;ap jiào;tw shí;lc	141
 调教下	tiáo;ap jiào;tw xià;hd	264
@@ -634486,18 +634512,21 @@ sort: by_weight
 调解法	tiáo;ap jiě;go fǎ;ut	59
 调节法	tiáo;ap jié;cs fǎ;ut	53
 调节费	tiáo;ap jié;cs fèi;gb	63
-调节杆	tiáo;ap jié;cs gān;mh	41
+调节杆	tiáo;ap jié;cs gǎn;mh	41
 调结构	tiáo;ap jié;it gòu;mb	104
 调节罐	tiáo;ap jié;cs guàn;pc	117
 调节辊	tiáo;ap jié;cs gǔn;cl	50
 调节好	tiáo;ap jié;cs hǎo;nz	408
 调解后	tiáo;ap jiě;go hòu;pk	78
 调节后	tiáo;ap jié;cs hòu;pk	70
+调节环	tiáo;ap jié;cs huán;wh	32
 调解会	tiáo;ap jiě;go huì;ri	6
 调节剂	tiáo;ap jié;cs jì;wo	223
 调节键	tiáo;ap jié;cs jiàn;jv	13
 调节脚	tiáo;ap jié;cs jiǎo;yt	69
+调接口	tiáo;ap jiē;fw kǒu;kh	64
 调节扣	tiáo;ap jié;cs kòu;fk	22
+调节块	tiáo;ap jié;cs kuài;tv	32
 调解了	tiáo;ap jiě;go le;vs	670
 调节了	tiáo;ap jié;cs le;vs	521
 调节力	tiáo;ap jié;cs lì;lp	270
@@ -634516,6 +634545,7 @@ sort: by_weight
 调节室	tiáo;ap jié;cs shì;bt	36
 调节时	tiáo;ap jié;cs shí;lc	32
 调节式	tiáo;ap jié;cs shì;hd	29
+调接收	tiáo;ap jiē;fw shōu;vw	32
 调解书	tiáo;ap jiě;go shū;vd	273
 调节税	tiáo;ap jié;cs shuì;ed	41
 调节水	tiáo;ap jié;cs shuǐ;ud	37
@@ -634535,11 +634565,15 @@ sort: by_weight
 调解中	tiáo;ap jiě;go zhōng;ks	28
 调节子	tiáo;ap jiē;cs zǐ;zh	284
 调节嘴	tiáo;ap jié;cs zuǐ;ks	30
+调节座	tiáo;ap jié;cs zuò;xt	32
 跳进来	tiào;zp jìn;hz lái;hj	135
 跳进了	tiào;zp jìn;hz le;vs	810
+调进料	tiáo;ap jìn;hz liào;jd	32
 挑筋膜	tiāo;fp jīn;gl mó;yc	58
 跳进去	tiào;zp jìn;hz qù;ti	480
+调精度	tiáo;ap jīng;jq dù;xy	64
 跳井了	tiào;zp jǐng;hc le;vs	266
+调径跳	tiáo;ap jìng;rv tiào;zp	24
 调静音	tiáo;ap jìng;qg yīn;wl	31
 调酒棒	tiáo;ap jiǔ;us bàng;mh	6
 调酒器	tiáo;ap jiǔ;us qì;kk	436
@@ -634548,6 +634582,8 @@ sort: by_weight
 调酒员	tiáo;ap jiǔ;us yuán;kb	248
 挑剧本	tiāo;fp jù;so běn;mh	495
 挑角色	tiāo;fp jué;gs sè;gv	25
+调均衡	tiáo;ap jūn;tb héng;rg	64
+调开度	tiáo;ap kāi;hc dù;xy	32
 跳开了	tiào;zp kāi;hc le;vs	504
 挑开了	tiāo;fp kāi;hc le;vs	388
 调侃啊	tiáo;ap kǎn;rk a;ke	356
@@ -634559,12 +634595,15 @@ sort: by_weight
 调侃了	tiáo;ap kǎn;rk le;vs	783
 调侃时	tiáo;ap kǎn;rk shí;lc	428
 调侃式	tiáo;ap kǎn;rk shì;hd	334
+调靠背	tiáo;ap kào;ph bèi;sy	93
+调刻度	tiáo;ap kè;wo dù;xy	64
 跳科技	tiào;zp kē;ed jì;ff	288
 跳坑了	tiào;zp kēng;tw le;vs	68
 调控区	tiáo;ap kòng;fb qū;hv	378
 调控时	tiáo;ap kòng;fb shí;lc	477
 调空调	tiáo;ap kōng;bh tiáo;ap	46
 调控中	tiáo;ap kòng;fb zhōng;ks	16
+调口感	tiáo;ap kǒu;kh gǎn;hx	58
 调口味	tiáo;ap kǒu;kh wèi;kh	536
 条口穴	tiáo;wm kǒu;kh xué;bb	212
 跳快点	tiào;zp kuài;xv diǎn;sq	53
@@ -634580,6 +634619,7 @@ sort: by_weight
 条款项	tiáo;wm kuǎn;tg xiàng;hh	360
 条款中	tiáo;wm kuǎn;tg zhōng;ks	864
 跳拉丁	tiào;zp lā;fw dīng;hs	522
+调拉速	tiáo;ap lā;fw sù;hz	24
 挑来的	tiāo;fp lái;hj de;pb	392
 挑老公	tiāo;fp lǎo;tv gōng;bi	405
 跳了吧	tiào;zp le;vs ba;kv	356
@@ -634588,13 +634628,20 @@ sort: by_weight
 挑了挑	tiāo;fp le;vs tiāo;fp	135
 跳了跳	tiào;zp le;vs tiào;zp	122
 跳累了	tiào;zp lèi;ti le;vs	53
+调冷量	tiáo;ap lěng;dr liàng;lh	32
+调冷媒	tiáo;ap lěng;dr méi;nc	24
+调冷暖	tiáo;ap lěng;dr nuǎn;lp	33
 调理啊	tiáo;ap lǐ;wl a;ke	351
 调理吧	tiáo;ap lǐ;wl ba;kv	418
 条例吧	tiáo;wm lì;rh ba;kv	201
+调励磁	tiáo;ap lì;hl cí;bd	32
+调粒度	tiáo;ap lì;jw dù;xy	32
 调理好	tiáo;ap lǐ;wl hǎo;nz	333
+调离合	tiáo;ap lí;wd hé;rk	64
 条理化	tiáo;wm lǐ;wl huà;rp	148
 调理机	tiáo;ap lǐ;wl jī;mj	78
 调理剂	tiáo;ap lǐ;wl jì;wo	70
+调粒径	tiáo;ap lì;jw jìng;rv	32
 调理了	tiáo;ap lǐ;wl le;vs	621
 调理露	tiáo;ap lǐ;wl lù;yk	428
 调理品	tiáo;ap lǐ;wl pǐn;kk	6
@@ -634609,7 +634656,10 @@ sort: by_weight
 调理型	tiáo;ap lǐ;wl xíng;ht	320
 调理液	tiáo;ap lǐ;wl yè;uw	13
 条例中	tiáo;wm lì;rh zhōng;ks	932
+调离子	tiáo;ap lí;wd zǐ;zh	32
+调链条	tiáo;ap liàn;jc tiáo;wm	32
 跳两遍	tiào;zp liǎng;hd biàn;dz	53
+调量程	tiáo;ap liáng;lh chéng;ek	32
 调亮点	tiáo;ap liàng;wj diǎn;sq	33
 调亮度	tiáo;ap liàng;wj dù;xy	53
 调料啊	tiáo;ap liào;jd a;ke	482
@@ -634631,6 +634681,11 @@ sort: by_weight
 调料味	tiáo;ap liào;jd wèi;kh	53
 调料汁	tiáo;ap liào;jd zhī;uf	69
 调料中	tiáo;ap liào;jd zhōng;ks	35
+调零点	tiáo;ap líng;yd diǎn;sq	32
+调零位	tiáo;ap líng;yd wèi;rw	32
+调流阀	tiáo;ap liú;uw fá;md	32
+调流量	tiáo;ap liú;uw liàng;lh	32
+调流速	tiáo;ap liú;uw sù;hz	32
 跳龙门	tiào;zp lóng;hd mén;mv	44
 跳楼啊	tiào;zp lóu;mj a;ke	446
 跳楼吧	tiào;zp lóu;mj ba;kv	306
@@ -634642,9 +634697,15 @@ sort: by_weight
 跳楼者	tiào;zp lóu;mj zhě;tl	495
 条路啊	tiáo;wm lù;zw a;ke	472
 条路吧	tiáo;wm lù;zw ba;kv	522
+调露点	tiáo;ap lù;yk diǎn;sq	32
 条路了	tiáo;wm lù;zw le;vs	760
 跳芦笙	tiào;zp lú;cs shēng;gq	297
+调炉膛	tiáo;ap lú;qd táng;ys	32
+调炉温	tiáo;ap lú;qd wēn;ul	32
+调炉压	tiáo;ap lú;qd yā;hd	32
+调路由	tiáo;ap lù;zw yóu;sh	64
 跳乱了	tiào;zp luàn;pv le;vs	53
+调滤波	tiáo;ap lǜ;us bō;uv	64
 调律师	tiáo;ap lǜ;rv shī;sh	72
 调律毡	tiáo;ap lǜ;rv zhān;pk	72
 条码秤	tiáo;wm mǎ;bv chèng;eh	84
@@ -634653,17 +634714,32 @@ sort: by_weight
 条码卡	tiáo;wm mǎ;bv kǎ;sd	230
 条码枪	tiáo;wm mǎ;bv qiāng;mr	230
 条码纸	tiáo;wm mǎ;bv zhǐ;ip	270
+调脉宽	tiáo;ap mài;yd kuān;bv	32
 跳慢点	tiào;zp màn;xl diǎn;sq	53
+调满度	tiáo;ap mǎn;uc dù;xy	24
 挑毛病	tiāo;fp máo;pv bìng;zd	757
 挑眉道	tiāo;fp méi;vl dào;dz	19
 挑眉看	tiāo;fp méi;vl kàn;pl	832
 挑眉毛	tiāo;fp méi;vl máo;pv	621
 挑眉问	tiāo;fp méi;vl wèn;mk	702
 挑眉笑	tiāo;fp méi;vl xiào;gl	9
+调门限	tiáo;ap mén;mv xiàn;ex	32
+调面糊	tiáo;ap miàn;hh hù;jf	234
+调面镜	tiáo;ap miàn;hh jìng;jw	30
 跳秒针	tiào;zp miǎo;ex zhēn;jf	48
+调明暗	tiáo;ap míng;ly àn;lw	33
 挑明了	tiǎo;fp míng;ly le;vs	760
 条明路	tiáo;wm míng;ly lù;zw	53
 调墨刀	tiáo;ap mò;st dāo;oo	45
+调磨垫	tiáo;ap mó;xb diàn;ft	90
+调墨辊	tiáo;ap mò;st gǔn;cl	24
+调模厚	tiáo;ap mó;mc hòu;hz	32
+调墨量	tiáo;ap mò;st liàng;lh	32
+调模切	tiáo;ap mó;mc qiē;ho	32
+调墨色	tiáo;ap mò;st sè;gv	32
+调模式	tiáo;ap mó;mc shì;hd	64
+调模型	tiáo;ap mó;mc xíng;ht	41
+调目镜	tiáo;ap mù;lh jìng;jw	32
 条目数	tiáo;wm mù;lh shù;jw	554
 调难度	tiáo;ap nán;yr dù;xy	13
 挑男人	tiāo;fp nán;tl rén;rd	477
@@ -634671,67 +634747,105 @@ sort: by_weight
 挑嫩的	tiāo;fp nèn;nh de;pb	34
 跳泥坑	tiào;zp ní;us kēng;tw	57
 挑泥去	tiāo;fp ní;us qù;ti	42
+调黏度	tiáo;ap nián;es dù;xy	32
+调啮合	tiáo;ap niè;ks hé;rk	32
+调扭矩	tiáo;ap niǔ;fv jǔ;ph	64
+调浓度	tiáo;ap nóng;ud dù;xy	32
 挑女婿	tiāo;fp nǚ;nh xu;nv	378
+调排风	tiáo;ap pái;fs fēng;pc	32
 跳排舞	tiào;zp pái;fs wǔ;ps	53
 挑泡针	tiāo;fp pào;ub zhēn;jf	36
+调配比	tiáo;ap pèi;sv bǐ;hp	32
 调配出	tiáo;ap pèi;sv chū;vs	163
 调配法	tiáo;ap pèi;sv fǎ;ut	3
+调配方	tiáo;ap pèi;sv fāng;wp	64
 调配好	tiáo;ap pèi;sv hǎo;nz	107
 调配了	tiáo;ap pèi;sv le;vs	513
 调配器	tiáo;ap pèi;sv qì;kk	346
-调配重	tiáo;ap pèi;sv zhòng;ph	30
+调配置	tiáo;ap pèi;sv zhì;sh	64
+调配重	tiáo;ap pèi;sv zhòng;ph	32
+调喷油	tiáo;ap pēn;kf yóu;us	32
 调皮吧	tiáo;ap pí;vy ba;kv	243
+调皮带	tiáo;ap pí;vy dài;cj	32
 调皮蛋	tiáo;ap pí;vy dàn;vo	19
 调皮的	tiáo;ap pí;vy de;pb	732
 调皮地	tiáo;ap pí;vy dì;tv	765
 调皮鬼	tiáo;ap pí;vy guǐ;pi	31
 跳皮筋	tiào;zp pí;vy jīn;gl	132
 调皮了	tiáo;ap pí;vy le;vs	41
+调批量	tiáo;ap pī;fh liàng;lh	32
+调匹配	tiáo;ap pǐ;hv pèi;sv	32
+调脾胃	tiáo;ap pí;yp wèi;ty	477
 跳偏了	tiào;zp piān;rd le;vs	53
 跳片头	tiào;zp piān;pv tóu;dl	72
 跳片尾	tiào;zp piàn;pv wěi;sv	72
+调偏心	tiáo;ap piān;rd xīn;xd	32
 挑便宜	tiāo;fp pián;rh yi;bh	141
+调偏置	tiáo;ap piān;rd zhì;sh	32
 条片状	tiáo;wm piàn;pv zhuàng;dl	270
 调频波	tiáo;ap pín;sh bō;uv	310
 调频道	tiáo;ap pín;sh dào;dz	32
+调频率	tiáo;ap pín;sh lǜ;wf	32
 调频器	tiáo;ap pín;sh qì;kk	288
 调频台	tiáo;ap pín;sh tái;ik	324
+调平衡	tiáo;ap píng;hf héng;rg	32
 调平夹	tiáo;ap píng;hf jiā;hd	69
 调平脚	tiáo;ap píng;hf jiǎo;yt	43
 调平了	tiáo;ap píng;hf le;vs	39
 调平水	tiáo;ap píng;hf shuǐ;ud	68
+调平行	tiáo;ap píng;hf xíng;rh	32
 挑破了	tiāo;fp pò;bv le;vs	410
+调剖剂	tiáo;ap pōu;wo jì;wo	43
+调蹼带	tiáo;ap pǔ;zs dài;cj	30
 条谱线	tiáo;wm pǔ;ad xiàn;ih	400
 调气法	tiáo;ap qì;pv fǎ;ut	144
+调气氛	tiáo;ap qì;pv fēn;po	32
 跳起来	tiào;zp qǐ;tv lái;hj	3366
 挑起来	tiāo;fp qǐ;tv lái;hj	307
 挑起了	tiāo;fp qǐ;tv le;vs	430
 跳起了	tiào;zp qǐ;tv le;vs	387
 调气量	tiáo;ap qì;pv liàng;lh	43
+调气门	tiáo;ap qì;pv mén;mv	32
 跳起攀	tiào;zp qǐ;tv pān;mf	25
 跳起时	tiào;zp qǐ;tv shí;lc	428
+调气体	tiáo;ap qì;pv tǐ;rm	32
 跳起舞	tiào;zp qǐ;tv wǔ;ps	706
 调气血	tiáo;ap qì;pv xuè;ph	16
 调气压	tiáo;ap qì;pv yā;hd	103
 跳恰恰	tiào;zp qià;xr qià;xr	320
+调前馈	tiáo;ap qián;do kuì;sk	24
+调前束	tiáo;ap qián;do shù;hd	24
+调欠压	tiáo;ap qiàn;gr yā;hd	32
+调铅坠	tiáo;ap qiān;jj zhuì;et	54
 调琴师	tiáo;ap qín;wv shī;sh	22
 调情吧	tiáo;ap qíng;xq ba;kv	279
 调情志	tiáo;ap qíng;xq zhì;tx	328
 跳球杆	tiào;zp qiú;wh gān;mh	43
+调驱动	tiáo;ap qū;vh dòng;hl	64
+调屈光	tiáo;ap qū;sg guāng;sv	24
+调曲线	tiáo;ap qū;sh xiàn;ih	64
+调权重	tiáo;ap quán;my zhòng;ph	64
 挑染发	tiāo;fp rǎn;um fà;vd	67
 挑染帽	tiāo;fp rǎn;um mào;jl	67
 挑染针	tiāo;fp rǎn;um zhēn;jf	67
+调热量	tiáo;ap rè;fq liàng;lh	32
 跳热舞	tiào;zp rè;fq wǔ;ps	500
 调日期	tiáo;ap rì;lh qī;cy	392
+调日志	tiáo;ap rì;lh zhì;tx	64
 挑日子	tiāo;fp rì;lh zi;zh	536
+调溶剂	tiáo;ap róng;ub jì;wo	32
+调乳化	tiáo;ap rǔ;pv huà;rp	32
 跳入了	tiào;zp rù;pd le;vs	608
 调入盐	tiáo;ap rù;pd yán;th	765
+调软点	tiáo;ap ruǎn;cg diǎn;sq	37
+调锐度	tiáo;ap ruì;jd dù;xy	64
 跳伞后	tiào;zp sǎn;rf hòu;pk	428
 挑三金	tiāo;fp sān;hh jīn;jh	103
 跳伞时	tiào;zp sǎn;rf shí;lc	482
 跳伞塔	tiào;zp sǎn;rf tǎ;tc	13
 跳伞员	tiào;zp sǎn;rf yuán;kb	16
 跳伞者	tiào;zp sǎn;rf zhě;tl	9
+调扫描	tiáo;ap sǎo;fx miáo;fc	32
 调色吧	tiáo;ap sè;gv ba;kv	202
 调色板	tiáo;ap sè;gv bǎn;mp	669
 调色杯	tiáo;ap sè;gv bēi;mh	54
@@ -634742,6 +634856,7 @@ sort: by_weight
 调色机	tiáo;ap sè;gv jī;mj	69
 调色剂	tiáo;ap sè;gv jì;wo	16
 跳色甲	tiào;zp sè;gv jiǎ;ls	74
+调色阶	tiáo;ap sè;gv jiē;er	32
 调色盘	tiáo;ap sè;gv pán;vh	728
 调色片	tiáo;ap sè;gv piàn;pv	64
 调色勺	tiáo;ap sè;gv sháo;bd	31
@@ -634750,7 +634865,9 @@ sort: by_weight
 调色台	tiáo;ap sè;gv tái;ik	10
 调色碗	tiáo;ap sè;gv wǎn;bb	31
 调色温	tiáo;ap sè;gv wēn;ul	103
+调色相	tiáo;ap sè;gv xiàng;ml	32
 调色油	tiáo;ap sè;gv yóu;us	306
+调刹车	tiáo;ap shā;co chē;cs	135
 挑山工	tiāo;fp shān;gs gōng;hh	91
 条山街	tiáo;wm shān;gs jiē;rt	207
 跳山羊	tiào;zp shān;gs yáng;ds	16
@@ -634764,21 +634881,29 @@ sort: by_weight
 挑上了	tiāo;fp shàng;sh le;vs	319
 跳上去	tiào;zp shàng;sh qù;ti	292
 跳上台	tiào;zp shàng;sh tái;ik	22
+调烧结	tiáo;ap shāo;qh jié;it	32
+调设定	tiáo;ap shè;aj dìng;br	64
+调设置	tiáo;ap shè;aj zhì;sh	64
 挑身材	tiāo;fp shēn;pp cái;mh	783
 跳什么	tiào;zp shén;rf me;pi	97
 调什么	tiáo;ap shén;rf me;pi	94
 挑什么	tiāo;fp shén;rf me;pi	78
 跳绳啊	tiào;zp shéng;ik a;ke	238
 跳绳吧	tiào;zp shéng;ik ba;kv	266
+调声道	tiáo;ap shēng;tp dào;dz	64
 跳绳队	tiào;zp shéng;ik duì;er	356
 跳绳时	tiào;zp shéng;ik shí;lc	590
 挑剩下	tiāo;fp shèng;po xià;hd	236
+调声像	tiáo;ap shēng;tp xiàng;rg	32
 调声音	tiáo;ap shēng;tp yīn;wl	16
 调试吧	tiáo;ap shì;ah ba;kv	238
 挑食吧	tiāo;fp shí;rd ba;kv	186
 调试板	tiáo;ap shì;ah bǎn;mp	26
+调视场	tiáo;ap shì;ds chǎng;tv	32
 调试车	tiáo;ap shì;ah chē;cs	83
 条石鲷	tiáo;wm shí;bk diāo;gp	99
+调湿度	tiáo;ap shī;ul dù;xy	103
+调视度	tiáo;ap shì;ds dù;xy	31
 挑事儿	tiǎo;fp shì;hs er;pv	232
 调试法	tiáo;ap shì;ah fǎ;ut	43
 调试费	tiáo;ap shì;ah fèi;gb	3
@@ -634787,6 +634912,7 @@ sort: by_weight
 调试过	tiáo;ap shì;ah guò;cz	53
 调试好	tiáo;ap shì;ah hǎo;nz	261
 调试后	tiáo;ap shì;ah hòu;pk	41
+调时基	tiáo;ap shí;lc jī;ct	24
 挑时间	tiāo;fp shí;lc jiān;ml	828
 调时间	tiáo;ap shí;lc jiān;ml	490
 调试了	tiáo;ap shì;ah le;vs	585
@@ -634795,22 +634921,36 @@ sort: by_weight
 跳失率	tiào;zp shī;pd lǜ;wf	495
 调试器	tiáo;ap shì;ah qì;kk	424
 调试期	tiáo;ap shì;ah qī;cy	382
+调湿器	tiáo;ap shī;ul qì;kk	32
 跳石区	tiào;zp shí;bk qū;hv	68
 调试时	tiáo;ap shì;ah shí;lc	97
 调试完	tiáo;ap shì;ah wán;bv	16
+调室温	tiáo;ap shì;bt wēn;ul	64
 调试员	tiáo;ap shì;ah yuán;kb	13
+调时钟	tiáo;ap shí;lc zhōng;jk	64
 调试中	tiáo;ap shì;ah zhōng;ks	31
+调手刹	tiáo;ap shǒu;fs shā;co	32
+调收纸	tiáo;ap shōu;vw zhǐ;ip	32
+调输出	tiáo;ap shū;cr chū;vs	64
+调输入	tiáo;ap shū;cr rù;pd	64
+调数值	tiáo;ap shù;jw zhí;rf	64
+调衰减	tiáo;ap shuāi;wd jiǎn;dh	32
 跳水吧	tiào;zp shuǐ;ud ba;kv	202
+调水泵	tiáo;ap shuǐ;ud bèng;bu	64
 挑水吃	tiāo;fp shuǐ;ud chī;kp	518
 跳水池	tiào;zp shuǐ;ud chí;uv	338
 挑水的	tiāo;fp shuǐ;ud de;pb	580
 跳水队	tiào;zp shuǐ;ud duì;er	257
+调水分	tiáo;ap shuǐ;ud fèn;bo	64
 跳水馆	tiào;zp shuǐ;ud guǎn;sb	28
+调水辊	tiáo;ap shuǐ;ud gǔn;cl	24
 挑水果	tiāo;fp shuǐ;ud guǒ;lm	513
 挑水喝	tiāo;fp shuǐ;ud hē;kl	9
 跳水价	tiào;zp shuǐ;ud jià;rr	342
 跳水界	tiào;zp shuǐ;ud jiè;ts	356
 挑水了	tiāo;fp shuǐ;ud le;vs	400
+调水墨	tiáo;ap shuǐ;ud mò;st	32
+调水平	tiáo;ap shuǐ;ud píng;hf	32
 跳水赛	tiào;zp shuǐ;ud sài;bb	16
 跳水时	tiào;zp shuǐ;ud shí;lc	526
 跳水式	tiào;zp shuǐ;ud shì;hd	388
@@ -634818,27 +634958,47 @@ sort: by_weight
 跳水台	tiào;zp shuǐ;ud tái;ik	22
 跳水蛙	tiào;zp shuǐ;ud wā;ot	554
 跳水王	tiào;zp shuǐ;ud wáng;wh	464
+调水位	tiáo;ap shuǐ;ud wèi;rw	32
 调水温	tiáo;ap shuǐ;ud wēn;ul	55
+调水压	tiáo;ap shuǐ;ud yā;hd	103
 跳水者	tiào;zp shuǐ;ud zhě;tl	3
+调丝杠	tiáo;ap sī;ih gàng;mh	32
+调送风	tiáo;ap sòng;dz fēng;pc	32
+调松紧	tiáo;ap sōng;mb jǐn;si	32
+调送丝	tiáo;ap sòng;dz sī;ih	43
 调速度	tiáo;ap sù;hz dù;xy	103
 调速阀	tiáo;ap sù;hz fá;md	3
 调速器	tiáo;ap sù;hz qì;kk	72
+调酸度	tiáo;ap suān;si dù;xy	32
+调算法	tiáo;ap suàn;gc fǎ;ut	64
+调酸碱	tiáo;ap suān;si jiǎn;bh	32
 挑唆了	tiǎo;fp suō;ki le;vs	284
 条索状	tiáo;wm suǒ;fi zhuàng;dl	567
+调塔温	tiáo;ap tǎ;tc wēn;ul	24
+调塔压	tiáo;ap tǎ;tc yā;hd	24
 跳汰比	tiào;zp tài;ul bǐ;hp	45
 跳汰厂	tiào;zp tài;ul chǎng;hp	45
 跳汰机	tiào;zp tài;ul jī;mj	234
 跳台阶	tiào;zp tái;ik jiē;er	57
 跳太快	tiào;zp tài;ld kuài;xv	53
+调太浓	tiáo;ap tài;ld nóng;ud	33
+调太稀	tiáo;ap tài;ld xī;ec	33
 跳汰选	tiào;zp tài;ul xuǎn;pz	50
+调胎压	tiáo;ap tāi;yi yā;hd	135
 跳探戈	tiào;zp tàn;fd gē;hd	482
+调探头	tiáo;ap tàn;fd tóu;dl	64
 条膛线	tiáo;wm táng;ys xiàn;ih	261
+调烫印	tiáo;ap tàng;uq yìn;pv	32
+调套印	tiáo;ap tào;li yìn;pv	24
+调套准	tiáo;ap tào;li zhǔn;dr	24
 挑剔啊	tiāo;fp ti;lo a;ke	436
 挑剔吧	tiāo;fp ti;lo ba;kv	513
 挑剔了	tiāo;fp ti;lo le;vs	914
+调天线	tiáo;ap tiān;hl xiàn;ih	32
 挑挑吧	tiāo;fp tiāo;fp ba;kv	297
 跳跳板	tiào;zp tiào;zp bǎn;mp	6
 跳跳床	tiào;zp tiào;zp chuáng;xm	356
+调跳动	tiáo;ap tiào;zp dòng;hl	32
 跳跳虎	tiào;zp tiào;zp hǔ;sj	69
 条条街	tiáo;wm tiáo;wm jiē;rt	392
 挑挑看	tiāo;fp tiāo;fp kàn;pl	410
@@ -634856,18 +635016,27 @@ sort: by_weight
 跳跳鱼	tiào;zp tiào;zp yú;gh	531
 调停人	tiáo;ap tíng;rw rén;rd	28
 调停者	tiáo;ap tíng;rw zhě;tl	63
+调同步	tiáo;ap tóng;sk bù;sp	64
+调瞳距	tiáo;ap tóng;lw jù;zh	32
 调通了	tiáo;ap tōng;vz le;vs	50
+调同心	tiáo;ap tóng;sk xīn;xd	32
 条头糕	tiáo;wm tóu;dl gāo;jd	670
+调涂布	tiáo;ap tú;ur bù;hj	32
 调图后	tiáo;ap tú;sd hòu;pk	540
+调退火	tiáo;ap tuì;xz huǒ;qr	32
 跳脱出	tiào;zp tuō;yd chū;vs	590
 跳脱了	tiào;zp tuō;yd le;vs	513
+调外倾	tiáo;ap wài;ps qīng;rh	24
 挑玩具	tiāo;fp wán;wh jù;sb	54
 跳完了	tiào;zp wán;bv le;vs	495
 挑完了	tiāo;fp wán;bv le;vs	414
 跳晚了	tiào;zp wǎn;lg le;vs	53
 跳完舞	tiào;zp wán;bv wǔ;ps	518
 跳完整	tiào;zp wán;bv zhěng;hh	274
+调网点	tiáo;ap wǎng;sc diǎn;sq	32
+调网角	tiáo;ap wǎng;sc jiǎo;gs	24
 眺望了	tiào;lp wàng;ww le;vs	392
+调网络	tiáo;ap wǎng;sc luò;iw	64
 跳王棋	tiào;zp wáng;wh qí;mc	171
 眺望台	tiào;lp wàng;ww tái;ik	19
 眺望着	tiào;lp wàng;ww zhe;dl	157
@@ -634879,9 +635048,11 @@ sort: by_weight
 调味碟	tiáo;ap wèi;kh dié;bc	13
 调味饭	tiáo;ap wèi;kh fàn;sp	320
 调味粉	tiáo;ap wèi;kh fěn;jb	135
+调微分	tiáo;ap wēi;rg fēn;bo	32
 调味罐	tiáo;ap wèi;kh guàn;pc	35
 调味盒	tiáo;ap wèi;kh hé;rh	3
 调味后	tiáo;ap wèi;kh hòu;pk	75
+调委会	tiáo;ap wěi;en huì;ri	508
 调味剂	tiáo;ap wèi;kh jì;wo	339
 调味架	tiáo;ap wèi;kh jià;lm	69
 调味酱	tiáo;ap wèi;kh jiàng;dh	148
@@ -634898,29 +635069,38 @@ sort: by_weight
 调味用	tiáo;ap wèi;kh yòng;ys	41
 调味油	tiáo;ap wèi;kh yóu;us	16
 调味汁	tiáo;ap wèi;kh zhī;uf	251
+调位置	tiáo;ap wèi;rw zhì;sh	52
+调纹波	tiáo;ap wén;iw bō;uv	32
 条纹布	tiáo;wm wén;iw bù;hj	6
-调温度	tiáo;ap wēn;ul dù;xy	31
+调稳定	tiáo;ap wěn;eg dìng;br	24
+调温度	tiáo;ap wēn;ul dù;xy	32
 条文化	tiáo;wm wén;wc huà;rp	504
 条纹裤	tiáo;wm wén;iw kù;dx	486
 条纹款	tiáo;wm wén;iw kuǎn;tg	482
+调稳流	tiáo;ap wěn;eg liú;uw	32
 条纹码	tiáo;wm wén;iw mǎ;bv	256
 条纹模	tiáo;wm wén;iw mó;mc	130
-调温器	tiáo;ap wēn;ul qì;kk	3
+调温器	tiáo;ap wēn;ul qì;kk	32
 条纹球	tiáo;wm wén;iw qiú;wh	43
 条纹裙	tiáo;wm wén;iw qún;dv	486
 条纹衫	tiáo;wm wén;iw shān;dp	734
 条纹袜	tiáo;wm wén;iw wà;dh	364
+调稳压	tiáo;ap wěn;eg yā;hd	32
 条纹状	tiáo;wm wén;iw zhuàng;dl	536
 条纹装	tiáo;wm wén;iw zhuāng;dd	395
 跳舞啊	tiào;zp wǔ;ps a;ke	608
 跳舞吧	tiào;zp wǔ;ps ba;kv	644
 跳舞草	tiào;zp wǔ;ps cǎo;cf	315
+调误差	tiáo;ap wù;ak chā;dh	32
 跳舞场	tiào;zp wǔ;ps chǎng;tv	432
 跳舞蹈	tiào;zp wǔ;ps dǎo;zp	423
+调无功	tiáo;ap wú;hv gōng;hl	32
 跳舞好	tiào;zp wǔ;ps hǎo;nz	572
 跳舞会	tiào;zp wǔ;ps huì;ri	572
 跳舞机	tiào;zp wǔ;ps jī;mj	154
 跳舞街	tiào;zp wǔ;ps jiē;rt	6
+调物镜	tiáo;ap wù;pb jìng;jw	32
+调物距	tiáo;ap wù;pb jù;zh	32
 跳舞课	tiào;zp wǔ;ps kè;al	374
 跳舞兰	tiào;zp wǔ;ps lán;dh	410
 跳舞了	tiào;zp wǔ;ps le;vs	239
@@ -634931,6 +635111,7 @@ sort: by_weight
 跳舞毯	tiào;zp wǔ;ps tǎn;pq	91
 跳舞厅	tiào;zp wǔ;ps tīng;hs	302
 跳舞鞋	tiào;zp wǔ;ps xié;ct	324
+调五脏	tiáo;ap wǔ;hh zàng;yx	342
 跳舞者	tiào;zp wǔ;ps zhě;tl	450
 调戏吧	tiáo;ap xì;yh ba;kv	288
 挑媳妇	tiāo;fp xí;np fù;nx	356
@@ -634953,16 +635134,30 @@ sort: by_weight
 跳下去	tiào;zp xià;hd qù;ti	2462
 跳下水	tiào;zp xià;hd shuǐ;ud	662
 挑虾线	tiāo;fp xiā;oh xiàn;ih	6
+调线程	tiáo;ap xiàn;ih chéng;ek	64
 调馅儿	tiáo;ap xiàn;sg ér;pv	13
+调限幅	tiáo;ap xiàn;ex fú;jh	32
 挑线杆	tiāo;fp xiàn;ih gān;mh	43
 挑线簧	tiāo;fp xiàn;ih huáng;gb	43
+调限流	tiáo;ap xiàn;ex liú;uw	32
 跳线帽	tiào;zp xiàn;ih mào;jl	423
+调线速	tiáo;ap xiàn;ih sù;hz	32
 条线图	tiáo;wm xiàn;ih tú;sd	302
+调限位	tiáo;ap xiàn;ex wèi;rw	32
+调限压	tiáo;ap xiàn;ex yā;hd	32
 跳线针	tiào;zp xiàn;ih zhēn;jf	96
 挑线针	tiāo;fp xiàn;ih zhēn;jf	42
 跳线座	tiào;zp xiàn;ih zuò;xt	49
 调香表	tiáo;ap xiāng;el biǎo;qd	84
+调像差	tiáo;ap xiàng;rg chà;dh	24
+调相机	tiáo;ap xiàng;ml jī;mj	382
+调像距	tiáo;ap xiàng;rg jù;zh	32
+调相器	tiáo;ap xiàng;ml qì;kk	32
 调香师	tiáo;ap xiāng;el shī;sh	807
+调香水	tiáo;ap xiāng;el shuǐ;ud	64
+调相位	tiáo;ap xiàng;ml wèi;rw	32
+调相序	tiáo;ap xiàng;ml xù;xs	24
+调响应	tiáo;ap xiǎng;kp yìng;xh	32
 调香油	tiáo;ap xiāng;el yóu;us	28
 跳箱子	tiào;zp xiāng;gl zi;zh	346
 挑小的	tiāo;fp xiǎo;xd de;pb	34
@@ -634972,8 +635167,13 @@ sort: by_weight
 调笑了	tiáo;ap xiào;gl le;vs	312
 调笑令	tiáo;ap xiào;gl lìng;rd	3
 调小声	tiáo;ap xiǎo;xd shēng;tp	54
+调谐点	tiáo;ap xié;ah diǎn;sq	32
 调谐器	tiáo;ap xié;ah qì;kk	60
+调协议	tiáo;ap xié;fl yì;ad	64
+调信道	tiáo;ap xìn;ra dào;dz	32
 挑衅的	tiǎo;fp xìn;pd de;pb	540
+调新风	tiáo;ap xīn;wp fēng;pc	32
+调信号	tiáo;ap xìn;ra hào;kv	64
 挑衅了	tiǎo;fp xìn;pd le;vs	585
 挑新拍	tiāo;fp xīn;wp pāi;fp	52
 挑衅时	tiǎo;fp xìn;pd shí;lc	418
@@ -634982,6 +635182,7 @@ sort: by_weight
 挑新鲜	tiāo;fp xīn;wp xiān;gd	34
 挑衅性	tiǎo;fp xìn;pd xìng;xp	50
 挑衅者	tiǎo;fp xìn;pd zhě;tl	522
+调行程	tiáo;ap xíng;rh chéng;ek	32
 条形灯	tiáo;wm xíng;hp dēng;qh	328
 条形码	tiáo;wm xíng;hp mǎ;bv	942
 条形屏	tiáo;wm xíng;hp píng;sc	387
@@ -634997,29 +635198,37 @@ sort: by_weight
 挑选到	tiāo;fp xuǎn;pz dào;ho	474
 挑选过	tiāo;fp xuǎn;pz guò;cz	652
 挑选好	tiāo;fp xuǎn;pz hǎo;nz	806
+调悬架	tiáo;ap xuán;sx jià;lm	32
 挑选了	tiāo;fp xuǎn;pz le;vs	1824
 挑选时	tiāo;fp xuǎn;pz shí;lc	742
 跳悬崖	tiào;zp xuán;sx yá;gt	35
 挑选中	tiāo;fp xuǎn;pz zhōng;ks	558
 挑学校	tiāo;fp xué;dz xiào;mw	113
 调血脂	tiáo;ap xuè;ph zhī;yp	25
+调压差	tiáo;ap yā;hd chā;dh	32
 调压阀	tiáo;ap yā;hd fá;md	320
 调压柜	tiáo;ap yā;hd guì;mh	55
 调牙合	tiáo;ap yá;hp hé;rk	446
+调压痕	tiáo;ap yā;hd hén;zd	32
 调压井	tiáo;ap yā;hd jǐng;hc	189
 跳崖了	tiào;zp yá;gt le;vs	351
 调压力	tiáo;ap yā;hd lì;lp	103
-调压器	tiáo;ap yā;hd qì;kk	3
+调压器	tiáo;ap yā;hd qì;kk	32
 调压区	tiáo;ap yā;hd qū;hv	4
 跳崖式	tiào;zp yá;gt shì;hd	35
 调压室	tiáo;ap yā;hd shì;bt	32
+调压缩	tiáo;ap yā;hd suō;ib	32
+调压下	tiáo;ap yā;hd xià;hd	24
 调压箱	tiáo;ap yā;hd xiāng;gl	55
+调亚音	tiáo;ap yà;hh yīn;wl	32
 调压站	tiáo;ap yā;hd zhàn;ws	55
+调盐度	tiáo;ap yán;th dù;xy	32
 挑檐沟	tiāo;fp yán;mg gōu;ub	45
 调颜料	tiáo;ap yán;wh liào;jd	33
 挑檐檩	tiāo;fp yán;mg lǐn;mw	130
 挑颜色	tiāo;fp yán;wh sè;gv	621
 调颜色	tiáo;ap yán;wh sè;gv	460
+调延时	tiáo;ap yán;pd shí;lc	64
 挑檐石	tiāo;fp yán;mg shí;bk	50
 跳艳舞	tiào;zp yàn;hg wǔ;ps	500
 挑演员	tiāo;fp yǎn;ub yuán;kb	410
@@ -635028,8 +635237,11 @@ sort: by_weight
 调养好	tiáo;ap yǎng;ds hǎo;nz	35
 调养了	tiáo;ap yǎng;ds le;vs	482
 挑阳台	tiāo;fp yáng;el tái;ik	306
+调药量	tiáo;ap yào;cd liàng;lh	32
 跳页了	tiào;zp yè;hb le;vs	68
+调液位	tiáo;ap yè;uw wèi;rw	32
 挑一板	tiāo;fp yì;hq bǎn;mp	52
+调椅背	tiáo;ap yǐ;ml bèi;sy	51
 跳一边	tiào;zp yì;hq biān;lz	454
 跳一遍	tiào;zp yí;hq biàn;dz	53
 跳一步	tiào;zp yí;hq bù;sp	32
@@ -635055,6 +635267,7 @@ sort: by_weight
 挑一张	tiāo;fp yì;hq zhāng;gp	26
 调音叉	tiáo;ap yīn;wl chā;yd	72
 调音锤	tiáo;ap yīn;wl chuí;jp	72
+调音高	tiáo;ap yīn;wl gāo;wk	64
 调音管	tiáo;ap yīn;wl guǎn;gh	72
 调音量	tiáo;ap yīn;wl liàng;lh	72
 调音帽	tiáo;ap yīn;wl mào;jl	72
@@ -635066,10 +635279,21 @@ sort: by_weight
 调音室	tiáo;ap yīn;wl shì;bt	53
 调音台	tiáo;ap yīn;wl tái;ik	427
 调音效	tiáo;ap yīn;wl xiào;ww	103
+调印压	tiáo;ap yìn;pv yā;hd	24
 调阴阳	tiáo;ap yīn;ey yáng;el	540
+调阴影	tiáo;ap yīn;ey yǐng;lp	32
 调音准	tiáo;ap yīn;wl zhǔn;dr	103
+调硬点	tiáo;ap yìng;bh diǎn;sq	37
+调油碟	tiáo;ap yóu;us dié;bc	144
+调油压	tiáo;ap yóu;us yā;hd	64
 条鱼吧	tiáo;wm yú;gh ba;kv	414
+调预紧	tiáo;ap yù;vh jǐn;si	32
 条鱼了	tiáo;wm yú;gh le;vs	459
+调预热	tiáo;ap yù;vh rè;fq	32
+调预载	tiáo;ap yù;vh zài;fc	24
+调阈值	tiáo;ap yù;md zhí;rf	32
+调原点	tiáo;ap yuán;hx diǎn;sq	32
+调圆跳	tiáo;ap yuán;sb tiào;zp	24
 跳跃吧	tiào;zp yuè;zp ba;kv	504
 条约吧	tiáo;wm yuē;ib ba;kv	198
 跳跃表	tiào;zp yuè;zp biǎo;qd	41
@@ -635093,17 +635317,24 @@ sort: by_weight
 跳跃者	tiào;zp yuè;zp zhě;tl	164
 条约中	tiáo;wm yuē;ib zhōng;ks	922
 调匀后	tiáo;ap yún;bh hòu;pk	19
+调载波	tiáo;ap zài;fc bō;uv	32
+调载荷	tiáo;ap zài;fc hè;cs	32
+调载频	tiáo;ap zài;fc pín;sh	24
 跳蚤会	tiào;zp zao;yo huì;ri	324
 跳蚤街	tiào;zp zao;yo jiē;rt	288
 跳早了	tiào;zp zǎo;lf le;vs	53
+调噪声	tiáo;ap zào;kk shēng;tp	32
 跳蚤摊	tiào;zp zao;yo tān;fy	34
+调增益	tiáo;ap zēng;td yì;dh	32
 跳闸后	tiào;zp zhá;ms hòu;pk	374
 跳闸了	tiào;zp zhá;ms le;vs	536
+调轧制	tiáo;ap zhá;cv zhì;po	32
 跳宅舞	tiào;zp zhái;bv wǔ;ps	38
 挑战啊	tiǎo;fp zhàn;sh a;ke	522
 挑战吧	tiǎo;fp zhàn;sh ba;kv	742
 挑战杯	tiǎo;fp zhàn;sh bēi;mh	634
 挑战大	tiǎo;fp zhàn;sh dà;ld	806
+调蘸碟	tiáo;ap zhàn;cq dié;bc	50
 挑战度	tiǎo;fp zhàn;sh dù;xy	28
 挑战多	tiǎo;fp zhàn;sh duō;pd	567
 挑战二	tiǎo;fp zhàn;sh èr;hh	513
@@ -635115,6 +635346,7 @@ sort: by_weight
 挑战了	tiǎo;fp zhàn;sh le;vs	990
 挑战类	tiǎo;fp zhàn;sh lèi;jl	446
 挑战力	tiǎo;fp zhàn;sh lì;lp	454
+调蘸料	tiáo;ap zhàn;cq liào;jd	333
 挑战令	tiǎo;fp zhàn;sh lìng;rd	369
 挑战权	tiǎo;fp zhàn;sh quán;my	50
 挑战券	tiǎo;fp zhàn;sh quàn;do	45
@@ -635135,7 +635367,9 @@ sort: by_weight
 挑战状	tiǎo;fp zhàn;sh zhuàng;dl	392
 挑战组	tiǎo;fp zhàn;sh zǔ;is	6
 跳障碍	tiào;zp zhàng;ew ài;bl	37
+调帐法	tiáo;ap zhàng;jp fǎ;ut	45
 跳章节	tiào;zp zhāng;wf jié;cs	68
+调张力	tiáo;ap zhāng;gp lì;lp	135
 挑着吃	tiāo;fp zhe;dl chī;kp	31
 跳着脚	tiào;zp zhe;dl jiǎo;yt	144
 跳着看	tiào;zp zhe;dl kàn;pl	327
@@ -635144,6 +635378,10 @@ sort: by_weight
 挑着买	tiāo;fp zhe;dl mǎi;vl	34
 跳着舞	tiào;zp zhe;dl wǔ;ps	163
 跳着走	tiào;zp zhe;dl zǒu;tr	50
+调振幅	tiáo;ap zhèn;fh fú;jh	32
+调真空	tiáo;ap zhēn;fb kōng;bh	64
+调针器	tiáo;ap zhēn;jf qì;kk	43
+调针数	tiáo;ap zhēn;jf shù;jw	42
 调整啊	tiáo;ap zhěng;hh a;ke	477
 调整吧	tiáo;ap zhěng;hh ba;kv	544
 调整表	tiáo;ap zhěng;hh biǎo;qd	580
@@ -635167,6 +635405,7 @@ sort: by_weight
 调整前	tiáo;ap zhěng;hh qián;do	195
 调整人	tiáo;ap zhěng;hh rén;rd	842
 调整时	tiáo;ap zhěng;hh shí;lc	195
+调正时	tiáo;ap zhèng;hh shí;lc	32
 调整数	tiáo;ap zhěng;hh shù;jw	6
 调整术	tiáo;ap zhěng;hh shù;md	5
 调整完	tiáo;ap zhěng;hh wán;bv	157
@@ -635175,6 +635414,7 @@ sort: by_weight
 调整线	tiáo;ap zhěng;hh xiàn;ih	652
 调整型	tiáo;ap zhěng;hh xíng;ht	25
 调整性	tiáo;ap zhěng;hh xìng;xp	22
+调正则	tiáo;ap zhèng;hh zé;bo	32
 调整者	tiáo;ap zhěng;hh zhě;tl	19
 调整至	tiáo;ap zhěng;hh zhì;ht	1022
 调整值	tiáo;ap zhěng;hh zhí;rf	505
@@ -635182,12 +635422,16 @@ sort: by_weight
 调整子	tiáo;ap zhěng;hh zǐ;zh	490
 调制波	tiáo;ap zhì;po bō;uv	297
 调制出	tiáo;ap zhì;po chū;vs	144
+调制动	tiáo;ap zhì;po dòng;hl	64
 调汁儿	tiáo;ap zhī;uf ér;pv	52
 调制法	tiáo;ap zhì;po fǎ;ut	220
 调质钢	tiáo;ap zhì;pb gāng;js	3
 调制好	tiáo;ap zhì;po hǎo;nz	119
+调滞环	tiáo;ap zhì;uc huán;wh	24
 调制剂	tiáo;ap zhì;po jì;wo	50
 调制了	tiáo;ap zhì;po le;vs	500
+调直流	tiáo;ap zhí;fh liú;uw	32
+调纸路	tiáo;ap zhǐ;ip lù;zw	24
 调制器	tiáo;ap zhì;po qì;kk	100
 调制乳	tiáo;ap zhì;po rǔ;pv	91
 调制时	tiáo;ap zhì;po shí;lc	374
@@ -635195,21 +635439,38 @@ sort: by_weight
 挑重担	tiāo;fp zhòng;ph dàn;fl	9
 挑重点	tiāo;fp zhòng;ph diǎn;sq	534
 挑中了	tiāo;fp zhòng;ks le;vs	670
+调中频	tiáo;ap zhōng;ks pín;sh	32
+调中音	tiáo;ap zhōng;ks yīn;wl	32
 挑种子	tiāo;fp zhǒng;ek zi;zh	42
+调轴承	tiáo;ap zhóu;cs chéng;vd	32
+调周期	tiáo;ap zhōu;pk qī;cy	32
+调驻波	tiáo;ap zhù;vw bō;uv	24
+调主轴	tiáo;ap zhǔ;wt zhóu;cs	32
 跳转到	tiào;zp zhuǎn;ch dào;ho	3093
+调转速	tiáo;ap zhuàn;ch sù;hz	103
 跳转条	tiào;zp zhuǎn;ch tiáo;wm	117
 挑专业	tiāo;fp zhuān;hd yè;sh	72
 跳转页	tiào;zp zhuǎn;ch yè;hb	65
 挑装备	tiāo;fp zhuāng;dd bèi;wt	66
 条状物	tiáo;wm zhuàng;dl wù;pb	567
+调准直	tiáo;ap zhǔn;dr zhí;fh	32
+调字号	tiáo;ap zì;bz hào;kv	68
 条子河	tiáo;wm zi;zh hé;uh	230
+调字距	tiáo;ap zì;bz jù;zh	42
+调字幕	tiáo;ap zì;bz mù;cj	58
 条子泥	tiáo;wm zi;zh ní;us	171
+调字体	tiáo;ap zì;bz tǐ;rm	42
 挑字眼	tiāo;fp zì;bz yǎn;lx	16
+调总线	tiáo;ap zǒng;dx xiàn;ih	32
 挑走啦	tiāo;fp zǒu;tr la;kf	288
 挑走了	tiāo;fp zǒu;tr le;vs	549
+调走纸	tiáo;ap zǒu;tr zhǐ;ip	32
+调阻抗	tiáo;ap zǔ;es kàng;fw	32
+调阻尼	tiáo;ap zǔ;es ní;sv	32
 调最大	tiáo;ap zuì;ly dà;ld	109
 挑最大	tiāo;fp zuì;ly dà;ld	43
 调最高	tiáo;ap zuì;ly gāo;wk	531
+调坐标	tiáo;ap zuò;rt biāo;mh	32
 调座位	tiáo;ap zuò;xt wèi;rw	536
 挑座位	tiāo;fp zuò;xt wèi;rw	51
 调座椅	tiáo;ap zuò;xt yǐ;ml	103
@@ -635336,7 +635597,6 @@ sort: by_weight
 贴点钱	tiē;bs diǎn;sq qián;jh	405
 铁电体	tiě;jp diàn;lv tǐ;rm	302
 铁电性	tiě;jp diàn;lv xìng;xp	351
-铁调素	tiě;jp diào;ap sù;qi	360
 铁定会	tiě;jp dìng;br huì;ri	594
 铁鼎石	tiě;jp dǐng;lv shí;bk	50
 铁钉鞋	tiě;jp dīng;jh xié;ct	35
@@ -635791,6 +636051,7 @@ sort: by_weight
 铁特河	tiě;jp tè;pt hé;uh	171
 铁蹄下	tiě;jp tí;zw xià;hd	464
 贴条了	tiē;bs tiáo;wm le;vs	468
+铁调素	tiě;jp tiáo;ap sù;qi	360
 贴条子	tiē;bs tiáo;wm zi;zh	324
 贴贴吧	tiē;bs tiē;bs ba;kv	320
 贴贴画	tiē;bs tiē;bs huà;hs	495
@@ -642796,15 +643057,11 @@ sort: by_weight
 推过去	tuī;fr guò;cz qù;ti	295
 退过群	tuì;xz guò;cz qún;vd	45
 推过头	tuī;fr guò;cz tóu;dl	38
-忒过瘾	tuī;hd guò;cz yǐn;zx	266
 推行业	tuī;fr háng;rh yè;sh	554
 腿好长	tuǐ;yx hǎo;nz cháng;pd	28
-忒好吃	tuī;hd hǎo;nz chī;kp	436
 腿好粗	tuǐ;yx hǎo;nz cū;js	22
 腿好看	tuǐ;yx hǎo;nz kàn;pl	594
-忒好看	tuī;hd hǎo;nz kàn;pl	239
 腿好了	tuǐ;yx hǎo;nz le;vs	567
-忒好了	tuī;hd hǎo;nz le;vs	391
 腿好酸	tuǐ;yx hǎo;nz suān;si	328
 腿好痛	tuǐ;yx hǎo;nz tòng;zs	297
 腿和脚	tuǐ;yx hé;ek jiǎo;yt	666
@@ -643063,14 +643320,12 @@ sort: by_weight
 推开时	tuī;fr kāi;hc shí;lc	428
 推开他	tuī;fr kāi;hc tā;rv	201
 推开我	tuī;fr kāi;hc wǒ;pd	702
-忒可爱	tuī;hd kě;hs ài;py	369
 退课费	tuì;xz kè;al fèi;gb	53
 退可守	tuì;xz kě;hs shǒu;bc	502
 推空门	tuī;fr kōng;bh mén;mv	52
 褪裤子	tuì;dx kù;dx zi;zh	52
 退快递	tuì;xz kuài;xv dì;dz	83
 推块机	tuī;fr kuài;tv jī;mj	91
-忒快了	tuī;hd kuài;xv le;vs	500
 退款吧	tuì;xz kuǎn;tg ba;kv	82
 退宽带	tuì;xz kuān;bv dài;cj	83
 退款单	tuì;xz kuǎn;tg dān;ds	13
@@ -643103,7 +643358,6 @@ sort: by_weight
 推了推	tuī;fr le;vs tuī;fr	421
 推了我	tuī;fr le;vs wǒ;pd	630
 退了休	tuì;xz le;vs xiū;rm	69
-忒冷了	tuī;hd lěng;dr le;vs	284
 推理吧	tuī;fr lǐ;wl ba;kv	396
 推力板	tuī;fr lì;lp bǎn;mp	234
 推理本	tuī;fr lǐ;wl běn;mh	482
@@ -643146,13 +643400,10 @@ sort: by_weight
 退路了	tuì;xz lù;zw le;vs	657
 推论吧	tuī;fr lùn;ar ba;kv	220
 推轮椅	tuī;fr lún;cr yǐ;ml	567
-忒麻烦	tuī;hd má;xm fan;qh	346
 腿麻了	tuǐ;yx má;xm le;vs	28
-忒慢了	tuī;hd màn;xl le;vs	472
 腿毛长	tuǐ;yx máo;pv cháng;pd	9
 煺毛了	tuì;qx máo;pv le;vs	52
 褪毛了	tuì;dx máo;pv le;vs	52
-忒美了	tuī;hd měi;dl le;vs	266
 推门进	tuī;fr mén;mv jìn;hz	198
 退门卡	tuì;xz mén;mv kǎ;sd	32
 退门票	tuì;xz mén;mv piào;sx	103
@@ -643169,10 +643420,8 @@ sort: by_weight
 推拿时	tuī;fr ná;rf shí;lc	598
 推拿师	tuī;fr ná;rf shī;sh	331
 推拿学	tuī;fr ná;rf xué;dz	6
-忒难看	tuī;hd nán;yr kàn;pl	297
 腿内侧	tuǐ;yx nèi;sd cè;rb	972
 推你的	tuī;fr nǐ;rg de;pb	78
-忒牛逼	tuī;hd niú;ps bī;hz	261
 推女神	tuī;fr nǚ;nh shén;dl	410
 推牌杆	tuī;fr pái;pp gān;mh	26
 推牌九	tuī;fr pái;pp jiǔ;pv	19
@@ -643182,7 +643431,6 @@ sort: by_weight
 蜕皮时	tuì;od pí;vy shí;lc	364
 蜕皮素	tuì;od pí;vy sù;qi	117
 蜕皮酮	tuì;od pí;vy tóng;ss	284
-忒便宜	tuī;hd pián;rh yi;bh	374
 退票吧	tuì;xz piào;sx ba;kv	212
 退票窗	tuì;xz piào;sx chuāng;bh	42
 退票费	tuì;xz piào;sx fèi;gb	116
@@ -643201,7 +643449,6 @@ sort: by_weight
 退钱吧	tuì;xz qián;jh ba;kv	16
 退钱了	tuì;xz qián;jh le;vs	526
 推铅球	tuī;fr qiān;jj qiú;wh	31
-忒强了	tuī;hd qiáng;gk le;vs	6
 退亲了	tuì;xz qīn;wm le;vs	342
 退秦师	tuì;xz qín;he shī;sh	9
 退去吧	tuì;xz qù;ti ba;kv	234
@@ -643251,7 +643498,6 @@ sort: by_weight
 推上去	tuī;fr shàng;sh qù;ti	433
 退烧后	tuì;xz shāo;qh hòu;pk	490
 退烧了	tuì;xz shāo;qh le;vs	670
-忒少了	tuī;hd shǎo;xp le;vs	429
 退少了	tuì;xz shǎo;xp le;vs	36
 退烧贴	tuì;xz shāo;qh tiē;bs	459
 退烧药	tuì;xz shāo;qh yào;cd	1042
@@ -643330,7 +643576,6 @@ sort: by_weight
 推特中	tuī;fr tè;pt zhōng;ks	31
 腿疼不	tuǐ;yx téng;zd bù;hd	364
 腿疼了	tuǐ;yx téng;zd le;vs	71
-忒甜了	tuī;hd tián;pc le;vs	396
 推筒子	tuī;fr tǒng;gk zi;zh	234
 推土板	tuī;fr tǔ;th bǎn;mp	4
 推土铲	tuī;fr tǔ;th chǎn;jw	3
@@ -643379,7 +643624,6 @@ sort: by_weight
 退伍时	tuì;xz wǔ;rh shí;lc	446
 退伍证	tuì;xz wǔ;rh zhèng;ah	558
 腿细长	tuǐ;yx xì;it cháng;pd	6
-忒喜欢	tuī;hd xǐ;tk huan;yg	356
 腿细了	tuǐ;yx xì;it le;vs	459
 退下吧	tuì;xz xià;hd ba;kv	110
 退下场	tuì;xz xià;hd chǎng;tv	53
@@ -643395,7 +643639,6 @@ sort: by_weight
 推下坡	tuī;fr xià;hd pō;tv	42
 推下去	tuī;fr xià;hd qù;ti	462
 退下去	tuì;xz xià;hd qù;ti	416
-忒吓人	tuī;hd xià;kh rén;rd	338
 推下水	tuī;fr xià;hd shuǐ;ud	536
 退现金	tuì;xz xiàn;ws jīn;jh	495
 推想出	tuī;fr xiǎng;mx chū;vs	9
@@ -643410,7 +643653,6 @@ sort: by_weight
 推销到	tuī;fr xiāo;js dào;ho	450
 推销会	tuī;fr xiāo;js huì;ri	585
 推销卡	tuī;fr xiāo;js kǎ;sd	544
-忒小了	tuī;hd xiǎo;xd le;vs	6
 推销了	tuī;fr xiāo;js le;vs	5
 推销商	tuī;fr xiāo;js shāng;wk	25
 推销时	tuī;fr xiāo;js shí;lc	513
@@ -643502,7 +643744,6 @@ sort: by_weight
 退役证	tuì;xz yì;rj zhèng;ah	279
 推移质	tuī;fr yí;ep zhì;pb	274
 推移座	tuī;fr yí;ep zuò;xt	4
-忒有才	tuī;hd yǒu;hy cái;hp	306
 腿又长	tuǐ;yx yòu;yd cháng;pd	486
 腿有点	tuǐ;yx yǒu;hy diǎn;sq	770
 推优惠	tuī;fr yōu;rh huì;hx	436
@@ -643513,11 +643754,9 @@ sort: by_weight
 退运仓	tuì;xz yùn;hz cāng;rv	91
 退运费	tuì;xz yùn;hz fèi;gb	50
 推在了	tuī;fr zài;ht le;vs	468
-忒早了	tuī;hd zǎo;lf le;vs	288
 推责任	tuī;fr zé;qb rèn;rp	477
 腿沾泥	tuǐ;yx zhān;us ní;us	42
 腿张开	tuǐ;yx zhāng;gp kāi;hc	536
-忒长了	tuī;hd zhǎng;pd le;vs	297
 退张票	tuì;xz zhāng;gp piào;sx	103
 推着车	tuī;fr zhe;dl chē;cs	229
 推着跑	tuī;fr zhe;dl pǎo;zb	16
@@ -645585,7 +645824,6 @@ sort: by_weight
 歪头看	wāi;hh tóu;dl kàn;pl	66
 外头了	wài;ps tou;dl le;vs	374
 外头人	wài;ps tou;dl rén;rd	450
-外头人	wài;ps tou;dl rén;rd	10
 歪头杀	wāi;hh tóu;dl shā;cm	356
 歪头山	wāi;hh tóu;dl shān;gs	234
 歪头笑	wāi;hh tóu;dl xiào;gl	52
@@ -664469,7 +664707,6 @@ sort: by_weight
 我们店	wǒ;pd men;rm diàn;xk	1678
 我们点	wǒ;pd men;rm diǎn;sq	878
 我们掉	wǒ;pd men;rm diào;fs	932
-我们调	wǒ;pd men;rm diào;ap	433
 我们钓	wǒ;pd men;rm diào;jb	283
 我们订	wǒ;pd men;rm dìng;ah	1089
 我们定	wǒ;pd men;rm dìng;br	787
@@ -672992,7 +673229,6 @@ sort: by_weight
 我长个	wǒ;pd zhǎng;pd gè;rs	320
 我掌管	wǒ;pd zhǎng;sf guǎn;gh	378
 我账号	wǒ;pd zhàng;bp hào;kv	644
-我账号	wǒ;pd zhàng;bp hào;kv	521
 我账户	wǒ;pd zhàng;bp hù;ds	576
 我张家	wǒ;pd zhāng;gp jiā;bd	382
 我长姐	wǒ;pd zhǎng;pd jiě;ns	356
@@ -674828,7 +675064,6 @@ sort: by_weight
 五大道	wǔ;hh dà;ld dào;dz	72
 舞大刀	wǔ;ps dà;ld dāo;oo	52
 武大的	wǔ;hd dà;ld de;pb	855
-五大调	wǔ;hh dà;ld diào;ap	382
 五大队	wǔ;hh dà;ld duì;er	729
 无答复	wú;hv dá;gk fù;pw	6
 五大夫	wǔ;hh dà;ld fū;hl	5
@@ -675093,6 +675328,7 @@ sort: by_weight
 五点整	wǔ;hh diǎn;sq zhěng;hh	369
 五点钟	wǔ;hh diǎn;sq zhōng;jk	364
 无吊顶	wú;hv diào;kj dǐng;hh	342
+无调号	wú;hv diào;ap hào;kv	43
 无调性	wú;hv diào;ap xìng;xp	630
 屋顶板	wū;st dǐng;hh bǎn;mp	3
 屋顶窗	wū;st dǐng;hh chuāng;bh	423
@@ -678370,10 +678606,12 @@ sort: by_weight
 无条件	wú;hv tiáo;wm jiàn;rp	3303
 五条街	wǔ;hh tiáo;wm jiē;rt	486
 无条理	wú;hv tiáo;wm lǐ;wl	508
+无调料	wú;hv tiáo;ap liào;jd	52
 五条龙	wǔ;hh tiáo;wm lóng;hd	28
 五条路	wǔ;hh tiáo;wm lù;zw	450
 五条人	wǔ;hh tiáo;wm rén;rd	1253
 无调色	wú;hv tiáo;ap sè;gv	234
+无调味	wú;hv tiáo;ap wèi;kh	36
 五条悟	wǔ;hh tiáo;wm wù;xh	69
 五条线	wǔ;hh tiáo;wm xiàn;ih	518
 无铁路	wú;hv tiě;jp lù;zw	513
@@ -686585,7 +686823,6 @@ sort: by_weight
 现场单	xiàn;ws chǎng;tv dān;ds	490
 现场的	xiàn;ws chǎng;tv de;pb	1534
 现场点	xiàn;ws chǎng;tv diǎn;sq	675
-现场调	xiàn;ws chǎng;tv diào;ap	1004
 线长度	xiàn;ih cháng;pd dù;xy	104
 现场二	xiàn;ws chǎng;tv èr;hh	508
 现场发	xiàn;ws chǎng;tv fā;vd	36
@@ -686620,6 +686857,7 @@ sort: by_weight
 现场时	xiàn;ws chǎng;tv shí;lc	779
 县长时	xiàn;si cháng;pd shí;lc	446
 现场送	xiàn;ws chǎng;tv sòng;dz	562
+现场调	xiàn;ws chǎng;tv tiáo;ap	1004
 现场听	xiàn;ws chǎng;tv tīng;kp	868
 现场图	xiàn;ws chǎng;tv tú;sd	148
 现场退	xiàn;ws chǎng;tv tuì;xz	34
@@ -686920,8 +687158,13 @@ sort: by_weight
 线电压	xiàn;ih diàn;lv yā;hd	72
 线电阻	xiàn;ih diàn;lv zǔ;es	522
 线掉磅	xiàn;ih diào;fs bàng;bw	52
+先调好	xiān;pv diào;ap hǎo;nz	33
 先调货	xiān;pv diào;ap huò;rb	52
+先调胶	xiān;pv diào;ap jiāo;yw	36
+先调解	xiān;pv diào;ap jiě;go	68
 掀掉了	xiān;fp diào;fs le;vs	436
+先调味	xiān;pv diào;ap wèi;kh	58
+先调整	xiān;pv diào;ap zhěng;hh	119
 蚬蝶科	xiǎn;os dié;oc kē;ed	43
 限跌令	xiàn;ex diē;zp lìng;rd	57
 仙蝶蜕	xiān;rg dié;oc tuì;od	414
@@ -688769,12 +689012,9 @@ sort: by_weight
 线条法	xiàn;ih tiáo;wm fǎ;ut	33
 线条感	xiàn;ih tiáo;wm gǎn;hx	814
 线条好	xiàn;ih tiáo;wm hǎo;nz	513
-先调好	xiān;pv tiáo;ap hǎo;nz	33
 线条画	xiàn;ih tiáo;wm huà;hs	594
 先调剂	xiān;pv tiáo;ap jì;wo	6
 线条胶	xiàn;ih tiáo;wm jiāo;yw	74
-先调胶	xiān;pv tiáo;ap jiāo;yw	36
-先调解	xiān;pv tiáo;ap jiě;go	68
 先挑了	xiān;pv tiāo;fp le;vs	450
 线条乱	xiàn;ih tiáo;wm luàn;pv	33
 线条眉	xiàn;ih tiáo;wm méi;vl	675
@@ -688786,11 +689026,9 @@ sort: by_weight
 线条是	xiàn;ih tiáo;wm shì;lr	724
 线条时	xiàn;ih tiáo;wm shí;lc	380
 线条图	xiàn;ih tiáo;wm tú;sd	31
-先调味	xiān;pv tiáo;ap wèi;kh	58
 线条细	xiàn;ih tiáo;wm xì;it	33
 现挑现	xiàn;ws tiāo;fp xiàn;ws	400
 线条硬	xiàn;ih tiáo;wm yìng;bh	33
-先调整	xiān;pv tiáo;ap zhěng;hh	119
 线条状	xiàn;ih tiáo;wm zhuàng;dl	464
 纤铁矿	xiān;ip tiě;jp kuàng;bx	207
 先停车	xiān;pv tíng;rw chē;cs	43
@@ -695302,7 +695540,6 @@ sort: by_weight
 小吊带	xiǎo;xd diào;kj dài;cj	135
 小吊灯	xiǎo;xd diào;kj dēng;qh	436
 小调调	xiǎo;xd diào;ap diào;ap	500
-小调羹	xiǎo;xd diào;ap gēng;dl	459
 消掉了	xiāo;us diào;fs le;vs	652
 销掉了	xiāo;js diào;fs le;vs	410
 笑掉了	xiào;gl diào;fs le;vs	278
@@ -695948,7 +696185,6 @@ sort: by_weight
 小工厂	xiǎo;xd gōng;hh chǎng;hp	515
 萧拱宸	xiāo;cd gǒng;fc chén;bd	288
 小工程	xiǎo;xd gōng;hh chéng;ek	129
-小工调	xiǎo;xd gōng;hh diào;ap	6
 小工坊	xiǎo;xd gōng;hh fāng;tw	418
 小功夫	xiǎo;xd gōng;hl fu;hl	342
 小公共	xiǎo;xd gōng;bi gòng;cb	13
@@ -700099,6 +700335,7 @@ sort: by_weight
 萧条吧	xiāo;cd tiáo;wm ba;kv	194
 小跳步	xiǎo;xd tiào;zp bù;sp	468
 小条的	xiǎo;xd tiáo;wm de;pb	504
+小调羹	xiǎo;xd tiáo;ap gēng;dl	459
 小条件	xiǎo;xd tiáo;wm jiàn;rp	464
 小调侃	xiǎo;xd tiáo;ap kǎn;rk	369
 萧条了	xiāo;cd tiáo;wm le;vs	594
@@ -724233,7 +724470,6 @@ sort: by_weight
 页掉了	yè;hb diào;fs le;vs	680
 也掉了	yě;vv diào;fs le;vs	388
 野钓人	yě;lv diào;jb rén;rd	54
-夜调瑟	yè;wd diào;ap sè;wd	45
 野钓时	yě;lv diào;jb shí;lc	266
 也跌了	yě;vv diē;zp le;vs	432
 也定了	yě;vv dìng;br le;vs	598
@@ -725570,6 +725806,7 @@ sort: by_weight
 夜天子	yè;wd tiān;hl zǐ;zh	220
 也挑了	yě;vv tiāo;fp le;vs	558
 也跳了	yě;vv tiào;zp le;vs	426
+夜调瑟	yè;wd tiáo;ap sè;wd	45
 夜迢迢	yè;wd tiáo;oz tiáo;oz	256
 也贴了	yě;vv tiē;bs le;vs	544
 冶铁业	yě;di tiě;jp yè;sh	400
@@ -733611,7 +733848,6 @@ sort: by_weight
 一垧地	yī;hq shǎng;tp dì;tv	194
 一上电	yí;hq shàng;sh diàn;lv	436
 一商店	yī;hq shāng;wk diàn;xk	201
-已上调	yǐ;vv shàng;sh diào;ap	441
 已商定	yǐ;vv shāng;wk dìng;br	369
 一上冻	yí;hq shàng;sh dòng;dh	76
 以上都	yǐ;vr shàng;sh dōu;te	901
@@ -733646,6 +733882,7 @@ sort: by_weight
 已上诉	yǐ;vv shàng;sh sù;ap	306
 已上锁	yǐ;vv shàng;sh suǒ;js	3
 一上台	yí;hq shàng;sh tái;ik	402
+已上调	yǐ;vv shàng;sh tiáo;ap	441
 一上头	yí;hq shàng;sh tóu;dl	405
 已上图	yǐ;vv shàng;sh tú;sd	374
 一上网	yí;hq shàng;sh wǎng;sc	53
@@ -750188,6 +750425,7 @@ sort: by_weight
 玉雕件	yù;wd diāo;pr jiàn;rp	69
 玉雕界	yù;wd diāo;pr jiè;ts	418
 玉雕龙	yù;wd diāo;pr lóng;hd	369
+羽调曲	yǔ;vv diào;ap qǔ;sh	10
 玉雕师	yù;wd diāo;pr shī;sh	598
 玉吊坠	yù;wd diào;kj zhuì;et	405
 预定啊	yù;vh dìng;br a;ke	486
@@ -752246,7 +752484,6 @@ sort: by_weight
 榆树人	yú;mr shù;my rén;rd	3
 与舒适	yǔ;hh shū;rv shì;pz	119
 玉蜀黍	yù;wd shǔ;so shǔ;eu	31
-玉蜀黍	yù;wd shǔ;so shǔ;eu	10
 俞树酸	yú;ro shù;my suān;si	4
 榆树台	yú;mr shù;my tái;ik	333
 榆树屯	yú;mr shù;my tún;hv	333
@@ -767499,9 +767736,7 @@ sort: by_weight
 涨过价	zhǎng;ug guò;cz jià;rr	38
 涨过了	zhǎng;ug guò;cz le;vs	504
 账号啊	zhàng;bp hào;kv a;ke	576
-账号啊	zhàng;bp hào;kv a;ke	388
 账号吧	zhàng;bp hào;kv ba;kv	464
-账号吧	zhàng;bp hào;kv ba;kv	300
 掌好舵	zhǎng;sf hǎo;nz duò;vb	234
 账号和	zhàng;bp hào;kv hé;ek	1004
 长好了	zhǎng;pd hǎo;nz le;vs	242
@@ -814782,11 +815017,11 @@ sort: by_weight
 半睡半醒	bàn;ds shuì;lp bàn;ds xǐng;sl	236
 半水成土	bàn;ds shuǐ;ud chéng;hd tǔ;th	99
 半水调标	bàn;ds shuǐ;ud diào;ap biāo;mh	4
-半水调漂	bàn;ds shuǐ;ud diào;ap piāo;us	10
 办税服务	bàn;ld shuì;ed fú;yv wù;wl	873
 半水截杀	bàn;ds shuǐ;ud jié;fq shā;cm	99
 半睡眠状	bàn;ds shuì;lp mián;lv zhuàng;dl	441
 版税收入	bǎn;pp shuì;ed shōu;vw rù;pd	526
+半水调漂	bàn;ds shuǐ;ud tiáo;ap piāo;us	10
 半说半唱	bàn;ds shuō;ad bàn;ds chàng;kl	16
 半死半活	bàn;ds sǐ;hv bàn;ds huó;up	44
 半丝半缕	bàn;ds sī;ih bàn;ds lǚ;ij	418
@@ -827622,9 +827857,9 @@ sort: by_weight
 边走边笑	biān;lz zǒu;tr biān;lz xiào;gl	9
 便走掉了	biàn;rh zǒu;tr diào;fs le;vs	52
 变奏曲式	biàn;wy zòu;hl qǔ;sh shì;hd	31
-编组调车	biān;id zǔ;is diào;ap chē;cs	180
 编组练习	biān;id zǔ;is liàn;ih xí;vh	45
 编组列车	biān;id zǔ;is liè;ho chē;cs	760
+编组调车	biān;id zǔ;is tiáo;ap chē;cs	180
 编纂工作	biān;id zuǎn;gi gōng;hh zuò;rp	567
 编纂史书	biān;id zuǎn;gi shǐ;kd shū;vd	252
 边做边爱	biān;lz zuò;rf biān;lz ài;py	6
@@ -877542,12 +877777,12 @@ sort: by_weight
 怠惰因循	dài;ix duò;xh yīn;sl xún;rp	6
 黛蛾长敛	dài;rq é;op cháng;pd liǎn;rw	144
 戴尔猜想	dài;fb ěr;gx cāi;qq xiǎng;mx	234
-带饵调标	dài;cj ěr;sh diào;ap biāo;mh	189
-带饵调漂	dài;cj ěr;sh diào;ap piāo;us	36
 代尔夫特	dài;rh ěr;gx fū;hl tè;pt	236
 戴耳机的	dài;fb ěr;hh jī;mj de;pb	536
 戴尔蒙德	dài;fb ěr;gx méng;cd dé;rf	162
 戴尔试验	dài;fb ěr;gx shì;ah yàn;vr	45
+带饵调标	dài;cj ěr;sh tiáo;ap biāo;mh	189
+带饵调漂	dài;cj ěr;sh tiáo;ap piāo;us	36
 殆而已矣	dài;hi ér;hs yǐ;vv yǐ;il	266
 戴尔游匣	dài;fb ěr;gx yóu;uw xiá;hv	44
 代尔祖尔	dài;rh ěr;gx zǔ;ds ěr;gx	616
@@ -893456,12 +893691,6 @@ sort: by_weight
 貂蝉离间	diāo;po chán;od lí;wd jiàn;ml	180
 貂蝉艳史	diāo;po chán;od yàn;hg shǐ;kd	45
 吊车荷载	diào;kj chē;cs hè;cs zài;fc	76
-调车机车	diào;ap chē;cs jī;mj chē;cs	621
-调车绞车	diào;ap chē;cs jiǎo;iw chē;cs	45
-调车进路	diào;ap chē;cs jìn;hz lù;zw	99
-调车人员	diào;ap chē;cs rén;rd yuán;kb	171
-调车信号	diào;ap chē;cs xìn;ra hào;kv	252
-调车作业	diào;ap chē;cs zuò;rp yè;sh	549
 吊车作业	diào;kj chē;cs zuò;rp yè;sh	137
 钓成翘嘴	diào;jb chéng;hd qiào;hh zuǐ;ks	45
 雕虫末技	diāo;pr chóng;od mò;hm jì;ff	45
@@ -893469,7 +893698,6 @@ sort: by_weight
 雕虫篆刻	diāo;pr chóng;od zhuàn;gd kè;wo	9
 掉出来了	diào;fs chū;vs lái;hj le;vs	185
 掉床下了	diào;fs chuáng;xm xià;hd le;vs	180
-调粗一格	diào;ap cū;js yì;hq gé;mw	10
 吊打一区	diào;kj dǎ;fh yī;hq qū;hv	45
 吊带背心	diào;kj dài;cj bèi;sy xīn;xd	652
 吊带打底	diào;kj dài;cj dǎ;fh dǐ;xd	270
@@ -893489,8 +893717,6 @@ sort: by_weight
 吊点偏移	diào;kj diǎn;sq piān;rd yí;ep	64
 吊顶龙骨	diào;kj dǐng;hh lóng;hd gǔ;sy	13
 吊顶面板	diào;kj dǐng;hh miàn;hh bǎn;mp	117
-调定温度	diào;ap dìng;br wēn;ul dù;xy	189
-调定压力	diào;ap dìng;br yā;hd lì;lp	99
 调动部队	diào;ap dòng;hl bù;we duì;er	16
 调动工作	diào;ap dòng;hl gōng;hh zuò;rp	38
 调动起来	diào;ap dòng;hl qǐ;tv lái;hj	615
@@ -893504,13 +893730,10 @@ sort: by_weight
 调度指挥	diào;ap dù;xy zhǐ;fp huī;fd	25
 调度中心	diào;ap dù;xy zhōng;ks xīn;xd	94
 钓钝一点	diào;jb dùn;jh yì;hq diǎn;sq	54
-调二钓二	diào;ap èr;hh diào;jb èr;hh	76
 吊儿郎当	diào;kj er;pv láng;de dāng;sx	1134
 吊耳支架	diào;kj ěr;hh zhī;fy jià;lm	99
 调房处理	diào;ap fáng;dp chǔ;wd lǐ;wl	73
 吊放声纳	diào;kj fàng;ww shēng;tp nà;is	180
-调改义齿	diào;ap gǎi;vw yì;dc chǐ;ss	45
-调肝和胃	diào;ap gān;yh hé;ek wèi;ty	76
 雕肝镂肾	diāo;pr gān;yh lòu;jj shèn;sy	45
 雕肝琢膂	diāo;pr gān;yh zhuó;wh lǚ;wy	90
 雕肝琢肾	diāo;pr gān;yh zhuó;wh shèn;sy	50
@@ -893536,18 +893759,14 @@ sort: by_weight
 雕花木床	diāo;pr huā;cv mù;md chuáng;xm	236
 吊环螺栓	diào;kj huán;wh luó;ot shuān;mr	243
 调换座位	diào;ap huàn;fg zuò;xt wèi;rw	19
-调鸡尾酒	diào;ap jī;yn wěi;sv jiǔ;us	630
 掉家里了	diào;fs jiā;bd lǐ;lt le;vs	144
-调饺子馅	diào;ap jiǎo;sw zi;zh xiàn;sg	252
 掉金豆子	diào;fs jīn;jh dòu;hh zi;zh	320
 钓金龟婿	diào;jb jīn;jh guī;gv xù;nv	400
 掉进河里	diào;fs jìn;hz hé;uh lǐ;lt	75
 掉进井里	diào;fs jìn;hz jǐng;hc lǐ;lt	369
-调紧轮子	diào;ap jǐn;si lún;cr zi;zh	37
 掉进去了	diào;fs jìn;hz qù;ti le;vs	129
 掉进深渊	diào;fs jìn;hz shēn;ud yuān;up	446
 掉进水里	diào;fs jìn;hz shuǐ;ud lǐ;lt	716
-调紧泄力	diào;ap jǐn;si xiè;uc lì;lp	54
 吊拷绷扒	diào;kj kǎo;ft bēng;iy bā;fb	45
 雕刻刀具	diāo;pr kè;wo dāo;oo jù;sb	130
 雕刻而成	diāo;pr kè;wo ér;hs chéng;hd	706
@@ -893578,15 +893797,11 @@ sort: by_weight
 掉了一地	diào;fs le;vs yí;hq dì;tv	129
 调了一下	diào;ap le;vs yí;hq xià;hd	652
 钓了鱼了	diào;jb le;vs yú;gh le;vs	45
-调冷一点	diào;ap lěng;dr yì;hq diǎn;sq	47
-调里面的	diào;ap lǐ;lt miàn;hh de;pb	410
 掉链子的	diào;fs liàn;jc zi;zh de;pb	531
 雕梁画栋	diāo;pr liáng;um huà;hs dòng;mh	126
 雕梁画柱	diāo;pr liáng;um huà;hs zhù;mw	19
 凋零的花	diāo;dp líng;yd de;pb huā;cv	490
-调灵敏度	diào;ap líng;xq mǐn;pw dù;xy	103
 钓灵一点	diào;jb líng;xq yì;hq diǎn;sq	54
-调六钓三	diào;ap liù;wb diào;jb sān;hh	10
 雕龙画凤	diāo;pr lóng;hd huà;hs fèng;py	35
 雕龙文卷	diāo;pr lóng;hd wén;wc juàn;dv	4
 雕龙文心	diāo;pr lóng;hd wén;wc xīn;xd	144
@@ -893622,9 +893837,6 @@ sort: by_weight
 调配资源	diào;ap pèi;sv zī;db yuán;uh	612
 貂皮大衣	diāo;po pí;vy dà;ld yī;wd	135
 貂皮披风	diāo;po pí;vy pī;fv fēng;pc	360
-调偏装置	diào;ap piān;rd zhuāng;dd zhì;sh	91
-调漂方法	diào;ap piāo;us fāng;wp fǎ;ut	288
-调漂技巧	diào;ap piāo;us jì;ff qiǎo;hh	392
 掉期存款	diào;fs qī;cy cún;hz kuǎn;tg	171
 调起高了	diào;ap qǐ;tv gāo;wk le;vs	19
 掉期合约	diào;fs qī;cy hé;rk yuē;ib	9
@@ -893637,26 +893849,20 @@ sort: by_weight
 掉钱眼儿	diào;fs qián;jh yǎn;lx er;pv	274
 掉钱眼里	diào;fs qián;jh yǎn;lx lǐ;lt	482
 雕墙峻宇	diāo;pr qiáng;th jùn;gi yǔ;bs	45
-调桥角度	diào;ap qiáo;mp jiǎo;gs dù;xy	37
-调桥松紧	diào;ap qiáo;mp sōng;mb jǐn;si	37
 貂裘换酒	diāo;po qiú;hd huàn;fg jiǔ;us	202
 调取监控	diào;ap qǔ;hy jiān;sh kòng;fb	85
 吊屈原赋	diào;kj qū;sg yuán;hx fù;bh	297
-调热一点	diào;ap rè;fq yì;hq diǎn;sq	47
 吊人胃口	diào;kj rén;rd wèi;ty kǒu;kh	644
 貂绒大衣	diāo;po róng;ih dà;ld yī;wd	243
 貂绒毛衣	diāo;po róng;ih máo;pv yī;wd	270
 掉入深渊	diào;fs rù;pd shēn;ud yuān;up	351
 掉三寸舌	diào;fs sān;hh cùn;cd shé;pk	50
-调三钓三	diào;ap sān;hh diào;jb sān;hh	10
 吊丧问疾	diào;kj sāng;fd wèn;mk jí;zl	230
-调刷新率	diào;ap shuā;so xīn;wp lǜ;wf	103
 调睡参军	diào;ap shuì;lp cān;ip jūn;dc	50
 调水调度	diào;ap shuǐ;ud diào;ap dù;xy	37
 调水调沙	diào;ap shuǐ;ud diào;ap shā;ux	306
 调水工程	diào;ap shuǐ;ud gōng;hh chéng;ek	44
 掉水里了	diào;fs shuǐ;ud lǐ;lt le;vs	648
-调四钓二	diào;ap sì;sv diào;jb èr;hh	274
 吊死鬼儿	diào;kj sǐ;hv guǐ;pi ér;pv	207
 屌丝逆袭	diǎo;sj sī;ih nì;dz xí;hd	650
 屌丝气质	diǎo;sj sī;ih qì;pv zhì;pb	626
@@ -893664,8 +893870,6 @@ sort: by_weight
 屌丝是我	diǎo;sj sī;ih shì;lr wǒ;pd	76
 屌丝一枚	diǎo;sj sī;ih yì;hq méi;mw	630
 屌丝之城	diǎo;sj sī;ih zhī;dd chéng;th	270
-调松轮子	diào;ap sōng;mb lún;cr zi;zh	37
-调松泄力	diào;ap sōng;mb xiè;uc lì;lp	54
 雕塑类型	diāo;pr sù;dt lèi;jl xíng;ht	99
 雕塑未来	diāo;pr sù;dt wèi;hm lái;hj	50
 雕塑学会	diāo;pr sù;dt xué;dz huì;ri	364
@@ -893685,16 +893889,10 @@ sort: by_weight
 吊娃娃机	diào;kj wá;nt wa;nt jī;mj	324
 吊袜腰带	diào;kj wà;dh yāo;ys dài;cj	4
 凋亡小体	diāo;dp wáng;wv xiǎo;xd tǐ;rm	189
-调胃舒肝	diào;ap wèi;ty shū;rv gān;yh	50
-调胃消滞	diào;ap wèi;ty xiāo;us zhì;uc	45
-调卫星轴	diào;ap wèi;vh xīng;lq zhóu;cs	96
 钓位选择	diào;jb wèi;rw xuǎn;pz zé;fy	310
 钓位有鱼	diào;jb wèi;rw yǒu;hy yú;gh	54
 雕纹书柜	diāo;pr wén;iw shū;vd guì;mh	45
 吊我胃口	diào;kj wǒ;pd wèi;ty kǒu;kh	16
-调五钓二	diào;ap wǔ;hh diào;jb èr;hh	10
-调五钓五	diào;ap wǔ;hh diào;jb wǔ;hh	10
-调细一格	diào;ap xì;it yì;hq gé;mw	10
 掉下来的	diào;fs xià;hd lái;hj de;pb	52
 掉下来了	diào;fs xià;hd lái;hj le;vs	992
 掉下去了	diào;fs xià;hd qù;ti le;vs	449
@@ -893703,7 +893901,6 @@ sort: by_weight
 钓线太粗	diào;jb xiàn;ih tài;ld cū;js	54
 钓线太细	diào;jb xiàn;ih tài;ld xì;it	54
 钓线直径	diào;jb xiàn;ih zhí;fh jìng;rv	99
-调相运行	diào;ap xiāng;ml yùn;hz xíng;rh	117
 吊销驾照	diào;kj xiāo;js jià;lh zhào;lq	104
 掉小珍珠	diào;fs xiǎo;xd zhēn;wr zhū;wp	52
 吊销执照	diào;kj xiāo;js zhí;fp zhào;lq	88
@@ -893770,7 +893967,6 @@ sort: by_weight
 钓鱼小猪	diào;jb yú;gh xiǎo;xd zhū;qt	99
 鲷鱼行动	diāo;gp yú;gh xíng;rh dòng;hl	130
 钓鱼渔具	diào;jb yú;gh yú;ug jù;sb	50
-调御丈夫	diào;ap yù;rp zhàng;hd fū;hl	351
 钓鱼执法	diào;jb yú;gh zhí;fp fǎ;ut	352
 钓鱼抓嫖	diào;jb yú;gh zhuā;fp piáo;ns	76
 钓月耕云	diào;jb yuè;yh gēng;hh yún;hi	4
@@ -893790,8 +893986,6 @@ sort: by_weight
 叼着烟斗	diāo;kv zhe;dl yān;qs dǒu;df	35
 掉帧攻击	diào;fs zhēn;js gōng;hw jī;hs	50
 掉帧严重	diào;fs zhēn;js yán;hp zhòng;ph	28
-调脂抹粉	diào;ap zhī;yp mǒ;fh fěn;jb	180
-调脂药物	diào;ap zhī;yp yào;cd wù;pb	364
 掉转车头	diào;fs zhuǎn;ch chē;cs tóu;dl	630
 调转车头	diào;ap zhuǎn;ch chē;cs tóu;dl	372
 调转船头	diào;ap zhuǎn;ch chuán;vj tóu;dl	38
@@ -895056,7 +895250,7 @@ sort: by_weight
 定值校核	dìng;br zhí;rf jiào;mw hé;mw	94
 定制酒柜	dìng;br zhì;po jiǔ;us guì;mh	99
 定制开发	dìng;br zhì;po kāi;hc fā;vd	760
-顶置空调	dǐng;hh zhì;sh kōng;bh diào;ap	202
+顶置空调	dǐng;hh zhì;sh kōng;bh tiáo;ap	202
 订制礼物	dìng;ah zhì;po lǐ;dv wù;pb	28
 定制旅行	dìng;br zhì;po lǚ;wp xíng;rh	621
 定制旅游	dìng;br zhì;po lǚ;wp yóu;uw	747
@@ -915414,7 +915608,6 @@ sort: by_weight
 放电速率	fàng;ww diàn;lv sù;hz lǜ;wf	338
 放电特性	fàng;ww diàn;lv tè;pt xìng;xp	279
 放刁把滥	fàng;ww diāo;vh bǎ;fv làn;us	189
-访调对接	fǎng;aw diào;ap duì;yc jiē;fw	99
 防掉链器	fáng;ew diào;fs liàn;jc qì;kk	64
 放刁撒泼	fàng;ww diāo;vh sā;fc pō;uv	117
 房顶开门	fáng;dp dǐng;hh kāi;hc mén;mv	45
@@ -916754,6 +916947,7 @@ sort: by_weight
 方天画戟	fāng;wp tiān;hl huà;hs jǐ;fh	257
 方田六社	fāng;wp tián;ts liù;wb shè;dt	50
 方天水镜	fāng;wp tiān;hl shuǐ;ud jìng;jw	90
+访调对接	fǎng;aw tiáo;ap duì;yc jiē;fw	99
 防跳回路	fáng;ew tiào;zp huí;sk lù;zw	94
 芳烃抽提	fāng;cp tīng;qv chōu;fs tí;fl	225
 芳庭潘园	fāng;cp tíng;xd pān;up yuán;sv	189
@@ -920048,7 +920242,7 @@ sort: by_weight
 非斯条约	fēi;ss sī;cp tiáo;wm yuē;ib	234
 费斯廷格	fèi;gb sī;cp tíng;pd gé;mw	396
 费斯汀格	fèi;gb sī;cp tīng;uh gé;mw	319
-肺司通调	fèi;yh sī;vk tōng;vz diào;ap	45
+肺司通调	fèi;yh sī;vk tōng;vz tiáo;ap	45
 肺司宣化	fèi;yh sī;vk xuān;bh huà;rp	45
 废死运动	fèi;xd sǐ;hv yùn;hz dòng;hl	117
 非讼案件	fēi;ss sòng;ab àn;bm jiàn;rp	3
@@ -921082,7 +921276,6 @@ sort: by_weight
 坟典丘索	fén;tw diǎn;sb qiū;ph suǒ;fi	90
 坟典邱索	fén;tw diǎn;sb qiū;pe suǒ;fi	4
 坟典索丘	fén;tw diǎn;sb suǒ;fi qiū;ph	45
-分调裁审	fēn;bo diào;ap cái;fd shěn;bs	45
 粉雕玉琢	fěn;jb diāo;pr yù;wd zhuó;wh	72
 粉蝶敌蛾	fěn;jb dié;oc dí;pw é;op	90
 粉蝶霉素	fěn;jb dié;oc méi;yd sù;qi	76
@@ -922261,6 +922454,7 @@ sort: by_weight
 分天之仇	fēn;bo tiān;hl zhī;dd chóu;rp	90
 分田制禄	fēn;bo tián;ts zhì;po lù;dv	144
 焚天煮海	fén;mq tiān;hl zhǔ;tq hǎi;up	45
+分调裁审	fēn;bo tiáo;ap cái;fd shěn;bs	45
 粉条儿菜	fěn;jb tiáo;wm er;pv cài;cm	333
 粉条加工	fěn;jb tiáo;wm jiā;lk gōng;hh	189
 分条加工	fēn;bo tiáo;wm jiā;lk gōng;hh	42
@@ -927956,8 +928150,8 @@ sort: by_weight
 复片麻岩	fù;pw piàn;pv má;xm yán;gb	38
 负偏斜性	fù;gb piān;rd xié;rd xìng;xp	45
 负片正冲	fù;gb piàn;pv zhèng;hh chōng;dk	130
-浮漂调钓	fú;up piāo;us diào;ap diào;jb	202
 浮漂抖动	fú;up piāo;us dǒu;fd dòng;hl	54
+浮漂调钓	fú;up piāo;us tiáo;ap diào;jb	202
 浮漂下顿	fú;up piāo;us xià;hd dùn;hh	54
 扶贫搬迁	fú;fh pín;bb bān;fv qiān;pz	904
 扶贫帮困	fú;fh pín;bb bāng;hj kùn;sm	598
@@ -932737,7 +932931,7 @@ sort: by_weight
 肝脾不调	gān;yh pí;yp bù;hd tiáo;ap	144
 干皮救星	gān;hf pí;vy jiù;hw xīng;lq	74
 肝脾所主	gān;yh pí;yp suǒ;pp zhǔ;wt	76
-肝脾未调	gān;yh pí;yp wèi;hm diào;ap	50
+肝脾未调	gān;yh pí;yp wèi;hm tiáo;ap	50
 肝脾血虚	gān;yh pí;yp xuè;ph xū;sh	130
 肝脾异位	gān;yh pí;yp yì;vc wèi;rw	45
 肝脾肿大	gān;yh pí;yp zhǒng;yk dà;ld	31
@@ -934020,7 +934214,6 @@ sort: by_weight
 钢筋搭接	gāng;js jīn;gl dā;fc jiē;fw	266
 刚进大学	gāng;so jìn;hz dà;ld xué;dz	796
 刚进地铁	gāng;so jìn;hz dì;tv tiě;jp	189
-钢筋调直	gāng;js jīn;gl diào;ap zhí;fh	194
 钢筋翻样	gāng;js jīn;gl fān;pv yàng;md	256
 刚进公司	gāng;so jìn;hz gōng;bi sī;vk	752
 钢筋骨架	gāng;js jīn;gl gǔ;sy jià;lm	324
@@ -934037,6 +934230,7 @@ sort: by_weight
 钢筋连接	gāng;js jīn;gl lián;cz jiē;fw	324
 钢筋切头	gāng;js jīn;gl qiè;ho tóu;dl	45
 钢筋水泥	gāng;js jīn;gl shuǐ;ud ní;us	722
+钢筋调直	gāng;js jīn;gl tiáo;ap zhí;fh	194
 钢筋铁骨	gāng;js jīn;gl tiě;jp gǔ;sy	160
 钢筋网片	gāng;js jīn;gl wǎng;sc piàn;pv	230
 钢筋锈蚀	gāng;js jīn;gl xiù;je shí;so	328
@@ -943540,8 +943734,6 @@ sort: by_weight
 共点形式	gòng;cb diǎn;sq xíng;hp shì;hd	45
 供电制式	gōng;rc diàn;lv zhì;po shì;hd	598
 供电中断	gōng;rc diàn;lv zhōng;ks duàn;jp	459
-公调对接	gōng;bi diào;ap duì;yc jiē;fw	288
-弓调马服	gōng;gv diào;ap mǎ;vh fú;yv	99
 公定价格	gōng;bi dìng;br jià;rr gé;mw	162
 公定利率	gōng;bi dìng;br lì;eo lǜ;wf	130
 公定重量	gōng;bi dìng;br zhòng;ph liàng;lh	103
@@ -945819,6 +946011,8 @@ sort: by_weight
 供体角膜	gōng;rc tǐ;rm jiǎo;gs mó;yc	117
 共体时艰	gòng;cb tǐ;rm shí;lc jiān;yx	16
 供体受体	gōng;rc tǐ;rm shòu;py tǐ;rm	212
+公调对接	gōng;bi tiáo;ap duì;yc jiē;fw	288
+弓调马服	gōng;gv tiáo;ap mǎ;vh fú;yv	99
 公铁合建	gōng;bi tiě;jp hé;rk jiàn;vd	288
 宫廷芭蕾	gōng;bk tíng;pd bā;cv lěi;ct	162
 公听并观	gōng;bi tīng;kp bìng;dc guān;ys	6
@@ -956932,7 +957126,6 @@ sort: by_weight
 国电南自	guó;sd diàn;lv nán;ff zì;pl	35
 过碘酸钾	guò;cz diǎn;bs suān;si jiǎ;jl	45
 国电武仪	guó;sd diàn;lv wǔ;hd yí;rd	194
-国调基金	guó;sd diào;ap jī;ct jīn;jh	76
 过顶长传	guò;cz dǐng;hh cháng;pd chuán;rh	41
 过顶传球	guò;cz dǐng;hh chuán;rh qiú;wh	19
 国鼎家电	guó;sd dǐng;lv jiā;bd diàn;lv	4
@@ -959294,6 +959487,7 @@ sort: by_weight
 果糖血症	guǒ;lm táng;jx xuè;ph zhèng;zh	45
 果糖制剂	guǒ;lm táng;jx zhì;po jì;wo	50
 国腾电子	guó;sd téng;yd diàn;lv zǐ;zh	207
+国调基金	guó;sd tiáo;ap jī;ct jīn;jh	76
 锅贴鸡片	guō;jk tiē;bs jī;yn piàn;pv	99
 国铁集团	guó;sd tiě;jp jí;rm tuán;sp	526
 过铁镁质	guò;cz tiě;jp měi;jd zhì;pb	90
@@ -969929,7 +970123,6 @@ sort: by_weight
 荷叶边裙	hé;cs yè;kf biān;lz qún;dv	423
 荷叶彩虹	hé;cs yè;kf cǎi;pp hóng;oh	45
 荷叶茶香	hé;cs yè;kf chá;cm xiāng;el	4
-荷叶调脂	hé;cs yè;kf diào;ap zhī;yp	45
 合叶耳草	hé;rk yè;kf ěr;hh cǎo;cf	144
 荷叶凤脯	hé;cs yè;kf fèng;py pú;yh	45
 荷叶盖罐	hé;cs yè;kf gài;dh guàn;pc	252
@@ -969947,6 +970140,7 @@ sort: by_weight
 合页松动	hé;rk yè;hb sōng;mb dòng;hl	78
 合页松了	hé;rk yè;hb sōng;mb le;vs	52
 荷叶田田	hé;cs yè;kf tián;ts tián;ts	306
+荷叶调脂	hé;cs yè;kf tiáo;ap zhī;yp	45
 河野通春	hé;uh yě;lv tōng;vz chūn;hl	144
 河野通宣	hé;uh yě;lv tōng;vz xuān;bh	212
 何夜无月	hé;rh yè;wd wú;hv yuè;yh	66
@@ -977065,7 +977259,6 @@ sort: by_weight
 呼吸代谢	hū;kp xī;kp dài;rh xiè;ap	351
 呼吸道病	hū;kp xī;kp dào;dz bìng;zd	662
 呼吸底物	hū;kp xī;kp dǐ;xd wù;pb	99
-呼吸调湿	hū;kp xī;kp diào;ap shī;ul	320
 呼吸短促	hū;kp xī;kp duǎn;ph cù;rz	63
 呼吸锻炼	hū;kp xī;kp duàn;jp liàn;qh	378
 呼吸二科	hū;kp xī;kp èr;hh kē;ed	180
@@ -977107,6 +977300,7 @@ sort: by_weight
 护惜身命	hù;fd xī;xc shēn;pp mìng;rs	180
 呼吸试验	hū;kp xī;kp shì;ah yàn;vr	234
 呼吸衰竭	hū;kp xī;kp shuāi;wd jié;wl	496
+呼吸调湿	hū;kp xī;kp tiáo;ap shī;ul	320
 湖西庭园	hú;uf xī;sh tíng;xd yuán;sv	45
 呼吸停止	hū;kp xī;kp tíng;rw zhǐ;sh	119
 呼吸通畅	hū;kp xī;kp tōng;vz chàng;lv	554
@@ -978865,7 +979059,7 @@ sort: by_weight
 华菱衡钢	huá;rf líng;cw héng;rg gāng;js	45
 华菱集团	huá;rf líng;cw jí;rm tuán;sp	392
 华菱精工	huá;rf líng;cw jīng;jq gōng;hh	117
-华凌空调	huá;rf líng;dt kōng;bh diào;ap	356
+华凌空调	huá;rf líng;dt kōng;bh tiáo;ap	356
 华菱涟钢	huá;rf líng;cw lián;uc gāng;js	189
 花龄盛会	huā;cv líng;sr shèng;hh huì;ri	9
 华领体检	huá;rf lǐng;rh tǐ;rm jiǎn;mr	50
@@ -990818,7 +991012,6 @@ sort: by_weight
 急扯白脸	jí;gx chě;fs bái;pl liǎn;yr	6
 机车车辆	jī;mj chē;cs chē;cs liàng;ch	50
 机车底架	jī;mj chē;cs dǐ;xd jià;lm	117
-机车调车	jī;mj chē;cs diào;ap chē;cs	189
 机车公司	jī;mj chē;cs gōng;bi sī;vk	562
 机车夹克	jī;mj chē;cs jiá;hd kè;fv	657
 机车交路	jī;mj chē;cs jiāo;wc lù;zw	738
@@ -990826,6 +991019,7 @@ sort: by_weight
 机车骑士	jī;mj chē;cs qí;vl shì;th	490
 机车牵引	jī;mj chē;cs qiān;ls yǐn;gs	873
 机车台数	jī;mj chē;cs tái;ik shù;jw	202
+机车调车	jī;mj chē;cs tiáo;ap chē;cs	189
 记车位号	jì;av chē;cs wèi;rw hào;kv	43
 机车医院	jī;mj chē;cs yī;hv yuàn;eb	234
 机车运输	jī;mj chē;cs yùn;hz shū;cr	238
@@ -1000063,7 +1000257,6 @@ sort: by_weight
 加点孜然	jiā;lk diǎn;sq zī;zw rán;pq	299
 家电资讯	jiā;bd diàn;lv zī;db xùn;av	50
 家电总汇	jiā;bd diàn;lv zǒng;dx huì;uh	45
-价调基金	jià;rr diào;ap jī;ct jīn;jh	207
 价跌量减	jià;rr diē;zp liàng;lh jiǎn;dh	351
 价跌量平	jià;rr diē;zp liàng;lh píng;hf	180
 价跌量缩	jià;rr diē;zp liàng;lh suō;ib	378
@@ -1002234,6 +1002427,7 @@ sort: by_weight
 假体置换	jiǎ;rv tǐ;rm zhì;sh huàn;fg	144
 加添加剂	jiā;lk tiān;uh jiā;lk jì;wo	518
 家天竺葵	jiā;bd tiān;hl zhú;gh kuí;cl	99
+价调基金	jià;rr tiáo;ap jī;ct jīn;jh	207
 加调味料	jiā;lk tiáo;ap wèi;kh liào;jd	28
 家庭爱情	jiā;bd tíng;xd ài;py qíng;xq	688
 家庭搬家	jiā;bd tíng;xd bān;fv jiā;bd	230
@@ -1015124,7 +1015318,6 @@ sort: by_weight
 解题步骤	jiě;go tí;lb bù;sp zhòu;vh	763
 解题策略	jiě;go tí;lb cè;gd lüè;tw	472
 阶梯电价	jiē;er tī;md diàn;lv jià;rr	540
-解体调车	jiě;go tǐ;rm diào;ap chē;cs	99
 阶梯迭代	jiē;er tī;md dié;pz dài;rh	45
 阶梯定价	jiē;er tī;md dìng;br jià;rr	248
 借题发挥	jiè;rc tí;lb fā;vd huī;fd	750
@@ -1015157,6 +1015350,7 @@ sort: by_weight
 解题思路	jiě;go tí;lb sī;tx lù;zw	1017
 解题思维	jiě;go tí;lb sī;tx wéi;ir	522
 解题速度	jiě;go tí;lb sù;hz dù;xy	389
+解体调车	jiě;go tǐ;rm tiáo;ap chē;cs	99
 阶梯系列	jiē;er tī;md xì;pi liè;ho	76
 阶梯形状	jiē;er tī;md xíng;hp zhuàng;dl	162
 结题验收	jié;it tí;lb yàn;vr shōu;vw	342
@@ -1015166,6 +1015360,10 @@ sort: by_weight
 解题状态	jiě;go tí;lb zhuàng;dl tài;lx	130
 接天连地	jiē;fw tiān;hl lián;cz dì;tv	162
 接天莲叶	jiē;fw tiān;hl lián;cz yè;kf	626
+解调带宽	jiě;go tiáo;ap dài;cj kuān;bv	32
+解调电平	jiě;go tiáo;ap diàn;lv píng;hf	24
+解调精度	jiě;go tiáo;ap jīng;jq dù;xy	32
+解调门限	jiě;go tiáo;ap mén;mv xiàn;ex	32
 截铁斩钉	jié;fq tiě;jp zhǎn;cp dìng;jh	45
 接听电话	jiē;fw tīng;kp diàn;lv huà;ap	465
 阶庭兰玉	jiē;er tíng;xd lán;dh yù;wd	50
@@ -1044161,7 +1044359,7 @@ sort: by_weight
 恐高情绪	kǒng;hx gāo;wk qíng;xq xù;it	405
 空格替换	kòng;bh gé;mw tì;hl huàn;fg	405
 控根容器	kòng;fb gēn;mx róng;bk qì;kk	45
-空钩调漂	kōng;bh gōu;jb diào;ap piāo;us	10
+空钩调漂	kōng;bh gōu;jb tiáo;ap piāo;us	10
 空谷传声	kōng;bh gǔ;bk chuán;rh shēng;tp	288
 空谷传响	kōng;bh gǔ;bk chuán;rh xiǎng;kp	16
 控股地位	kòng;fb gǔ;yj dì;tv wèi;rw	60
@@ -1046258,6 +1046456,8 @@ sort: by_weight
 夸大宣传	kuā;lv dà;ld xuān;bh chuán;rh	383
 夸大之词	kuā;lv dà;ld zhī;dd cí;av	315
 跨岛发展	kuà;zl dǎo;pg fā;vd zhǎn;sd	266
+跨店调拨	kuà;zl diàn;xk diào;ap bō;fv	10
+跨店调货	kuà;zl diàn;xk diào;ap huò;rb	10
 跨度很大	kuà;zl dù;xy hěn;rx dà;ld	261
 跨度太大	kuà;zl dù;xy tài;ld dà;ld	317
 跨度太远	kuà;zl dù;xy tài;ld yuǎn;hz	45
@@ -1047045,6 +1047245,9 @@ sort: by_weight
 快速道路	kuài;xv sù;hz dào;dz lù;zw	832
 快速登录	kuài;xv sù;hz dēng;vh lù;vu	446
 快速电梯	kuài;xv sù;hz diàn;lv tī;md	356
+快速调节	kuài;xv sù;hz diào;ap jié;cs	225
+快速调解	kuài;xv sù;hz diào;ap jiě;go	176
+快速调整	kuài;xv sù;hz diào;ap zhěng;hh	364
 快速定位	kuài;xv sù;hz dìng;br wèi;rw	904
 快速发生	kuài;xv sù;hz fā;vd shēng;pq	369
 快速发展	kuài;xv sù;hz fā;vd zhǎn;sd	5102
@@ -1047184,10 +1047387,7 @@ sort: by_weight
 快速提升	kuài;xv sù;hz tí;fl shēng;pc	1058
 快速提现	kuài;xv sù;hz tí;fl xiàn;ws	302
 快速填装	kuài;xv sù;hz tián;tf zhuāng;dd	117
-快速调节	kuài;xv sù;hz tiáo;ap jié;cs	225
-快速调解	kuài;xv sù;hz tiáo;ap jiě;go	176
 快速跳水	kuài;xv sù;hz tiào;zp shuǐ;ud	621
-快速调整	kuài;xv sù;hz tiáo;ap zhěng;hh	364
 快速铁路	kuài;xv sù;hz tiě;jp lù;zw	711
 快速通道	kuài;xv sù;hz tōng;vz dào;dz	414
 快速通行	kuài;xv sù;hz tōng;vz xíng;rh	22
@@ -1056585,13 +1056785,13 @@ sort: by_weight
 李双代数	lǐ;mz shuāng;yy dài;rh shù;jw	40
 梨双公路	lí;em shuāng;yy gōng;bi lù;zw	230
 溧水道中	lì;us shuǐ;ud dào;dz zhōng;ks	76
-沥水调脂	lì;uh shuǐ;ud diào;ap zhī;yp	90
 利税分流	lì;eo shuì;ed fēn;bo liú;uw	45
 澧水公司	lǐ;us shuǐ;ud gōng;bi sī;vk	4
 离水火灾	lí;wd shuǐ;ud huǒ;qr zāi;bq	76
 黎水仁佳	lí;eu shuǐ;ud rén;rh jiā;rt	50
 里水沙涌	lǐ;lt shuǐ;ud shā;ux yǒng;uv	130
 利水渗湿	lì;eo shuǐ;ud shèn;ui shī;ul	41
+沥水调脂	lì;uh shuǐ;ud tiáo;ap zhī;yp	90
 利水通淋	lì;eo shuǐ;ud tōng;vz lín;um	6
 利水退肿	lì;eo shuǐ;ud tuì;xz zhǒng;yk	252
 沥水碗架	lì;uh shuǐ;ud wǎn;bb jià;lm	99
@@ -1066170,7 +1066370,6 @@ sort: by_weight
 流芳百世	liú;uw fāng;cp bǎi;hl shì;cv	480
 六方扳手	liù;wb fāng;wp bān;fp shǒu;fs	99
 流放边疆	liú;uw fàng;ww biān;lz jiāng;gh	392
-溜放调车	liū;up fàng;ww diào;ap chē;cs	238
 流芳后世	liú;uw fāng;cp hòu;pk shì;cv	16
 六方会谈	liù;wb fāng;wp huì;ri tán;aq	16
 六方基桩	liù;wb fāng;wp jī;ct zhuāng;mx	45
@@ -1066183,6 +1066382,7 @@ sort: by_weight
 留芳千古	liú;pt fāng;cp qiān;pf gǔ;fk	104
 流芳千载	liú;uw fāng;cp qiān;pf zǎi;fc	3
 六方双锥	liù;wb fāng;wp shuāng;yy zhuī;jr	144
+溜放调车	liū;up fàng;ww tiáo;ap chē;cs	238
 流芳万古	liú;uw fāng;cp wàn;hp gǔ;fk	117
 流放夜郎	liú;uw fàng;ww yè;wd láng;de	310
 流芳园路	liú;uw fāng;cp yuán;sv lù;zw	4
@@ -1072296,7 +1072496,6 @@ sort: by_weight
 缕缕炊烟	lǚ;ij lǚ;ij chuī;qg yān;qs	396
 绿绿葱葱	lǜ;iv lǜ;iv cōng;cx cōng;cx	297
 屡屡得手	lǚ;sn lǚ;sn dé;rl shǒu;fs	549
-律吕调阳	lǜ;rv lǚ;kk diào;ap yáng;el	288
 屡屡发生	lǚ;sn lǚ;sn fā;vd shēng;pq	756
 捋捋胡子	lǚ;fp lǚ;fp hú;fy zǐ;zh	87
 铝绿泥石	lǚ;jk lǜ;iv ní;us shí;bk	76
@@ -1072305,6 +1072504,7 @@ sort: by_weight
 缕缕青烟	lǚ;ij lǚ;ij qīng;qy yān;qs	396
 屡屡失手	lǚ;sn lǚ;sn shī;pd shǒu;fs	52
 屡屡受挫	lǚ;sn lǚ;sn shòu;py cuò;fr	639
+律吕调阳	lǜ;rv lǚ;kk tiáo;ap yáng;el	288
 缕缕阳光	lǚ;ij lǚ;ij yáng;el guāng;sv	414
 绿蔓生物	lǜ;iv màn;cy shēng;pq wù;pb	320
 绿帽情结	lǜ;iv mào;jl qíng;xq jié;it	194
@@ -1074347,7 +1074547,6 @@ sort: by_weight
 脉冲触发	mài;yd chōng;dk chù;go fā;vd	194
 脉冲电流	mài;yd chōng;dk diàn;lv liú;uw	75
 脉冲电路	mài;yd chōng;dk diàn;lv lù;zw	243
-脉冲调宽	mài;yd chōng;dk diào;ap kuān;bv	99
 脉冲反吹	mài;yd chōng;dk fǎn;py chuī;kg	153
 脉冲分形	mài;yd chōng;dk fēn;bo xíng;hp	45
 脉冲符合	mài;yd chōng;dk fú;gc hé;rk	45
@@ -1074366,6 +1074565,7 @@ sort: by_weight
 脉冲释药	mài;yd chōng;dk shì;py yào;cd	45
 脉冲衰减	mài;yd chōng;dk shuāi;wd jiǎn;dh	76
 脉冲双星	mài;yd chōng;dk shuāng;yy xīng;lq	346
+脉冲调宽	mài;yd chōng;dk tiáo;ap kuān;bv	99
 脉冲调频	mài;yd chōng;dk tiáo;ap pín;sh	4
 脉冲响应	mài;yd chōng;dk xiǎng;kp yìng;xh	57
 脉冲信号	mài;yd chōng;dk xìn;ra hào;kv	276
@@ -1076698,7 +1076898,6 @@ sort: by_weight
 猫德学院	māo;qc dé;rf xué;dz yuàn;eb	118
 毛地出让	máo;pv dì;tv chū;vs ràng;as	171
 毛地黄糖	máo;pv dì;tv huáng;cb táng;jx	50
-矛调中心	máo;vp diào;ap zhōng;ks xīn;xd	117
 耄耋老人	mào;tv dié;tt lǎo;tv rén;rd	603
 耄耋之年	mào;tv dié;tt zhī;dd nián;ps	242
 锚定蛋白	máo;jc dìng;br dàn;vo bái;pl	207
@@ -1077054,6 +1077253,7 @@ sort: by_weight
 茅台习酒	máo;cp tái;ik xí;vh jiǔ;us	225
 茅台镇的	máo;cp tái;ik zhèn;jf de;pb	486
 茅台镇酒	máo;cp tái;ik zhèn;jf jiǔ;us	310
+矛调中心	máo;vp tiáo;ap zhōng;ks xīn;xd	117
 猫听不见	māo;qc tīng;kp bú;hd jiàn;sv	4
 貌同实异	mào;pp tóng;sk shí;bl yì;vc	50
 毛头毛脑	máo;pv tóu;dl máo;pv nǎo;yw	117
@@ -1077962,7 +1078162,6 @@ sort: by_weight
 梅店水库	méi;mp diàn;xk shuǐ;ud kù;xc	266
 煤电项目	méi;qc diàn;lv xiàng;hh mù;lh	562
 煤电油气	méi;qc diàn;lv yóu;us qì;pv	423
-没调合适	méi;uj diào;ap hé;rk shì;pz	4
 没掉链子	méi;uj diào;fs liàn;jc zi;zh	333
 没钓着鱼	méi;uj diào;jb zhe;dl yú;gh	50
 没爹没妈	méi;uj diē;bd méi;uj mā;nv	13
@@ -1081741,6 +1081940,7 @@ sort: by_weight
 每天早上	měi;pd tiān;hl zǎo;lf shàng;sh	6173
 每天只能	měi;pd tiān;hl zhǐ;kb néng;ip	909
 每天中午	měi;pd tiān;hl zhōng;ks wǔ;pf	1094
+没调合适	méi;uj tiáo;ap hé;rk shì;pz	4
 没挑战性	méi;uj tiǎo;fp zhàn;sh xìng;xp	400
 没调整好	méi;uj tiáo;ap zhěng;hh hǎo;nz	78
 镁铁比值	měi;jd tiě;jp bǐ;hp zhí;rf	45
@@ -1097854,8 +1098054,6 @@ sort: by_weight
 内地支援	nèi;sd dì;tv zhī;fy yuán;fp	171
 内地资金	nèi;sd dì;tv zī;db jīn;jh	19
 内点变换	nèi;sd diǎn;sq biàn;wy huàn;fg	45
-内调外养	nèi;sd diào;ap wài;ps yǎng;ds	19
-内调外治	nèi;sd diào;ap wài;ps zhì;ui	6
 内定硬点	nèi;sd dìng;br yìng;bh diǎn;sq	76
 内耳充血	nèi;sd ěr;hh chōng;wv xuè;ph	45
 内耳道底	nèi;sd ěr;hh dào;dz dǐ;xd	50
@@ -1098220,6 +1098418,8 @@ sort: by_weight
 内酸诺龙	nèi;sd suān;si nuò;ac lóng;hd	76
 内胎补片	nèi;sd tāi;yi bǔ;ds piàn;pv	135
 内弹性膜	nèi;sd tán;gd xìng;xp mó;yc	99
+内调外养	nèi;sd tiáo;ap wài;ps yǎng;ds	19
+内调外治	nèi;sd tiáo;ap wài;ps zhì;ui	6
 内桶底部	nèi;sd tǒng;mv dǐ;xd bù;we	99
 内通透性	nèi;sd tōng;vz tòu;ez xìng;xp	99
 内透霉素	nèi;sd tòu;ez méi;yd sù;qi	45
@@ -1098605,7 +1098805,6 @@ sort: by_weight
 能等会儿	néng;ip děng;gc huì;ri er;pv	52
 能抵挡住	néng;ip dǐ;fp dǎng;fs zhù;rw	603
 能抵抗的	néng;ip dǐ;fp kàng;fw de;pb	44
-能调货吗	néng;ip diào;ap huò;rb ma;kv	30
 能顶得住	néng;ip dǐng;hh de;rl zhù;rw	129
 能动张量	néng;ip dòng;hl zhāng;gp liàng;lh	396
 能躲几时	néng;ip duǒ;pj jǐ;jv shí;lc	45
@@ -1099294,6 +1099493,7 @@ sort: by_weight
 能体会到	néng;ip tǐ;rm huì;ri dào;ho	1130
 能体现出	néng;ip tǐ;rm xiàn;ws chū;vs	1035
 能体验到	néng;ip tǐ;rm yàn;vr dào;ho	900
+能调货吗	néng;ip tiáo;ap huò;rb ma;kv	30
 能跳舞吗	néng;ip tiào;zp wǔ;ps ma;kv	153
 能听到不	néng;ip tīng;kp dào;ho bù;hd	6
 能听到吗	néng;ip tīng;kp dào;ho ma;kv	22
@@ -1103003,7 +1103203,9 @@ sort: by_weight
 你特别好	nǐ;rg tè;pt bié;ko hǎo;nz	540
 你特么的	nǐ;rg tè;pt me;pi de;pb	154
 你特娘的	nǐ;rg tè;pt niáng;nd de;pb	302
+你忒可爱	nǐ;rg tēi;hd kě;hs ài;py	50
 你忒厉害	nǐ;rg tēi;hd lì;hp hai;bk	4
+你忒有才	nǐ;rg tēi;hd yǒu;hy cái;hp	50
 你疼不疼	nǐ;rg téng;zd bù;hd téng;zd	459
 你提到的	nǐ;rg tí;fl dào;ho de;pb	52
 你提的话	nǐ;rg tí;fl de;pb huà;ap	50
@@ -1103078,14 +1103280,12 @@ sort: by_weight
 泥土腥味	ní;us tǔ;th xīng;yl wèi;kh	52
 泥涂曳尾	ní;us tú;ur yè;lp wěi;sv	52
 你退回的	nǐ;rg tuì;xz huí;sk de;pb	76
-你忒可爱	nǐ;rg tuī;hd kě;hs ài;py	50
 你退了吧	nǐ;rg tuì;xz le;vs ba;kv	306
 你退群吧	nǐ;rg tuì;xz qún;vd ba;kv	9
 你推我让	nǐ;rg tuī;fr wǒ;pd ràng;as	19
 你推我搡	nǐ;rg tuī;fr wǒ;pd sǎng;fy	378
 你退役后	nǐ;rg tuì;xz yì;rj hòu;pk	225
 你推一下	nǐ;rg tuī;fr yí;hq xià;hd	202
-你忒有才	nǐ;rg tuī;hd yǒu;hy cái;hp	50
 你拖后腿	nǐ;rg tuō;fp hòu;pk tuǐ;yx	100
 你娃不是	nǐ;rg wá;nt bú;hd shì;lr	4
 尼瓦尔人	ní;sv wǎ;hd ěr;gx rén;rd	382
@@ -1106732,8 +1106932,8 @@ sort: by_weight
 农发种业	nóng;dd fā;vd zhǒng;ek yè;sh	13
 浓放香时	nóng;ud fàng;ww xiāng;el shí;lc	220
 农房整治	nóng;dd fáng;dp zhěng;hh zhì;ui	45
-弄粉调脂	nòng;wc fěn;jb diào;ap zhī;yp	45
 弄粉调朱	nòng;wc fěn;jb diào;ap zhū;pd	50
+弄粉调脂	nòng;wc fěn;jb tiáo;ap zhī;yp	45
 农妇柴房	nóng;dd fù;nx chái;sm fáng;dp	45
 农副产品	nóng;dd fù;ho chǎn;wp pǐn;kk	236
 农副公司	nóng;dd fù;ho gōng;bi sī;vk	144
@@ -1115491,7 +1115691,6 @@ sort: by_weight
 平面布置	píng;hf miàn;hh bù;hj zhì;sh	119
 平面导板	píng;hf miàn;hh dǎo;vc bǎn;mp	130
 平面点集	píng;hf miàn;hh diǎn;sq jí;rm	99
-平面调车	píng;hf miàn;hh diào;ap chē;cs	144
 平面对称	píng;hf miàn;hh duì;yc chèn;eg	292
 平面分布	píng;hf miàn;hh fēn;bo bù;hj	279
 平面刚架	píng;hf miàn;hh gāng;so jià;lm	4
@@ -1115517,6 +1115716,7 @@ sort: by_weight
 平面曲线	píng;hf miàn;hh qū;sh xiàn;ih	47
 平面设计	píng;hf miàn;hh shè;aj jì;af	6362
 平面视图	píng;hf miàn;hh shì;ds tú;sd	194
+平面调车	píng;hf miàn;hh tiáo;ap chē;cs	144
 平面图形	píng;hf miàn;hh tú;sd xíng;hp	60
 平面弯曲	píng;hf miàn;hh wān;wg qū;sh	171
 平面位移	píng;hf miàn;hh wèi;rw yí;ep	50
@@ -1118750,7 +1118950,6 @@ sort: by_weight
 气垫装置	qì;pv diàn;ft zhuāng;dd zhì;sh	76
 七点自造	qī;hv diǎn;sq zì;pl zào;pz	162
 七点左右	qī;hv diǎn;sq zuǒ;hh yòu;hk	107
-气调冷库	qì;pv diào;ap lěng;dr kù;xc	202
 起吊设备	qǐ;tv diào;kj shè;aj bèi;wt	248
 起吊重量	qǐ;tv diào;kj zhòng;ph liàng;lh	225
 起吊重物	qǐ;tv diào;kj zhòng;ph wù;pb	194
@@ -1122665,6 +1122864,7 @@ sort: by_weight
 气调包装	qì;pv tiáo;ap bāo;bv zhuāng;dd	207
 七条底线	qī;hv tiáo;wm dǐ;xd xiàn;ih	378
 起跳过晚	qǐ;tv tiào;zp guò;cz wǎn;lg	37
+气调冷库	qì;pv tiáo;ap lěng;dr kù;xc	202
 气调贮藏	qì;pv tiáo;ap zhù;bb cáng;cd	297
 齐铁齐段	qí;ws tiě;jp qí;ws duàn;pj	45
 起停过程	qǐ;tv tíng;rw guò;cz chéng;ek	99
@@ -1129986,8 +1130186,8 @@ sort: by_weight
 钦若昊天	qīn;jg ruò;ck hào;ll tiān;hl	212
 琴瑟不和	qín;wv sè;wd bù;hd hé;ek	3
 琴瑟不调	qín;wv sè;wd bù;hd tiáo;ap	171
-琴瑟和调	qín;wv sè;wd hé;ek diào;ap	45
 琴瑟和鸣	qín;wv sè;wd hé;ek míng;kn	179
+琴瑟和调	qín;wv sè;wd hé;ek tiáo;ap	45
 琴瑟和谐	qín;wv sè;wd hé;ek xié;ah	60
 琴瑟琵琶	qín;wv sè;wd pí;wv pa;wv	338
 琴瑟调和	qín;wv sè;wd tiáo;ap hé;ek	23
@@ -1130453,7 +1130653,7 @@ sort: by_weight
 轻便摩托	qīng;cv biàn;rh mó;xf tuō;fp	52
 轻便铁路	qīng;cv biàn;rh tiě;jp lù;zw	634
 轻便易带	qīng;cv biàn;rh yì;lp dài;cj	52
-清便自调	qīng;uq biàn;rh zì;pl diào;ap	4
+清便自调	qīng;uq biàn;rh zì;pl tiáo;ap	4
 请别那么	qǐng;aq bié;ko nà;ve me;pi	153
 请别伤害	qǐng;aq bié;ko shāng;rp hài;bk	410
 青鬓皓齿	qīng;qy bìn;hb hào;pp chǐ;ss	99
@@ -1137074,8 +1137274,8 @@ sort: by_weight
 去死皮膏	qù;ti sǐ;hv pí;vy gāo;wy	518
 去似微尘	qù;ti sì;rv wēi;rg chén;xt	234
 取死之道	qǔ;hy sǐ;hv zhī;dd dào;dz	374
-取送调车	qǔ;hy sòng;dz diào;ap chē;cs	117
 去送来迎	qù;ti sòng;dz lái;hj yíng;pz	45
+取送调车	qǔ;hy sòng;dz tiáo;ap chē;cs	117
 去酸作用	qù;ti suān;si zuò;rp yòng;ys	45
 取随机数	qǔ;hy suí;eh jī;mj shù;jw	274
 曲随人意	qǔ;sh suí;eh rén;rd yì;wx	45
@@ -1163527,7 +1163727,6 @@ sort: by_weight
 上肢瘢痕	shàng;sh zhī;yf bān;zy hén;zd	50
 上直播课	shàng;sh zhí;fh bō;fp kè;al	477
 上智大学	shàng;sh zhì;pl dà;ld xué;dz	612
-上智大学	shàng;sh zhì;pl dà;ld xué;dz	10
 上肢带骨	shàng;sh zhī;yf dài;cj gǔ;sy	153
 上肢单瘫	shàng;sh zhī;yf dān;ds tān;zq	45
 上肢动脉	shàng;sh zhī;yf dòng;hl mài;yd	99
@@ -1177198,7 +1177397,6 @@ sort: by_weight
 石膏拆除	shí;bk gāo;wy chāi;fp chú;er	153
 石膏产品	shí;bk gāo;wy chǎn;wp pǐn;kk	130
 石膏代型	shí;bk gāo;wy dài;rh xíng;ht	121
-石膏调刀	shí;bk gāo;wy diào;ap dāo;oo	45
 石膏吊顶	shí;bk gāo;wy diào;kj dǐng;hh	387
 石膏豆腐	shí;bk gāo;wy dòu;hh fu;xr	315
 石膏煅烧	shí;bk gāo;wy duàn;qp shāo;qh	50
@@ -1177219,6 +1177417,7 @@ sort: by_weight
 石膏试板	shí;bk gāo;wy shì;ah bǎn;mp	45
 时高时低	shí;lc gāo;wk shí;lc dī;rp	163
 石膏水泥	shí;bk gāo;wy shuǐ;ud ní;us	171
+石膏调刀	shí;bk gāo;wy tiáo;ap dāo;oo	45
 石膏头像	shí;bk gāo;wy tóu;dl xiàng;rg	432
 石膏娃娃	shí;bk gāo;wy wá;nt wa;nt	220
 石膏外科	shí;bk gāo;wy wài;ps kē;ed	45
@@ -1190571,7 +1190770,6 @@ sort: by_weight
 收款银行	shōu;vw kuǎn;tg yín;jx háng;rh	19
 收款音箱	shōu;vw kuǎn;tg yīn;wl xiāng;gl	100
 收款账号	shōu;vw kuǎn;tg zhàng;bp hào;kv	495
-收款账号	shōu;vw kuǎn;tg zhàng;bp hào;kv	300
 收款账户	shōu;vw kuǎn;tg zhàng;bp hù;ds	585
 收款助手	shōu;vw kuǎn;tg zhù;sl shǒu;fs	45
 受拉部分	shòu;py lā;fw bù;we fen;bo	76
@@ -1197707,7 +1197905,6 @@ sort: by_weight
 水库测量	shuǐ;ud kù;xc cè;ub liáng;lh	4
 水库的水	shuǐ;ud kù;xc de;pb shuǐ;ud	616
 水库地震	shuǐ;ud kù;xc dì;tv zhèn;yd	306
-水库调洪	shuǐ;ud kù;xc diào;ap hóng;uc	59
 水库工程	shuǐ;ud kù;xc gōng;hh chéng;ek	603
 水库管理	shuǐ;ud kù;xc guǎn;gh lǐ;wl	652
 水库浸没	shuǐ;ud kù;xc jìn;ux mò;uj	45
@@ -1197721,6 +1197918,7 @@ sort: by_weight
 水枯石烂	shuǐ;ud kū;mf shí;bk làn;qd	45
 水库水面	shuǐ;ud kù;xc shuǐ;ud miàn;hh	400
 水库水位	shuǐ;ud kù;xc shuǐ;ud wèi;rw	644
+水库调洪	shuǐ;ud kù;xc tiáo;ap hóng;uc	59
 水库泄洪	shuǐ;ud kù;xc xiè;uc hóng;uc	603
 水库蓄水	shuǐ;ud kù;xc xù;ct shuǐ;ud	675
 水库养鱼	shuǐ;ud kù;xc yǎng;ds yú;gh	274
@@ -1205859,7 +1206057,6 @@ sort: by_weight
 苏德战争	sū;cd dé;rf zhàn;sh zhēng;gs	245
 窣地春袍	sū;bf dì;tv chūn;hl páo;db	99
 宿敌之战	sù;bl dí;pw zhī;dd zhàn;sh	3
-诉调对接	sù;ap diào;ap duì;yc jiē;fw	621
 速动比率	sù;hz dòng;hl bǐ;hp lǜ;wf	814
 速动负债	sù;hz dòng;hl fù;gb zhài;rq	45
 速冻饺子	sù;hz dòng;dh jiǎo;sw zi;zh	670
@@ -1206220,7 +1206417,6 @@ sort: by_weight
 塑料滴管	sù;dt liào;jd dī;uw guǎn;gh	31
 塑料地面	sù;dt liào;jd dì;tv miàn;hh	144
 塑料地毯	sù;dt liào;jd dì;tv tǎn;pq	256
-塑料调刀	sù;dt liào;jd diào;ap dāo;oo	45
 塑料废料	sù;dt liào;jd fèi;xd liào;jd	279
 塑料风叶	sù;dt liào;jd fēng;pc yè;kf	117
 塑料复合	sù;dt liào;jd fù;pw hé;rk	400
@@ -1206273,6 +1206469,7 @@ sort: by_weight
 塑料水箱	sù;dt liào;jd shuǐ;ud xiāng;gl	194
 塑料台布	sù;dt liào;jd tái;ik bù;hj	256
 塑料痰盂	sù;dt liào;jd tán;zq yú;hh	162
+塑料调刀	sù;dt liào;jd tiáo;ap dāo;oo	45
 塑料涂层	sù;dt liào;jd tú;ur céng;si	266
 塑料拖链	sù;dt liào;jd tuō;fp liàn;jc	144
 塑料托盘	sù;dt liào;jd tuō;fp pán;vh	9
@@ -1206585,6 +1206782,7 @@ sort: by_weight
 肃贪倡廉	sù;vd tān;rb chàng;rl lián;xd	279
 俗特谱带	sú;rb tè;pt pǔ;ad dài;cj	45
 速腾聚创	sù;hz téng;yd jù;hd chuàng;ro	234
+诉调对接	sù;ap tiáo;ap duì;yc jiē;fw	621
 素砼垫层	sù;qi tóng;br diàn;ft céng;si	45
 速通记录	sù;hz tōng;vz jì;av lù;vu	16
 苏童小说	sū;cd tóng;wh xiǎo;xd shuō;ad	234
@@ -1215364,30 +1215562,18 @@ sort: by_weight
 特别资助	tè;pt bié;ko zī;db zhù;sl	212
 特病待遇	tè;pt bìng;zd dài;rt yù;lz	85
 特病认定	tè;pt bìng;zd rèn;ar dìng;br	85
-忒不方便	tè;hd bù;hd fāng;wp biàn;rh	225
 特不高兴	tè;pt bù;hd gāo;wk xìng;db	256
-忒不给力	tè;hd bù;hd gěi;ir lì;lp	230
-忒不好看	tè;hd bù;hd hǎo;nz kàn;pl	84
-忒不好走	tè;hd bù;hd hǎo;nz zǒu;tr	4
-忒不讲究	tè;hd bù;hd jiǎng;ah jiu;bv	189
-忒不靠谱	tè;hd bú;hd kào;ph pǔ;ad	346
 特不靠谱	tè;pt bú;hd kào;ph pǔ;ad	75
 特不可能	tè;pt bù;hd kě;hs néng;ip	274
-忒不容易	tè;hd bù;hd róng;bk yì;lp	220
-忒不是人	tè;hd bú;hd shì;lr rén;rd	144
 特布他林	tè;pt bù;hj tā;rv lín;mm	19
 特不特别	tè;pt bú;hd tè;pt bié;ko	130
-忒不听话	tè;hd bù;hd tīng;kp huà;ap	4
 特不喜欢	tè;pt bù;hd xǐ;tk huan;yg	450
-忒不喜欢	tè;hd bù;hd xǐ;tk huan;yg	76
-忒不要脸	tè;hd bú;hd yào;sn liǎn;yr	328
 特不一样	tè;pt bù;hd yí;hq yàng;md	328
 特不知道	tè;pt bù;hd zhī;pk dào;dz	482
 特产美食	tè;pt chǎn;wp měi;dl shí;rd	536
 特产食品	tè;pt chǎn;wp shí;rd pǐn;kk	490
 特长班的	tè;pt cháng;pd bān;wd de;pb	400
 特长班吗	tè;pt cháng;pd bān;wd ma;kv	4
-忒长了吧	tè;hd cháng;pd le;vs ba;kv	162
 特长隧道	tè;pt cháng;pd suì;ed dào;dz	6
 特长优势	tè;pt cháng;pd yōu;rh shì;fl	31
 特超巨星	tè;pt chāo;tk jù;hv xīng;lq	482
@@ -1215491,7 +1215677,6 @@ sort: by_weight
 特岗教师	tè;pt gǎng;gc jiào;tw shī;sh	855
 特岗考试	tè;pt gǎng;gc kǎo;tv shì;ah	306
 特钢铁路	tè;pt gāng;js tiě;jp lù;zw	45
-忒高了吧	tè;hd gāo;wk le;vs ba;kv	3
 特高真空	tè;pt gāo;wk zhēn;fb kōng;bh	45
 特供车型	tè;pt gōng;rc chē;cs xíng;ht	428
 特供的水	tè;pt gōng;rc de;pb shuǐ;ud	4
@@ -1215502,15 +1215687,11 @@ sort: by_weight
 特工之王	tè;pt gōng;hh zhī;dd wáng;wh	230
 特供资料	tè;pt gōng;rc zī;db liào;jd	45
 特工总部	tè;pt gōng;hh zǒng;dx bù;we	454
-忒黑了吧	tè;hd hēi;sq le;vs ba;kv	130
-忒黑了点	tè;hd hēi;sq le;vs diǎn;sq	153
-忒黄了吧	tè;hd huáng;cb le;vs ba;kv	45
 特黄视频	tè;pt huáng;cb shì;ds pín;sh	45
 特黄特色	tè;pt huáng;cb tè;pt sè;gv	45
 特惠活动	tè;pt huì;hx huó;up dòng;hl	720
 特回来了	tè;pt huí;sk lái;hj le;vs	248
 特惠税证	tè;pt huì;hx shuì;ed zhèng;ah	4
-忒会说话	tè;hd huì;ri shuō;ad huà;ap	59
 特惠专配	tè;pt huì;hx zhuān;hd pèi;sv	45
 特技表演	tè;pt jì;ff biǎo;qd yǎn;ub	63
 特技车手	tè;pt jì;ff chē;cs shǒu;fs	364
@@ -1215599,18 +1215780,16 @@ sort: by_weight
 特罗姆瑟	tè;pt luó;sd mǔ;nv sè;wd	13
 特罗央群	tè;pt luó;sd yāng;sd qún;vd	45
 特懋克节	tè;pt mào;mx kè;fv jié;cs	76
-忒没出息	tè;hd méi;uj chū;vs xi;px	130
 特没信心	tè;pt méi;uj xìn;ra xīn;xd	50
 特没意思	tè;pt méi;uj yì;wx sī;tx	504
-忒没意思	tè;hd méi;uj yì;wx sī;tx	252
 特米里克	tè;pt mǐ;jm lǐ;lt kè;fv	45
 特米斯科	tè;pt mǐ;jm sī;cp kē;ed	212
 特免血浆	tè;pt miǎn;gv xuè;ph jiāng;du	45
 特莫尔斯	tè;pt mò;cl ěr;gx sī;cp	248
 特睦格图	tè;pt mù;lt gé;mw tú;sd	324
+忒木勒哥	tè;hd mù;md lè;cl gē;hs	6
 特纳里夫	tè;pt nà;is lǐ;lt fū;hl	202
 特奈罗昂	tè;pt nài;lx luó;sd áng;ls	351
-忒能折腾	tè;hd néng;ip zhē;fp teng;yd	59
 特尼斯特	tè;pt ní;sv sī;cp tè;pt	171
 特派督导	tè;pt pài;up dū;sl dǎo;vc	50
 特派记者	tè;pt pài;up jì;av zhě;tl	44
@@ -1215998,7 +1216177,6 @@ sort: by_weight
 特约撰稿	tè;pt yuē;ib zhuàn;fv gǎo;ew	706
 特约作者	tè;pt yuē;ib zuò;rp zhě;tl	662
 特在路上	tè;pt zài;ht lù;zw shàng;sh	153
-忒脏了吧	tè;hd zāng;yx le;vs ba;kv	99
 特战部队	tè;pt zhàn;sh bù;we duì;er	35
 特战大队	tè;pt zhàn;sh dà;ld duì;er	382
 特战队员	tè;pt zhàn;sh duì;er yuán;kb	698
@@ -1216009,7 +1216187,6 @@ sort: by_weight
 特战小队	tè;pt zhàn;sh xiǎo;xd duì;er	207
 特战行动	tè;pt zhàn;sh xíng;rh dòng;hl	230
 特战中队	tè;pt zhàn;sh zhōng;ks duì;er	256
-忒折腾人	tè;hd zhē;fp teng;yd rén;rd	59
 特珍惜啊	tè;pt zhēn;wr xī;xc a;ke	45
 特征编码	tè;pt zhēng;rh biān;id mǎ;bv	28
 特征部分	tè;pt zhēng;rh bù;we fen;bo	333
@@ -1216103,15 +1216280,69 @@ sort: by_weight
 特种作战	tè;pt zhǒng;ek zuò;rp zhàn;sh	188
 特装展台	tè;pt zhuāng;dd zhǎn;sd tái;ik	252
 忒矮了吧	tēi;hd ǎi;pe le;vs ba;kv	45
+忒白了吧	tēi;hd bái;pl le;vs ba;kv	45
+忒薄了吧	tēi;hd báo;cu le;vs ba;kv	99
+忒不方便	tēi;hd bù;hd fāng;wp biàn;rh	225
+忒不给力	tēi;hd bù;hd gěi;ir lì;lp	230
+忒不好看	tēi;hd bù;hd hǎo;nz kàn;pl	84
+忒不好走	tēi;hd bù;hd hǎo;nz zǒu;tr	4
+忒不讲究	tēi;hd bù;hd jiǎng;ah jiu;bv	189
+忒不靠谱	tēi;hd bú;hd kào;ph pǔ;ad	346
+忒不容易	tēi;hd bù;hd róng;bk yì;lp	220
+忒不是人	tēi;hd bú;hd shì;lr rén;rd	144
+忒不听话	tēi;hd bù;hd tīng;kp huà;ap	4
+忒不喜欢	tēi;hd bù;hd xǐ;tk huan;yg	76
+忒不要脸	tēi;hd bú;hd yào;sn liǎn;yr	328
+忒长了吧	tēi;hd cháng;pd le;vs ba;kv	162
 忒丑了吧	tēi;hd chǒu;vt le;vs ba;kv	144
 忒大了吧	tēi;hd dà;ld le;vs ba;kv	25
 忒短了吧	tēi;hd duǎn;ph le;vs ba;kv	117
 忒对不起	tēi;hd duì;yc bù;hd qǐ;tv	130
 忒多了吧	tēi;hd duō;pd le;vs ba;kv	297
+忒高了吧	tēi;hd gāo;wk le;vs ba;kv	3
 忒贵了吧	tēi;hd guì;kb le;vs ba;kv	252
+忒好了吧	tēi;hd hǎo;nz le;vs ba;kv	234
+忒黑了吧	tēi;hd hēi;sq le;vs ba;kv	130
+忒黑了点	tēi;hd hēi;sq le;vs diǎn;sq	153
+忒红了吧	tēi;hd hóng;ih le;vs ba;kv	4
 忒厚了吧	tēi;hd hòu;hz le;vs ba;kv	117
 忒坏了吧	tēi;hd huài;th le;vs ba;kv	45
+忒黄了吧	tēi;hd huáng;cb le;vs ba;kv	45
+忒会说话	tēi;hd huì;ri shuō;ad huà;ap	59
+忒贱了吧	tēi;hd jiàn;bh le;vs ba;kv	4
+忒近了吧	tēi;hd jìn;pz le;vs ba;kv	50
+忒旧了吧	tēi;hd jiù;sl le;vs ba;kv	45
+忒苦了吧	tēi;hd kǔ;ck le;vs ba;kv	45
+忒宽了吧	tēi;hd kuān;bv le;vs ba;kv	45
+忒懒了吧	tēi;hd lǎn;xh le;vs ba;kv	45
+忒蓝了吧	tēi;hd lán;ch le;vs ba;kv	38
+忒浪漫了	tēi;hd làng;ud màn;ul le;vs	130
+忒冷了吧	tēi;hd lěng;dr le;vs ba;kv	50
+忒厉害了	tēi;hd lì;hp hai;bk le;vs	297
+忒绿了吧	tēi;hd lǜ;iv le;vs ba;kv	45
+忒没出息	tēi;hd méi;uj chū;vs xi;px	130
+忒美了吧	tēi;hd měi;dl le;vs ba;kv	50
+忒没意思	tēi;hd méi;uj yì;wx sī;tx	252
+忒能折腾	tēi;hd néng;ip zhē;fp teng;yd	59
+忒便宜了	tēi;hd pián;rh yi;bh le;vs	328
+忒浅了吧	tēi;hd qiǎn;uh le;vs ba;kv	50
+忒强了吧	tēi;hd qiáng;gk le;vs ba;kv	4
+忒轻了吧	tēi;hd qīng;cv le;vs ba;kv	45
+忒软了吧	tēi;hd ruǎn;cg le;vs ba;kv	4
+忒弱了吧	tēi;hd ruò;gg le;vs ba;kv	45
+忒少了吧	tēi;hd shǎo;xp le;vs ba;kv	252
+忒深了吧	tēi;hd shēn;ud le;vs ba;kv	4
+忒他妈的	tēi;hd tā;rv mā;nv de;pb	99
+忒甜了吧	tēi;hd tián;pc le;vs ba;kv	50
+忒小了吧	tēi;hd xiǎo;xd le;vs ba;kv	284
+忒新了吧	tēi;hd xīn;wp le;vs ba;kv	45
 忒硬了吧	tēi;hd yìng;bh le;vs ba;kv	4
+忒有意思	tēi;hd yǒu;hy yì;wx sī;tx	171
+忒远了吧	tēi;hd yuǎn;hz le;vs ba;kv	130
+忒脏了吧	tēi;hd zāng;yx le;vs ba;kv	99
+忒窄了吧	tēi;hd zhǎi;bh le;vs ba;kv	4
+忒折腾人	tēi;hd zhē;fp teng;yd rén;rd	59
+忒重了吧	tēi;hd zhòng;ph le;vs ba;kv	4
 疼爱有加	téng;zd ài;py yǒu;hy jiā;lk	688
 疼爱自己	téng;zd ài;py zì;pl jǐ;vv	778
 腾安基金	téng;yd ān;bn jī;ct jīn;jh	207
@@ -1219275,6 +1219506,7 @@ sort: by_weight
 天津人物	tiān;hl jīn;uv rén;rd wù;pb	76
 天津人艺	tiān;hl jīn;uv rén;rd yì;cv	374
 天津荣钢	tiān;hl jīn;uv róng;cm gāng;js	374
+天津时调	tiān;hl jīn;uv shí;lc diào;ap	20
 天津市人	tiān;hl jīn;uv shì;wj rén;rd	3
 天津轧一	tiān;hl jīn;uv yà;cv yī;hq	4
 天津友联	tiān;hl jīn;uv yǒu;hy lián;hd	302
@@ -1221443,6 +1221675,9 @@ sort: by_weight
 天左右到	tiān;hl zuǒ;hh yòu;hk dào;ho	495
 天作之合	tiān;hl zuò;rp zhī;dd hé;rk	496
 跳芭蕾舞	tiào;zp bā;cv lěi;ct wǔ;ps	536
+调白场值	tiáo;ap bái;pl chǎng;tv zhí;rf	16
+调报警限	tiáo;ap bào;fv jǐng;ca xiàn;ex	24
+调比例度	tiáo;ap bǐ;hp lì;rh dù;xy	16
 挑兵挑将	tiāo;fp bīng;pb tiāo;fp jiāng;dp	117
 挑拨离间	tiǎo;fp bō;fv lí;wd jiàn;ml	568
 挑拨是非	tiǎo;fp bō;fv shì;lr fēi;ss	44
@@ -1221457,9 +1221692,20 @@ sort: by_weight
 调仓换股	tiáo;ap cāng;rv huàn;fg gǔ;yj	734
 调畅气机	tiáo;ap chàng;lv qì;pv jī;mj	16
 调畅情志	tiáo;ap chàng;lv qíng;xq zhì;tx	16
+调超时值	tiáo;ap chāo;tk shí;lc zhí;rf	24
+调超调量	tiáo;ap chāo;tk tiáo;ap liàng;lh	24
+调车机车	tiáo;ap chē;cs jī;mj chē;cs	621
+调车绞车	tiáo;ap chē;cs jiǎo;iw chē;cs	45
+调车进路	tiáo;ap chē;cs jìn;hz lù;zw	99
+调车人员	tiáo;ap chē;cs rén;rd yuán;kb	171
+调车信号	tiáo;ap chē;cs xìn;ra hào;kv	252
+调车作业	tiáo;ap chē;cs zuò;rp yè;sh	549
 调成糊状	tiáo;ap chéng;hd hú;jf zhuàng;dl	19
 跳齿现象	tiào;zp chǐ;ss xiàn;ws xiàng;gd	99
+调重试数	tiáo;ap chóng;ph shì;ah shù;jw	16
 挑出错误	tiāo;fp chū;vs cuò;jc wù;ak	252
+调触发沿	tiáo;ap chù;go fā;vd yán;uj	32
+调触发源	tiáo;ap chù;go fā;vd yuán;uh	32
 挑出方案	tiāo;fp chū;vs fāng;wp àn;bm	4
 挑出关键	tiāo;fp chū;vs guān;dl jiàn;jv	99
 挑出好坏	tiāo;fp chū;vs hǎo;nz huài;th	4
@@ -1221489,8 +1221735,10 @@ sort: by_weight
 挑传禁区	tiāo;fp chuán;rh jìn;mx qū;hv	19
 跳窗而逃	tiào;zp chuāng;bh ér;hs táo;pz	279
 跳窗户跑	tiào;zp chuāng;bh hu;ds pǎo;zb	162
+调垂直档	tiáo;ap chuí;ph zhí;fh dàng;ms	16
 调唇弄舌	tiáo;ap chún;hk nòng;wc shé;pk	50
 调词架讼	tiáo;ap cí;av jià;lm sòng;ab	4
+调粗一格	tiáo;ap cū;js yì;hq gé;mw	10
 调大舵量	tiáo;ap dà;ld duò;vb liàng;lh	38
 条大号的	tiáo;wm dà;ld hào;kv de;pb	130
 跳大神儿	tiào;zp dà;ld shén;dl ér;pv	202
@@ -1221498,8 +1221746,12 @@ sort: by_weight
 调大音量	tiáo;ap dà;ld yīn;wl liàng;lh	63
 跳单人舞	tiào;zp dān;ds rén;rd wǔ;ps	130
 跳蛋自慰	tiào;zp dàn;vo zì;pl wèi;sx	117
+调刀补偿	tiáo;ap dāo;oo bǔ;ds cháng;rs	32
 跳到底部	tiào;zp dào;ho dǐ;xd bù;we	162
 跳到对面	tiào;zp dào;ho duì;yc miàn;hh	356
+调刀具长	tiáo;ap dāo;oo jù;sb cháng;pd	16
+调刀具径	tiáo;ap dāo;oo jù;sb jìng;rv	16
+调刀位点	tiáo;ap dāo;oo wèi;rw diǎn;sq	16
 跳到一边	tiào;zp dào;ho yì;hq biān;lz	392
 跳到指定	tiào;zp dào;ho zhǐ;fp dìng;br	76
 跳到终点	tiào;zp dào;ho zhōng;iw diǎn;sq	374
@@ -1221515,23 +1221767,36 @@ sort: by_weight
 跳迪斯科	tiào;zp dí;sz sī;cp kē;ed	396
 跳底搜索	tiào;zp dǐ;xd sōu;fp suǒ;fi	54
 跳低一点	tiào;zp dī;rp yì;hq diǎn;sq	37
+调电源档	tiáo;ap diàn;lv yuán;uh dàng;ms	16
+调定温度	tiáo;ap dìng;br wēn;ul dù;xy	189
+调定压力	tiáo;ap dìng;br yā;hd lì;lp	99
 跳动传导	tiào;zp dòng;hl chuán;rh dǎo;vc	45
 挑逗性的	tiǎo;fp dòu;hz xìng;xp de;pb	22
 挑逗意味	tiǎo;fp dòu;hz yì;wx wèi;kh	382
 跳肚皮舞	tiào;zp dù;yt pí;vy wǔ;ps	580
+调队列长	tiáo;ap duì;er liè;ho cháng;pd	16
 条顿森林	tiáo;wm dùn;hh sēn;mm lín;mm	270
 条顿武士	tiáo;wm dùn;hh wǔ;hd shì;th	284
+调二钓二	tiáo;ap èr;hh diào;jb èr;hh	76
 条法事类	tiáo;wm fǎ;ut shì;hs lèi;jl	266
+调反应温	tiáo;ap fǎn;py yìng;xh wēn;ul	16
 挑肥拣瘦	tiāo;fp féi;yv jiǎn;fh shòu;zy	135
 挑肥嫌瘦	tiāo;fp féi;yv xián;nd shòu;zy	99
 条分缕析	tiáo;wm fēn;bo lǚ;ij xī;mp	612
 条分缕晰	tiáo;wm fēn;bo lǚ;ij xī;lm	65
 调峰储气	tiáo;ap fēng;gw chǔ;ra qì;pv	55
+调风阀位	tiáo;ap fēng;pc fá;md wèi;rw	16
+调风口角	tiáo;ap fēng;pc kǒu;kh jiǎo;gs	16
+调幅电平	tiáo;ap fú;jh diàn;lv píng;hf	24
 调幅电台	tiáo;ap fú;jh diàn;lv tái;ik	212
 调幅广播	tiáo;ap fú;jh guǎng;xp bō;fp	459
 调伏其心	tiáo;ap fú;rl qí;cb xīn;xd	144
+调幅深度	tiáo;ap fú;jh shēn;ud dù;xy	32
+调幅系数	tiáo;ap fú;jh xì;pi shù;jw	32
 条辐向线	tiáo;wm fú;ch xiàng;pk xiàn;ih	212
+调改义齿	tiáo;ap gǎi;vw yì;dc chǐ;ss	45
 条干不匀	tiáo;wm gàn;hf bù;hd yún;bh	103
+调肝和胃	tiáo;ap gān;yh hé;ek wèi;ty	76
 挑杆话筒	tiāo;fp gān;mh huà;ap tǒng;gk	180
 跳钢管舞	tiào;zp gāng;js guǎn;gh wǔ;ps	720
 跳高场地	tiào;zp gāo;wk chǎng;tv dì;tv	117
@@ -1221540,9 +1221805,11 @@ sort: by_weight
 挑高客厅	tiāo;fp gāo;wk kè;bk tīng;hs	234
 挑高空间	tiāo;fp gāo;wk kōng;bh jiān;ml	400
 跳高一点	tiào;zp gāo;wk yì;hq diǎn;sq	37
+调供水温	tiáo;ap gōng;rc shuǐ;ud wēn;ul	32
 跳广场舞	tiào;zp guǎng;xp chǎng;tv wǔ;ps	986
 调光硅箱	tiáo;ap guāng;sv guī;bt xiāng;gl	64
 跳鬼步舞	tiào;zp guǐ;pi bù;sp wǔ;ps	230
+调辊缝值	tiáo;ap gǔn;cl fèng;iw zhí;rf	16
 跳过广告	tiào;zp guò;cz guǎng;xp gào;pk	170
 跳过一针	tiào;zp guò;cz yì;hq zhēn;jf	42
 跳海自尽	tiào;zp hǎi;up zì;pl jìn;sd	19
@@ -1221581,15 +1221848,21 @@ sort: by_weight
 调和主义	tiáo;ap hé;ek zhǔ;wt yì;dc	270
 跳河自尽	tiào;zp hé;uh zì;pl jìn;sd	31
 跳河自杀	tiào;zp hé;uh zì;pl shā;cm	107
+调黑场值	tiáo;ap hēi;sq chǎng;tv zhí;rf	16
 跳华尔兹	tiào;zp huá;rf ěr;gx zī;di	482
 挑花结本	tiǎo;fp huā;cv jié;it běn;mh	99
 挑花了眼	tiǎo;fp huā;cv le;vs yǎn;lx	182
 挑花眼了	tiǎo;fp huā;cv yǎn;lx le;vs	598
+调回差值	tiáo;ap huí;sk chà;dh zhí;rf	24
+调回风量	tiáo;ap huí;sk fēng;pc liàng;lh	32
+调回水温	tiáo;ap huí;sk shuǐ;ud wēn;ul	32
+调火花隙	tiáo;ap huǒ;qr huā;cv xì;ex	16
 调剂复试	tiáo;ap jì;wo fù;pw shì;ah	195
 调剂考生	tiáo;ap jì;wo kǎo;tv shēng;pq	477
 跳级考试	tiào;zp jí;ip kǎo;tv shì;ah	3
 髫髻山组	tiáo;hk jì;hk shān;gs zǔ;is	320
 跳集体舞	tiào;zp jí;rm tǐ;rm wǔ;ps	9
+调鸡尾酒	tiáo;ap jī;yn wěi;sv jiǔ;us	630
 调剂信息	tiáo;ap jì;wo xìn;ra xī;px	559
 调剂意向	tiáo;ap jì;wo yì;wx xiàng;pk	16
 调剂余缺	tiáo;ap jì;wo yú;rm quē;pv	3
@@ -1221668,6 +1221941,7 @@ sort: by_weight
 跳江轻生	tiào;zp jiāng;uh qīng;cv shēng;pq	320
 调浆设备	tiáo;ap jiāng;du shè;aj bèi;wt	4
 跳江事件	tiào;zp jiāng;uh shì;hs jiàn;rp	153
+调搅拌速	tiáo;ap jiǎo;fd bàn;fd sù;hz	16
 跳礁操作	tiào;zp jiāo;br cāo;fk zuò;rp	62
 跳交际舞	tiào;zp jiāo;wc jì;eh wǔ;ps	396
 调焦距离	tiáo;ap jiāo;rq jù;zh lí;wd	189
@@ -1221675,6 +1221949,7 @@ sort: by_weight
 调焦系统	tiáo;ap jiāo;rq xì;pi tǒng;iw	207
 调焦旋钮	tiáo;ap jiāo;rq xuán;wp niǔ;jv	207
 跳交谊舞	tiào;zp jiāo;wc yì;ab wǔ;ps	22
+调饺子馅	tiáo;ap jiǎo;sw zi;zh xiàn;sg	252
 调解案件	tiáo;ap jiě;go àn;bm jiàn;rp	410
 调解笔录	tiáo;ap jiě;go bǐ;gv lù;vu	6
 调解别人	tiáo;ap jiě;go bié;ko rén;rd	117
@@ -1221771,7 +1222046,9 @@ sort: by_weight
 调解组织	tiáo;ap jiě;go zǔ;is zhī;ik	6
 调节作用	tiáo;ap jié;cs zuò;rp yòng;ys	603
 跳进河里	tiào;zp jìn;hz hé;uh lǐ;lt	486
+调紧轮子	tiáo;ap jǐn;si lún;cr zi;zh	37
 跳进水里	tiào;zp jìn;hz shuǐ;ud lǐ;lt	69
+调紧泄力	tiáo;ap jǐn;si xiè;uc lì;lp	54
 调经白带	tiáo;ap jīng;iv bái;pl dài;cj	162
 调经补血	tiáo;ap jīng;iv bǔ;ds xuè;ph	333
 调经促孕	tiáo;ap jīng;iv cù;rz yùn;vz	436
@@ -1221815,6 +1222092,7 @@ sort: by_weight
 条块畅达	tiáo;wm kuài;tv chàng;lv dá;lz	45
 条块分割	tiáo;wm kuài;tv fēn;bo gē;bo	60
 条块结合	tiáo;wm kuài;tv jié;it hé;rk	554
+调快门速	tiáo;ap kuài;xv mén;mv sù;hz	32
 条款费率	tiáo;wm kuǎn;tg fèi;gb lǜ;wf	634
 条款规定	tiáo;wm kuǎn;tg guī;hs dìng;br	724
 条款内容	tiáo;wm kuǎn;tg nèi;sd róng;bk	594
@@ -1221834,6 +1222112,9 @@ sort: by_weight
 挑了一个	tiāo;fp le;vs yí;hq gè;rs	358
 挑了一件	tiāo;fp le;vs yí;hq jiàn;rp	25
 跳了一下	tiào;zp le;vs yí;hq xià;hd	132
+调冷凝温	tiáo;ap lěng;dr níng;dp wēn;ul	24
+调冷凝压	tiáo;ap lěng;dr níng;dp yā;hd	24
+调冷一点	tiáo;ap lěng;dr yì;hq diǎn;sq	47
 调理便秘	tiáo;ap lǐ;wl biàn;rh mì;ed	9
 条理不清	tiáo;wm lǐ;wl bù;hd qīng;uq	57
 条例草案	tiáo;wm lì;rh cǎo;cf àn;bm	981
@@ -1221878,8 +1222159,15 @@ sort: by_weight
 调理作用	tiáo;ap lǐ;wl zuò;rp yòng;ys	53
 挑帘裁衣	tiāo;fp lián;bj cái;fd yī;wd	153
 跳脸嘲讽	tiào;zp liǎn;yr cháo;kf fěng;ap	50
+调联锁值	tiáo;ap lián;hd suǒ;js zhí;rf	24
+调量程档	tiáo;ap liáng;lh chéng;ek dàng;ms	16
+调量程点	tiáo;ap liáng;lh chéng;ek diǎn;sq	16
 跳踉大㘎	tiào;zp liáng;zd dà;ld hǎn;km	52
 跳梁小丑	tiào;zp liáng;um xiǎo;xd chǒu;vt	779
+调灵敏度	tiáo;ap líng;xq mǐn;pw dù;xy	103
+调零漂移	tiáo;ap líng;yd piāo;us yí;ep	32
+调零位值	tiáo;ap líng;yd wèi;rw zhí;rf	16
+调六钓三	tiáo;ap liù;wb diào;jb sān;hh	10
 跳楼的吧	tiào;zp lóu;mj de;pb ba;kv	50
 跳楼轻生	tiào;zp lóu;mj qīng;cv shēng;pq	536
 跳楼身亡	tiào;zp lóu;mj shēn;pp wáng;wv	720
@@ -1221894,6 +1222182,7 @@ sort: by_weight
 挑毛拣刺	tiāo;fp máo;pv jiǎn;fh cì;ho	13
 挑毛剔刺	tiāo;fp máo;pv tī;lo cì;ho	45
 跳民族舞	tiào;zp mín;vv zú;wp wǔ;ps	378
+调墨黏度	tiáo;ap mò;st nián;es dù;xy	32
 条目帮助	tiáo;wm mù;lh bāng;hj zhù;sl	50
 条目保护	tiáo;wm mù;lh bǎo;rk hù;fd	99
 条目备份	tiáo;wm mù;lh bèi;wt fèn;rb	4
@@ -1221975,8 +1222264,17 @@ sort: by_weight
 调皮任性	tiáo;ap pí;vy rèn;rp xìng;xp	320
 调皮王妃	tiáo;ap pí;vy wáng;wh fēi;nv	180
 调皮小鬼	tiáo;ap pí;vy xiǎo;xd guǐ;pi	320
+调偏装置	tiáo;ap piān;rd zhuāng;dd zhì;sh	91
+调漂方法	tiáo;ap piāo;us fāng;wp fǎ;ut	288
+调漂技巧	tiáo;ap piāo;us jì;ff qiǎo;hh	392
+调频步进	tiáo;ap pín;sh bù;sp jìn;hz	16
+调频电压	tiáo;ap pín;sh diàn;lv yā;hd	24
+调频范围	tiáo;ap pín;sh fàn;cu wéi;ss	32
 调频广播	tiáo;ap pín;sh guǎng;xp bō;fp	28
 跳频技术	tiào;zp pín;sh jì;ff shù;md	410
+调频精度	tiáo;ap pín;sh jīng;jq dù;xy	32
+调频偏差	tiáo;ap pín;sh piān;rd chā;dh	24
+调频速率	tiáo;ap pín;sh sù;hz lǜ;wf	24
 挑起此事	tiāo;fp qǐ;tv cǐ;sp shì;hs	3
 挑起大梁	tiāo;fp qǐ;tv dà;ld liáng;um	585
 挑起担子	tiāo;fp qǐ;tv dàn;fl zi;zh	346
@@ -1221988,6 +1222286,7 @@ sort: by_weight
 跳起来吧	tiào;zp qǐ;tv lái;hj ba;kv	356
 跳起来了	tiào;zp qǐ;tv lái;hj le;vs	251
 跳起了舞	tiào;zp qǐ;tv le;vs wǔ;ps	60
+调气门隙	tiáo;ap qì;pv mén;mv xì;ex	24
 跳起身来	tiào;zp qǐ;tv shēn;pp lái;hj	549
 挑起事端	tiāo;fp qǐ;tv shì;hs duān;wg	135
 跳起舞蹈	tiào;zp qǐ;tv wǔ;ps dǎo;zp	324
@@ -1221996,9 +1222295,16 @@ sort: by_weight
 挑起战争	tiāo;fp qǐ;tv zhàn;sh zhēng;gs	239
 挑起争端	tiāo;fp qǐ;tv zhēng;gs duān;wg	477
 挑起重担	tiāo;fp qǐ;tv zhòng;ph dān;fl	28
+调桥角度	tiáo;ap qiáo;mp jiǎo;gs dù;xy	37
 跳桥轻生	tiào;zp qiáo;mp qīng;cv shēng;pq	382
+调桥松紧	tiáo;ap qiáo;mp sōng;mb jǐn;si	37
 挑球过人	tiāo;fp qiú;wh guò;cz rén;rd	396
 跳球违例	tiào;zp qiú;wh wéi;hz lì;rh	153
+调燃气压	tiáo;ap rán;qp qì;pv yā;hd	24
+调燃烧量	tiáo;ap rán;qp shāo;qh liàng;lh	24
+调燃油压	tiáo;ap rán;qp yóu;us yā;hd	24
+调热一点	tiáo;ap rè;fq yì;hq diǎn;sq	47
+调溶剂比	tiáo;ap róng;ub jì;wo bǐ;hp	24
 跳入大海	tiào;zp rù;pd dà;ld hǎi;up	360
 调入蚝油	tiáo;ap rù;pd háo;op yóu;us	351
 跳入河中	tiào;zp rù;pd hé;uh zhōng;ks	531
@@ -1222008,6 +1222314,7 @@ sort: by_weight
 跳入水中	tiào;zp rù;pd shuǐ;ud zhōng;ks	85
 调入味精	tiáo;ap rù;pd wèi;kh jīng;jq	441
 挑三拨四	tiāo;fp sān;hh bō;fv sì;sv	4
+调三钓三	tiáo;ap sān;hh diào;jb sān;hh	10
 挑三豁四	tiāo;fp sān;hh huō;bb sì;sv	50
 挑三拣四	tiāo;fp sān;hh jiǎn;fh sì;sv	553
 调三窝四	tiáo;ap sān;hh wō;bd sì;sv	207
@@ -1222023,11 +1222330,13 @@ sort: by_weight
 跳绳减肥	tiào;zp shéng;ik jiǎn;dh féi;yv	603
 跳绳踢毽	tiào;zp shéng;ik tī;zl jiàn;pd	418
 调试报告	tiáo;ap shì;ah bào;fv gào;pk	99
+调视度差	tiáo;ap shì;ds dù;xy chà;dh	16
 调试符号	tiáo;ap shì;ah fú;gc hào;kv	52
 调试工作	tiáo;ap shì;ah gōng;hh zuò;rp	85
 调试过程	tiáo;ap shì;ah guò;cz chéng;ek	44
 跳是会跳	tiào;zp shì;lr huì;ri tiào;zp	20
 挑是会挑	tiāo;fp shì;lr huì;ri tiāo;fp	20
+调时基档	tiáo;ap shí;lc jī;ct dàng;ms	16
 调试记录	tiáo;ap shì;ah jì;av lù;vu	261
 调试阶段	tiáo;ap shì;ah jiē;er duàn;pj	50
 调试例程	tiáo;ap shì;ah lì;rh chéng;ek	45
@@ -1222036,17 +1222345,26 @@ sort: by_weight
 调试视频	tiáo;ap shì;ah shì;ds pín;sh	162
 调适心理	tiáo;ap shì;pz xīn;xd lǐ;wl	13
 挑食厌食	tiāo;fp shí;rd yàn;hd shí;rd	454
+调输出档	tiáo;ap shū;cr chū;vs dàng;ms	16
+调刷新率	tiáo;ap shuā;so xīn;wp lǜ;wf	103
 跳水比赛	tiào;zp shuǐ;ud bǐ;hp sài;bb	796
 跳水幅度	tiào;zp shuǐ;ud fú;jh dù;xy	6
 跳水冠军	tiào;zp shuǐ;ud guàn;dc jūn;dc	88
 跳水教练	tiào;zp shuǐ;ud jiào;tw liàn;ih	324
 跳水救人	tiào;zp shuǐ;ud jiù;hw rén;rd	410
+调水平档	tiáo;ap shuǐ;ud píng;hf dàng;ms	16
 跳水赛事	tiào;zp shuǐ;ud sài;bb shì;hs	292
 跳水项目	tiào;zp shuǐ;ud xiàng;hh mù;lh	88
+调四钓二	tiáo;ap sì;sv diào;jb èr;hh	274
+调松轮子	tiáo;ap sōng;mb lún;cr zi;zh	37
+调松泄力	tiáo;ap sōng;mb xiè;uc lì;lp	54
 调速电机	tiáo;ap sù;hz diàn;lv jī;mj	310
 条索紧结	tiáo;wm suǒ;fi jǐn;si jié;it	459
 条索紧细	tiáo;wm suǒ;fi jǐn;si xì;it	333
 挑唆是非	tiǎo;fp suō;ki shì;lr fēi;ss	130
+调塔顶压	tiáo;ap tǎ;tc dǐng;hh yā;hd	24
+调塔釜温	tiáo;ap tǎ;tc fǔ;bh wēn;ul	32
+调塔釜液	tiáo;ap tǎ;tc fǔ;bh yè;uw	16
 挑他毛病	tiāo;fp tā;rv máo;pv bìng;zd	6
 跳汰分选	tiào;zp tài;ul fēn;bo xuǎn;pz	4
 跳台滑雪	tiào;zp tái;ik huá;us xuě;yx	22
@@ -1222076,6 +1222394,7 @@ sort: by_weight
 挑挑选选	tiāo;fp tiāo;fp xuǎn;pz xuǎn;pz	482
 跳跳跃跃	tiào;zp tiào;zp yuè;zp yuè;zp	144
 跳跳扎扎	tiào;zp tiào;zp zhā;fv zhā;fv	130
+调瞳孔距	tiáo;ap tóng;lw kǒng;zv jù;zh	32
 跳投得手	tiào;zp tóu;fj de;rl shǒu;fs	6
 跳投命中	tiào;zp tóu;fj mìng;rs zhòng;ks	670
 跳脱行事	tiào;zp tuō;yd xíng;rh shì;hs	45
@@ -1222085,45 +1222404,67 @@ sort: by_weight
 调味出锅	tiáo;ap wèi;kh chū;vs guō;jk	6
 调味品厂	tiáo;ap wèi;kh pǐn;kk chǎng;hp	230
 调味食品	tiáo;ap wèi;kh shí;rd pǐn;kk	9
+调胃舒肝	tiáo;ap wèi;ty shū;rv gān;yh	50
 调味五花	tiáo;ap wèi;kh wǔ;hh huā;cv	500
+调胃消滞	tiáo;ap wèi;ty xiāo;us zhì;uc	45
+调卫星轴	tiáo;ap wèi;vh xīng;lq zhóu;cs	96
+调纹波值	tiáo;ap wén;iw bō;uv zhí;rf	16
 条纹长石	tiáo;wm wén;iw cháng;pd shí;bk	225
 条纹衬衫	tiáo;wm wén;iw chèn;dc shān;dp	734
 条纹衬衣	tiáo;wm wén;iw chèn;dc yī;wd	418
-调温调湿	tiáo;ap wēn;ul diào;ap shī;ul	153
 条纹格子	tiáo;wm wén;iw gé;mw zi;zh	450
 条文规定	tiáo;wm wén;wc guī;hs dìng;br	598
 条纹结构	tiáo;wm wén;iw jié;it gòu;mb	202
 调温开关	tiáo;ap wēn;ul kāi;hc guān;dl	202
+调稳流值	tiáo;ap wěn;eg liú;uw zhí;rf	16
 条纹毛衣	tiáo;wm wén;iw máo;pv yī;wd	522
 条纹胖子	tiáo;wm wén;iw pàng;yd zi;zh	50
 条纹上衣	tiáo;wm wén;iw shàng;sh yī;wd	608
 条文释义	tiáo;wm wén;wc shì;py yì;dc	194
 条文说明	tiáo;wm wén;wc shuō;ad míng;ly	464
+调温调湿	tiáo;ap wēn;ul tiáo;ap shī;ul	153
 条纹卫衣	tiáo;wm wén;iw wèi;vh yī;wd	346
 调温系统	tiáo;ap wēn;ul xì;pi tǒng;iw	130
+调稳压值	tiáo;ap wěn;eg yā;hd zhí;rf	16
 条文主义	tiáo;wm wén;wc zhǔ;wt yì;dc	50
 条纹状的	tiáo;wm wén;iw zhuàng;dl de;pb	396
 挑我毛病	tiāo;fp wǒ;pd máo;pv bìng;zd	9
 跳舞唱歌	tiào;zp wǔ;ps chàng;kl gē;hg	702
 跳舞搭子	tiào;zp wǔ;ps dā;fc zi;zh	53
 跳舞的人	tiào;zp wǔ;ps de;pb rén;rd	716
+调五钓二	tiáo;ap wǔ;hh diào;jb èr;hh	10
+调五钓五	tiáo;ap wǔ;hh diào;jb wǔ;hh	10
 跳舞毯的	tiào;zp wǔ;ps tǎn;pq de;pb	306
 挑兮达兮	tiāo;fp xī;bv dá;lz xī;bv	19
 调戏妇女	tiáo;ap xì;yh fù;nx nǚ;nh	472
 条析缕数	tiáo;wm xī;mp lǚ;ij shù;jw	45
 调戏我了	tiáo;ap xì;yh wǒ;pd le;vs	288
+调细一格	tiáo;ap xì;it yì;hq gé;mw	10
 调息止纷	tiáo;ap xī;px zhǐ;sh fēn;ib	99
 调戏之言	tiáo;ap xì;yh zhī;dd yán;ak	50
 跳线电阻	tiào;zp xiàn;ih diàn;lv zǔ;es	45
 调弦理管	tiáo;ap xián;gw lǐ;wl guǎn;gh	45
+调限流值	tiáo;ap xiàn;ex liú;uw zhí;rf	24
 调弦弄管	tiáo;ap xián;gw nòng;wc guǎn;gh	45
+调限压值	tiáo;ap xiàn;ex yā;hd zhí;rf	16
+调相范围	tiáo;ap xiàng;ml fàn;cu wéi;ss	32
+调相精度	tiáo;ap xiàng;ml jīng;jq dù;xy	16
 跳橡皮筋	tiào;zp xiàng;mg pí;vy jīn;gl	410
+调相运行	tiáo;ap xiàng;ml yùn;hz xíng;rh	117
 调小舵量	tiáo;ap xiǎo;xd duò;vb liàng;lh	38
 调小一点	tiáo;ap xiǎo;xd yì;hq diǎn;sq	59
 调小音量	tiáo;ap xiǎo;xd yīn;wl liàng;lh	270
+调谐步进	tiáo;ap xié;ah bù;sp jìn;hz	16
+调谐电感	tiáo;ap xié;ah diàn;lv gǎn;hx	24
+调谐电流	tiáo;ap xié;ah diàn;lv liú;uw	32
 调谐电路	tiáo;ap xié;ah diàn;lv lù;zw	310
+调谐电压	tiáo;ap xié;ah diàn;lv yā;hd	32
 调协关系	tiáo;ap xié;fl guān;dl xì;pi	52
+调谐精度	tiáo;ap xié;ah jīng;jq dù;xy	32
 调谐曲线	tiáo;ap xié;ah qū;sh xiàn;ih	153
+调谐时间	tiáo;ap xié;ah shí;lc jiān;ml	24
+调谐速度	tiáo;ap xié;ah sù;hz dù;xy	24
+调谐网络	tiáo;ap xié;ah wǎng;sc luò;iw	24
 挑衅意味	tiǎo;fp xìn;pd yì;wx wèi;kh	522
 挑衅中国	tiǎo;fp xìn;pd zhōng;ks guó;sd	644
 调心轴承	tiáo;ap xīn;xd zhóu;cs chéng;vd	99
@@ -1222134,11 +1222475,13 @@ sort: by_weight
 挑选人才	tiāo;fp xuǎn;pz rén;rd cái;hp	423
 挑选一下	tiāo;fp xuǎn;pz yí;hq xià;hd	52
 挑选医院	tiāo;fp xuǎn;pz yī;hv yuàn;eb	234
+调压板位	tiáo;ap yā;hd bǎn;mp wèi;rw	16
 调压电源	tiáo;ap yā;hd diàn;lv yuán;uh	117
 调压方式	tiáo;ap yā;hd fāng;wp shì;hd	328
 跳崖明志	tiào;zp yá;gt míng;ly zhì;tx	99
 调压设备	tiáo;ap yā;hd shè;aj bèi;wt	76
 调压调速	tiáo;ap yā;hd tiáo;ap sù;hz	238
+调压下量	tiáo;ap yā;hd xià;hd liàng;lh	16
 调压装置	tiáo;ap yā;hd zhuāng;dd zhì;sh	315
 跳崖自尽	tiào;zp yá;gt zì;pl jìn;sd	400
 调养身体	tiáo;ap yǎng;ds shēn;pp tǐ;rm	126
@@ -1222154,6 +1222497,7 @@ sort: by_weight
 调音弦轴	tiáo;ap yīn;wl xián;gw zhóu;cs	72
 调优操作	tiáo;ap yōu;rh cāo;fk zuò;rp	130
 蜩与学鸠	tiáo;op yǔ;hh xué;dz jiū;pn	302
+调御丈夫	tiáo;ap yù;rp zhàng;hd fū;hl	351
 跳跃传导	tiào;zp yuè;zp chuán;rh dǎo;vc	76
 跳跃的心	tiào;zp yuè;zp de;pb xīn;xd	270
 跳跃动作	tiào;zp yuè;zp dòng;hl zuò;rp	585
@@ -1222190,6 +1222534,7 @@ sort: by_weight
 跳蚤叮咬	tiào;zp zao;yo dīng;kh yǎo;kw	351
 跳蚤市场	tiào;zp zao;yo shì;wj chǎng;tv	402
 跳蚤实验	tiào;zp zao;yo shí;bl yàn;vr	153
+调轧制力	tiáo;ap zhá;cv zhì;po lì;lp	32
 挑战成功	tiǎo;fp zhàn;sh chéng;hd gōng;hl	273
 挑战等级	tiǎo;fp zhàn;sh děng;gc jí;ip	279
 挑战环节	tiǎo;fp zhàn;sh huán;wh jié;cs	410
@@ -1222215,9 +1222560,6 @@ sort: by_weight
 跳着跳着	tiào;zp zhe;dl tiào;zp zhe;dl	137
 挑着挑着	tiāo;fp zhe;dl tiāo;fp zhe;dl	65
 调着调着	tiáo;ap zhe;dl tiáo;ap zhe;dl	33
-跳着跳着	tiào;zp zhe;dl tiào;zp zhe;dl
-挑着挑着	tiāo;fp zhe;dl tiāo;fp zhe;dl
-调着调着	tiáo;ap zhe;dl tiáo;ap zhe;dl
 挑针织边	tiāo;fp zhēn;jf zhī;ik biān;lz	42
 挑针织领	tiāo;fp zhēn;jf zhī;ik lǐng;rh	42
 调整办法	tiáo;ap zhěng;hh bàn;ld fǎ;ut	19
@@ -1222232,8 +1222574,9 @@ sort: by_weight
 调整垫圈	tiáo;ap zhěng;hh diàn;ft quān;sv	76
 调整垫铁	tiáo;ap zhěng;hh diàn;ft tiě;jp	4
 调整钓目	tiáo;ap zhěng;hh diào;jb mù;lh	54
-调整调目	tiáo;ap zhěng;hh diào;ap mù;lh	54
 调整舵量	tiáo;ap zhěng;hh duò;vb liàng;lh	38
+调蒸发温	tiáo;ap zhēng;cq fā;vd wēn;ul	24
+调蒸发压	tiáo;ap zhēng;cq fā;vd yā;hd	24
 调整范围	tiáo;ap zhěng;hh fàn;cu wéi;ss	160
 调整方案	tiáo;ap zhěng;hh fāng;wp àn;bm	248
 调整方向	tiáo;ap zhěng;hh fāng;wp xiàng;pk	383
@@ -1222274,6 +1222617,7 @@ sort: by_weight
 调整试验	tiáo;ap zhěng;hh shì;ah yàn;vr	13
 调整思路	tiáo;ap zhěng;hh sī;tx lù;zw	116
 调整台布	tiáo;ap zhěng;hh tái;ik bù;hj	43
+调整调目	tiáo;ap zhěng;hh tiáo;ap mù;lh	54
 调整调整	tiáo;ap zhěng;hh tiáo;ap zhěng;hh	100
 调整图层	tiáo;ap zhěng;hh tú;sd céng;si	355
 调整完毕	tiáo;ap zhěng;hh wán;bv bì;hf	69
@@ -1222299,18 +1222643,25 @@ sort: by_weight
 调整座位	tiáo;ap zhěng;hh zuò;xt wèi;rw	69
 调整作息	tiáo;ap zhěng;hh zuò;rp xī;px	207
 调整坐姿	tiáo;ap zhěng;hh zuò;rt zī;dn	126
+调制波形	tiáo;ap zhì;po bō;uv xíng;hp	32
 调质处理	tiáo;ap zhì;pb chǔ;wd lǐ;wl	3
 调制蛋白	tiáo;ap zhì;po dàn;vo bái;pl	76
+调制电平	tiáo;ap zhì;po diàn;lv píng;hf	32
 调制而成	tiáo;ap zhì;po ér;hs chéng;hd	129
 调质钢板	tiáo;ap zhì;pb gāng;js bǎn;mp	4
 条之规定	tiáo;wm zhī;dd guī;hs dìng;br	828
 调制阶数	tiáo;ap zhì;po jiē;er shù;jw	83
 调制解调	tiáo;ap zhì;po jiě;go tiáo;ap	85
+调制精度	tiáo;ap zhì;po jīng;jq dù;xy	32
 挑痔疗法	tiāo;fp zhì;zc liáo;zs fǎ;ut	76
+调脂抹粉	tiáo;ap zhī;yp mǒ;fh fěn;jb	180
 调脂弄粉	tiáo;ap zhī;yp nòng;wc fěn;jb	130
 调制频率	tiáo;ap zhì;po pín;sh lǜ;wf	320
+调制速率	tiáo;ap zhì;po sù;hz lǜ;wf	32
+调制误差	tiáo;ap zhì;po wù;ak chā;dh	24
 跳支舞吗	tiào;zp zhī;fy wǔ;ps ma;kv	261
 条直线上	tiáo;wm zhí;fh xiàn;ih shàng;sh	828
+调脂药物	tiáo;ap zhī;yp yào;cd wù;pb	364
 调中四消	tiáo;ap zhōng;ks sì;sv xiāo;us	45
 跳忠字舞	tiào;zp zhōng;kx zì;bz wǔ;ps	22
 笤帚疙瘩	tiáo;gk zhou;xj gē;zv da;zk	315
@@ -1230347,9 +1230698,7 @@ sort: by_weight
 抟柱乘梁	tuán;fh zhù;mw chéng;pd liáng;um	45
 团状花材	tuán;sp zhuàng;dl huā;cv cái;mh	41
 团子编辑	tuán;sp zi;zh biān;id jí;ck	50
-忒白了吧	tuī;hd bái;pl le;vs ba;kv	45
 退保护瓣	tuì;xz bǎo;rk hù;fd bàn;wp	41
-忒薄了吧	tuī;hd báo;cu le;vs ba;kv	99
 推杯换盏	tuī;fr bēi;mh huàn;fg zhǎn;hh	364
 推本溯源	tuī;fr běn;mh sù;ud yuán;uh	6
 颓壁残垣	tuí;eh bì;st cán;hh yuán;th	117
@@ -1230714,9 +1231063,7 @@ sort: by_weight
 推广资源	tuī;fr guǎng;xp zī;db yuán;uh	657
 退归林下	tuì;xz guī;sx lín;mm xià;hd	76
 腿还抽筋	tuǐ;yx hái;hz chōu;fs jīn;gl	144
-忒好了吧	tuī;hd hǎo;nz le;vs ba;kv	234
 褪黑激素	tuì;dx hēi;sq jī;up sù;qi	765
-忒红了吧	tuī;hd hóng;ih le;vs ba;kv	4
 退后两步	tuì;xz hòu;pk liǎng;hd bù;sp	621
 退后一步	tuì;xz hòu;pk yí;hq bù;sp	814
 蜕化变质	tuì;od huà;rp biàn;wy zhì;pb	13
@@ -1230791,7 +1231138,6 @@ sort: by_weight
 推荐几种	tuī;fr jiàn;cz jǐ;jv zhǒng;ek	801
 推荐加点	tuī;fr jiàn;cz jiā;lk diǎn;sq	410
 推荐景点	tuī;fr jiàn;cz jǐng;lx diǎn;sq	792
-忒贱了吧	tuī;hd jiàn;bh le;vs ba;kv	4
 推荐理由	tuī;fr jiàn;cz lǐ;wl yóu;sh	1404
 推荐六肖	tuī;fr jiàn;cz liù;wb xiāo;sy	45
 推荐美食	tuī;fr jiàn;cz měi;dl shí;rd	806
@@ -1230849,7 +1231195,6 @@ sort: by_weight
 推进机制	tuī;fr jìn;hz jī;mj zhì;po	657
 推进教育	tuī;fr jìn;hz jiào;tw yù;wy	918
 腿筋拉伤	tuǐ;yx jīn;gl lā;fw shāng;rp	346
-忒近了吧	tuī;hd jìn;pz le;vs ba;kv	50
 推进力度	tuī;fr jìn;hz lì;lp dù;xy	9
 推进落实	tuī;fr jìn;hz luò;cu shí;bl	6
 推进民主	tuī;fr jìn;hz mín;vv zhǔ;wt	558
@@ -1230871,7 +1231216,6 @@ sort: by_weight
 推进整治	tuī;fr jìn;hz zhěng;hh zhì;ui	482
 推进智能	tuī;fr jìn;hz zhì;pl néng;ip	706
 推进装置	tuī;fr jìn;hz zhuāng;dd zhì;sh	621
-忒旧了吧	tuī;hd jiù;sl le;vs ba;kv	45
 腿就瘸了	tuǐ;yx jiù;wh qué;zr le;vs	144
 退居次席	tuì;xz jū;sk cì;dg xí;xj	400
 退居二线	tuì;xz jū;sk èr;hh xiàn;ih	628
@@ -1230883,8 +1231227,6 @@ sort: by_weight
 蜕壳激素	tuì;od ké;tj jī;up sù;qi	45
 退可以守	tuì;xz kě;hs yǐ;vr shǒu;bc	243
 腿控福利	tuǐ;yx kòng;fb fú;dh lì;eo	171
-忒苦了吧	tuī;hd kǔ;ck le;vs ba;kv	45
-忒宽了吧	tuī;hd kuān;bv le;vs ba;kv	45
 退款请求	tuì;xz kuǎn;tg qǐng;aq qiú;hd	400
 退款审批	tuì;xz kuǎn;tg shěn;bs pī;fh	45
 退款事宜	tuì;xz kuǎn;tg shì;hs yí;bh	446
@@ -1230895,10 +1231237,7 @@ sort: by_weight
 推拉摇移	tuī;fr lā;fw yáo;fp yí;ep	382
 推来推去	tuī;fr lái;hj tuī;fr qù;ti	214
 退来退去	tuì;xz lái;hj tuì;xz qù;ti	193
-忒懒了吧	tuī;hd lǎn;xh le;vs ba;kv	45
-忒蓝了吧	tuī;hd lán;ch le;vs ba;kv	38
 推澜助波	tuī;fr lán;um zhù;sl bō;uv	153
-忒浪漫了	tuī;hd làng;ud màn;ul le;vs	130
 退了半步	tuì;xz le;vs bàn;ds bù;sp	52
 退了几步	tuì;xz le;vs jǐ;jv bù;sp	950
 推了进来	tuī;fr le;vs jìn;hz lái;hj	52
@@ -1230909,11 +1231248,9 @@ sort: by_weight
 推了一把	tuī;fr le;vs yì;hq bǎ;fv	220
 退了一步	tuì;xz le;vs yí;hq bù;sp	144
 推了一下	tuī;fr le;vs yí;hq xià;hd	52
-忒冷了吧	tuī;hd lěng;dr le;vs ba;kv	50
 推力不足	tuī;fr lì;lp bù;hd zú;zr	382
 推理规则	tuī;fr lǐ;wl guī;hs zé;bo	25
 推理过程	tuī;fr lǐ;wl guò;cz chéng;ek	625
-忒厉害了	tuī;hd lì;hp hai;bk le;vs	297
 推力结构	tuī;fr lì;lp jié;it gòu;mb	76
 推理解谜	tuī;fr lǐ;wl jiě;go mí;aj	414
 推理模型	tuī;fr lǐ;wl mó;mc xíng;ht	13
@@ -1230933,8 +1231270,6 @@ sort: by_weight
 推聋妆哑	tuī;fr lóng;hh zhuāng;dn yǎ;kh	117
 推聋做哑	tuī;fr lóng;hh zuò;rf yǎ;kh	45
 推轮捧毂	tuī;fr lún;cr pěng;fh gǔ;tj	4
-忒绿了吧	tuī;hd lǜ;iv le;vs ba;kv	45
-忒美了吧	tuī;hd měi;dl le;vs ba;kv	50
 腿没伸直	tuǐ;yx méi;uj shēn;rl zhí;fh	4
 推门而进	tuī;fr mén;mv ér;hs jìn;hz	544
 推门而入	tuī;fr mén;mv ér;hs rù;pd	641
@@ -1230949,18 +1231284,14 @@ sort: by_weight
 推捧而升	tuī;fr pěng;fh ér;hs shēng;pc	117
 蜕皮激素	tuì;od pí;vy jī;up sù;qi	279
 蜕皮甾酮	tuì;od pí;vy zāi;vt tóng;ss	189
-忒便宜了	tuī;hd pián;rh yi;bh le;vs	328
 推坡换刃	tuī;fr pō;tv huàn;fg rèn;od	71
 推泼助澜	tuī;fr pō;uv zhù;sl lán;um	144
 推普废粤	tuī;fr pǔ;dl fèi;xd yuè;pv	234
 推气过宫	tuī;fr qì;pv guò;cz gōng;bk	144
-忒浅了吧	tuī;hd qiǎn;uh le;vs ba;kv	50
 推签名档	tuī;fr qiān;gh míng;pk dàng;ms	45
 退钱一事	tuì;xz qián;jh yí;hq shì;hs	76
-忒强了吧	tuī;hd qiáng;gk le;vs ba;kv	4
 推敲字句	tuī;fr qiāo;ws zì;bz jù;bk	162
 推切剥离	tuī;fr qiè;ho bō;vo lí;wd	45
-忒轻了吧	tuī;hd qīng;cv le;vs ba;kv	45
 褪去冬衣	tuì;dx qù;ti dōng;wd yī;wd	52
 褪去浮华	tuì;dx qù;ti fú;up huá;rf	324
 腿屈伸机	tuǐ;yx qū;sg shēn;rl jī;mj	51
@@ -1230977,8 +1231308,6 @@ sort: by_weight
 推人犯规	tuī;fr rén;rd fàn;qv guī;hs	31
 退如山移	tuì;xz rú;nk shān;gs yí;ep	22
 推入深渊	tuī;fr rù;pd shēn;ud yuān;up	432
-忒软了吧	tuī;hd ruǎn;cg le;vs ba;kv	4
-忒弱了吧	tuī;hd ruò;gg le;vs ba;kv	45
 退赛大礼	tuì;xz sài;bb dà;ld lǐ;dv	234
 推三推四	tuī;fr sān;hh tuī;fr sì;sv	9
 推三托四	tuī;fr sān;hh tuō;fp sì;sv	76
@@ -1230996,13 +1231325,11 @@ sort: by_weight
 腿上没劲	tuǐ;yx shàng;sh méi;uj jìn;vl	52
 腿上没力	tuǐ;yx shàng;sh méi;uj lì;lp	52
 推上神坛	tuī;fr shàng;sh shén;dl tán;th	468
-忒少了吧	tuī;hd shǎo;xp le;vs ba;kv	252
 退烧止痛	tuì;xz shāo;qh zhǐ;sh tòng;zs	297
 推射得手	tuī;fr shè;pc de;rl shǒu;fs	19
 推射破门	tuī;fr shè;pc pò;bv mén;mv	644
 推射远角	tuī;fr shè;pc yuǎn;hz jiǎo;gs	441
 腿伸过来	tuǐ;yx shēn;rl guò;cz lái;hj	194
-忒深了吧	tuī;hd shēn;ud le;vs ba;kv	4
 推深做实	tuī;fr shēn;ud zuò;rf shí;bl	45
 退市博元	tuì;xz shì;wj bó;fh yuán;hv	266
 退食从容	tuì;xz shí;rd cóng;rr róng;bk	4
@@ -1231022,10 +1231349,10 @@ sort: by_weight
 退水曲线	tuì;xz shuǐ;ud qū;sh xiàn;ih	45
 退思补过	tuì;xz sī;tx bǔ;ds guò;cz	13
 推送补丁	tuī;fr sòng;dz bǔ;ds dīng;hs	212
-推送调车	tuī;fr sòng;dz diào;ap chē;cs	144
 推送服务	tuī;fr sòng;dz fú;yv wù;wl	493
 推送机制	tuī;fr sòng;dz jī;mj zhì;po	500
 推送内容	tuī;fr sòng;dz nèi;sd róng;bk	684
+推送调车	tuī;fr sòng;dz tiáo;ap chē;cs	144
 推送通知	tuī;fr sòng;dz tōng;vz zhī;pk	179
 推送文章	tuī;fr sòng;dz wén;wc zhāng;wf	706
 推送消息	tuī;fr sòng;dz xiāo;us xi;px	358
@@ -1231034,7 +1231361,6 @@ sort: by_weight
 推算价格	tuī;fr suàn;gc jià;rr gé;mw	76
 退缩不前	tuì;xz suō;ib bù;hd qián;do	16
 推塔节奏	tuī;fr tǎ;tc jié;cs zòu;hl	180
-忒他妈的	tuī;hd tā;rv mā;nv de;pb	99
 推塔能力	tuī;fr tǎ;tc néng;ip lì;lp	266
 推塔速度	tuī;fr tǎ;tc sù;hz dù;xy	6
 推涛作浪	tuī;fr tāo;uh zuò;rp làng;ud	99
@@ -1231043,7 +1231369,6 @@ sort: by_weight
 推特治国	tuī;fr tè;pt zhì;ui guó;sd	360
 退田还湖	tuì;xz tián;ts hái;hz hú;uf	302
 退田还湿	tuì;xz tián;ts hái;hz shī;ul	4
-忒甜了吧	tuī;hd tián;pc le;vs ba;kv	50
 推天抢地	tuī;fr tiān;hl qiǎng;fr dì;tv	45
 退团公演	tuì;xz tuán;sp gōng;bi yǎn;ub	464
 推推挤挤	tuī;fr tuī;fr jǐ;fw jǐ;fw	302
@@ -1231091,13 +1231416,11 @@ sort: by_weight
 推销产品	tuī;fr xiāo;js chǎn;wp pǐn;kk	421
 推销电话	tuī;fr xiāo;js diàn;lv huà;ap	756
 推销费用	tuī;fr xiāo;js fèi;gb yong;ys	10
-忒小了吧	tuī;hd xiǎo;xd le;vs ba;kv	284
 推销人员	tuī;fr xiāo;js rén;rd yuán;kb	657
 推销商品	tuī;fr xiāo;js shāng;wk pǐn;kk	630
 推销自己	tuī;fr xiāo;js zì;pl jǐ;vv	842
 推谢再三	tuī;fr xiè;ap zài;hh sān;hh	4
 推卸责任	tuī;fr xiè;pv zé;qb rèn;rp	1394
-忒新了吧	tuī;hd xīn;wp le;vs ba;kv	45
 推心置腹	tuī;fr xīn;xd zhì;sh fù;yp	509
 腿型不直	tuǐ;yx xíng;ht bù;hd zhí;fh	234
 推行汉法	tuī;fr xíng;rh hàn;uy fǎ;ut	234
@@ -1231161,19 +1231484,15 @@ sort: by_weight
 腿有点粗	tuǐ;yx yǒu;hy diǎn;sq cū;js	468
 腿有点酸	tuǐ;yx yǒu;hy diǎn;sq suān;si	52
 推优入党	tuī;fr yōu;rh rù;pd dǎng;sv	234
-忒有意思	tuī;hd yǒu;hy yì;wx sī;tx	171
 退渔还湖	tuì;xz yú;ug hái;hz hú;uf	243
 退渔还湿	tuì;xz yú;ug hái;hz shī;ul	52
 退渔还水	tuì;xz yú;ug hái;hz shuǐ;ud	52
 颓垣败壁	tuí;eh yuán;th bài;bw bì;st	4
 颓垣断壁	tuí;eh yuán;th duàn;jp bì;st	194
-忒远了吧	tuī;hd yuǎn;hz le;vs ba;kv	130
 退运返修	tuì;xz yùn;hz fǎn;pz xiū;rs	4
 推云童子	tuī;fr yún;hi tóng;wh zǐ;zh	171
-忒窄了吧	tuī;hd zhǎi;bh le;vs ba;kv	4
 腿站麻了	tuǐ;yx zhàn;ws má;xm le;vs	64
 退职人员	tuì;xz zhí;hk rén;rd yuán;kb	522
-忒重了吧	tuī;hd zhòng;ph le;vs ba;kv	4
 推舟于陆	tuī;fr zhōu;vd yú;hs lù;eh	50
 推子卡滞	tuī;fr zi;zh kǎ;sd zhì;uc	64
 退租保洁	tuì;xz zū;es bǎo;rk jié;ut	79
@@ -1231354,7 +1231673,7 @@ sort: by_weight
 脱发植发	tuō;yd fà;vd zhí;mf fā;vd	274
 脱防护服	tuō;yd fáng;ew hù;fd fú;yv	189
 脱非入欧	tuō;yd fēi;ss rù;pd ōu;hg	418
-驼峰调车	tuó;vb fēng;gw diào;ap chē;cs	297
+驼峰调车	tuó;vb fēng;gw tiáo;ap chē;cs	297
 托福词汇	tuō;fp fú;dh cí;av huì;uh	616
 托福答案	tuō;fp fú;dh dá;gk àn;bm	50
 托付给你	tuō;fp fù;rc gěi;ir nǐ;rg	97
@@ -1244247,8 +1244566,8 @@ sort: by_weight
 文景之治	wén;wc jǐng;lx zhī;dd zhì;ui	396
 刎颈自尽	wěn;bo jǐng;vh zì;pl jìn;sd	4
 问就不会	wèn;mk jiù;wh bú;hd huì;ri	270
-温酒调服	wēn;ul jiǔ;us diào;ap fú;yv	310
 温灸疗法	wēn;ul jiǔ;pq liáo;zs fǎ;ut	194
+温酒调服	wēn;ul jiǔ;us tiáo;ap fú;yv	310
 温旧知新	wēn;ul jiù;sl zhī;pk xīn;wp	45
 稳居榜首	wěn;eg jū;sk bǎng;mw shǒu;dl	562
 稳居第二	wěn;eg jū;sk dì;gp èr;hh	472
@@ -1247043,7 +1247362,6 @@ sort: by_weight
 我电脑上	wǒ;pd diàn;lv nǎo;yw shàng;sh	210
 我电瓶车	wǒ;pd diàn;lv píng;dh chē;cs	207
 窝点炸了	wō;bd diǎn;sq zhà;qp le;vs	54
-我调电脑	wǒ;pd diào;ap diàn;lv nǎo;yw	50
 我叼你妈	wǒ;pd diāo;kv nǐ;rg mā;nv	99
 我掉线了	wǒ;pd diào;fs xiàn;ih le;vs	9
 我顶不住	wǒ;pd dǐng;hh bú;hd zhù;rw	374
@@ -1250000,7 +1250318,6 @@ sort: by_weight
 我特娘的	wǒ;pd tè;pt niáng;nd de;pb	202
 我特佩服	wǒ;pd tè;pt pèi;rp fú;yv	243
 我特生气	wǒ;pd tè;pt shēng;pq qì;pv	256
-我忒无聊	wǒ;pd tè;hd wú;hv liáo;hp	4
 我特希望	wǒ;pd tè;pt xī;cj wàng;ww	306
 我特想吃	wǒ;pd tè;pt xiǎng;mx chī;kp	315
 我特想看	wǒ;pd tè;pt xiǎng;mx kàn;pl	266
@@ -1250008,6 +1250325,8 @@ sort: by_weight
 我特想说	wǒ;pd tè;pt xiǎng;mx shuō;ad	297
 我特意的	wǒ;pd tè;pt yì;wx de;pb	243
 我特自豪	wǒ;pd tè;pt zì;pl háo;wd	3
+我忒无聊	wǒ;pd tēi;hd wú;hv liáo;hp	4
+我忒喜欢	wǒ;pd tēi;hd xǐ;tk huan;yg	99
 我滕州的	wǒ;pd téng;yd zhōu;ds de;pb	50
 我提出的	wǒ;pd tí;fl chū;vs de;pb	837
 我踢后卫	wǒ;pd tī;zl hòu;pk wèi;vh	35
@@ -1250026,6 +1250345,7 @@ sort: by_weight
 我天天输	wǒ;pd tiān;hl tiān;hl shū;cr	50
 我田引水	wǒ;pd tián;ts yǐn;gs shuǐ;ud	180
 我调不了	wǒ;pd tiáo;ap bù;hd liǎo;vs	50
+我调电脑	wǒ;pd tiáo;ap diàn;lv nǎo;yw	50
 我听不懂	wǒ;pd tīng;kp bù;hd dǒng;xc	901
 我挺不懂	wǒ;pd tǐng;fp bù;hd dǒng;xc	315
 我听不见	wǒ;pd tīng;kp bú;hd jiàn;sv	132
@@ -1250092,7 +1250412,6 @@ sort: by_weight
 我推荐下	wǒ;pd tuī;fr jiàn;cz xià;hd	603
 我退了啊	wǒ;pd tuì;xz le;vs a;ke	153
 我退群了	wǒ;pd tuì;xz qún;vd le;vs	162
-我忒喜欢	wǒ;pd tuī;hd xǐ;tk huan;yg	99
 我退休了	wǒ;pd tuì;xz xiū;rm le;vs	22
 我拖不住	wǒ;pd tuō;fp bú;hd zhù;rw	4
 斡脱制度	wò;fr tuō;yd zhì;po dù;xy	76
@@ -1252597,6 +1252916,7 @@ sort: by_weight
 物电学院	wù;pb diàn;lv xué;dz yuàn;eb	279
 污点艺人	wū;uh diǎn;sq yì;cv rén;rd	284
 污点证人	wū;uh diǎn;sq zhèng;ah rén;rd	119
+无调中转	wú;hv diào;ap zhōng;ks zhuǎn;ch	266
 无定风波	wú;hv dìng;br fēng;pc bō;uv	45
 屋顶风机	wū;st dǐng;hh fēng;pc jī;mj	144
 屋顶花园	wū;st dǐng;hh huā;cv yuán;sv	135
@@ -1253441,8 +1253761,8 @@ sort: by_weight
 务工专列	wù;wl gōng;hh zhuān;hd liè;ho	76
 蜈蚣追风	wú;ok gōng;ob zhuī;pz fēng;pc	90
 污垢沉积	wū;uh gòu;tp chén;ud jī;ek	220
-无钩调漂	wú;hv gōu;jb diào;ap piāo;us	36
 无垢少女	wú;hv gòu;tp shào;xp nǚ;nh	270
+无钩调漂	wú;hv gōu;jb tiáo;ap piāo;us	36
 污垢系数	wū;uh gòu;tp xì;pi shù;jw	45
 五谷不登	wǔ;hh gǔ;bk bù;hd dēng;vh	130
 五谷不分	wǔ;hh gǔ;bk bù;hd fēn;bo	163
@@ -1257348,7 +1257668,6 @@ sort: by_weight
 五条禁令	wǔ;hh tiáo;wm jìn;mx lìng;rd	356
 五条老师	wǔ;hh tiáo;wm lǎo;tv shī;sh	45
 五条人命	wǔ;hh tiáo;wm rén;rd mìng;rs	13
-无调中转	wú;hv tiáo;ap zhōng;ks zhuǎn;ch	266
 乌铁中院	wū;ph tiě;jp zhōng;ks yuàn;eb	45
 武铁中院	wǔ;hd tiě;jp zhōng;ks yuàn;eb	38
 误听谗言	wù;ak tīng;kp chán;ag yán;ak	52
@@ -1265858,7 +1266177,6 @@ sort: by_weight
 现场导师	xiàn;ws chǎng;tv dǎo;vc shī;sh	288
 献唱电影	xiàn;fl chàng;kl diàn;lv yǐng;lp	382
 现场调查	xiàn;ws chǎng;tv diào;ap chá;mh	166
-现场调研	xiàn;ws chǎng;tv diào;ap yán;bh	78
 现场订车	xiàn;ws chǎng;tv dìng;ah chē;cs	590
 现场督察	xiàn;ws chǎng;tv dū;sl chá;bx	490
 现场督查	xiàn;ws chǎng;tv dū;sl chá;mh	323
@@ -1266004,6 +1266322,8 @@ sort: by_weight
 现场体验	xiàn;ws chǎng;tv tǐ;rm yàn;vr	864
 现场条件	xiàn;ws chǎng;tv tiáo;wm jiàn;rp	28
 现场调解	xiàn;ws chǎng;tv tiáo;ap jiě;go	13
+现场调研	xiàn;ws chǎng;tv tiáo;ap yán;bh	78
+现场调音	xiàn;ws chǎng;tv tiáo;ap yīn;wl	50
 现场听漏	xiàn;ws chǎng;tv tīng;kp lòu;us	37
 现场投票	xiàn;ws chǎng;tv tóu;fj piào;sx	828
 现场图集	xiàn;ws chǎng;tv tú;sd jí;rm	266
@@ -1266407,9 +1266727,9 @@ sort: by_weight
 咸的食物	xián;hd de;pb shí;rd wù;pb	670
 陷得太深	xiàn;eg dé;rl tài;ld shēn;ud	91
 显得特别	xiǎn;lh de;rl tè;pt bié;ko	1212
+陷得忒深	xiàn;eg dé;rl tēi;hd shēn;ud	45
 显得腿长	xiǎn;lh de;rl tuǐ;yx cháng;pd	57
 显得腿短	xiǎn;lh de;rl tuǐ;yx duǎn;ph	63
-陷得忒深	xiàn;eg dé;rl tuī;hd shēn;ud	45
 显得稳重	xiǎn;lh de;rl wěn;eg zhòng;ph	35
 先得我心	xiān;pv dé;rl wǒ;pd xīn;xd	3
 闲得无聊	xián;mm de;rl wú;hv liáo;hp	506
@@ -1272902,7 +1273222,6 @@ sort: by_weight
 像素尺寸	xiàng;rg sù;qi chǐ;sd cùn;cd	644
 香酥蛋挞	xiāng;el sū;se dàn;vo tà;fl	99
 像素电极	xiàng;rg sù;qi diàn;lv jí;mp	96
-香苏调胃	xiāng;el sū;cd diào;ap wèi;ty	45
 像素风格	xiàng;rg sù;qi fēng;pc gé;mw	621
 橡塑海绵	xiàng;mg sù;dt hǎi;up mián;ip	76
 橡塑行业	xiàng;mg sù;dt háng;rh yè;sh	76
@@ -1272920,6 +1273239,7 @@ sort: by_weight
 香酥苹果	xiāng;el sū;se píng;cf guǒ;lm	248
 香酥山药	xiāng;el sū;se shān;gs yào;cd	220
 橡塑设备	xiàng;mg sù;dt shè;aj bèi;wt	153
+香苏调胃	xiāng;el sū;cd tiáo;ap wèi;ty	45
 乡苏维埃	xiāng;vp sū;cd wéi;ir āi;ti	405
 像素响应	xiàng;rg sù;qi xiǎng;kp yìng;xh	96
 香酥鸭腿	xiāng;el sū;se yā;ln tuǐ;yx	212
@@ -1294037,6 +1294357,7 @@ sort: by_weight
 迅速传播	xùn;vz sù;hz chuán;rh bō;fp	207
 迅速蹿红	xùn;vz sù;hz cuān;zb hóng;ih	662
 迅速打开	xùn;vz sù;hz dǎ;fh kāi;hc	716
+迅速调整	xùn;vz sù;hz diào;ap zhěng;hh	323
 迅速恶化	xùn;vz sù;hz è;hx huà;rp	264
 迅速发展	xùn;vz sù;hz fā;vd zhǎn;sd	1670
 迅速反弹	xùn;vz sù;hz fǎn;py tán;gd	129
@@ -1294068,7 +1294389,6 @@ sort: by_weight
 迅速收款	xùn;vz sù;hz shōu;vw kuǎn;tg	45
 迅速提高	xùn;vz sù;hz tí;fl gāo;wk	891
 迅速提升	xùn;vz sù;hz tí;fl shēng;pc	873
-迅速调整	xùn;vz sù;hz tiáo;ap zhěng;hh	323
 迅速推进	xùn;vz sù;hz tuī;fr jìn;hz	616
 迅速完成	xùn;vz sù;hz wán;bv chéng;hd	236
 迅速下滑	xùn;vz sù;hz xià;hd huá;us	598
@@ -1307570,7 +1307890,6 @@ sort: by_weight
 异地贷款	yì;vc dì;tv dài;rb kuǎn;tg	185
 一地蛋壳	yí;hq dì;tv dàn;vo ké;tj	50
 异地登录	yì;vc dì;tv dēng;vh lù;vu	85
-异地调车	yì;vc dì;tv diào;ap chē;cs	91
 易地而处	yì;lp dì;tv ér;hs chǔ;wd	50
 异地而处	yì;vc dì;tv ér;hs chù;wd	45
 移地发育	yí;ep dì;tv fā;vd yù;wy	4
@@ -1307617,6 +1307936,7 @@ sort: by_weight
 一滴水珠	yì;hq dī;uw shuǐ;ud zhū;wp	400
 一地碎片	yí;hq dì;tv suì;bw piàn;pv	35
 异地他乡	yì;vc dì;tv tā;rv xiāng;vp	57
+异地调车	yì;vc dì;tv tiáo;ap chē;cs	91
 异地通办	yì;vc dì;tv tōng;vz bàn;ld	45
 以地为床	yǐ;vr dì;tv wéi;dd chuáng;xm	6
 一滴污水	yì;hq dī;uw wū;uh shuǐ;ud	364
@@ -1324306,7 +1324626,6 @@ sort: by_weight
 银汞充填	yín;jx gǒng;hu chōng;wv tián;tf	180
 因公出差	yīn;sl gōng;bi chū;vs chāi;dh	28
 因公出国	yīn;sl gōng;bi chū;vs guó;sd	644
-银汞调缸	yín;jx gǒng;hu diào;ap gāng;ph	45
 因公负伤	yīn;sl gōng;bi fù;gb shāng;rp	25
 因工负伤	yīn;sl gōng;hh fù;gb shāng;rp	22
 银汞合金	yín;jx gǒng;hu hé;rk jīn;jh	97
@@ -1324316,6 +1324635,7 @@ sort: by_weight
 因工受伤	yīn;sl gōng;hh shòu;py shāng;rp	308
 因工死亡	yīn;sl gōng;hh sǐ;hv wáng;wv	544
 因公死亡	yīn;sl gōng;bi sǐ;hv wáng;wv	312
+银汞调缸	yín;jx gǒng;hu tiáo;ap gāng;ph	45
 因公牺牲	yīn;sl gōng;bi xī;ps shēng;pp	711
 因公殉职	yīn;sl gōng;bi xùn;hb zhí;hk	63
 引弓欲射	yǐn;gs gōng;gv yù;bg shè;pc	144
@@ -1339478,7 +1339798,6 @@ sort: by_weight
 玉雕工艺	yù;wd diāo;pr gōng;hh yì;cv	400
 玉雕名家	yù;wd diāo;pr míng;pk jiā;bd	306
 语调模式	yǔ;ah diào;ap mó;mc shì;hd	202
-预调微调	yù;vh diào;ap wēi;rg tiáo;ap	590
 玉雕文化	yù;wd diāo;pr wén;wc huà;rp	279
 玉雕艺术	yù;wd diāo;pr yì;cv shù;md	504
 玉雕作品	yù;wd diāo;pr zuò;rp pǐn;kk	572
@@ -1341882,6 +1342201,7 @@ sort: by_weight
 与天争锋	yǔ;hh tiān;hl zhēng;gs fēng;jw	50
 御天之剑	yù;rp tiān;hl zhī;dd jiàn;ro	13
 鱼跳龙门	yú;gh tiào;zp lóng;hd mén;mv	608
+预调微调	yù;vh tiáo;ap wēi;rg tiáo;ap	590
 雨条烟叶	yǔ;yd tiáo;wm yān;qs yè;kf	45
 玉铁铁路	yù;wd tiě;jp tiě;jp lù;zw	153
 雨停风在	yǔ;yd tíng;rw fēng;pc zài;ht	4
@@ -1356705,12 +1357025,10 @@ sort: by_weight
 账号等级	zhàng;bp hào;kv děng;gc jí;ip	382
 账号掉线	zhàng;bp hào;kv diào;fs xiàn;ih	103
 账号封锁	zhàng;bp hào;kv fēng;tc suǒ;js	243
-账号封锁	zhàng;bp hào;kv fēng;tc suǒ;js	42
 账号管理	zhàng;bp hào;kv guǎn;gh lǐ;wl	603
 账号类型	zhàng;bp hào;kv lèi;jl xíng;ht	333
 账号密码	zhàng;bp hào;kv mì;bg mǎ;bv	1476
 账号请求	zhàng;bp hào;kv qǐng;aq qiú;hd	153
-账号请求	zhàng;bp hào;kv qǐng;aq qiú;hd	4
 账号设置	zhàng;bp hào;kv shè;aj zhì;sh	616
 账号信息	zhàng;bp hào;kv xìn;ra xī;px	765
 账号异常	zhàng;bp hào;kv yì;vc cháng;sj	531
@@ -1382971,10 +1383289,10 @@ sort: by_weight
 重要谋士	zhòng;ph yào;sn móu;ac shì;th	31
 重要目标	zhòng;ph yào;sn mù;lh biāo;mh	314
 中药难喝	zhōng;ks yào;cd nán;yr hē;kl	99
-中药内调	zhōng;ks yào;cd nèi;sd diào;ap	3
 中药内服	zhōng;ks yào;cd nèi;sd fú;yv	558
 中腰内裤	zhōng;ks yāo;ys nèi;sd kù;dx	45
 重要内容	zhòng;ph yào;sn nèi;sd róng;bk	1382
+中药内调	zhōng;ks yào;cd nèi;sd tiáo;ap	3
 重要纽带	zhòng;ph yào;sn niǔ;iv dài;cj	57
 中药泡脚	zhōng;ks yào;cd pào;ub jiǎo;yt	554
 中药炮制	zhōng;ks yào;cd páo;qb zhì;po	482
@@ -1389756,7 +1390074,6 @@ sort: by_weight
 专业的事	zhuān;hd yè;sh de;pb shì;hs	909
 专业等级	zhuān;hd yè;sh děng;gc jí;ip	387
 专业第一	zhuān;hd yè;sh dì;gp yī;hq	801
-专业调车	zhuān;hd yè;sh diào;ap chē;cs	45
 专业督导	zhuān;hd yè;sh dū;sl dǎo;vc	315
 专业度高	zhuān;hd yè;sh dù;xy gāo;wk	129
 专业对口	zhuān;hd yè;sh duì;yc kǒu;kh	2138
@@ -1389919,6 +1390236,7 @@ sort: by_weight
 专业所长	zhuān;hd yè;sh suǒ;pp zhǎng;pd	360
 专业特长	zhuān;hd yè;sh tè;pt cháng;pd	179
 专业提供	zhuān;hd yè;sh tí;fl gōng;rc	734
+专业调车	zhuān;hd yè;sh tiáo;ap chē;cs	45
 专业调剂	zhuān;hd yè;sh tiáo;ap jì;wo	141
 专业调解	zhuān;hd yè;sh tiáo;ap jiě;go	387
 专业调配	zhuān;hd yè;sh tiáo;ap pèi;sv	338
@@ -1392386,7 +1392704,6 @@ sort: by_weight
 自动登录	zì;pl dòng;hl dēng;vh lù;vu	91
 自动电话	zì;pl dòng;hl diàn;lv huà;ap	423
 自动点胶	zì;pl dòng;hl diǎn;sq jiāo;yw	234
-自动调零	zì;pl dòng;hl diào;ap líng;yd	76
 自动定相	zì;pl dòng;hl dìng;br xiāng;ml	45
 自动定心	zì;pl dòng;hl dìng;br xīn;xd	153
 自动断电	zì;pl dòng;hl duàn;jp diàn;lv	760
@@ -1392618,6 +1392935,7 @@ sort: by_weight
 自动添加	zì;pl dòng;hl tiān;uh jiā;lk	684
 自动调焦	zì;pl dòng;hl tiáo;ap jiāo;rq	3
 自动调节	zì;pl dòng;hl tiáo;ap jié;cs	1287
+自动调零	zì;pl dòng;hl tiáo;ap líng;yd	76
 自动调频	zì;pl dòng;hl tiáo;ap pín;sh	261
 自动调平	zì;pl dòng;hl tiáo;ap píng;hf	274
 自动调温	zì;pl dòng;hl tiáo;ap wēn;ul	38
@@ -1407866,7 +1408184,6 @@ sort: by_weight
 卜朗克常数	bo;sd lǎng;dy kè;fv cháng;sj shù;jw	10
 勃朗宁机枪	bó;fl lǎng;dy níng;bs jī;mj qiāng;mr	10
 玻璃长绿斑	bō;wv li;ww cháng;pd lǜ;iv bān;ww	10
-玻璃调合板	bō;wv li;ww diào;ap hé;rk bǎn;mp	10
 波粒二重性	bō;uv lì;jw èr;hh chóng;ph xìng;xp	10
 波粒二象性	bō;uv lì;jw èr;hh xiàng;gd xìng;xp	12
 波利尼西亚	bō;uv lì;eo ní;sv xī;sh yà;hh	10
@@ -1407874,6 +1408191,7 @@ sort: by_weight
 玻璃陶瓷冠	bō;wv li;ww táo;eb cí;dd guān;dc	10
 玻璃体混浊	bō;wv li;ww tǐ;rm hùn;ul zhuó;uo	10
 玻璃体积血	bō;wv li;ww tǐ;rm jī;ek xuè;ph	10
+玻璃调合板	bō;wv li;ww tiáo;ap hé;rk bǎn;mp	10
 玻利维亚国	bō;wv lì;eo wéi;ir yà;hh guó;sd	10
 伯理玺天德	bó;rp lǐ;wl xǐ;gd tiān;hl dé;rf	10
 玻璃纤维拍	bō;wv lí;ww xiān;ip wéi;ir pāi;fp	10
@@ -1417374,12 +1417692,10 @@ sort: by_weight
 貂蝉和吕布	diāo;po chán;od hé;ek lǚ;kk bù;hj	10
 雕虫非小技	diāo;pr chóng;od fēi;ss xiǎo;xd jì;ff	10
 吊带的设计	diào;kj dài;cj de;pb shè;aj jì;af	10
-调倒是调过	diào;ap dào;rh shì;lr diào;ap guò;cz	10
 钓点的选择	diào;jb diǎn;sq de;pb xuǎn;pz zé;fy	10
 吊顶的设计	diào;kj dǐng;hh de;pb shè;aj jì;af	10
 调度场算法	diào;ap dù;xy chǎng;tv suàn;gc fǎ;ut	10
 调虎离山计	diào;ap hǔ;sj lí;wd shān;gs jì;af	10
-调疾饮食辨	diào;ap jí;zl yǐn;sg shí;rd biàn;wd	10
 刁家坝水库	diāo;vh jiā;bd bà;tb shuǐ;ud kù;xc	10
 凋零的牡丹	diāo;dp líng;yd de;pb mǔ;pt dān;ph	10
 凋零的岁月	diāo;dp líng;yd de;pb suì;gd yuè;yh	10
@@ -1417389,8 +1417705,6 @@ sort: by_weight
 雕牌洗洁精	diāo;pr pái;pp xǐ;up jié;ut jīng;jq	10
 雕牌洗手液	diāo;pr pái;pp xǐ;up shǒu;fs yè;uw	10
 雕牌洗衣液	diāo;pr pái;pp xǐ;up yī;wd yè;uw	10
-调脾清毒饮	diào;ap pí;yp qīng;uq dú;qd yǐn;sg	10
-调荣活络饮	diào;ap róng;cm huó;up luò;iw yǐn;sg	10
 钓上来的鱼	diào;jb shàng;sh lái;hj de;pb yú;gh	10
 吊水洞煤矿	diào;kj shuǐ;ud dòng;us méi;qc kuàng;bx	10
 屌丝的春天	diǎo;sj sī;ih de;pb chūn;hl tiān;hl	10
@@ -1427357,7 +1427671,6 @@ sort: by_weight
 硅化构造岩	guī;bt huà;rp gòu;mb zào;pz yán;gb	10
 规划和管理	guī;hs huà;ho hé;ek guǎn;gh lǐ;wl	10
 规划和建设	guī;hs huà;ho hé;ek jiàn;vd shè;aj	10
-规划和建设	guī;hs huà;ho hé;ek jiàn;vd shè;aj	10
 规划和目标	guī;hs huà;ho hé;ek mù;lh biāo;mh	10
 规划和设计	guī;hs huà;ho hé;ek shè;aj jì;af	10
 归化和异化	guī;sx huà;rp hé;ek yì;vc huà;rp	10
@@ -1427368,7 +1427681,6 @@ sort: by_weight
 贵花田光司	guì;kb huā;cv tián;ts guāng;sv sī;vk	10
 桂花条头糕	guì;mt huā;cv tiáo;wm tóu;dl gāo;jd	10
 规划与建设	guī;hs huà;ho yǔ;hh jiàn;vd shè;aj	10
-规划与设计	guī;hs huà;ho yǔ;hh shè;aj jì;af	10
 规划与设计	guī;hs huà;ho yǔ;hh shè;aj jì;af	10
 归化与异化	guī;sx huà;rp yǔ;hh yì;vc huà;rp	10
 归化运动员	guī;sx huà;rp yùn;hz dòng;hl yuán;kb	10
@@ -1427399,7 +1427711,6 @@ sort: by_weight
 规律的睡眠	guī;hs lǜ;rv de;pb shuì;lp mián;lv	10
 规律的饮食	guī;hs lǜ;rv de;pb yǐn;sg shí;rd	10
 规律的运动	guī;hs lǜ;rv de;pb yùn;hz dòng;hl	10
-规律的作息	guī;hs lǜ;rv de;pb zuò;rp xī;px	10
 规律的作息	guī;hs lǜ;rv de;pb zuò;rp xī;px	10
 鬼马砵砵车	guǐ;pi mǎ;vh bō;bm bō;bm chē;cs	10
 鬼马黄巴士	guǐ;pi mǎ;vh huáng;cb bā;vv shì;th	10
@@ -1429208,7 +1429519,6 @@ sort: by_weight
 合痕不变量	hé;rk hén;zd bú;hd biàn;wy liàng;lh	10
 合痕不变式	hé;rk hén;zd bú;hd biàn;wy shì;hd	10
 褐红背岩鹨	hè;dl hóng;ih bèi;sy yán;gb liù;vn	10
-河湖管理处	hé;uh hú;uf guǎn;gh lǐ;wl chù;wd	10
 河湖管理处	hé;uh hú;uf guǎn;gh lǐ;wl chù;wd	10
 和呼和浩特	hé;ek hū;kp hé;ek hào;up tè;pt	10
 合乎经济原	hé;rk hū;ps jīng;iv jì;uw yuán;hx	10
@@ -1440924,7 +1441234,6 @@ sort: by_weight
 课业负担重	kè;al yè;sh fù;gb dān;fl zhòng;ph	10
 可一不可再	kě;hs yī;hq bù;hd kě;hs zài;hh	10
 刻意的安排	kè;wo yì;wx de;pb ān;bn pái;fs	10
-可以调素琴	kě;hs yǐ;vr diào;ap sù;qi qín;wv	10
 可移动磁盘	kě;hs yí;ep dòng;hl cí;bd pán;vh	10
 可移动媒体	kě;hs yí;ep dòng;hl méi;nc tǐ;rm	10
 可移动设备	kě;hs yí;ep dòng;hl shè;aj bèi;wt	10
@@ -1440942,6 +1441251,7 @@ sort: by_weight
 可以收藏哦	kě;hs yǐ;vr shōu;vw cáng;cd ó;kp	10
 可以说说吗	kě;hs yǐ;vr shuō;ad shuō;ad ma;kv	10
 可以算的上	kě;hs yǐ;vr suàn;gc de;pb shàng;sh	10
+可以调素琴	kě;hs yǐ;vr tiáo;ap sù;qi qín;wv	10
 可以投稿的	kě;hs yǐ;vr tóu;fj gǎo;ew de;pb	10
 可以慰风尘	kě;hs yǐ;vr wèi;sx fēng;pc chén;xt	10
 可以为师矣	kě;hs yǐ;vr wèi;dd shī;sh yǐ;il	10
@@ -1447778,7 +1448088,7 @@ sort: by_weight
 民族主义党	mín;vv zú;wp zhǔ;wt yì;dc dǎng;sv	10
 民族主义者	mín;vv zú;wp zhǔ;wt yì;dc zhě;tl	10
 命案十三宗	mìng;rs àn;bm shí;fs sān;hh zōng;bx	10
-明暗五调子	míng;ly àn;lw wǔ;hh diào;ap zi;zh	10
+明暗五调子	míng;ly àn;lw wǔ;hh diào;ap zǐ;zh	10
 明暗造型法	míng;ly àn;lw zào;pz xíng;ht fǎ;ut	10
 明摆着的事	míng;ly bǎi;fs zhe;dl de;pb shì;hs	10
 明报出版社	míng;ly bào;fv chū;vs bǎn;pp shè;dt	10
@@ -1451205,7 +1451515,6 @@ sort: by_weight
 碰都不能碰	pèng;bd dōu;te bù;hd néng;ip pèng;bd	10
 鹏飞九万里	péng;yn fēi;vd jiǔ;pv wàn;hp lǐ;lt	10
 澎湖北甲宫	péng;ut hú;uf běi;sp jiǎ;ls gōng;bk	10
-棚户区改造	péng;my hù;ds qū;hv gǎi;vw zào;pz	10
 棚户区改造	péng;my hù;ds qū;hv gǎi;vw zào;pz	10
 彭加莱代数	péng;tp jiā;lk lái;cd dài;rh shù;jw	12
 彭家山战斗	péng;tp jiā;bd shān;gs zhàn;sh dòu;df	10
@@ -1460962,7 +1461271,6 @@ sort: by_weight
 实干再冲锋	shí;bl gàn;hf zài;hh chōng;dk fēng;jw	10
 实干者实惠	shí;bl gàn;hf zhě;tl shí;bl huì;hx	10
 石膏打磨机	shí;bk gāo;wy dǎ;fh mó;xb jī;mj	10
-石膏调切刀	shí;bk gāo;wy diào;ap qiē;ho dāo;oo	10
 石膏各六两	shí;bk gāo;wy gè;wk liù;wb liǎng;hd	10
 石膏几何体	shí;bk gāo;wy jǐ;jv hé;rh tǐ;rm	10
 市高级中学	shì;wj gāo;wk jí;ip zhōng;ks xué;dz	10
@@ -1460970,6 +1461278,7 @@ sort: by_weight
 式高射机枪	shì;hd gāo;wk shè;pc jī;mj qiāng;mr	10
 石膏十二枚	shí;bk gāo;wy shí;fs èr;hh méi;mw	10
 市高速公路	shì;wj gāo;wk sù;hz gōng;bi lù;zw	10
+石膏调切刀	shí;bk gāo;wy tiáo;ap qiē;ho dāo;oo	10
 石膏震荡机	shí;bk gāo;wy zhèn;yd dàng;cu jī;mj	10
 史高治叔叔	shǐ;kd gāo;wk zhì;ui shū;sy shu;sy	10
 诗歌爱好者	shī;at gē;hg ài;py hào;nz zhě;tl	10
@@ -1461616,7 +1461925,6 @@ sort: by_weight
 适量的水分	shì;pz liàng;lh de;pb shuǐ;ud fèn;bo	10
 适量的温水	shì;pz liàng;lh de;pb wēn;ul shuǐ;ud	10
 适量的香油	shì;pz liàng;lh de;pb xiāng;el yóu;us	10
-适量的运动	shì;pz liàng;lh de;pb yùn;hz dòng;hl	10
 适量的运动	shì;pz liàng;lh de;pb yùn;hz dòng;hl	10
 适量的脂肪	shì;pz liàng;lh de;pb zhī;yp fáng;yw	10
 矢量发动机	shǐ;pl liàng;lh fā;vd dòng;hl jī;mj	10
@@ -1467800,19 +1468108,31 @@ sort: by_weight
 天助自助者	tiān;hl zhù;sl zì;pl zhù;sl zhě;tl	10
 天字第一号	tiān;hl zì;bz dì;gp yī;hq hào;kv	10
 天子坐明堂	tiān;hl zǐ;zh zuò;rt míng;ly táng;st	10
+调保温时间	tiáo;ap bǎo;rk wēn;ul shí;lc jiān;ml	10
 挑出合适的	tiāo;fp chū;vs hé;rk shì;pz de;pb	10
 跳出五行外	tiào;zp chū;vs wǔ;hh xíng;rh wài;ps	10
+调存储深度	tiáo;ap cún;hz chǔ;ra shēn;ud dù;xy	10
+调大灯高度	tiáo;ap dà;ld dēng;qh gāo;wk dù;xy	10
 跳到另一个	tiào;zp dào;ho lìng;kl yí;hq gè;rs	10
+调倒是调过	tiáo;ap dào;rh shì;lr tiáo;ap guò;cz	10
 跳倒是跳过	tiào;zp dào;rh shì;lr tiào;zp guò;cz	10
 跳得很好啊	tiào;zp de;rl hěn;rx hǎo;nz a;ke	10
 跳得很好吧	tiào;zp de;rl hěn;rx hǎo;nz ba;kv	10
 条凳座谈会	tiáo;wm dèng;vj zuò;xt tán;aq huì;ri	10
 挑逗的眼神	tiǎo;fp dòu;hz de;pb yǎn;lx shén;dl	10
 条顿堡森林	tiáo;wm dùn;hh bǎo;rt sēn;mm lín;mm	10
+调反应温度	tiáo;ap fǎn;py yìng;xh wēn;ul dù;xy	10
+调感光度值	tiáo;ap gǎn;hx guāng;sv dù;xy zhí;rf	10
+调钢水温度	tiáo;ap gāng;js shuǐ;ud wēn;ul dù;xy	10
 跳高运动员	tiào;zp gāo;wk yùn;hz dòng;hl yuán;kb	10
+调固化时间	tiáo;ap gù;sk huà;rp shí;lc jiān;ml	10
+调固化温度	tiáo;ap gù;sk huà;rp wēn;ul dù;xy	10
+调焊枪角度	tiáo;ap hàn;ql qiāng;mr jiǎo;gs dù;xy	10
 调好的料汁	tiáo;ap hǎo;nz de;pb liào;jd zhī;uf	10
 调和优函数	tiáo;ap hé;ek yōu;rh hán;vs shù;jw	10
 跳火山的人	tiào;zp huǒ;qr shān;gs de;pb rén;rd	10
+调机床原点	tiáo;ap jī;mj chuáng;xm yuán;hx diǎn;sq	10
+调疾饮食辨	tiáo;ap jí;zl yǐn;sg shí;rd biàn;wd	10
 条件反射般	tiáo;wm jiàn;rp fǎn;py shè;pc bān;vj	10
 跳涧虎陈达	tiào;zp jiàn;um hǔ;sj chén;eh dá;lz	10
 条件性事件	tiáo;wm jiàn;rp xìng;xp shì;hs jiàn;rp	10
@@ -1467820,6 +1468140,7 @@ sort: by_weight
 条件允许时	tiáo;wm jiàn;rp yǔn;iv xǔ;ap shí;lc	10
 调解过程中	tiáo;ap jiě;go guò;cz chéng;ek zhōng;ks	10
 调节和控制	tiáo;ap jié;cs hé;ek kòng;fb zhì;po	10
+调解码参数	tiáo;ap jiě;go mǎ;bv cān;ip shù;jw	10
 调解委员会	tiáo;ap jiě;go wěi;en yuán;kb huì;ri	10
 调解协议书	tiáo;ap jiě;go xié;fl yì;ad shū;vd	10
 调解心理学	tiáo;ap jiě;go xīn;xd lǐ;wl xué;dz	10
@@ -1467827,35 +1468148,60 @@ sort: by_weight
 调经化瘀丸	tiáo;ap jīng;iv huà;rp yū;zd wán;pd	10
 调经活血片	tiáo;ap jīng;iv huó;up xuè;ph piàn;pv	10
 调经健胃丸	tiáo;ap jīng;iv jiàn;rv wèi;ty wán;pd	10
+调镜头焦距	tiáo;ap jìng;jw tóu;dl jiāo;rq jù;zh	10
 调侃归调侃	tiáo;ap kǎn;rk guī;sx tiáo;ap kǎn;rk	10
+调控制周期	tiáo;ap kòng;fb zhì;po zhōu;pk qī;cy	10
 条款和条件	tiáo;wm kuǎn;tg hé;ek tiáo;wm jiàn;rp	10
 条款及条件	tiáo;wm kuǎn;tg jí;pd tiáo;wm jiàn;rp	10
 条款及细则	tiáo;wm kuǎn;tg jí;pd xì;it zé;bo	10
 条款与条件	tiáo;wm kuǎn;tg yǔ;hh tiáo;wm jiàn;rp	10
 跳了一支舞	tiào;zp le;vs yì;hq zhī;fy wǔ;ps	10
+调冷冻水量	tiáo;ap lěng;dr dòng;dh shuǐ;ud liàng;lh	10
+调冷凝温度	tiáo;ap lěng;dr níng;dp wēn;ul dù;xy	10
+调冷凝压力	tiáo;ap lěng;dr níng;dp yā;hd lì;lp	10
+调冷却水量	tiáo;ap lěng;dr què;tv shuǐ;ud liàng;lh	10
+调冷却速度	tiáo;ap lěng;dr què;tv sù;hz dù;xy	10
 调理性粘连	tiáo;ap lǐ;wl xìng;xp zhān;js lián;cz	10
+调连铸拉速	tiáo;ap lián;cz zhù;jh lā;fw sù;hz	10
 条目的大小	tiáo;wm mù;lh dì;pb dà;ld xiǎo;xd	10
+调喷淋水量	tiáo;ap pēn;kf lín;um shuǐ;ud liàng;lh	10
+调脾清毒饮	tiáo;ap pí;yp qīng;uq dú;qd yǐn;sg	10
 调皮又灵敏	tiáo;ap pí;vy yòu;yd líng;xq mǐn;pw	10
+调启动电压	tiáo;ap qǐ;dk dòng;hl diàn;lv yā;hd	10
 挑起了大梁	tiāo;fp qǐ;tv le;vs dà;ld liáng;um	10
 跳棋类游戏	tiào;zp qí;mc lèi;jl yóu;uw xì;yh	10
 条鳍鱼总纲	tiáo;wm qí;gt yú;gh zǒng;dx gāng;is	10
 调琴啜茗图	tiáo;ap qín;wv chuò;ky míng;ck tú;sd	10
+调燃气压力	tiáo;ap rán;qp qì;pv yā;hd lì;lp	10
+调燃油压力	tiáo;ap rán;qp yóu;us yā;hd lì;lp	10
+调热输入量	tiáo;ap rè;fq shū;cr rù;pd liàng;lh	10
+调荣活络饮	tiáo;ap róng;cm huó;up luò;iw yǐn;sg	10
+调溶液浓度	tiáo;ap róng;ub yè;uw nóng;ud dù;xy	10
 调入少许盐	tiáo;ap rù;pd shǎo;xp xǔ;ap yán;th	10
 挑软柿子捏	tiāo;fp ruǎn;cg shì;mw zi;zh niē;fl	10
+调生成长度	tiáo;ap shēng;pq chéng;hd cháng;pd dù;xy	10
 挑食的孩子	tiāo;fp shí;rd de;pb hái;zw zi;zh	10
 调试和测试	tiáo;ap shì;ah hé;ek cè;ub shì;ah	10
 调试和维护	tiáo;ap shì;ah hé;ek wéi;ir hù;fd	10
+调损失权重	tiáo;ap sǔn;fk shī;pd quán;my zhòng;ph	10
+调塔顶压力	tiáo;ap tǎ;tc dǐng;hh yā;hd lì;lp	10
+调塔釜温度	tiáo;ap tǎ;tc fǔ;bh wēn;ul dù;xy	10
 挑剔的目光	tiāo;fp ti;lo de;pb mù;lh guāng;sv	10
 挑剔的味蕾	tiāo;fp ti;lo de;pb wèi;kh lěi;ct	10
 挑剔的眼光	tiāo;fp ti;lo de;pb yǎn;lx guāng;sv	10
 条条大路通	tiáo;wm tiáo;wm dà;ld lù;zw tōng;vz	10
 迢迢牵牛星	tiáo;oz tiáo;oz qiān;ls niú;ps xīng;lq	10
+调通带宽度	tiáo;ap tōng;vz dài;cj kuān;bv dù;xy	10
+调瞳孔距离	tiáo;ap tóng;lw kǒng;zv jù;zh lí;wd	10
+调通信速率	tiáo;ap tōng;vz xìn;ra sù;hz lǜ;wf	10
+调推理参数	tiáo;ap tuī;fr lǐ;wl cān;ip shù;jw	10
 调味面制品	tiáo;ap wèi;kh miàn;hh zhì;po pǐn;kk	10
 条纹的衬衫	tiáo;wm wén;iw de;pb chèn;dc shān;dp	10
 条纹的设计	tiáo;wm wén;iw de;pb shè;aj jì;af	10
 条纹二须鲃	tiáo;wm wén;iw èr;hh xū;ph bā;gv	10
 条纹鸡笼鲳	tiáo;wm wén;iw jī;yn lóng;gd chāng;gl	10
 条纹裸鱼丹	tiáo;wm wén;iw luǒ;dl yú;gh dān;ph	10
+调稳态误差	tiáo;ap wěn;eg tài;lx wù;ak chā;dh	10
 条纹原海豚	tiáo;wm wén;iw yuán;hx hǎi;up tún;yh	10
 条纹长斑岩	tiáo;wm wén;iw zhǎng;pd bān;ww yán;gb	10
 条纹状苔藓	tiáo;wm wén;iw zhuàng;dl tái;ck xiǎn;cs	10
@@ -1467874,6 +1468220,7 @@ sort: by_weight
 调谐放大器	tiáo;ap xié;ah fàng;ww dà;ld qì;kk	10
 条修正议案	tiáo;wm xiū;rs zhèng;hh yì;ad àn;bm	10
 挑选型抽检	tiāo;fp xuǎn;pz xíng;ht chōu;fs jiǎn;mr	10
+调学习步长	tiáo;ap xué;dz xí;vh bù;sp cháng;pd	10
 条叶弓翅芹	tiáo;wm yè;kf gōng;gv chì;fh qín;cs	10
 跳也没跳过	tiào;zp yě;vv méi;uj tiào;zp guò;cz	10
 条右旋膛线	tiáo;wm yòu;hk xuán;wp táng;ys xiàn;ih	10
@@ -1467900,12 +1468247,18 @@ sort: by_weight
 调整的空间	tiáo;ap zhěng;hh de;pb kōng;bh jiān;ml	10
 调整的原因	tiáo;ap zhěng;hh de;pb yuán;hx yīn;sl	10
 调整饵水比	tiáo;ap zhěng;hh ěr;sh shuǐ;ud bǐ;hp	10
+调蒸发温度	tiáo;ap zhēng;cq fā;vd wēn;ul dù;xy	10
+调蒸发压力	tiáo;ap zhēng;cq fā;vd yā;hd lì;lp	10
 调整粉水比	tiáo;ap zhěng;hh fěn;jb shuǐ;ud bǐ;hp	10
 调整和升级	tiáo;ap zhěng;hh hé;ek shēng;pc jí;ip	10
 调整和适应	tiáo;ap zhěng;hh hé;ek shì;pz yìng;xh	10
 调整和优化	tiáo;ap zhěng;hh hé;ek yōu;rh huà;rp	10
 调整型抽检	tiáo;ap zhěng;hh xíng;ht chōu;fs jiǎn;mr	10
 调制与解调	tiáo;ap zhì;po yǔ;hh jiě;go tiáo;ap	10
+调纸张张力	tiáo;ap zhǐ;ip zhāng;gp zhāng;gp lì;lp	10
+调轴向间隙	tiáo;ap zhóu;cs xiàng;pk jiàn;ml xì;ex	10
+调装配间隙	tiáo;ap zhuāng;dd pèi;sv jiàn;ml xì;ex	10
+调阻带宽度	tiáo;ap zǔ;es dài;cj kuān;bv dù;xy	10
 铁板打翘嘴	tiě;jp bǎn;mp dǎ;fh qiào;hh zuǐ;ks	10
 铁背山山城	tiě;jp bèi;sy shān;gs shān;gs chéng;th	10
 铁臂膊蔡福	tiě;jp bì;sy bó;yh cài;cx fú;dh	10
@@ -1475085,7 +1475438,7 @@ sort: by_weight
 相对同淀论	xiāng;ml duì;yc tóng;sk diàn;ub lùn;ar	10
 相对透射比	xiāng;ml duì;yc tòu;ez shè;pc bǐ;hp	10
 相对重力值	xiāng;ml duì;yc zhòng;ph lì;lp zhí;rf	10
-相对坐调笙	xiāng;ml duì;yc zuò;rt diào;ap shēng;gq	10
+相对坐调笙	xiāng;ml duì;yc zuò;rt tiáo;ap shēng;gq	10
 湘鄂赣边区	xiāng;um è;ke gàn;ww biān;lz qū;hv	10
 湘鄂西苏区	xiāng;um è;ke xī;sh sū;cd qū;hv	10
 香二翅豆木	xiāng;el èr;hh chì;fh dòu;hh mù;md	10
@@ -1485247,7 +1485600,6 @@ sort: by_weight
 鱼店音乐人	yú;gh diàn;xk yīn;wl yuè;px rén;rd	10
 鱼钓岛灯塔	yú;gh diào;jb dǎo;pg dēng;qh tǎ;tc	10
 玉雕工作室	yù;wd diāo;pr gōng;hh zuò;rp shì;bt	10
-预调鸡尾酒	yù;vh diào;ap jī;yn wěi;sv jiǔ;us	10
 与订单不符	yǔ;hh dìng;ah dān;ds bù;hd fú;gc	10
 预订的酒店	yù;vh dìng;ah de;pb jiǔ;us diàn;xk	10
 御定全唐诗	yù;rp dìng;br quán;rw táng;xk shī;at	10
@@ -1485690,6 +1486042,7 @@ sort: by_weight
 羽田健太郎	yǔ;vv tián;ts jiàn;rv tài;ld láng;de	10
 羽田美智子	yǔ;vv tián;ts měi;dl zhì;pl zǐ;zh	10
 羽田雄一郎	yǔ;vv tián;ts xióng;hr yī;hq láng;de	10
+预调鸡尾酒	yù;vh tiáo;ap jī;yn wěi;sv jiǔ;us	10
 欲跳楼轻生	yù;bg tiào;zp lóu;mj qīng;cv shēng;pq	10
 虞廷十六字	yú;sl tíng;pd shí;fs liù;wb zì;bz	10
 宇通工业园	yǔ;bs tōng;vz gōng;hh yè;sh yuán;sv	10
@@ -1487676,7 +1488029,7 @@ sort: by_weight
 绽放的烟花	zhàn;ib fàng;ww de;pb yān;qs huā;cv	10
 绽放的樱花	zhàn;ib fàng;ww de;pb yīng;mb huā;cv	10
 战歌指挥官	zhàn;sh gē;hg zhǐ;fp huī;fd guān;bh	10
-粘固粉调刀	zhān;js gù;sk fěn;jb diào;ap dāo;oo	10
+粘固粉调刀	zhān;js gù;sk fěn;jb tiáo;ap dāo;oo	10
 战国大合战	zhàn;sh guó;sd dà;ld hé;rk zhàn;sh	10
 战国风云儿	zhàn;sh guó;sd fēng;pc yún;hi ér;pv	10
 战国鬼才传	zhàn;sh guó;sd guǐ;pi cái;hp zhuàn;rh	10
@@ -1489518,7 +1489871,7 @@ sort: by_weight
 指导和规范	zhǐ;fp dǎo;vc hé;ek guī;hs fàn;cu	10
 指导和监督	zhǐ;fp dǎo;vc hé;ek jiān;sh dū;sl	10
 指导和培训	zhǐ;fp dǎo;vc hé;ek péi;tw xùn;ap	10
-指导和协调	zhǐ;fp dǎo;vc hé;ek xié;fl diào;ap	10
+指导和协调	zhǐ;fp dǎo;vc hé;ek xié;fl tiáo;ap	10
 指导和协助	zhǐ;fp dǎo;vc hé;ek xié;fl zhù;sl	10
 指导和支持	zhǐ;fp dǎo;vc hé;ek zhī;fy chí;ft	10
 知道和了解	zhī;pk dào;dz hú;ek le;vs jiě;go	10
@@ -1492652,7 +1493005,6 @@ sort: by_weight
 自己的孩子	zì;pl jǐ;vv de;pb hái;zw zi;zh	10
 自己的计划	zì;pl jǐ;vv de;pb jì;af huà;ho	10
 自己的节奏	zì;pl jǐ;vv de;pb jié;cs zòu;hl	10
-自己的节奏	zì;pl jǐ;vv de;pb jié;cs zòu;hl	10
 自己的角色	zì;pl jǐ;vv de;pb jué;gs sè;gv	10
 自己的军队	zì;pl jǐ;vv de;pb jūn;dc duì;er	10
 自己的空间	zì;pl jǐ;vv de;pb kōng;bh jiān;ml	10
@@ -1493591,7 +1493943,7 @@ sort: by_weight
 组织和管理	zǔ;is zhī;ik hé;ek guǎn;gh lǐ;wl	10
 组织和企业	zǔ;is zhī;ik hé;ek qǐ;rh yè;sh	10
 组织和人员	zǔ;is zhī;ik hé;ek rén;rd yuán;kb	10
-组织和协调	zǔ;is zhī;ik hé;ek xié;fl diào;ap	10
+组织和协调	zǔ;is zhī;ik hé;ek xié;fl tiáo;ap	10
 组织和制度	zǔ;is zhī;ik hé;ek zhì;po dù;xy	10
 组织化程度	zǔ;is zhī;ik huà;rp chéng;ek dù;xy	10
 组织培养油	zǔ;is zhī;ik péi;tw yǎng;ds yóu;us	10
@@ -1502457,7 +1502809,7 @@ sort: by_weight
 冬季援助事业	dōng;wd jì;ez yuán;fp zhù;sl shì;hs yè;sh	10
 动机增强疗法	dòng;hl jī;mj zēng;td qiáng;gk liáo;zs fǎ;ut	10
 东建世纪广场	dōng;hd jiàn;vd shì;cv jì;iv guǎng;xp chǎng;tv	10
-冻胶型调剖剂	dòng;dh jiāo;yw xíng;ht diào;ap pōu;wo jì;wo	12
+冻胶型调剖剂	dòng;dh jiāo;yw xíng;ht tiáo;ap pōu;wo jì;wo	12
 冻结被执行人	dòng;dh jié;it bèi;dv zhí;fp xíng;rh rén;rd	10
 东京海上日动	dōng;hd jīng;wx hǎi;up shàng;sh rì;lh dòng;hl	10
 动科动医学院	dòng;hl kē;ed dòng;hl yī;hv xué;dz yuàn;eb	10
@@ -1529368,7 +1529720,6 @@ sort: by_weight
 天气逐渐变凉	tiān;hl qì;pv zhú;hz jiàn;uc biàn;wy liáng;dw	10
 天青色等烟雨	tiān;hl qīng;qy sè;gv děng;gc yān;qs yǔ;yd	10
 天然本底辐射	tiān;hl rán;pq běn;mh dǐ;xd fú;ch shè;pc	10
-天然调湿因子	tiān;hl rán;pq diào;ap shī;ul yīn;sl zǐ;zh	10
 天然核反应堆	tiān;hl rán;pq hé;mw fǎn;py yìng;xh duī;tr	10
 天然核反应炉	tiān;hl rán;pq hé;mw fǎn;py yìng;xh lú;qd	10
 天然气处理厂	tiān;hl rán;pq qì;pv chǔ;wd lǐ;wl chǎng;hp	10
@@ -1529379,6 +1529730,7 @@ sort: by_weight
 天然气热裂解	tiān;hl rán;pq qì;pv rè;fq liè;hd jiě;go	12
 天然气引射器	tiān;hl rán;pq qì;pv yǐn;gs shè;pc qì;kk	12
 天然热流量法	tiān;hl rán;pq rè;fq liú;uw liàng;lh fǎ;ut	10
+天然调湿因子	tiān;hl rán;pq tiáo;ap shī;ul yīn;sl zǐ;zh	10
 天然橡胶产业	tiān;hl rán;pq xiàng;mg jiāo;yw chǎn;wp yè;sh	10
 天然橡胶价格	tiān;hl rán;pq xiàng;mg jiāo;yw jià;rr gé;mw	10
 天然橡胶期货	tiān;hl rán;pq xiàng;mg jiāo;yw qī;cy huò;rb	10
@@ -1548810,8 +1549162,6 @@ sort: by_weight
 掉皮掉肉不掉队	diào;fs pí;vy diào;fs ròu;sr bú;hd diào;fs duì;er	10
 貂裘换酒也堪豪	diāo;po qiú;hd huàn;fg jiǔ;us yě;vv kān;tc háo;wd	10
 吊死在一棵树上	diào;kj sǐ;hv zài;ht yì;hq kē;ml shù;my shàng;sh	10
-调胃承气硝黄草	diào;ap wèi;ty chéng;vd qì;pv xiāo;bs huáng;cb cǎo;cf	10
-调胃和中此方宜	diào;ap wèi;ty hé;ek zhōng;ks cǐ;sp fāng;wp yí;bh	10
 钓鱼岛撞船事件	diào;jb yú;gh dǎo;pg zhuàng;fw chuán;vj shì;hs jiàn;rp	10
 跌宕起伏的故事	diē;zp dàng;bb qǐ;tv fú;rl de;pb gù;fw shi;hs	10
 跌宕起伏的剧情	diē;zp dàng;bb qǐ;tv fú;rl de;pb jù;so qíng;xq	10
@@ -1550014,7 +1550364,7 @@ sort: by_weight
 肥瑞的疯狂日记	féi;yv ruì;wg de;pb fēng;zc kuáng;qw rì;lh jì;av	10
 飞上枝头变凤凰	fēi;vd shàng;sh zhī;mf tóu;dl biàn;wy fèng;py huáng;jw	10
 飞上枝头当凤凰	fēi;vd shàng;sh zhī;mf tóu;dl dāng;sx fèng;py huáng;jw	10
-肺肾两调金水生	fèi;yh shèn;sy liǎng;hd diào;ap jīn;jh shuǐ;ud shēng;pq	10
+肺肾两调金水生	fèi;yh shèn;sy liǎng;hd tiáo;ap jīn;jh shuǐ;ud shēng;pq	10
 非生物催眠喇叭	fēi;ss shēng;pq wù;pb cuī;rg mián;lv lǎ;kh bā;kb	10
 废石堆形成方法	fèi;xd shí;bk duī;tr xíng;hp chéng;hd fāng;wp fǎ;ut	10
 非首都功能疏解	fēi;ss shǒu;dl dū;te gōng;hl néng;ip shū;vw jiě;go	10
@@ -1550729,7 +1551079,7 @@ sort: by_weight
 复兴科摩罗大会	fù;pw xīng;db kē;ed mó;xf luó;sd dà;ld huì;ri	10
 复兴路上工作室	fù;pw xīng;db lù;zw shàng;sh gōng;hh zuò;rp shì;bt	10
 阜兴泰高速公路	fù;pf xīng;db tài;hu gāo;wk sù;hz gōng;bi lù;zw	10
-夫婿调酥绮窗下	fū;hl xù;nv diào;ap sū;se qǐ;il chuāng;bh xià;hd	10
+夫婿调酥绮窗下	fū;hl xù;nv tiáo;ap sū;se qǐ;il chuāng;bh xià;hd	10
 富阳客运中心站	fù;bt yáng;el kè;bk yùn;hz zhōng;ks xīn;xd zhàn;ws	10
 趺阳脉紧为伤脾	fū;zh yáng;el mài;yd jǐn;si wéi;dd shāng;rp pí;yp	10
 俯仰随人亦可怜	fǔ;rx yǎng;rp suí;eh rén;rd yì;wd kě;hs lián;xr	10
@@ -1552891,7 +1553241,7 @@ sort: by_weight
 监护病房床位费	jiān;sh hù;fd bìng;zd fáng;dp chuáng;xm wèi;rw fèi;gb	10
 煎加灯草痛淋蠲	jiān;dq jiā;lk dēng;qh cǎo;cf tòng;zs lín;um juān;ds	10
 煎加姜枣表兼里	jiān;dq jiā;lk jiāng;dn zǎo;hd biǎo;qd jiān;dd lǐ;lt	10
-煎加姜枣调营卫	jiān;dq jiā;lk jiāng;dn zǎo;hd diào;ap yíng;ck wèi;vh	10
+煎加姜枣调营卫	jiān;dq jiā;lk jiāng;dn zǎo;hd tiáo;ap yíng;ck wèi;vh	10
 煎加姜枣益心脾	jiān;dq jiā;lk jiāng;dn zǎo;hd yì;dh xīn;xd pí;yp	10
 煎加生姜与乌梅	jiān;dq jiā;lk shēng;pq jiāng;dn yǔ;hh wū;ph méi;mp	10
 拣尽寒枝不肯栖	jiǎn;fh jìn;sd hán;bd zhī;mf bù;hd kěn;sy qī;ms	10
@@ -1552933,7 +1553283,7 @@ sort: by_weight
 江上秋风动客情	jiāng;uh shàng;sh qiū;eq fēng;pc dòng;hl kè;bk qíng;xq	10
 江水流春去欲尽	jiāng;uh shuǐ;ud liú;uw chūn;hl qù;ti yù;bg jìn;sd	10
 江潭落月复西斜	jiāng;uh tán;us luò;cu yuè;yh fù;pw xī;sh xié;rd	10
-姜汤调服止嗽频	jiāng;dn tāng;uv diào;ap fú;yv zhǐ;sh sòu;kh pín;sh	10
+姜汤调服止嗽频	jiāng;dn tāng;uv tiáo;ap fú;yv zhǐ;sh sòu;kh pín;sh	10
 江天一色无纤尘	jiāng;uh tiān;hl yí;hq sè;gv wú;hv xiān;ip chén;xt	10
 僵卧孤村不自哀	jiāng;rh wò;hs gū;zp cūn;mc bú;hd zì;pl āi;wd	10
 酱油战士龟甲男	jiàng;dh yóu;us zhàn;sh shì;th guī;gv jiǎ;ls nán;tl	10
@@ -1552979,7 +1553329,7 @@ sort: by_weight
 结合自己的经历	jié;it hé;rk zì;pl jǐ;vv de;pb jīng;iv lì;hl	10
 结合自己的兴趣	jié;it hé;rk zì;pl jǐ;vv de;pb xìng;db qù;ty	10
 结婚是人生大事	jié;it hūn;np shì;lr rén;rd shēng;pq dà;ld shì;hs	10
-解肌发表调营卫	jiě;go jī;yj fā;vd biǎo;qd diào;ap yíng;ck wèi;vh	10
+解肌发表调营卫	jiě;go jī;yj fā;vd biǎo;qd tiáo;ap yíng;ck wèi;vh	10
 接近角和离去角	jiē;fw jìn;pz jiǎo;gs hé;ek lí;wd qù;ti jiǎo;gs	10
 接近角与离去角	jiē;fw jìn;pz jiǎo;gs yǔ;hh lí;wd qù;ti jiǎo;gs	10
 接近天空的地方	jiē;fw jìn;pz tiān;hl kōng;bh de;pb dì;tv fāng;wp	10
@@ -1554129,7 +1554479,7 @@ sort: by_weight
 农产品生产质量	nóng;dd chǎn;wp pǐn;kk shēng;pq chǎn;wp zhì;pb liàng;lh	10
 浓氯化钠注射液	nóng;ud lǜ;pu huà;rp nà;js zhù;uw shè;pc yè;uw	10
 农民的生活质量	nóng;dd mín;vv de;pb shēng;pq huó;up zhì;pb liàng;lh	10
-浓磨煎服调滞气	nóng;ud mó;xb jiān;dq fú;yv diào;ap zhì;uc qì;pv	10
+浓磨煎服调滞气	nóng;ud mó;xb jiān;dq fú;yv tiáo;ap zhì;uc qì;pv	10
 农业转基因生物	nóng;dd yè;sh zhuǎn;ch jī;ct yīn;sl shēng;pq wù;pb	10
 农业专业合作社	nóng;dd yè;sh zhuān;hd yè;sh hé;rk zuò;rp shè;dt	10
 农银中小盘股票	nóng;dd yín;jx zhōng;ks xiǎo;xd pán;vh gǔ;yj piào;sx	10
@@ -1555868,6 +1556218,8 @@ sort: by_weight
 调经解郁清热着	tiáo;ap jīng;iv jiě;go yù;he qīng;uq rè;fq zhe;dl	10
 迢迢不断如春水	tiáo;oz tiáo;oz bú;hd duàn;jp rú;nk chūn;hl shuǐ;ud	10
 条陀堡森林战役	tiáo;wm tuó;eb bǎo;rt sēn;mm lín;mm zhàn;sh yì;rj	10
+调胃承气硝黄草	tiáo;ap wèi;ty chéng;vd qì;pv xiāo;bs huáng;cb cǎo;cf	10
+调胃和中此方宜	tiáo;ap wèi;ty hé;ek zhōng;ks cǐ;sp fāng;wp yí;bh	10
 铁达尼盐单胞菌	tiě;jp dá;lz ní;sv yán;th dān;ds bāo;yb jūn;ch	10
 铁骑突出刀枪鸣	tiě;jp jì;vl tū;bd chū;vs dāo;oo qiāng;mr míng;kn	10
 铁甲长戈死未忘	tiě;jp jiǎ;ls cháng;pd gē;hd sǐ;hv wèi;hm wàng;wx	10
@@ -1557649,7 +1558001,7 @@ sort: by_weight
 枣仁安神口服液	zǎo;hd rén;rh ān;bn shén;dl kǒu;kh fú;yv yè;uw	10
 燥湿运脾除胀满	zào;qk shī;ul yùn;hz pí;yp chú;er zhàng;yp mǎn;uc	10
 早岁那知世事艰	zǎo;lf suì;gd nà;ve zhī;pk shì;cv shì;hs jiān;yx	10
-枣汤调服益脾神	zǎo;hd tāng;uv diào;ap fú;yv yì;dh pí;yp shén;dl	10
+枣汤调服益脾神	zǎo;hd tāng;uv tiáo;ap fú;yv yì;dh pí;yp shén;dl	10
 早有蜻蜓立上头	zǎo;lf yǒu;hy qīng;oq tíng;op lì;wh shàng;sh tóu;dl	10
 则腹满肠鸣相逐	zé;bo fù;yp mǎn;uc cháng;yv míng;kn xiāng;ml zhú;hz	10
 择其善者而从之	zé;fy qí;cb shàn;dk zhě;tl ér;hs cóng;rr zhī;dd	10
@@ -1557677,7 +1558029,7 @@ sort: by_weight
 债券收益率曲线	zhài;rq quàn;do shōu;vw yì;dh lǜ;wf qū;sh xiàn;ih	10
 占察善恶业报经	zhàn;sk chá;bx shàn;dk è;hx yè;sh bào;fv jīng;iv	10
 战地黄花分外香	zhàn;sh dì;tv huáng;cb huā;cv fèn;bo wài;ps xiāng;el	10
-粘固粉玻璃调板	zhān;js gù;sk fěn;jb bō;wv li;ww diào;ap bǎn;mp	10
+粘固粉玻璃调板	zhān;js gù;sk fěn;jb bō;wv li;ww tiáo;ap bǎn;mp	10
 战甲车发展中心	zhàn;sh jiǎ;ls chē;cs fā;vd zhǎn;sd zhōng;ks xīn;xd	10
 詹诺托克罗斯蒂	zhān;ga nuò;ac tuō;fp kè;fv luó;sd sī;cp dì;cj	10
 战士军前半死生	zhàn;sh shì;th jūn;dc qián;do bàn;ds sǐ;hv shēng;pq	10
