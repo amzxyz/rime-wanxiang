@@ -231,26 +231,7 @@ speller:
   alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA9876543210`/\
   initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA9876543210/
   delimiter: " '"  # 系统配置，第一位<空格>是拼音之间的分隔符；第二位<'>表示可以手动输入单引号来分割拼音。
-  algebra:
-    - xform/ⅱ//  #用于Lua判断输入类型的标记
-    - xform/^(.*);.*$/$1/
-    - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜüńňǹ/aaaaooooeeeeiiiiuuuuvvvvvnnn/
-    - xform/ḿ/me/
-    - xform/m̀/me/
-    - derive/^ng$/eng/
-    - xform/^n$/en/
-    #- abbrev/^([a-z]).*/$1/
-    - derive/^(.*)$/\U$1/
-    #- abbrev/^([A-Z]).*/$1/
-    - derive/^([nl])ve$/$1ue/
-    - derive/^([NL])VE$/$1UE/
-    - derive/ong$/on/
-    - derive/iong$/ion/
-    - derive/ONG$/ON/
-    - derive/IONG$/ION/
-    - derive/^([jqxy])u/$1v/
-    - derive/^([JQXY])U/$1V/
-    - xlit/ABCDEFGHIJKLMNOPQRSTUVWXYZ/22233344455566677778889999/
+
 emoji:
   data: $emoji
   option: emoji
