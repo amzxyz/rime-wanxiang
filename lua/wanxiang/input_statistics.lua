@@ -561,6 +561,7 @@ local function platform_info(name, version)
     local names = {
         Weasel="小狼毫", trime="同文输入法", hamster3="元书输入法",
         hamster="仓输入法", lyraime="灵韵输入法", xime="曦码输入法",
+        ["wanxiang.pinyin.ime"]="万象输入法",
         ["Cobra​"]="元书输入法(PC)", default="超越输入法",
     }
     version = tostring(version or "")
