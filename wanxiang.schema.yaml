@@ -55,7 +55,8 @@ switches:
     states: [英文关, 英文开]
 
 # 运行时设置：连续两次按方案选单快捷键进入设置，也可由前端直接切换。
-# mode: single 为单选，multiple 为多选；values 按列表顺序显示。value 为实际取值，label 为显示名称；type 声明资源类型。
+# mode: boolean 为布尔开关，single 为单选，multiple 为多选。
+# values 按列表顺序显示，value 为实际取值，label 为显示名称，type 声明资源类型。
 # default 仅在没有有效用户记录时生效；平时记忆用户的选择。
 # fixed 为强制固定值，取消下方对应注释即可启用，启用后不可通过菜单切换。
 # fixed 必须取自 values 中对应的 value，多选使用列表（[] 表示全部关闭）。
@@ -140,8 +141,8 @@ runtime_settings:
       - {value: manual, label: 仅手动}
       - {value: off, label: 关闭}
   enable_correction:
-    label: 用户词学习
-    mode: single
+    label: 纠错设置
+    mode: boolean
     default: false
     # fixed: false  # 布尔开关
     values:
