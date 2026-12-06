@@ -1,5 +1,22 @@
 # Changelog
 
+## [18.2.3](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.2...v18.2.3) (2026-12-06)
+
+
+### 📚 词库更新
+
+* 词库调整 ([aed4f3d](https://github.com/amzxyz/rime-wanxiang/commit/aed4f3d130dc44f3111caf9cbb060b8011694afb))
+
+
+### 🔥 性能优化
+
+* **super_symbols:** 跨会话共享词表缓存并按需懒加载 ([a2d4164](https://github.com/amzxyz/rime-wanxiang/commit/a2d4164a89668447599eab43ca953ea41ada7956))
+
+
+### 🐛 Bug 修复
+
+* 添加一些OpenCC数据 ([d2b576e](https://github.com/amzxyz/rime-wanxiang/commit/d2b576ea58c2662b1972dce678eb70689fdda118))
+
 ## [18.2.2](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.1...v18.2.2) (2026-12-05)
 
 
