@@ -9,13 +9,10 @@
 local wanxiang = require("wanxiang/wanxiang")
 local M = {}
 
--- 全局通信通道
-_G.WanxiangSharedState = _G.WanxiangSharedState
-    or {
-        sorter_active = false,
-        last_input = "",
-        page_cache = {},
-    }
+-- 与 super_sequence 共享每会话的候选快照，不混用其他窗口的缓存。
+_G.WanxiangSharedState = _G.WanxiangSharedState or {}
+_G.WanxiangSharedState.sessions = _G.WanxiangSharedState.sessions
+    or setmetatable({}, { __mode = "v" })
 
 -- 性能优化：本地化字符串函数
 local byte = string.byte
@@ -676,6 +673,7 @@ function M.init(env)
 
     -- 状态初始化
     env.page_cache = {}
+    env.sequence_session = nil
     env.last_2code_char = nil
     -- 读取全局类型符号配置
     env.cand_type_symbols = {}
@@ -693,6 +691,7 @@ end
 function M.fini(env)
     clear_array(env.page_cache)
     env.page_cache = nil
+    env.sequence_session = nil
     env.wrap_map = nil
     env.wrap_parts = nil
     env.wrap_delimiter = nil
@@ -767,9 +766,18 @@ function M.func(input, env)
     -- 排序脚本的缓存是最终排序结果；只要输入精确匹配且缓存非空，就应当优先使用。
     -- 不能再按缓存数量比较，否则排序去重后数量稍少时，会错误回退到本地未排序快照。
     local target_cache = env.page_cache
-    local shared = _G.WanxiangSharedState
-    if shared.sorter_active and shared.last_input == raw_code and shared.page_cache and #shared.page_cache > 0 then
-        target_cache = shared.page_cache
+    local session = env.sequence_session
+    if code_has_symbol and not session then
+        -- 只在符号包裹需要共享排序快照时查询一次会话属性。
+        local registry = _G.WanxiangSharedState
+        local id = ctx and ctx:get_property("wanxiang_sequence_session")
+        session = registry and registry.sessions and registry.sessions[id]
+        env.sequence_session = session
+    end
+    if session and session.sorter_active and session.last_input == raw_code
+        and session.page_cache and #session.page_cache > 0
+    then
+        target_cache = session.page_cache
     end
 
     -- PHASE 1: 缓存快照输出

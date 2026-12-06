@@ -32,12 +32,10 @@ local MAX_VERSION = math.floor((C_MAX - TOMBSTONE_SLOT) / POSITION_BASE)
 local RECORD_SEPARATOR = " \t"
 
 
--- ✨ 全局通信通道
-_G.WanxiangSharedState = _G.WanxiangSharedState or {
-    sorter_active = false,
-    last_input = "",
-    page_cache = {},
-}
+-- DB 仍按 db_name 共享；只把排序动作和候选快照限定在各输入会话内。
+_G.WanxiangSharedState = _G.WanxiangSharedState or {}
+local shared_sessions = _G.WanxiangSharedState
+shared_sessions.sessions = shared_sessions.sessions or setmetatable({}, { __mode = "v" })
 
 -- ✨ 防崩溃的候选词克隆函数
 local function clone_candidate(c)
@@ -371,43 +369,67 @@ end
 -- 五、排序状态
 ------------------------------------------------------------
 
-local curr_state = {}
-curr_state.ADJUST_MODE = {
-    None = -1,
-    Reset = 0,
-    Pin = 1,
-    Adjust = 2,
-}
-
-curr_state.default = {
-    selected_phrase = nil,
-    offset = 0,
-    mode = curr_state.ADJUST_MODE.None,
-    highlight_index = nil,
-    adjust_code = nil,
-    adjust_key = nil,
-    dirty = false,
-}
-
-function curr_state.reset()
-    if curr_state.mode == curr_state.ADJUST_MODE.None then return end
-    for key, value in pairs(curr_state.default) do curr_state[key] = value end
+local function new_adjustment_state()
+    local curr_state = {}
+    curr_state.ADJUST_MODE = {
+        None = -1,
+        Reset = 0,
+        Pin = 1,
+        Adjust = 2,
+    }
+    curr_state.default = {
+        selected_phrase = nil,
+        offset = 0,
+        mode = curr_state.ADJUST_MODE.None,
+        highlight_index = nil,
+        adjust_code = nil,
+        adjust_key = nil,
+        dirty = false,
+    }
+    function curr_state.reset()
+        if curr_state.mode == curr_state.ADJUST_MODE.None then return end
+        for key, value in pairs(curr_state.default) do curr_state[key] = value end
+    end
+    function curr_state.is_pin_mode()
+        return curr_state.mode == curr_state.ADJUST_MODE.Pin
+    end
+    function curr_state.is_reset_mode()
+        return curr_state.mode == curr_state.ADJUST_MODE.Reset
+    end
+    function curr_state.is_adjust_mode()
+        return curr_state.mode == curr_state.ADJUST_MODE.Adjust
+    end
+    function curr_state.has_adjustment()
+        return curr_state.mode ~= curr_state.ADJUST_MODE.None
+    end
+    return curr_state
 end
 
-function curr_state.is_pin_mode()
-    return curr_state.mode == curr_state.ADJUST_MODE.Pin
-end
+-- Context 的 Lua userdata 包装不保证同一对象重复读取时恒等。
+-- 仅在组件初始化时通过持久 property 关联同一会话的 Processor / Filter。
+local SESSION_PROPERTY = "wanxiang_sequence_session"
+local function get_session(env)
+    if env.sequence_session then return env.sequence_session end
 
-function curr_state.is_reset_mode()
-    return curr_state.mode == curr_state.ADJUST_MODE.Reset
-end
-
-function curr_state.is_adjust_mode()
-    return curr_state.mode == curr_state.ADJUST_MODE.Adjust
-end
-
-function curr_state.has_adjustment()
-    return curr_state.mode ~= curr_state.ADJUST_MODE.None
+    local context = env.engine.context
+    local id = context:get_property(SESSION_PROPERTY)
+    local session = id ~= "" and shared_sessions.sessions[id] or nil
+    if not session then
+        shared_sessions.next_id = (shared_sessions.next_id or 0) + 1
+        id = tostring(shared_sessions.next_id)
+        session = {
+            sorter_active = false,
+            last_input = "",
+            page_cache = {},
+            adjustment = new_adjustment_state(),
+        }
+        shared_sessions.sessions[id] = session
+        env.sequence_session = session
+        context:set_property(SESSION_PROPERTY, id)
+    else
+        env.sequence_session = session
+    end
+    return session
 end
 
 ------------------------------------------------------------
@@ -497,7 +519,7 @@ local function persist_entry_position(state, input, entry, position, records)
     return write_active_position(state, input, entry.sort_key, position, records)
 end
 
-local function apply_current_adjustment(state, input, entries, records)
+local function apply_current_adjustment(state, input, entries, records, curr_state)
     if not curr_state.has_adjustment() or not curr_state.dirty then return end
 
     local from_position
@@ -601,14 +623,16 @@ function P.init(env)
     }
 
     get_sequence_state(env, config)
+    get_session(env)
 end
 
 function P.fini(env)
     env.seq_keys = nil
+    env.sequence_session = nil
     release_sequence_state(env)
 end
 
-local function process_adjustment(context)
+local function process_adjustment(context, curr_state)
     local candidate = context:get_selected_candidate()
     curr_state.selected_phrase = candidate and candidate.text or nil
     context:refresh_non_confirmed_composition()
@@ -630,6 +654,7 @@ end
 
 function P.func(key_event, env)
     local context = env.engine.context
+    local curr_state = get_session(env).adjustment
     local code = key_event.keycode
     local key_repr = key_event:repr()
     local seq_keys = env.seq_keys or DEFAULT_SEQ_KEY
@@ -683,7 +708,7 @@ function P.func(key_event, env)
     -- 排序动作前刷新当前编码缓存，确保读取到最近一次原生同步结果。
     invalidate_input_cache(get_sequence_state(env), adjust_code)
     curr_state.dirty = true
-    process_adjustment(context)
+    process_adjustment(context, curr_state)
     return wanxiang.RIME_PROCESS_RESULTS.kAccepted
 end
 
@@ -702,27 +727,27 @@ function F.init(env)
     env.symbol = string.sub(symbol, 1, 1)
     env.page_size = config and config:get_int("menu/page_size") or 5
     get_sequence_state(env, config)
+    get_session(env)
 end
 
 function F.fini(env)
-    local shared = _G.WanxiangSharedState
-    if shared then
-        shared.sorter_active = false
-        shared.last_input = ""
-        if shared.page_cache then
-            clear_array(shared.page_cache)
-        end
+    local session = env.sequence_session
+    if session then
+        session.sorter_active = false
+        session.last_input = ""
+        clear_array(session.page_cache)
+        session.adjustment.reset()
     end
-
     env.symbol = nil
     env.page_size = nil
+    env.sequence_session = nil
     release_sequence_state(env)
 end
 
-
 function F.func(input, env)
-    -- ✨ 宣告：排序脚本活着，包裹脚本不要自行处理。
-    local shared = _G.WanxiangSharedState
+    -- 仅对当前会话标记排序器和候选快照可用。
+    local shared = get_session(env)
+    local curr_state = shared.adjustment
     shared.sorter_active = true
 
     local context = env.engine.context
@@ -797,7 +822,7 @@ function F.func(input, env)
     end
 
     local ordered = apply_saved_positions(entries, records)
-    apply_current_adjustment(state, adjust_code, ordered, records)
+    apply_current_adjustment(state, adjust_code, ordered, records, curr_state)
 
     local bottom_count = 0
 
