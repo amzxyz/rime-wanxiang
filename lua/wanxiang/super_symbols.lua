@@ -80,8 +80,8 @@ local function read_store(path, candidate_type)
     return store, true
 end
 
--- 跨会话共享只读符号/表情词库，避免多会话在全局 Lua 虚拟机中重复建表引爆 GC
-local shared_stores_cache = {}
+-- 会话持有正在使用的只读词表，最后一个会话释放后由 Lua 回收。
+local shared_stores_cache = setmetatable({}, { __mode = "v" })
 
 local function load_stores(env)
     if env.super_symbols_stores then
@@ -97,22 +97,18 @@ local function load_stores(env)
         local config = env.engine.schema.config
         local symbol_path = config:get_string("super_symbols/data_sym") or "lua/data/codex_sym.txt"
         local emoji_path = config:get_string("super_symbols/data_emoji") or "lua/data/codex_emoji.txt"
-        local cache_key = symbol_path .. "\0" .. emoji_path
-        local cached = shared_stores_cache[cache_key]
 
-        if not cached then
-            local sym_store, sym_ok = read_store(symbol_path, "super_sym")
-            local emoji_store, emoji_ok = read_store(emoji_path, "super_emoji")
-            cached = {
-                sym = sym_store,
-                emoji = emoji_store
-            }
+        local cache_key = symbol_path .. "\0" .. emoji_path
+        local stores = shared_stores_cache[cache_key]
+        if not stores then
+            local sym, sym_ok = read_store(symbol_path, "super_sym")
+            local emoji, emoji_ok = read_store(emoji_path, "super_emoji")
+            stores = { sym = sym, emoji = emoji }
             if sym_ok and emoji_ok then
-                shared_stores_cache[cache_key] = cached
+                shared_stores_cache[cache_key] = stores
             end
         end
-
-        env.super_symbols_stores = cached
+        env.super_symbols_stores = stores
     end)
 
     env.super_symbols_loading = nil
@@ -638,20 +634,16 @@ local function update_super_symbol_tag(env, context)
     end
 
     local runtime = get_runtime(env)
-    local sym_prefix = runtime.sym_prefix
-    local emoji_prefix = runtime.emoji_prefix
     local input = context.input or ""
+    local is_super_symbol = starts_with(input, runtime.sym_prefix) or starts_with(input, runtime.emoji_prefix)
+    if is_super_symbol == segment:has_tag("super_symbol") then
+        return
+    end
 
-    if input:sub(1, #sym_prefix) == sym_prefix
-        or input:sub(1, #emoji_prefix) == emoji_prefix
-    then
-        if not segment:has_tag("super_symbol") then
-            segment.tags = segment.tags + Set({ "super_symbol" })
-        end
+    if is_super_symbol then
+        segment.tags = segment.tags + Set({ "super_symbol" })
     else
-        if segment:has_tag("super_symbol") then
-            segment.tags = segment.tags - Set({ "super_symbol" })
-        end
+        segment.tags = segment.tags - Set({ "super_symbol" })
     end
 end
 
@@ -703,7 +695,6 @@ end
 
 function M.init(env)
     env.super_symbols_runtime = build_runtime(env.engine.schema.config)
-    -- 延迟到首次命中 /sym 或 /emoji 时再按需加载共享缓存，避免日常打字提前占用 Lua 堆内存
 
     local context = env.engine and env.engine.context
     if context and context.update_notifier then
