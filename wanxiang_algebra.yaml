@@ -14,19 +14,19 @@
     - xlit/āáǎàēéěèīíǐìōóǒòūúǔùüǖǘǚǜńňǹḿ/aaaaeeeeiiiioooouuuuvvvvvnnnm/
     - xlit/①②③④/7890
     - xform/^ng(\d)/eng$1/
-    - abbrev/^ng(\d)/ng/
+    - weak/^ng(\d)/ng/
     - erase/^ng(\d)/
     - xform/^n(\d)/en$1/
     - xform/^m(\d)/me$1/
-    - abbrev/^([zcs]h).+$/$1/  #zh ch sh作为整体
-    - abbrev/^([zcs]h).+(\d)$/$1$2/  #zh ch sh作为整体
+    - weak/^([zcs]h).+$/$1/  #zh ch sh作为整体
+    - weak/^([zcs]h).+(\d)$/$1$2/  #zh ch sh作为整体
     - derive/([nl])ve(\d)/$1ue$2/  #让üè兼容ue
     - derive/^([jqxy])v(\d)$/$1u$2/
     - derive/^([jqxy])u(\d)$/$1v$2/
-    - abbrev/^([qwrtypsdfghjklzxcbnm]).+$/$1/  #不携带元音的声母派生出首字母简码来
-    - abbrev/^([qwrtypsdfghjklzxcbnm]).+(\d)$/$1$2/  #不携带元音的声母派生出首字母简码来+数字声调
-    - abbrev/^([aoe])([ioun])(\d)$/$1/  #携带两个字符的元音首字母派生出简码来
-    - abbrev/^([aoe])([ioun])(\d)$/$1$3/  #携带两个字符的元音首字母派生出简码来+数字声调
+    - weak/^([qwrtypsdfghjklzxcbnm]).+$/$1/  #不携带元音的声母派生出首字母简码来
+    - weak/^([qwrtypsdfghjklzxcbnm]).+(\d)$/$1$2/  #不携带元音的声母派生出首字母简码来+数字声调
+    - weak/^([aoe])([ioun])(\d)$/$1/  #携带两个字符的元音首字母派生出简码来
+    - weak/^([aoe])([ioun])(\d)$/$1$3/  #携带两个字符的元音首字母派生出简码来+数字声调
     - derive/(.+)(\d)/$1/
     - derive/([zcs])h(a|e|i|u|ai|ei|an|en|ou|uo|ua|un|ui|uan|uai|uang|ang|eng|ong)$/h$1$2/  # hzi → zhi
     - derive/([zcs])h([aeiu])$/$1$2h/  # zih → zhi
@@ -200,7 +200,7 @@
     - xform/^(aj|ak|al|ob|ez|ef)(\d?)$//  # 释放非原本自然码规则
     - derive/^(..)(\d)$/$1/
 
-    #- abbrev/^([a-z]).+$/$1/   #简拼
+    #- weak/^([a-z]).+$/$1/   #简拼
 
 自然龙:  #原作者项目地址： https://github.com/rimeinn/rime-zrlong
   __append:
@@ -385,7 +385,7 @@
     - xform/^(aj|ac|ad|ew|ef|oz)(\d?)$//
     - derive/^(..)(\d)$/$1/
     - derive/^(.).+(\d)$/$1$2/
-    #- abbrev/^([a-z]).+$/$1/   #简拼
+    #- weak/^([a-z]).+$/$1/   #简拼
 
 搜狗双拼:
   __append:
@@ -434,7 +434,7 @@
     - xlit/ⓆⓌⓇⓉⓎⓊⒾⓄⓅⓈⒹⒻⒼⒽⓂⒿⒸⓀⓁⓏⓍⓋⒷⓃ/qwrtyuiopsdfghmjcklzxvbn/
     - derive/^(..)(\d)$/$1/
     - derive/^(.).+(\d)$/$1$2/
-    #- abbrev/^([a-z]).+$/$1/   #简拼
+    #- weak/^([a-z]).+$/$1/   #简拼
 
 微软双拼:
   __append:
@@ -484,7 +484,7 @@
     - xlit/ⓆⓌⓇⓉⓎⓊⒾⓄⓅⓈⒹⒻⒼⒽⓂⒿⒸⓀⓁⓏⓍⓋⒷⓃ/qwrtyuiopsdfghmjcklzxvbn/
     - derive/^(..)(\d)$/$1/
     - derive/^(.).+(\d)$/$1$2/
-    #- abbrev/^([a-z]).+$/$1/   #简拼
+    #- weak/^([a-z]).+$/$1/   #简拼
 
 智能ABC:
   __append:
@@ -529,7 +529,7 @@
     - xlit/ⓆⓌⒺⓇⓉⓎⓄⓅⒶⓈⒹⒻⒼⒽⒿⓀⓁⓏⓍⒸⓋⒷⓃⓂ/qwertyopasdfghjklzxcvbnm/
     - derive/^(..)(\d)$/$1/
     - derive/^(.).+(\d)$/$1$2/
-    #- abbrev/^([a-z]).+$/$1/   #简拼
+    #- weak/^([a-z]).+$/$1/   #简拼
 
 紫光双拼:
   __append:
@@ -575,7 +575,7 @@
     - xlit/ⓌⓉⓎⓊⒾⓄⓅⒶⒼⓈⒹⒻⒽⒿⓀⓁⓏⓍⒷⓃⓂⓆⓇ/wtyuiopagsdfhjklzxbnmqr/
     - derive/^(..)(\d)$/$1/
     - derive/^(.).+(\d)$/$1$2/
-    #- abbrev/^([a-z]).+$/$1/   #简拼
+    #- weak/^([a-z]).+$/$1/   #简拼
 
 拼音加加:
   __append:
