@@ -4747,14 +4747,6 @@ sort: by_weight
 傅宗龙	fù;rh zōng;bx lóng;hd	608
 傅作义	fù;rh zuò;rp yì;dc	659
 噶尔丹	gá;kc ěr;gx dān;ph	251
-伽伐尼	gā;rl fá;rh ní;sv	464
-伽吉鲁	gā;rl jí;tk lǔ;gl	144
-伽里略	gā;rl lǐ;lt lüè;tw	374
-伽俐略	gā;rl lì;re lüè;tw	312
-伽罗华	gā;rl luó;sd huá;rf	441
-伽罗瓦	gā;rl luó;sd wǎ;hd	716
-伽莫夫	gā;rl mò;cl fū;hl	549
-伽桑狄	gā;rl sāng;ym dí;qq	400
 盖茨比	gài;dh cí;cr bǐ;hp	1482
 盖达尔	gài;dh dá;lz ěr;gx	28
 盖尔曼	gài;dh ěr;gx màn;ly	166
@@ -6622,6 +6614,7 @@ sort: by_weight
 加尔文	jiā;lk ěr;gx wén;wc	320
 贾法尔	jiǎ;sb fǎ;ut ěr;gx	567
 贾法里	jiǎ;sb fǎ;ut lǐ;lt	35
+伽伐尼	jiā;rl fá;rh ní;sv	464
 甲斐姬	jiǎ;ls fěi;sc jī;nh	378
 加富尔	jiā;lk fù;bt ěr;gx	22
 贾福海	jiǎ;sb fú;dh hǎi;up	99
@@ -6635,6 +6628,7 @@ sort: by_weight
 贾黄中	jiǎ;sb huáng;cb zhōng;ks	230
 贾继春	jiǎ;sb jì;ij chūn;hl	207
 贾基夫	jiǎ;sb jī;ct fū;hl	248
+伽吉鲁	jiā;rl jí;tk lǔ;gl	144
 加加林	jiā;lk jiā;lk lín;mm	565
 贾景德	jiǎ;sb jǐng;lx dé;rf	38
 嘉靖帝	jiā;tk jìng;wq dì;wj	688
@@ -6664,13 +6658,16 @@ sort: by_weight
 加林查	jiā;lk lín;mm chá;mh	223
 嘉隆帝	jiā;tk lóng;ew dì;wj	531
 贾罗德	jiǎ;sb luó;sd dé;rf	224
+伽罗华	jiā;rl luó;sd huá;rf	441
 迦罗娜	jiā;lz luó;sd nà;nv	443
+伽罗瓦	jiā;rl luó;sd wǎ;hd	716
 贾马尔	jiǎ;sb mǎ;vh ěr;gx	693
 迦玛列	jiā;lz mǎ;wv liè;ho	288
 贾迈勒	jiǎ;sb mài;hz lè;cl	333
 贾梅士	jiǎ;sb méi;mp shì;th	278
 贾米拉	jiǎ;sb mǐ;jm lā;fw	549
 贾米森	jiǎ;sb mǐ;jm sēn;mm	91
+伽莫夫	jiā;rl mò;cl fū;hl	549
 加莫婷	jiā;lk mò;cl tíng;nw	10
 贾木许	jiǎ;sb mù;md xǔ;ap	482
 加纳乔	jiā;lk nà;is qiáo;ps	94
@@ -6688,6 +6685,7 @@ sort: by_weight
 贾荣志	jiǎ;sb róng;cm zhì;tx	194
 贾瑞德	jiǎ;sb ruì;wg dé;rf	387
 贾瑞特	jiǎ;sb ruì;wg tè;pt	224
+伽桑狄	jiā;rl sāng;ym dí;qq	400
 贾少卿	jiǎ;sb shǎo;xp qīng;px	45
 迦叶佛	jiā;lz shè;kf fó;rg	446
 贾士凯	jiǎ;sb shì;th kǎi;gj	3
@@ -14257,13 +14255,13 @@ sort: by_weight
 应昌期	yīng;xh chāng;ll qī;cy	490
 应昌佑	yīng;xh chāng;ll yòu;rh	387
 英迪拉	yīng;cd dí;sz lā;fw	38
-英伽登	yīng;cd gā;rl dēng;vh	270
 英格玛	yīng;cd gé;mw mǎ;wv	345
 英格瓦	yīng;cd gé;mw wǎ;hd	454
 颖贵妃	yǐng;pe guì;kb fēi;nv	234
 应桂馨	yīng;xh guì;mt xīn;tl	9
 瀛国公	yíng;uw guó;sd gōng;bi	312
 嬴胡亥	yíng;wn hú;fy hài;wr	180
+英伽登	yīng;cd jiā;rl dēng;vh	270
 应健中	yīng;xh jiàn;rv zhōng;ks	261
 颍考叔	yǐng;pu kǎo;tv shū;sy	293
 樱空释	yīng;mb kōng;bh shì;py	774
@@ -15797,7 +15795,6 @@ sort: by_weight
 阿尔特塔	ā;eh ěr;gx tè;pt tǎ;tc	659
 阿尔维斯	ā;eh ěr;gx wéi;ir sī;cp	728
 阿佛罗狄	ā;eh fó;rg luó;sd dí;qq	328
-阿伽门农	ā;eh gā;rl mén;mv nóng;dd	639
 阿盖公主	ā;eh gài;dh gōng;bi zhǔ;wt	238
 阿格里巴	ā;eh gé;mw lǐ;lt bā;vv	297
 阿格里帕	ā;eh gé;mw lǐ;lt pà;jp	549
@@ -15808,6 +15805,7 @@ sort: by_weight
 阿基里斯	ā;eh jī;ct lǐ;lt sī;cp	333
 阿吉里斯	ā;eh jí;tk lǐ;lt sī;cp	300
 阿基米德	ā;eh jī;ct mǐ;jm dé;rf	656
+阿伽门农	ā;eh jiā;rl mén;mv nóng;dd	639
 阿加门农	ā;eh jiā;lk mén;mv nóng;dd	144
 阿佳组合	ā;eh jiā;rt zǔ;is hé;rk	468
 阿金费夫	ā;eh jīn;jh fèi;gb fū;hl	4
@@ -17157,7 +17155,7 @@ sort: by_weight
 渡边直子	dù;ux biān;lz zhí;fh zǐ;zh	234
 渡边宙明	dù;ux biān;lz zhòu;bh míng;ly	441
 度厄真人	dù;xy è;hv zhēn;fb rén;rd	69
-独孤伽罗	dú;qo gū;zp gā;rl luó;sd	99
+独孤伽罗	dú;qo gū;zp jiā;rl luó;sd	99
 独孤九剑	dú;qo gū;zp jiǔ;pv jiàn;ro	898
 独孤宁珂	dú;qo gū;zp níng;bs kē;wh	279
 独孤求败	dú;qo gū;zp qiú;hd bài;bw	1033
@@ -17376,7 +17374,6 @@ sort: by_weight
 拂樱斋主	fú;fg yīng;mb zhāi;ws zhǔ;wt	117
 福泽克雄	fú;dh zé;uy kè;fv xióng;hr	13
 福泽谕吉	fú;dh zé;uy yù;ar jí;tk	226
-伽达默尔	gā;rl dá;lz mò;sl ěr;gx	441
 噶玛拔希	gá;kc mǎ;wv bá;fh xī;cj	194
 盖德穆勒	gài;dh dé;rf mù;ep lè;cl	449
 盖尔范德	gài;dh ěr;gx fàn;cu dé;rf	360
@@ -17878,7 +17875,7 @@ sort: by_weight
 虎力大仙	hǔ;sj lì;lp dà;ld xiān;rg	346
 狐狸尼克	hú;qp li;ql ní;sv kè;fv	554
 护良亲王	hù;fd liáng;dd qīn;wm wáng;wh	369
-斛律恒伽	hú;gd lǜ;rv héng;xh gā;rl	162
+斛律恒伽	hú;gd lǜ;rv héng;xh jiā;rl	162
 斛律明月	hú;gd lǜ;rv míng;ly yuè;yh	144
 斛律羌举	hú;gd lǜ;rv qiāng;dv jǔ;ds	270
 斛律孝卿	hú;gd lǜ;rv xiào;tz qīng;px	171
@@ -18063,6 +18060,7 @@ sort: by_weight
 加布里叶	jiā;lk bù;hj lǐ;lt yè;kf	38
 嘉诚公主	jiā;tk chéng;ah gōng;bi zhǔ;wt	288
 嘉村健士	jiā;tk cūn;mc jiàn;rv shì;th	454
+伽达默尔	jiā;rl dá;lz mò;sl ěr;gx	441
 加达默尔	jiā;lk dá;lz mò;sl ěr;gx	252
 加尔蒂埃	jiā;lk ěr;gx dì;cj āi;ti	153
 加尔多斯	jiā;lk ěr;gx duō;pd sī;cp	324
@@ -19611,7 +19609,7 @@ sort: by_weight
 皮尔格林	pí;vy ěr;gx gé;mw lín;mm	207
 皮尔金顿	pí;vy ěr;gx jīn;jh dùn;hh	428
 皮尔卡丹	pí;vy ěr;gx kǎ;sd dān;ph	616
-毗伽可汗	pí;th gā;rl kè;hs hán;uh	500
+毗伽可汗	pí;th jiā;rl kè;hs hán;uh	500
 皮卡尔德	pí;vy kǎ;sd ěr;gx dé;rf	230
 毗卢舍那	pí;th lú;ss shě;rk nà;ve	194
 毗卢遮那	pí;th lú;ss zhē;xz nà;ve	554
@@ -21981,9 +21979,9 @@ sort: by_weight
 尉迟敬德	yù;sc chí;sz jìng;cw dé;rf	374
 尉迟乙僧	yù;sc chí;sz yǐ;vq sēng;rd	162
 玉鼎真人	yù;wd dǐng;lv zhēn;fb rén;rd	56
-御伽龙儿	yù;rp gā;rl lóng;hd ér;pv	162
 雨宫优子	yǔ;yd gōng;bk yōu;rh zǐ;zh	266
 玉皇大帝	yù;wd huáng;pw dà;ld dì;wj	725
+御伽龙儿	yù;rp jiā;rl lóng;hd ér;pv	162
 宇津井健	yǔ;bs jīn;uv jǐng;hc jiàn;rv	3
 玉琳国师	yù;wd lín;wm guó;sd shī;sh	202
 玉面飞狐	yù;wd miàn;hh fēi;vd hú;qp	243
