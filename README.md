@@ -4,8 +4,12 @@
 
 **重塑 Rime 生态，带来极致的输入体验。**
 
-[![快速上手](https://img.shields.io/badge/🚀_快速上手-探索文档-4CAF50?style=for-the-badge)](https://amzxyz.github.io/rime-wanxiang/)
-[![GitHub](https://img.shields.io/badge/⭐_GitHub_仓库-访问主页-2ea44f?style=for-the-badge)](https://github.com/amzxyz/rime-wanxiang)
+[![快速上手](https://img.shields.io/badge/快速上手-4CAF50?style=flat-square)](https://amzxyz.github.io/rime-wanxiang/doc/intro)
+[![使用文档](https://img.shields.io/badge/使用文档-2563EB?style=flat-square)](https://amzxyz.github.io/rime-wanxiang/)
+<br>
+[![QQ一群](https://img.shields.io/badge/QQ一群-11033572-343A46?style=flat-square)](https://qm.qq.com/q/gyciKKejmg)
+[![QQ二群](https://img.shields.io/badge/QQ二群-11631066-343A46?style=flat-square)](https://qm.qq.com/q/OUmfv9kQcW)
+[![Telegram](https://img.shields.io/badge/Telegram-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/wanxiangpinyin)
 <br>
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![GitHub Release](https://img.shields.io/github/v/release/amzxyz/rime-wanxiang?filter=!nightly)](https://github.com/amzxyz/rime-wanxiang/releases/)
