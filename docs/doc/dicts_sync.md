@@ -90,7 +90,7 @@ wanxiang_abbrev.dict.yaml 修改成 my_abbrev.dict.yaml 打开将内部name修�
 
     相关工具可以在下面的页面获取：
 
-    [点击获取：万象词库刷拼音/辅助码工具](https://github.com/amzxyz/RIME-LMDG/releases/tag/tool)
+    [点击获取：万象词库刷拼音/辅助码工具](https://github.com/amzxyz/rime-wanxiang-data/releases/tag/tool)
 
 ### 挂载固定词库的两种方式
 

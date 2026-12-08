@@ -15,7 +15,7 @@
 | :material-android: **Android** | **安卓原生 App** | 同文、小企鹅 Android 用户 |
 | :material-linux: **Linux** | **.deb (通用)** / **Arch Linux** | Ubuntu、Deepin、Arch 用户 |
 
-[:octicons-download-24: 前往获取万象工具箱](https://github.com/amzxyz/RIME-LMDG/releases/tag/tool){ .html-button .html-button--primary style="margin-top: 10px;" }
+[:octicons-download-24: 前往获取万象工具箱](https://github.com/amzxyz/rime-wanxiang-data/releases/tag/tool){ .html-button .html-button--primary style="margin-top: 10px;" }
 
 ---
 
