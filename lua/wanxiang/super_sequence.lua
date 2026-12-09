@@ -22,7 +22,9 @@ local DEFAULT_SEQ_KEY = {
     pin = "Control+p",
 }
 
-local MAX_SORT_CANDIDATES = 100
+-- 只限制主动后移的位置与提前查找的工作量，不限制普通候选流。
+local MAX_DOWN_POSITION = 50
+local MAX_LOOKAHEAD = 1000
 local DB_POSITION_LIMIT = 500
 local POSITION_BASE = 512
 local TOMBSTONE_SLOT = 511
@@ -32,17 +34,18 @@ local MAX_VERSION = math.floor((C_MAX - TOMBSTONE_SLOT) / POSITION_BASE)
 local RECORD_SEPARATOR = " \t"
 
 
--- ✨ 全局通信通道
+-- 包裹功能共享的快照通道（保持现有接口）
 _G.WanxiangSharedState = _G.WanxiangSharedState or {
     sorter_active = false,
     last_input = "",
     page_cache = {},
 }
 
--- ✨ 防崩溃的候选词克隆函数
+-- 包裹快照使用独立候选，排序流仍保留原生候选。
 local function clone_candidate(c)
     local nc = Candidate(c.type, c.start, c._end, c.text, c.comment or "")
     nc.preedit = c.preedit
+    nc.quality = c.quality
     return nc
 end
 
@@ -50,21 +53,24 @@ local function clear_array(t)
     for i = #t, 1, -1 do t[i] = nil end
 end
 
-local function yield_original_list(input, has_symbol, cache_limit, page_cache)
-    local top_count = 0
-
-    for candidate in input:iter() do
-        if not has_symbol and top_count < cache_limit then
-            page_cache[#page_cache + 1] = clone_candidate(candidate)
-            top_count = top_count + 1
+-- 包裹功能只需要最终前两页的独立快照；普通候选始终输出原对象。
+local function make_emitter(has_symbol, cache_limit, page_cache)
+    if has_symbol then return yield end
+    local cached = {}
+    return function(candidate)
+        if #page_cache < cache_limit then
+            local text = candidate.text
+            if not cached[text] then
+                cached[text] = true
+                page_cache[#page_cache + 1] = clone_candidate(candidate)
+            end
         end
-
         yield(candidate)
     end
 end
 
 ------------------------------------------------------------
--- 三、UserDb 记录格式
+-- 二、UserDb 记录格式
 ------------------------------------------------------------
 local function to_integer(value, minimum, maximum)
     value = tonumber(value)
@@ -146,7 +152,7 @@ local function encode_tombstone(version)
 end
 
 ------------------------------------------------------------
--- 四、DB、缓存与旧数据迁移
+-- 三、DB 与记录缓存
 ------------------------------------------------------------
 local RECORD_CACHE_LIMIT = 128
 -- 仅共享排序缓存状态；弱引用不会阻止组件退出后的状态与数据库包装器回收。
@@ -312,6 +318,7 @@ local function update_cached_record(state, input, item, commits, tick)
     end
 
     cached.has_active = cached.active_count > 0
+    cached.plan = nil
 end
 
 local function write_active_position(state, input, item, position, records)
@@ -368,226 +375,143 @@ local function write_reset_tombstone(state, input, item, records)
 end
 
 ------------------------------------------------------------
--- 五、排序状态
+-- 四、手排计划：只排序 DB 中的有效记录，不排序普通候选
 ------------------------------------------------------------
-
-local curr_state = {}
-curr_state.ADJUST_MODE = {
-    None = -1,
-    Reset = 0,
-    Pin = 1,
-    Adjust = 2,
-}
-
-curr_state.default = {
-    selected_phrase = nil,
-    offset = 0,
-    mode = curr_state.ADJUST_MODE.None,
-    highlight_index = nil,
-    adjust_code = nil,
-    adjust_key = nil,
-    dirty = false,
-}
-
-function curr_state.reset()
-    if curr_state.mode == curr_state.ADJUST_MODE.None then return end
-    for key, value in pairs(curr_state.default) do curr_state[key] = value end
+local function position_less(a, b)
+    if a.position ~= b.position then return a.position < b.position end
+    if a.version ~= b.version then return a.version > b.version end
+    if a.commits ~= b.commits then return a.commits > b.commits end
+    return a.text < b.text
 end
 
-function curr_state.is_pin_mode()
-    return curr_state.mode == curr_state.ADJUST_MODE.Pin
-end
+local function get_plan(state, code, records)
+    local cached = state.cache[code]
+    if cached and cached.plan then return cached.plan end
 
-function curr_state.is_reset_mode()
-    return curr_state.mode == curr_state.ADJUST_MODE.Reset
-end
-
-function curr_state.is_adjust_mode()
-    return curr_state.mode == curr_state.ADJUST_MODE.Adjust
-end
-
-function curr_state.has_adjustment()
-    return curr_state.mode ~= curr_state.ADJUST_MODE.None
-end
-
-------------------------------------------------------------
--- 六、稳定位置重建
-------------------------------------------------------------
-local function apply_saved_positions(entries, records)
-    local count = #entries
-    if count == 0 then return entries end
-
-    local fixed = {}
-    local placed = {}
-    local slots = {}
-
-    for _, entry in ipairs(entries) do
-        local record = records[entry.sort_key]
-
-        if record and record.active and record.position then
-            fixed[#fixed + 1] = {
-                entry = entry,
-                position = math.max(1, math.min(count, record.position)),
-                version = record.version or 0,
-                magnitude = math.abs(record.commits or 0),
+    local plan = {}
+    for text, record in pairs(records) do
+        if record.active then
+            plan[#plan + 1] = {
+                text = text,
+                position = record.position,
+                version = record.version,
+                commits = record.commits,
             }
         end
     end
-
-    table.sort(fixed, function(a, b)
-        if a.position ~= b.position then return a.position < b.position end
-        if a.version ~= b.version then return a.version > b.version end
-        if a.magnitude ~= b.magnitude then return a.magnitude > b.magnitude end
-        return a.entry.sort_key < b.entry.sort_key
-    end)
-
-    local function find_free_slot(target)
-        for position = target, count do
-            if not slots[position] then return position end
-        end
-
-        for position = target - 1, 1, -1 do
-            if not slots[position] then return position end
-        end
-
-        return nil
-    end
-
-    for _, fixed_entry in ipairs(fixed) do
-        local slot = find_free_slot(fixed_entry.position)
-
-        if slot then
-            slots[slot] = fixed_entry.entry
-            placed[fixed_entry.entry] = true
-        end
-    end
-
-    local raw_index = 1
-
-    for position = 1, count do
-        if not slots[position] then
-            while entries[raw_index] and placed[entries[raw_index]] do
-                raw_index = raw_index + 1
-            end
-
-            slots[position] = entries[raw_index]
-            if entries[raw_index] then placed[entries[raw_index]] = true end
-            raw_index = raw_index + 1
-        end
-    end
-
-    for position, entry in ipairs(slots) do
-        entry.final_position = position
-    end
-
-    return slots
-end
-
-local function persist_entry_position(state, input, entry, position, records)
-    if position == entry.raw_position then
-        return write_reset_tombstone(state, input, entry.sort_key, records)
-    end
-
-    local record = records[entry.sort_key]
-
-    if record and record.active and record.position == position then
-        return true
-    end
-
-    return write_active_position(state, input, entry.sort_key, position, records)
-end
-
-local function apply_current_adjustment(state, input, entries, records)
-    if not curr_state.has_adjustment() or not curr_state.dirty then return end
-
-    local from_position
-    local active_before = {}
-
-    -- 只记住操作前已经存在的手动排序记录。普通候选即使被挤动，
-    -- 也不会因此被写入数据库。
-    for item, record in pairs(records) do
-        if record.active then active_before[item] = true end
-    end
-
-    for position, entry in ipairs(entries) do
-        if entry.cand.text == curr_state.selected_phrase then
-            from_position = position
-            curr_state.adjust_code = input
-            curr_state.adjust_key = entry.sort_key
-            break
-        end
-    end
-
-    if not from_position then
-        curr_state.dirty = false
-        return
-    end
-
-    local selected = entries[from_position]
-    local selected_key = selected.sort_key
-    local to_position = from_position
-
-    if curr_state.is_adjust_mode() then
-        to_position = math.max(
-            1,
-            math.min(#entries, from_position + curr_state.offset)
-        )
-    elseif curr_state.is_pin_mode() then
-        to_position = 1
-    elseif curr_state.is_reset_mode() then
-        to_position = math.max(
-            1,
-            math.min(#entries, selected.raw_position)
-        )
-    end
-
-    local moved = from_position ~= to_position
-
-    if moved then
-        local candidate = table.remove(entries, from_position)
-        table.insert(entries, to_position, candidate)
-    end
-
-    if curr_state.is_reset_mode() then
-        -- 重置只删除当前候选的手动状态。
-        write_reset_tombstone(state, input, selected_key, records)
-    elseif curr_state.is_pin_mode() or moved then
-        -- 主动操作的候选必须保存；置顶即使当前已经在第一位，也要
-        -- 保存“保持第一位”的明确意图。
-        persist_entry_position(
-            state,
-            input,
-            selected,
-            to_position,
-            records
-        )
-    end
-
-    -- 同一轮同时更新最终位置，并在发生移动时修正此前已有手排记录的候选，
-    -- 避免对 entries 再做一轮完整扫描。普通候选被动让位仍不落库。
-    for position, entry in ipairs(entries) do
-        entry.final_position = position
-
-        if moved then
-            local key = entry.sort_key
-            if key ~= selected_key and active_before[key] then
-                persist_entry_position(
-                    state,
-                    input,
-                    entry,
-                    position,
-                    records
-                )
-            end
-        end
-    end
-
-    curr_state.highlight_index = to_position - 1
-    curr_state.dirty = false
+    table.sort(plan, position_less)
+    if cached then cached.plan = plan end
+    return plan
 end
 
 ------------------------------------------------------------
--- 七、Processor
+-- 五、惰性候选流：到目标位置才查找，普通候选按原顺序输出
+------------------------------------------------------------
+local function yield_sorted(input, plan, emit)
+    local iterator, iterator_state, control = input:iter()
+    local pending, ready, seen = {}, {}, {}
+    local queue, head, tail = {}, 1, 0
+    local position, next_fixed, scanned = 1, 1, 0
+    local exhausted = false
+
+    for _, item in ipairs(plan) do pending[item.text] = true end
+
+    local function scan_one()
+        local cand = iterator(iterator_state, control)
+        control = cand
+        if not cand then
+            exhausted = true
+            return
+        end
+        scanned = scanned + 1
+        local text = cand.text
+        if seen[text] then return end
+        seen[text] = true
+
+        if pending[text] then
+            ready[text] = cand
+        else
+            tail = tail + 1
+            queue[tail] = cand
+        end
+    end
+
+    local function pop_normal()
+        local cand = queue[head]
+        queue[head] = nil
+        head = head + 1
+        return cand
+    end
+
+    local function output(cand)
+        position = position + 1
+        emit(cand)
+    end
+
+    -- 只有真正读到流末尾，才知道剩余候选总数；此时按原规则
+    -- 处理超出末尾的位置及冲突（先向后找空位，再向前找）。
+    local function finish_remaining()
+        local fixed = {}
+        for i = next_fixed, #plan do
+            local item = plan[i]
+            if ready[item.text] then fixed[#fixed + 1] = item end
+        end
+        local last = position + tail - head + #fixed
+        local slots = {}
+        for i, item in ipairs(fixed) do
+            fixed[i] = {
+                text = item.text,
+                position = math.min(last, item.position),
+                version = item.version,
+                commits = item.commits,
+            }
+        end
+        table.sort(fixed, position_less)
+        for _, item in ipairs(fixed) do
+            local target = math.max(position, item.position)
+            local slot = target
+            while slot <= last and slots[slot] do slot = slot + 1 end
+            if slot > last then
+                slot = target - 1
+                while slots[slot] do slot = slot - 1 end
+            end
+            slots[slot] = ready[item.text]
+        end
+        for i = position, last do
+            emit(slots[i] or pop_normal())
+        end
+    end
+
+    while next_fixed <= #plan do
+        local item = plan[next_fixed]
+        if item.position <= position then
+            -- 提前候选：只查到目标出现为止；期间仅暂存被越过的候选。
+            while not ready[item.text] and scanned < MAX_LOOKAHEAD and not exhausted do
+                scan_one()
+            end
+            if exhausted then return finish_remaining() end
+
+            local cand = ready[item.text]
+            ready[item.text], pending[item.text] = nil, nil
+            next_fixed = next_fixed + 1
+            if cand then output(cand) end
+        else
+            -- 后移候选：遇到时暂存，其他候选正常释放。
+            while head > tail and not exhausted do scan_one() end
+            if exhausted then return finish_remaining() end
+            output(pop_normal())
+        end
+    end
+
+    -- 已无待调度的手排记录。清空暂存队列后直接交给原生 uniquifier，
+    -- 不再为长尾候选维护 seen、排序条目或位置表。
+    pending, ready, seen = nil, nil, nil
+    while head <= tail do emit(pop_normal()) end
+    for cand in iterator, iterator_state, control do emit(cand) end
+end
+
+------------------------------------------------------------
+-- 六、Processor：仅手排快捷键更新 DB，Filter 不再承担写入
 ------------------------------------------------------------
 local P = {}
 
@@ -599,26 +523,12 @@ function P.init(env)
         reset = config:get_string("super_sequence/reset") or DEFAULT_SEQ_KEY.reset,
         pin = config:get_string("super_sequence/pin") or DEFAULT_SEQ_KEY.pin,
     }
-
     get_sequence_state(env, config)
 end
 
 function P.fini(env)
     env.seq_keys = nil
     release_sequence_state(env)
-end
-
-local function process_adjustment(context)
-    local candidate = context:get_selected_candidate()
-    curr_state.selected_phrase = candidate and candidate.text or nil
-    context:refresh_non_confirmed_composition()
-
-    if context.highlight
-        and curr_state.highlight_index
-        and curr_state.highlight_index >= 0
-    then
-        context:highlight(curr_state.highlight_index)
-    end
 end
 
 local function is_single_lowercase_letter(text)
@@ -628,67 +538,152 @@ local function is_single_lowercase_letter(text)
     return code >= 97 and code <= 122
 end
 
-function P.func(key_event, env)
-    local context = env.engine.context
-    local code = key_event.keycode
-    local key_repr = key_event:repr()
-    local seq_keys = env.seq_keys or DEFAULT_SEQ_KEY
-    local up = seq_keys.up
-    local down = seq_keys.down
-    local reset = seq_keys.reset
-    local pin = seq_keys.pin
-
-    if wanxiang.is_function_mode(context) then
-        curr_state.reset()
-        return wanxiang.RIME_PROCESS_RESULTS.kNoop
+-- 按旧版规则，以当前实际显示顺序为准修正已有手排记录。
+-- 位置冲突及末尾回填可能使记录位置与显示位置不一致，不能只检查移动区间。
+local function position_after_move(position, from, target)
+    if position == from then return target end
+    if target < from and position >= target and position < from then
+        return position + 1
     end
-
-    curr_state.reset()
-
-    local selected_candidate = context:get_selected_candidate()
-
-    if not context:has_menu()
-        or not selected_candidate
-        or not selected_candidate.text
-    then
-        return wanxiang.RIME_PROCESS_RESULTS.kNoop
+    if target > from and position > from and position <= target then
+        return position - 1
     end
+    return position
+end
 
-    local adjust_code = context.input:sub(1, context.caret_pos)
+local function collect_position_changes(records, menu, text, from, target)
+    local changes = {}
+    if from == target then return changes end
 
-    -- 单字母编码不执行排序，但排序快捷键必须在 Rime 内吞掉，避免继续穿透给操作系统。
-    if is_single_lowercase_letter(adjust_code) then
-        if key_repr == up or key_repr == down or key_repr == reset or key_repr == pin then
-            return wanxiang.RIME_PROCESS_RESULTS.kAccepted
+    local remaining, max_position = 0, 0
+    for key, record in pairs(records) do
+        if record.active then
+            max_position = math.max(max_position, record.position)
+            if key ~= text then remaining = remaining + 1 end
         end
-        return wanxiang.RIME_PROCESS_RESULTS.kNoop
+    end
+    if remaining == 0 then return changes end
+
+    -- 每条有效记录至多使后续冲突项再让出一个位置。
+    -- 只在主动排序时检查可能出现手排项的范围，全部找到即停止。
+    local limit = math.min(MAX_LOOKAHEAD, max_position + remaining)
+    for position = 1, limit do
+        local cand = menu:get_candidate_at(position - 1)
+        if not cand then break end
+        local key = cand.text
+        local record = records[key]
+        if key ~= text and record and record.active then
+            remaining = remaining - 1
+            local new_position = position_after_move(position, from, target)
+            -- 位置编码上限不变；不能把超出上限的位置强行压成同一个位置。
+            if new_position <= DB_POSITION_LIMIT and record.position ~= new_position then
+                changes[#changes + 1] = { text = key, position = new_position }
+            end
+            if remaining == 0 then break end
+        end
+    end
+    return changes
+end
+
+-- 置顶与移动都是显式位置；只有 reset 写入重置墓碑。
+local function save_move(state, code, records, menu, text, from, target)
+    local changes = collect_position_changes(records, menu, text, from, target)
+    local selected_record = records[text]
+
+    if not selected_record or not selected_record.active or selected_record.position ~= target then
+        if not write_active_position(state, code, text, target, records) then
+            return false
+        end
+    end
+    for _, change in ipairs(changes) do
+        if not write_active_position(state, code, change.text, change.position, records) then
+            log.error("super_sequence: failed to update displaced candidate")
+        end
+    end
+    return true
+end
+
+-- 刷新后优先按目标位置定位；重置或位置冲突时有限查找原候选。
+local function refresh_and_highlight(context, text, target)
+    context:refresh_non_confirmed_composition()
+    if not context.highlight or context.composition:empty() then return end
+    local seg = context.composition:back()
+    local menu = seg and seg.menu
+    if not menu then return end
+
+    if target then
+        local cand = menu:get_candidate_at(target - 1)
+        if cand and cand.text == text then
+            context:highlight(target - 1)
+            return
+        end
+    end
+    for index = 0, MAX_LOOKAHEAD - 1 do
+        local cand = menu:get_candidate_at(index)
+        if not cand then return end
+        if cand.text == text then
+            context:highlight(index)
+            return
+        end
+    end
+end
+
+function P.func(key_event, env)
+    local noop = wanxiang.RIME_PROCESS_RESULTS.kNoop
+    local accepted = wanxiang.RIME_PROCESS_RESULTS.kAccepted
+    local repr = key_event:repr()
+    local keys = env.seq_keys or DEFAULT_SEQ_KEY
+    if repr ~= keys.up and repr ~= keys.down and repr ~= keys.reset and repr ~= keys.pin then
+        return noop
     end
 
-    if key_repr == up then
-        curr_state.offset = -1
-        curr_state.mode = curr_state.ADJUST_MODE.Adjust
-    elseif key_repr == down then
-        curr_state.offset = 1
-        curr_state.mode = curr_state.ADJUST_MODE.Adjust
-    elseif key_repr == reset then
-        curr_state.offset = nil
-        curr_state.mode = curr_state.ADJUST_MODE.Reset
-    elseif key_repr == pin then
-        curr_state.offset = nil
-        curr_state.mode = curr_state.ADJUST_MODE.Pin
+    local context = env.engine.context
+    if wanxiang.is_function_mode(context) or not context:has_menu() then return noop end
+    local code = context.input:sub(1, context.caret_pos)
+    if code == "" or is_single_lowercase_letter(code) then return accepted end
+
+    local seg = context.composition:back()
+    local menu = seg and seg.menu
+    local selected = context:get_selected_candidate()
+    if not menu or not selected or selected.text == "" then return noop end
+    local text = selected.text
+    local from = seg.selected_index + 1
+    local target
+
+    if repr == keys.up then
+        if from <= 1 or from - 1 > DB_POSITION_LIMIT then return accepted end
+        target = from - 1
+    elseif repr == keys.down then
+        if from >= MAX_DOWN_POSITION or not menu:get_candidate_at(from) then return accepted end
+        target = from + 1
+    elseif repr == keys.pin then
+        -- 超过常规提前查找预算的候选不保存无法保证恢复的位置。
+        if from > MAX_LOOKAHEAD then return accepted end
+        target = 1
+    end
+
+    local state = get_sequence_state(env)
+    if not state then return accepted end
+    -- 交互时重新读取，避免使用同步之前的旧记录。
+    invalidate_input_cache(state, code)
+    local records = load_input_records(state, code)
+    local ok
+    if repr == keys.reset then
+        if not records[text] or not records[text].active then return accepted end
+        ok = write_reset_tombstone(state, code, text, records)
     else
-        return wanxiang.RIME_PROCESS_RESULTS.kNoop
+        ok = save_move(state, code, records, menu, text, from, target)
     end
-
-    -- 排序动作前刷新当前编码缓存，确保读取到最近一次原生同步结果。
-    invalidate_input_cache(get_sequence_state(env), adjust_code)
-    curr_state.dirty = true
-    process_adjustment(context)
-    return wanxiang.RIME_PROCESS_RESULTS.kAccepted
+    if ok then
+        refresh_and_highlight(context, text, target)
+    else
+        log.error("super_sequence: failed to save manual position")
+    end
+    return accepted
 end
 
 ------------------------------------------------------------
--- 八、Filter
+-- 七、Filter
 ------------------------------------------------------------
 local F = {}
 
@@ -721,117 +716,36 @@ end
 
 
 function F.func(input, env)
-    -- ✨ 宣告：排序脚本活着，包裹脚本不要自行处理。
     local shared = _G.WanxiangSharedState
     shared.sorter_active = true
 
     local context = env.engine.context
-    local code = context.input
+    local code = context.input or ""
     local symbol = env.symbol or "\\"
-    local has_symbol = code
-        and string.find(code, symbol, 1, true) ~= nil
+    local has_symbol = code:find(symbol, 1, true) ~= nil
     local page_cache = shared.page_cache
-
     if not has_symbol then
         shared.last_input = code
         clear_array(page_cache)
     end
 
-    local cache_limit = (env.page_size or 5) * 2
-
-    if wanxiang.is_function_mode(context) then
-        curr_state.reset()
-        return yield_original_list(input, has_symbol, cache_limit, page_cache)
-    end
-
-    local adjust_code = context.input:sub(1, context.caret_pos)
-    if adjust_code == "" then
-        return yield_original_list(input, has_symbol, cache_limit, page_cache)
-    end
-
-    -- 单个小写字母不参与手动排序；Filter 也直接透传，避免进入 sequence DB 查询。
-    if is_single_lowercase_letter(adjust_code) then
-        return yield_original_list(input, has_symbol, cache_limit, page_cache)
-    end
-
-    local state = get_sequence_state(env)
-    if not state then
-        return yield_original_list(input, has_symbol, cache_limit, page_cache)
-    end
-
-    local records, has_active = load_input_records(state, adjust_code)
-    local has_current_action =
-        curr_state.has_adjustment() and curr_state.dirty
-
-    if not has_active and not has_current_action then
-        return yield_original_list(input, has_symbol, cache_limit, page_cache)
-    end
-
-    local entries = {}
-    local seen = {}
-    local iterator, iterator_state, iterator_control = input:iter()
-    local raw_position = 0
-    local scanned = 0
-
-    while scanned < MAX_SORT_CANDIDATES do
-        local candidate = iterator(iterator_state, iterator_control)
-        iterator_control = candidate
-        if not candidate then break end
-
-        scanned = scanned + 1
-
-        local text = candidate.text
-
-        if not seen[text] then
-            seen[text] = true
-            raw_position = raw_position + 1
-
-            entries[#entries + 1] = {
-                cand = candidate,
-                phrase = text,
-                sort_key = text,
-                raw_position = raw_position,
-                final_position = raw_position,
-            }
-        end
-    end
-
-    local ordered = apply_saved_positions(entries, records)
-    apply_current_adjustment(state, adjust_code, ordered, records)
-
-    local bottom_count = 0
-
-    for position, entry in ipairs(ordered) do
-        entry.final_position = position
-        local candidate = entry.cand
-
-        if not has_symbol and bottom_count < cache_limit then
-            page_cache[#page_cache + 1] = clone_candidate(candidate)
-            bottom_count = bottom_count + 1
-        end
-
-        yield(candidate)
-    end
-
-    -- 第 101 个及之后的候选不参与排序，保持上游顺序继续惰性透传。
-    while true do
-        local candidate = iterator(iterator_state, iterator_control)
-        iterator_control = candidate
-        if not candidate then break end
-
-        local text = candidate.text
-
-        if not seen[text] then
-            seen[text] = true
-
-            if not has_symbol and bottom_count < cache_limit then
-                page_cache[#page_cache + 1] = clone_candidate(candidate)
-                bottom_count = bottom_count + 1
+    local page_size = env.engine.schema.page_size or env.page_size or 5
+    local emit = make_emitter(has_symbol, page_size * 2, page_cache)
+    local adjust_code = code:sub(1, context.caret_pos)
+    if adjust_code ~= "" and not is_single_lowercase_letter(adjust_code)
+        and not wanxiang.is_function_mode(context)
+    then
+        local state = get_sequence_state(env)
+        if state then
+            local records, has_active = load_input_records(state, adjust_code)
+            if has_active then
+                return yield_sorted(input, get_plan(state, adjust_code, records), emit)
             end
-
-            yield(candidate)
         end
     end
+
+    -- 无手排记录、功能模式、单字母编码：不预取、不包装、不排序。
+    for cand in input:iter() do emit(cand) end
 end
 
 return { P = P, F = F }
