@@ -302,6 +302,9 @@ function M.init(env)
 
     -- [LetterSelector] 字母选词状态位
     env.ls_active = false 
+    env.ls_schema_id = engine.schema.schema_id
+    env.ls_page_size = engine.schema.page_size
+    env.ls_select_keys = ("qwertyuiop"):sub(1, env.ls_page_size)
 
     -- [ToneFallback] 声调容错
     env.tone_state = "idle"
@@ -379,6 +382,7 @@ function M.init(env)
         -- C. [LetterSelector] 缓存激活状态
         -- punct 仅在 /数字 命令中启用字母选词，避免宽 punct 正则下
         -- /p!、/a' 等符号命令继续输入字母时被误当成候选选择键。
+        local was_active = env.ls_active
         env.ls_active = false
         if not ctx.composition:empty() then
             local s = ctx.composition:back()
@@ -393,6 +397,19 @@ function M.init(env)
 
             if s and (s:has_tag("number") or ndate_input or numeric_symbol) then
                 env.ls_active = true
+            end
+        end
+
+        -- 仅在字母选词状态切换时更新原生选字键，退出时恢复。
+        if env.ls_active ~= was_active then
+            local schema = env.engine.schema
+            if schema.schema_id == env.ls_schema_id then
+                if env.ls_active then
+                    env.ls_default_select_keys = schema.select_keys
+                    schema.select_keys = env.ls_select_keys
+                elseif schema.select_keys == env.ls_select_keys then
+                    schema.select_keys = env.ls_default_select_keys
+                end
             end
         end
 
@@ -663,8 +680,7 @@ local function handle_letter_select(key, env, ctx)
     local seg = ctx.composition:back()
     if not seg or not seg.menu then return false end
 
-    local page_size = tonumber(env.kp_page_size) or 10
-    if page_size < 1 then page_size = 10 end
+    local page_size = env.ls_page_size
     if idx > page_size then return false end
 
     local sel_index = seg.selected_index or 0
