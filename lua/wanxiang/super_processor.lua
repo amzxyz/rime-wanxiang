@@ -292,6 +292,7 @@ function M.init(env)
 
     -- [LetterSelector] 字母选词状态位
     env.ls_active = false 
+    env.ls_schema_id = engine.schema.schema_id
 
     -- [ToneFallback] 声调容错
     env.tone_state = "idle"
@@ -386,6 +387,26 @@ function M.init(env)
             end
         end
 
+        -- 字母选词期间按实际页容量更新原生选字键，退出时恢复。
+        if env.ls_active or env.ls_select_keys then
+            local schema = env.engine.schema
+            if schema.schema_id == env.ls_schema_id then
+                if env.ls_active then
+                    local keys = ("qwertyuiop"):sub(1, schema.page_size)
+                    if not env.ls_select_keys or schema.select_keys ~= env.ls_select_keys then
+                        env.ls_default_select_keys = schema.select_keys
+                    end
+                    if schema.select_keys ~= keys then schema.select_keys = keys end
+                    env.ls_select_keys = keys
+                else
+                    if schema.select_keys == env.ls_select_keys then
+                        schema.select_keys = env.ls_default_select_keys
+                    end
+                    env.ls_select_keys = nil
+                end
+            end
+        end
+
         -- D. [QuickSymbol] 自动上屏逻辑
         execute_quick_symbol(env, ctx, input)
     end)
@@ -399,6 +420,12 @@ end
 function M.fini(env)
     if env.conn_update then env.conn_update:disconnect(); env.conn_update = nil end
     if env.conn_commit then env.conn_commit:disconnect(); env.conn_commit = nil end
+    if env.ls_select_keys then
+        local schema = env.engine.schema
+        if schema.schema_id == env.ls_schema_id and schema.select_keys == env.ls_select_keys then
+            schema.select_keys = env.ls_default_select_keys
+        end
+    end
     env.memory = nil
 end
 
@@ -648,8 +675,7 @@ local function handle_letter_select(key, env, ctx)
     local seg = ctx.composition:back()
     if not seg or not seg.menu then return false end
 
-    local page_size = tonumber(env.page_size) or 10
-    if page_size < 1 then page_size = 10 end
+    local page_size = env.engine.schema.page_size
     if idx > page_size then return false end
 
     local sel_index = seg.selected_index or 0
