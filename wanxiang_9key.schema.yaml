@@ -198,30 +198,6 @@ wanxiang_lookup:  #设置归属于super_lookup.lua
   lookup: [wanxiang_reverse]  #反查滤镜数据库，万象都合并为一个了
   data_source: [db]  #对于pro版本能从注释中加载词库辅助码，详情见Pro版本，base这里无需修改。
 
-emoji:
-  option_name: emoji
-  opencc_config: wanxiang_emoji.json
-  tips: none
-  inherit_comment: false
-
-s2t:
-  option_name: s2t
-  opencc_config: wanxiang_s2t.json
-  tips: none
-  tags: [abc]
-
-s2hk:
-  option_name: s2hk
-  opencc_config: wanxiang_s2hk.json
-  tips: none
-  tags: [abc]
-
-s2tw:
-  option_name: s2tw
-  opencc_config: wanxiang_s2tw.json
-  tips: none
-  tags: [abc]
-
 # 拼写设定
 speller:
   # table_translator翻译器，支持自动上屏。例如 “zmhu”可以自动上屏“怎么回事”
