@@ -325,6 +325,7 @@ t9gongjian:
 build:
   $wanxiang:
     type: dictionary
+    label: 固定词库
     prism:
       $t9:
         __patch:
@@ -333,6 +334,7 @@ build:
 
   $wanxiang_reverse:
     type: dictionary
+    label: 反查词库
     prism:
       $t9:
         __patch:
@@ -342,31 +344,37 @@ build:
 
   $charset:
     type: rewrite
+    label: 字符集
     files:
       - data/charset.txt  # 完整字符集 TSV：汉字<TAB>属性标识
 
   $emoji:
     type: rewrite
+    label: 表情数据
     files:
       - data/emoji.txt
 
   $abbrev:
     type: rewrite
+    label: 简码派生
     files:
       - data/abbrev.txt
 
   $others:
     type: rewrite
+    label: 其他转换
     files:
       - data/others.txt
 
   $sentence:
     type: rewrite
+    label: 句子转换
     files:
       - data/sentence.txt
 
   $s2t:
     type: rewrite
+    label: 简转繁
     # preset: s2t  # 与 files 必须且只能配置一种
     files:
       - data/STPhrases.txt
@@ -374,12 +382,14 @@ build:
 
   $s2hk:
     type: rewrite
+    label: 香港繁体
     # preset: s2hk  # 与 files 必须且只能配置一种
     files:
       - data/HKVariants.txt
 
   $s2tw:
     type: rewrite
+    label: 台湾繁体
     files:
       - data/TWVariants.txt
 # 处理符合特定规则的输入码，如网址、反查

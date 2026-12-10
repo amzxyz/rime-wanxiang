@@ -70,10 +70,12 @@ english_chinese:
 build:
   $english_chinese:
     type: rewrite
+    label: 英文翻译
     files:
       - data/english_chinese.txt
   $wanxiang_english:
     type: dictionary
+    label: 英文词库
     prism:
       $key26:
         - derive|^(.{1,3})$|$1/|
