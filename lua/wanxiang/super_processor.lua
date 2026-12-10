@@ -246,10 +246,15 @@ function M.init(env)
     env.max_segments = 40
     env.is_t9 = false
     env.is_double_pinyin = false
+    env.even_code_pair_pattern = "^[a-z][a-z]$"
     if wanxiang.get_input_method_type then
         local im_type = wanxiang.get_input_method_type(env)
         env.is_t9 = im_type == "t9"
         env.is_double_pinyin = DOUBLE_PINYIN_TYPES[im_type] == true
+        if im_type == "mspy" or im_type == "sogou" or im_type == "ziguang" then
+            -- 分号仅作为这三种双拼的韵母码（ing），不能作为声母码。
+            env.even_code_pair_pattern = "^[a-z][a-z;]$"
+        end
     end
     -- [AuxBoundary] 仅万象 Pro 默认启用偶数编码选词非贪婪消耗。
     env.even_code_non_greedy = wanxiang.is_pro_scheme(env)
@@ -622,7 +627,10 @@ local function even_code_boundary(env, ctx, cand)
     local raw = input:sub(seg.start + 1)
     local lead = raw:sub(1, 1) == sep and 1 or 0
     local letters = raw:sub(lead + 1)
-    if not letters:match("^[a-z]+$") or #letters % 2 ~= 0 then return nil end
+    if #letters == 0 or #letters % 2 ~= 0 then return nil end
+    for i = 1, #letters, 2 do
+        if not letters:sub(i, i + 1):match(env.even_code_pair_pattern) then return nil end
+    end
 
     local txt = cand.text or ""
     local syllables = utf8.len(txt)
@@ -632,7 +640,6 @@ local function even_code_boundary(env, ctx, cand)
 
     local boundary = seg.start + lead + syllables * 2
     if cand._end ~= boundary + 1 then return nil end
-    if not input:sub(boundary + 1, boundary + 1):match("^[a-z]$") then return nil end
     return boundary
 end
 
