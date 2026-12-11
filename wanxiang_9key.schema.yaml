@@ -204,8 +204,8 @@ speller:
   #  auto_select: true
   #  auto_select_pattern: ^[a-z]+/|^[a-df-zA-DF-Z]\w{3}|^e\w{4}
   # 如果不想让什么标点直接上屏，可以加在 alphabet，或者编辑标点符号为两个及以上的映射，alphabet就是将字符纳入输入编码的范畴
-  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA9876543210`/\
-  initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA9876543210/
+  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA987654320`/\
+  initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA987654320/
   delimiter: " '"  # 系统配置，第一位<空格>是拼音之间的分隔符；第二位<'>表示可以手动输入单引号来分割拼音。
 
 emoji:
@@ -398,6 +398,8 @@ punctuator:
     - wanxiang_symbols:/symbols
     - t9_sym
 t9_sym:
+  full_shape/+:
+    "1": [１, ＠, ．, ／, ：, ＿, －, ＃]
   half_shape/+:
     "1": [1, "@", ".", "/", ":", "_", "-", "#"]
 
@@ -407,9 +409,10 @@ key_binder:
   # Lua 配置: shijian.lua 的引导符，涉及：日期、时间、节日、节气、生日、问候模板等功能
   shijian_keys: ["/", "6"]
   bindings:  # 也可以再增加方案专有的
-    - {when: has_menu, accept: 1, send: apostrophe}
+    # Lua 按键绑定只在 abc 段生效。空闲时由符号表处理普通 1。
+    - {accept: 1, send_sequence: '{apostrophe}'}
     #当tab第一个字补码正确后，可以使用Ctrl+tab进行上屏并依次补码
-    - {when: composing, accept: "Control+Tab", send_sequence: '{Home}{Shift+Right}{1}{Shift+Right}'}
+    - {when: composing, accept: "Control+Tab", send_sequence: '{Home}{Shift+Right}{apostrophe}{Shift+Right}'}
     - {match: "^.*`$", accept: "`", send_sequence: '{BackSpace}{Home}{`}{`}{End}'}
     - {when: composing, accept: Return, send: "Shift+Return",}  #t9没有上屏数字的必要，但preedit有可能
 
