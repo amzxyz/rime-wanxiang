@@ -27791,6 +27791,8 @@ sort: by_weight
 定案	dìng;pg àn;pv	399
 定安	dìng;pg ān;pv	135
 丁胺	dīng;sg àn;ep	108
+定吧	dìng;pg ba;kc	263
+订吧	dìng;ys ba;kc	188
 顶吧	dǐng;sd ba;kc	73
 顶白	dǐng;sd bái;rr	54
 顶板	dǐng;sd bǎn;sr	254
@@ -37440,8 +37442,8 @@ sort: by_weight
 副机	fù;gk jī;sm	32
 辅基	fǔ;lg jī;ad	25
 复级	fù;tj jí;xe	20
-副驾	fù;gk jià;lk	12648
-附加	fù;bw jiā;lk	1130
+附加	fù;bw jiā;lk	12648
+副驾	fù;gk jià;lk	1130
 富家	fù;pg jiā;pe	584
 夫家	fū;fw jiā;pe	310
 福佳	fú;py jiā;wf	248
@@ -104990,6 +104992,9 @@ sort: by_weight
 全点	quán;wg diǎn;hk	268
 全掉	quán;wg diào;rh	734
 圈定	quān;lu dìng;pg	801
+全订	quán;wg dìng;ys	621
+全定	quán;wg dìng;pg	442
+全顶	quán;wg dǐng;sd	103
 全动	quán;wg dòng;fc	63
 全都	quán;wg dōu;ft	29017
 全段	quán;wg duàn;wd	792
@@ -118949,10 +118954,11 @@ sort: by_weight
 输了	shū;lw le;bn	16620
 熟了	shú;yb le;bn	4003
 数了	shù;ov le;bn	1400
+梳了	shū;sy le;bn	302
+竖了	shù;jc le;bn	300
 署乐	shǔ;lf lè;qi	252
 疏勒	shū;nh lè;af	244
 舒了	shū;wf le;bn	128
-梳了	shū;sy le;bn	102
 薯类	shǔ;al lèi;od	685
 鼠类	shǔ;vn lèi;od	197
 舒蕾	shū;wf lěi;af	157
@@ -142844,11 +142850,12 @@ sort: by_weight
 箱货	xiāng;ts huò;wx	64
 相机	xiàng;sh jī;sm	52118
 相继	xiāng;sh jì;xo	6813
-项集	xiàng;ad jí;wy	109
+想记	xiǎng;sh jì;yn	299
+项集	xiàng;ad jí;wy	118
+乡级	xiāng;xt jí;xe	103
 香鸡	xiāng;tj jī;cq	87
 香基	xiāng;tj jī;ad	84
 香迹	xiāng;tj jì;yo	84
-乡级	xiāng;xt jí;xe	69
 项籍	xiàng;ad jí;td	55
 相济	xiāng;sh jì;iy	44
 湘籍	xiāng;is jí;td	35
@@ -166280,10 +166287,10 @@ sort: by_weight
 站点	zhàn;uh diǎn;hk	7165
 沾点	zhān;ih diǎn;hk	621
 占点	zhàn;hk diǎn;hk	496
+蘸点	zhàn;as diǎn;hk	450
 展点	zhǎn;na diǎn;hk	396
 粘点	zhān;oh diǎn;hk	371
 毡垫	zhān;tf diàn;rv	62
-蘸点	zhàn;as diǎn;hk	55
 占掉	zhàn;hk diào;rh	806
 斩掉	zhǎn;lr diào;rh	766
 站调	zhàn;uh diào;ym	524
@@ -176189,6 +176196,7 @@ sort: by_weight
 紫泥	zǐ;hx ní;in	812
 滋腻	zī;iu nì;ea	770
 自酿	zì;th niàng;sg	678
+紫鸟	zǐ;hx niǎo;qy	41
 紫牛	zǐ;hx niú;rh	464
 子女	zǐ;bb nǚ;vv	2070
 自虐	zì;th nüè;ha	1044
@@ -177953,6 +177961,7 @@ sort: by_weight
 做会	zuò;wd huì;wf	567
 坐回	zuò;ww huí;lk	510
 做活	zuò;wd huó;it	239
+做货	zuò;wd huò;wx	112
 座机	zuò;yw jī;sm	798
 佐剂	zuǒ;wd jì;yj	163
 作家	zuò;wt jiā;pe	35328
@@ -196540,6 +196549,7 @@ sort: by_weight
 报菜名	bào;rb cài;ae míng;qk	484
 包菜丝	bāo;qn cài;ae sī;xx	495
 饱餐后	bǎo;qn cān;hq hòu;rg	567
+包餐制	bāo;qn cān;hq zhì;rm	114
 爆仓后	bào;oj cāng;wb hòu;rg	66
 保藏库	bǎo;wk cáng;ad kù;yl	45
 爆仓了	bào;oj cāng;wb le;bn	336
@@ -399921,6 +399931,7 @@ sort: by_weight
 兼容度	jiān;uv róng;pw dù;ya	97
 碱熔法	jiǎn;dd róng;op fǎ;if	50
 兼容机	jiān;uv róng;pw jī;sm	283
+兼容吗	jiān;uv róng;pw ma;kc	121
 兼容码	jiān;uv róng;pw mǎ;dc	99
 兼容区	jiān;uv róng;pw qū;aq	256
 碱熔融	jiǎn;dd róng;op róng;gk	50
@@ -450607,15 +450618,15 @@ sort: by_weight
 老实话	lǎo;ft shi;pu huà;yt	317
 老师话	lǎo;ft shī;jg huà;yt	285
 老是坏	lǎo;ft shì;jg huài;fg	423
-老师会	lǎo;ft shī;jg huì;wf	1210
-老实会	lǎo;ft shi;pu huì;wf	262
+老是会	lǎo;ft shì;jg huì;wf	1210
+老师会	lǎo;ft shī;jg huì;wf	262
 老师家	lǎo;ft shī;jg jiā;pe	192
 老十家	lǎo;ft shí;fg jiā;pe	173
 老时间	lǎo;ft shí;jf jiān;uj	508
 老实讲	lǎo;ft shi;pu jiǎng;yf	917
 老师讲	lǎo;ft shī;jg jiǎng;yf	825
 老石匠	lǎo;ft shí;dg jiàng;ar	256
-老师教	lǎo;ft shī;jg jiào;ft	2185
+老师教	lǎo;ft shī;jg jiāo;ft	2185
 捞世界	lāo;ra shì;an jiè;lw	3
 老视镜	lǎo;ft shì;py jìng;qu	53
 老食客	lǎo;ft shí;wy kè;pt	644
@@ -513953,6 +513964,7 @@ sort: by_weight
 你转述	nǐ;wq zhuǎn;lf shù;sy	243
 你转头	nǐ;wq zhuǎn;lf tóu;ud	446
 逆转王	nì;ub zhuǎn;lf wáng;gg	310
+你转我	nǐ;wq zhuǎn;lf wǒ;tr	84
 泥砖屋	ní;in zhuān;df wū;ng	248
 你转向	nǐ;wq zhuǎn;lf xiàng;tm	356
 你撰写	nǐ;wq zhuàn;rn xiě;pg	576
@@ -523384,6 +523396,7 @@ sort: by_weight
 配件多	pèi;sg jiàn;wr duō;qq	454
 配件费	pèi;sg jiàn;wr fèi;xj	482
 配件贵	pèi;sg jiàn;wr guì;kh	387
+配件号	pèi;sg jiàn;wr hào;kg	80
 配件盒	pèi;sg jiàn;wr hé;wg	315
 配件机	pèi;sg jiàn;wr jī;sm	32
 配件架	pèi;sg jiàn;wr jià;lk	54
@@ -576614,7 +576627,8 @@ sort: by_weight
 释放出	shì;to fàng;yt chū;bm	3589
 是放大	shì;jg fàng;yt dà;dd	846
 释放到	shì;to fàng;yt dào;gc	506
-什邡的	shí;wf fāng;yb de;rq	378
+释放的	shì;to fàng;yt de;rq	378
+什邡的	shí;wf fāng;yb de;rq	62
 释放点	shì;to fàng;yt diǎn;hk	464
 释放掉	shì;to fàng;yt diào;rh	608
 释放度	shì;to fàng;yt dù;ya	6
@@ -974589,7 +974603,7 @@ sort: by_weight
 湖天春色	hú;id tiān;gd chūn;dw sè;qc	117
 户田点阵	hù;yn tián;ll diǎn;hk zhèn;bl	45
 呼天喊地	hū;kt tiān;gd hǎn;kd dì;fb	35
-呼天号地	hū;kt tiān;gd hào;kg dì;fb	76
+呼天号地	hū;kt tiān;gd háo;kg dì;fb	76
 胡天胡帝	hú;de tiān;gd hú;de dì;up	28
 胡天胡地	hú;de tiān;gd hú;de dì;fb	25
 呼天唤地	hū;kt tiān;gd huàn;kq dì;fb	3
@@ -1049921,9 +1049935,9 @@ sort: by_weight
 老师教的	lǎo;ft shī;jg jiāo;ft de;rq	1382
 老师交流	lǎo;ft shī;jg jiāo;uq liú;iy	850
 老师教你	lǎo;ft shī;jg jiāo;ft nǐ;wq	670
-老师教授	lǎo;ft shī;jg jiào;ft shòu;re	688
+老师教授	lǎo;ft shī;jg jiāo;ft shòu;re	688
 老师教我	lǎo;ft shī;jg jiāo;ft wǒ;tr	693
-老师教学	lǎo;ft shī;jg jiào;ft xué;ip	783
+老师教学	lǎo;ft shī;jg jiāo;ft xué;ip	783
 老师介绍	lǎo;ft shī;jg jiè;wj shào;xv	963
 老实就好	lǎo;ft shi;pu jiù;yi hǎo;vb	130
 老是觉得	lǎo;ft shì;jg jué;ip de;tj	824
@@ -1143827,8 +1143841,8 @@ sort: by_weight
 人物立体	rén;ww wù;tr lì;uu tǐ;ws	378
 人物练习	rén;ww wù;tr liàn;xa xí;nu	33
 任务量大	rèn;wt wù;tl liàng;jg dà;dd	369
-人物列表	rén;ww wù;tr liè;gq biǎo;ge	878
-任务列表	rèn;wt wù;tl liè;gq biǎo;ge	692
+任务列表	rèn;wt wù;tl liè;gq biǎo;ge	878
+人物列表	rén;ww wù;tr liè;gq biǎo;ge	692
 任务流程	rèn;wt wù;tl liú;iy chéng;tk	738
 人物轮廓	rén;ww wù;tr lún;lw kuò;yy	549
 任务落实	rèn;wt wù;tl luò;ai shí;pu	6
@@ -1481159,7 +1481173,7 @@ sort: by_weight
 诱惑力十足	yòu;yt huò;ak lì;lt shí;fg zú;kh	10
 有几把刷子	yǒu;de jǐ;mt bǎ;rc shuā;nm zi;bb	10
 有机成因论	yǒu;de jī;sm chéng;dn yīn;ld lùn;yw	10
-有机的结合	yǒu;de jī;sm de;rq jié;xf hé;wg	10
+有机地结合	yǒu;de jī;sm dì;fb jié;xf hé;wg	10
 游击队队长	yóu;iy jī;fm duì;bw duì;bw zhǎng;ta	10
 有机肥施用	yǒu;de jī;sm féi;ec shī;yt yòng;et	10
 有几分神似	yǒu;de jǐ;mt fēn;wv shén;py sì;wn	10
