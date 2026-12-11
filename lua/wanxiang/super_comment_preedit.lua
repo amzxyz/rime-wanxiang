@@ -600,7 +600,7 @@ function ZH.func(input, env)
 
         local initial_comment = genuine_cand.comment
 
-        if preedit_state and initial_comment and initial_comment ~= "" then
+        if cand_type ~= "punct" and preedit_state and initial_comment and initial_comment ~= "" then
             genuine_cand.preedit = convert_preedit(
                 genuine_cand.preedit or "", initial_comment, preedit_state
             )
