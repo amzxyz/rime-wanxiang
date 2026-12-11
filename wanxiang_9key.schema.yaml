@@ -400,8 +400,7 @@ punctuator:
 t9_sym:
   half_shape/+:
     "1": [1, "@", ".", "/", ":", "_", "-", "#"]
-    "@": [1, "@", ！, ：, 、, ……, ～]
-    "#": [0, "#", "$", "%", "^", "&", "*", "(", ")"]
+
 # 从 default 继承快捷键
 key_binder:
   import_preset: default  # 从 default.yaml 继承通用的
