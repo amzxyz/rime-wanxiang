@@ -39,8 +39,8 @@ switches:
     reset: 1
   - name: super_tips
     states: [提示关, 提示开]
-  - name: context_reorder
-    states: [上下文关, 上下文开]
+  - options: [user_predict_off, user_predict_reorder, user_predict_post]
+    states: [关闭预测, 上下文调频, 弹出预测]
   - options: [raw_input, tone_display, full_pinyin]
     states: [原编码, 有声调, 无声调]
     #reset: 2     #对于开关组从0开始数，第几个就reset几可设为默认
@@ -61,7 +61,7 @@ switches:
 engine:
   processors:
     - lua_processor@*wanxiang.force_upper_aux  #自动将N-1首选数量的汉字大写辅助码施加到音节后面起到固定语句分词的作用
-    - lua_processor@*wanxiang.context_reorder*P  #靠自己养的专属上下文调频工具
+    - lua_processor@*wanxiang.user_predict*P  # 上下文学习与预测开关
     - lua_processor@*wanxiang.unicode_conversion*P  # 通过ctrl+u快捷键捕获当前高亮候选转换查询unicode，重复按下可还原
     - lua_processor@*wanxiang.super_processor  #KP小键盘、字母选词、符号快打、超强分词、重复限制、退格限制、声调回退、以词定字
     - lua_processor@*wanxiang.super_english*P  #英文只能加空格捕获按键操作
@@ -86,6 +86,7 @@ engine:
     - punct_segmentor  #标识符号段落〔键入标点符号用〕加上 punct 这个 tag
     - fallback_segmentor  #标识其他未标识段落，必须放在最后帮助tag模式切换后回退重新处理
   translators:
+    - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
     - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
@@ -106,7 +107,7 @@ engine:
     - lua_filter@*wanxiang.charset_filter  #放replacer前面,全方位自定义的字符集过滤器，支持繁体字符集开放
     - lua_filter@*wanxiang.super_lookup  #字词输入中反查辅助筛选
     - lua_filter@*wanxiang.custom_phrase  #用户自定义置顶词与简码前置
-    - lua_filter@*wanxiang.context_reorder*F  #用于输入编码后的上下文调频
+    - lua_filter@*wanxiang.user_predict*F  #用于输入编码后的上下文调频
     - lua_filter@*wanxiang.auto_phrase  #无感造词,英文造词
     - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、辅助码显示，部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
     - simplifier@s2t  #简转繁
@@ -440,8 +441,10 @@ super_processor:
 unicode:
   key: Control+u
 
-context_reorder:
-  db_name: context_reorder
+user_predict:
+  db_name: context_reorder  # 沿用已有学习记录和同步快照
+  max_candidates: 5  # 弹出预测每轮最多显示几项
+  max_predictions: 3  # 最多连续预测几轮
   enable_fallback_reorder: false
   context_timeout: 5000
   custom_classifiers:
