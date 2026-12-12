@@ -1,4 +1,4 @@
--- 万象上下文调频与上屏联想。两种模式共用真实上屏词与一阶、二阶记录。
+-- 万象上下文调频与上屏联想。A; 记录连续上文和下一次上屏的词，S; 记录手工联想。
 local wanxiang = require("wanxiang/wanxiang")
 local userdb = require("wanxiang/userdb")
 local result = wanxiang.RIME_PROCESS_RESULTS
@@ -7,15 +7,19 @@ local tag = "wanxiang_predict"
 local sep = " \t" -- Rime UserDb 的编码与词条分隔符
 local backspace, escape = KeyEvent("BackSpace").keycode, KeyEvent("Escape").keycode
 local enter, kp_enter = KeyEvent("Return").keycode, KeyEvent("KP_Enter").keycode
-local number_prefix = "1;#NUM" .. sep
+local number_prefix = "A;#NUM" .. sep
 local max_count, window_size, group_limit = 2147483000, 50, 10
 local eligible = {phrase = true, user_phrase = true}
+local unlearned = {full = 0, short = 0}
 local default_classifiers = "百千万亿个多只名位口头匹条群批伙张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆双对副套打串束排阵堆叠摞扎杯瓶盒包份碗锅盆桶袋罐盘次场局回趟顿番遍声项宗桩款步招年月天周岁秒分刻代期届任夜季本册篇首句段卷幅节堂门帖字行米寸尺里斤两吨克升元角毛笔"
+-- 首次装入处理器时登记一次。名称不以下划线开头，切方案时 Rime 保留编号。
+-- 属性只存编号，词、候选、数据库句柄都随 Lua 组件释放。
+local session_property = "wanxiang.user_predict.session"
 local sessions = setmetatable({}, {__mode = "v"})
 -- 只要还有会话使用同名库，就共享句柄和诗句探测结果。
 local stores = setmetatable({}, {__mode = "v"})
 local classifier_sets = setmetatable({}, {__mode = "v"})
-local serial, revision = 0, 0
+local serial = 0
 
 local function now()
     return rime_api.get_time_ms and rime_api.get_time_ms() or os.time() * 1000
@@ -47,25 +51,9 @@ local function start_number(s, env)
     if not s.classifiers then s.classifiers = classifiers(env.engine.schema.config) end
 end
 
--- P/T/F 的 env 各自独立，以 Context 的私有属性关联同一输入会话。
-local function attach(env)
-    local ctx, config = env.engine.context, env.engine.schema.config
-    local id = ctx:get_property("_wanxiang_user_predict")
-    local s = sessions[id]
-    if not s then
-        serial = serial + 1
-        id = tostring(serial)
-        s = {
-            name = config:get_string("user_predict/db_name") or "context_reorder",
-            timeout = config:get_int("user_predict/context_timeout") or 5000,
-            fallback = config:get_bool("user_predict/enable_fallback_reorder"),
-            limit = config:get_int("user_predict/max_candidates") or 5,
-            rounds = config:get_int("user_predict/max_predictions") or 3,
-        }
-        sessions[id] = s
-        ctx:set_property("_wanxiang_user_predict", id)
-    end
-    env.state = s
+-- 官方 librime 先创建处理器，再创建翻译器和过滤器。后两者只在初始化时读取。
+local function attach_reader(env)
+    env.state = sessions[env.engine.context:get_property(session_property)]
 end
 
 local function database(s)
@@ -74,7 +62,7 @@ local function database(s)
     if not store then
         local db = userdb.LevelDb(s.name)
         if not db or not (db:loaded() or db:open()) then return nil end
-        store = {db = db, users = 0}
+        store = {db = db, users = 0, revision = 0}
         stores[s.name] = store
     end
     store.users = store.users + 1
@@ -87,9 +75,9 @@ local function clear_panel(s)
 end
 
 local function reset(s)
-    s.prev, s.one, s.two, s.time, s.undo = nil, nil, nil, nil, nil
+    s.prev, s.prefix, s.shorter, s.time, s.undo = nil, nil, nil, nil, nil
     s.snapshot, s.number, s.backspacing, s.reverted = nil, false, false, nil
-    s.verse_prefix, s.refresh = nil, false
+    s.verse_prefix, s.refresh, s.reads = nil, false, nil
     clear_panel(s)
 end
 
@@ -99,44 +87,30 @@ local function has_panel(ctx)
 end
 
 local function count(value)
-    return tonumber((value or ""):match("^c=(%-?%d+)")) or 0
+    return value and tonumber(value:match("^c=(%-?%d+)")) or 0
 end
 
-local function write_count(db, key, n, previous, undo)
+local function write_count(store, key, n, previous, undo)
     local value = ("c=%d d=0 t=0"):format(n)
     if value == previous then return end
-    if db:update(key, value) then
-        revision = revision + 1
-        if undo then undo[key] = {previous, value} end
+    if store.db:update(key, value) then
+        store.revision = store.revision + 1
+        if undo then undo.key, undo.previous, undo.value = key, previous, value end
     end
 end
 
 local function prefixes(s)
     if s.number then return next(s.classifiers) and number_prefix, nil end
-    return s.one, s.two
+    return s.prefix, s.shorter
 end
 
-local function is_chinese_codepoint(cp)
-    if not cp or cp == 0 then return false end
-    return (cp >= 0x4E00 and cp <= 0x9FFF)
-        or (cp >= 0x3400 and cp <= 0x4DBF)
-        or (cp >= 0x20000 and cp <= 0x2A6DF)
-        or (cp >= 0x2A700 and cp <= 0x2B73F)
-        or (cp >= 0x2B740 and cp <= 0x2B81F)
-        or (cp >= 0x2B820 and cp <= 0x2CEAF)
-        or (cp >= 0x2CEB0 and cp <= 0x2EBEF)
-        or (cp >= 0x30000 and cp <= 0x3134F)
-        or (cp >= 0x31350 and cp <= 0x323AF)
-        or (cp >= 0x2EBF0 and cp <= 0x2EE5F)
-        or (cp >= 0xF900 and cp <= 0xFAFF)
-        or (cp >= 0x2F800 and cp <= 0x2FA1F)
-end
+local is_han_codepoint = wanxiang.is_han_codepoint
 
 local function han_length(text)
     if not text or text == "" then return nil end
     local n = 0
     for _, cp in utf8.codes(text) do
-        if not is_chinese_codepoint(cp) then return nil end
+        if not is_han_codepoint(cp) then return nil end
         n = n + 1
     end
     return n
@@ -145,7 +119,7 @@ end
 -- 同步结束全部会话。重新打开库后再探测，同一打开周期只查一次。
 local function has_verses(store)
     if store.has_verses == nil then
-        store.has_verses = false
+        store.has_verses, store.used_cursor = false, true
         local rows = store.db:query("S;")
         if rows then
             for _ in rows:iter() do store.has_verses = true; break end
@@ -174,8 +148,9 @@ end
 -- 同一前缀在 LevelDB 中连续，空格分隔的整句键先于汉字开头的延长键。
 local function add_verses(db, text, menu, seen, limit)
     local prefix = "S;" .. text
-    -- 单字只接受显式的整句键，避免“书”扫描所有以“书”开头的长句。
-    local rows = db:query(utf8.offset(text, 3) and prefix or prefix .. sep)
+    -- 单字只展示显式续接；看到首条更长记录即可决定是否保留这个字。
+    local single = not utf8.offset(text, 3)
+    local rows = db:query(prefix)
     if not rows then return end
     local start, first_suffix = #prefix + 1, nil
     for key, value in rows:iter() do
@@ -184,7 +159,7 @@ local function add_verses(db, text, menu, seen, limit)
             local exact = boundary == start
             if not exact and not first_suffix then
                 first_suffix = #menu + 1
-                if first_suffix > limit then break end
+                if single or first_suffix > limit then break end
             end
             local n = count(value)
             if n > 0 then
@@ -196,40 +171,68 @@ local function add_verses(db, text, menu, seen, limit)
             end
         end
     end
+    return first_suffix ~= nil
+end
+
+-- 会话只保留当前长、短上文的原始值；任一窗口写库后重新读取。
+local function history_reads(s, prefix, shorter)
+    local reads, revision = s.reads, s.store.revision
+    if not reads or reads.prefix ~= prefix or reads.shorter ~= shorter or reads.revision ~= revision then
+        reads = {prefix = prefix, shorter = shorter, revision = revision}
+        s.reads = reads
+    end
+    return reads
+end
+
+-- 完整读完的小区间可以直接判断词是否缺席，也能保留删除记录的原值。
+-- 调频遇到多个候选才预读，最多缓存同码学习上限那么多行；联想仍遍历整个区间取最高频项。
+local function scan_history(store, prefix, visit)
+    store.used_cursor = true
+    local rows = store.db:query(prefix)
+    if not rows then return end
+    local values, size, start = {}, 0, #prefix + 1
+    for key, value in rows:iter() do
+        if values then
+            if size == group_limit then
+                values = false
+                if not visit then break end
+            else
+                values[key:sub(start)] = value
+                size = size + 1
+            end
+        end
+        if visit then visit(key, value) end
+    end
+    return values
+end
+
+local function history_value(store, reads, prefix, word, batch)
+    local values = reads[prefix]
+    if values == nil and batch then
+        values = scan_history(store, prefix)
+        reads[prefix] = values
+    end
+    if values then return values[word] end
+    return store.db:fetch(prefix .. word)
 end
 
 -- 每次只扫描这个上文的连续键区间，最多保留可显示的 K 项。
--- 二阶同分才查一阶次数，再同分则沿用数据库顺序。
-local function append_history(db, prefix, menu, seen, limit, one)
+-- 同一上文按次数降序，同分沿用数据库顺序。
+local function append_history(store, reads, prefix, menu, seen, limit)
     if not prefix or #menu >= limit then return end
-    local iter = db:query(prefix)
-    if not iter then return end
     local top, room, start = {}, limit - #menu, #prefix + 1
-    for key, value in iter:iter() do
+    reads[prefix] = scan_history(store, prefix, function(key, value)
         local n, last = count(value), top[room]
-        if n > 0 and (not last or n >= last.n) then
+        if n > 0 and (not last or n > last.n) then
             local word = key:sub(start)
             if not seen[word] then
-                local tie
                 local pos = #top + 1
-                while pos > 1 do
-                    local prev = top[pos - 1]
-                    if prev.n > n then break end
-                    if prev.n == n then
-                        if not one then break end
-                        tie = tie or math.max(0, count(db:fetch(one .. word)))
-                        prev.tie = prev.tie or math.max(0, count(db:fetch(one .. prev.text)))
-                        if prev.tie >= tie then break end
-                    end
-                    pos = pos - 1
-                end
-                if pos <= room then
-                    table.insert(top, pos, {text = word, n = n, tie = tie})
-                    top[room + 1] = nil
-                end
+                while pos > 1 and top[pos - 1].n < n do pos = pos - 1 end
+                table.insert(top, pos, {text = word, n = n})
+                top[room + 1] = nil
             end
         end
-    end
+    end)
     for _, item in ipairs(top) do
         seen[item.text] = true
         menu[#menu + 1] = item
@@ -241,27 +244,27 @@ local function predictions(s, text)
     local db = database(s)
     if not db then return menu end
     if has_verses(s.store) then
-        add_verses(db, text, menu, seen, s.limit)
+        local extends = add_verses(db, text, menu, seen, s.limit)
         if #menu == 0 and text ~= s.prev then
             text = s.prev
-            add_verses(db, text, menu, seen, s.limit)
+            extends = add_verses(db, text, menu, seen, s.limit)
         end
-        s.verse_prefix = (#menu > 0 or not utf8.offset(text, 3)) and text or nil
+        s.verse_prefix = extends and text or nil
     end
-    local one, two = prefixes(s)
-    append_history(db, two, menu, seen, s.limit, one)
-    append_history(db, one, menu, seen, s.limit)
+    local prefix, shorter = prefixes(s)
+    local reads = history_reads(s, prefix, shorter)
+    append_history(s.store, reads, prefix, menu, seen, s.limit)
+    append_history(s.store, reads, shorter, menu, seen, s.limit)
     return menu
 end
 
 -- post 保留候选成员，只有真正选中新词且候选组可能已满才核对分支数。
-local function has_room(snap, db, one, two, selected)
-    if snap.known and snap.revision == revision then return snap.known < group_limit end
+local function has_room(snap, store, reads, prefix, selected)
+    if snap.reads == reads then return snap.known < group_limit end
     if snap.size and snap.size <= group_limit then return true end
     local known = 0
     for word in pairs(snap.words) do
-        if word ~= selected and (count(db:fetch(one .. word)) > 0
-                or (two and count(db:fetch(two .. word)) > 0)) then
+        if word ~= selected and count(history_value(store, reads, prefix, word, true)) > 0 then
             known = known + 1
             if known == group_limit then return false end
         end
@@ -270,24 +273,22 @@ local function has_room(snap, db, one, two, selected)
 end
 
 local function learn(s, word, selected, front)
-    local one, two = prefixes(s)
-    if not one or (s.number and not s.classifiers[word]) then return end
-    local db = database(s)
-    if not db then return end
-    local key1, key2 = one .. word, two and (two .. word)
-    local value1 = db:fetch(key1)
-    local value2 = key2 and db:fetch(key2)
-    local a, b = count(value1), count(value2)
+    local prefix, shorter = prefixes(s)
+    if not prefix or (s.number and not s.classifiers[word]) then return end
+    if not database(s) then return end
+    local reads = history_reads(s, prefix, shorter)
     local snap = s.snapshot
-    local in_group = snap and snap.one == one and snap.two == two and snap.words[word]
-    if a <= 0 and b <= 0 and not (in_group and has_room(snap, db, one, two, word)) then return end
-    local stable = selected and front or (in_group and snap.front == word)
-    if not stable or a <= 0 then
-        write_count(db, key1, math.min(max_count, math.abs(a) + 1), value1, s.undo.writes)
+    local in_group = snap and snap.prefix == prefix and snap.words[word]
+    local value
+    if in_group and snap.reads == reads then
+        value = in_group.raw
+    else
+        value = history_value(s.store, reads, prefix, word)
     end
-    if key2 and (not stable or b <= 0) then
-        write_count(db, key2, math.min(max_count, math.abs(b) + 1), value2, s.undo.writes)
-    end
+    local n = count(value)
+    if n <= 0 and not selected and not (in_group and has_room(snap, s.store, reads, prefix, word)) then return end
+    if n > 0 and (front or (in_group and snap.front == word)) then return end
+    write_count(s.store, prefix .. word, math.min(max_count, math.abs(n) + 1), value, s.undo)
 end
 
 local function on_commit(s, ctx, env)
@@ -306,13 +307,15 @@ local function on_commit(s, ctx, env)
     end
     local depth = selected and s.depth + 1 or 1
     if s.time and s.timeout > 0 and time - s.time > s.timeout then reset(s) end
-    s.undo = {prev = s.prev, one = s.one, two = s.two, time = s.time,
-              number = s.number, verse_prefix = s.verse_prefix, writes = {}}
+    s.undo = {prev = s.prev, prefix = s.prefix, shorter = s.shorter, time = s.time,
+              number = s.number, verse_prefix = s.verse_prefix}
     -- 选中静态诗句只推进上文，保留手工 S 权重并跳过本次动态学习。
     if not (selected and selected.verse) then learn(s, word, selected, index == 1) end
     local verse = selected and selected.verse or (s.verse_prefix and s.verse_prefix .. word) or word
-    s.two = s.prev and ("2;" .. s.prev .. ";" .. word .. sep)
-    s.one = "1;" .. word .. sep
+    -- 「我｜想」和「我想」共用 A;我想。短上文只用于查回独立学过的词。
+    local current = "A;" .. word .. sep
+    s.prefix = s.prev and ("A;" .. s.prev .. word .. sep) or current
+    s.shorter = s.prev and current
     s.prev = word
     s.time, s.number, s.reverted, s.snapshot, s.verse_prefix = time, false, nil, nil, nil
     clear_panel(s)
@@ -353,14 +356,13 @@ local function on_delete(s, ctx)
             end
         end
     end
-    local one, two = prefixes(s)
-    local db = one and database(s)
-    if db then
-        for _, prefix in ipairs({one, two}) do
-            local key = prefix .. cand.text
-            local value = db:fetch(key)
+    local prefix, shorter = prefixes(s)
+    if prefix and database(s) then
+        local reads, word = history_reads(s, prefix, shorter), cand.text
+        for _, context in ipairs({prefix, shorter}) do
+            local value = history_value(s.store, reads, context, word)
             if value then
-                write_count(db, key, -math.min(max_count, math.abs(count(value)) + 1), value)
+                write_count(s.store, context .. word, -math.min(max_count, math.abs(count(value)) + 1), value)
             end
         end
     end
@@ -378,14 +380,14 @@ local function undo_commit(s)
     if not undo then return end
     s.undo = nil
     if s.timeout > 0 and now() - s.time > s.timeout then return end
-    for key, pair in pairs(undo.writes) do
+    if undo.key then
         local db = s.store.db
-        if db:fetch(key) == pair[2] then
-            if pair[1] then db:update(key, pair[1]) else db:erase(key) end
-            revision = revision + 1
+        if db:fetch(undo.key) == undo.value then
+            if undo.previous then db:update(undo.key, undo.previous) else db:erase(undo.key) end
+            s.store.revision = s.store.revision + 1
         end
     end
-    s.prev, s.one, s.two = undo.prev, undo.one, undo.two
+    s.prev, s.prefix, s.shorter = undo.prev, undo.prefix, undo.shorter
     s.time, s.number = undo.time, undo.number
     s.verse_prefix = undo.verse_prefix
     s.snapshot = nil
@@ -417,9 +419,25 @@ end
 
 local P, T, F = {}, {}, {}
 function P.init(env)
-    attach(env)
-    env.enable_predict_space = env.engine.schema.config:get_bool("super_processor/enable_predict_space") ~= false
-    local s, ctx = env.state, env.engine.context
+    local config, ctx = env.engine.schema.config, env.engine.context
+    local s = {
+        name = config:get_string("user_predict/db_name") or "predict",
+        timeout = config:get_int("user_predict/context_timeout") or 5000,
+        fallback = config:get_bool("user_predict/enable_fallback_reorder"),
+        limit = config:get_int("user_predict/max_candidates") or 5,
+        rounds = config:get_int("user_predict/max_predictions") or 3,
+    }
+    local id = ctx:get_property(session_property)
+    local first_use = id == ""
+    if first_use then
+        serial = serial + 1
+        id = tostring(serial)
+    end
+    s.id = id
+    env.state = s
+    sessions[id] = s
+    if first_use then ctx:set_property(session_property, id) end
+    env.enable_predict_space = config:get_bool("super_processor/enable_predict_space") ~= false
     env.commit = ctx.commit_notifier:connect(function(c) on_commit(s, c, env) end)
     env.delete = ctx.delete_notifier:connect(function(c) on_delete(s, c) end)
     env.option = ctx.option_update_notifier:connect(function(c, name)
@@ -433,6 +451,8 @@ function P.init(env)
     update_mode(env, ctx)
 end
 
+---@param key KeyEvent
+---@return ProcessResult
 function P.func(key, env)
     local s, ctx = env.state, env.engine.context
     if not s.mode then return result.kNoop end
@@ -484,13 +504,15 @@ end
 function P.fini(env)
     for _, conn in pairs({env.commit, env.delete, env.update, env.option}) do conn:disconnect() end
     local s = env.state
+    if sessions[s.id] == s then sessions[s.id] = nil end
+    s.mode = nil
     local store = s.store
     if store then
         s.store = nil
         store.users = store.users - 1
         if store.users == 0 then
             -- 先回收借用库的游标，再释放句柄，让原生同步器可以立即打开该库。
-            if store.has_verses ~= nil then collectgarbage("collect") end
+            if store.used_cursor then collectgarbage("collect") end
             stores[s.name] = nil
             store.db = nil
             collectgarbage("collect")
@@ -500,84 +522,104 @@ function P.fini(env)
     env.state = nil
 end
 
-T.init = attach
+T.init = attach_reader
+---@param input string
+---@param seg Segment
 function T.func(input, seg, env)
-    local menu = env.state.panel
-    if input == "" and menu and seg:has_tag(tag) then
-        for _, item in ipairs(menu) do yield(Candidate("predict", seg.start, seg._end, item.text, "")) end
+    if input ~= "" or not seg:has_tag(tag) then return end
+    local s = env.state
+    if s and s.panel then
+        for _, item in ipairs(s.panel) do yield(Candidate("predict", seg.start, seg._end, item.text, "")) end
     end
 end
 
-local function word_length(cand, last)
-    if cand._end == last and eligible[cand.type] then return han_length(cand.text) end
-end
-
--- 先收集同段中最短词的槽位。post 也保存同码候选快照供学习，但沿用输入时的顺序。
-local function rank_window(s, window, one, two, last)
-    local lengths, length = {}, s.number and 1 or nil
+-- 只调整消费到段尾、字数最少的同码词，原槽位供排序后回填。
+local function rank_window(s, window, prefix, shorter, last)
+    local slots, words, length = {}, {}, s.number and 1 or nil
     for i, cand in ipairs(window) do
-        local n = word_length(cand, last)
-        lengths[i] = n
-        if n and not s.number and (not length or n < length) then length = n end
+        if cand._end == last and eligible[cand.type] then
+            local word = cand.text
+            local n = han_length(word)
+            if n and (not length or n < length) then
+                if length then slots, words = {}, {} end
+                length = n
+            end
+            if n and n == length then
+                local pos = #slots + 1
+                slots[pos], words[pos] = i, word
+            end
+        end
     end
+    local group_size = #slots
+    if group_size == 0 then s.snapshot = nil; return end
     if s.mode == post and not s.number then
-        local snap = {one = one, two = two, words = {}, size = 0}
-        for i, cand in ipairs(window) do
-            if length and lengths[i] == length then
-                local word = cand.text
-                if not snap.words[word] then
-                    snap.words[word] = true
-                    snap.size = snap.size + 1
-                    snap.front = snap.front or word
-                end
+        local snap = {prefix = prefix, words = {}, size = 0, front = words[1]}
+        for _, word in ipairs(words) do
+            if not snap.words[word] then
+                snap.words[word] = true
+                snap.size = snap.size + 1
             end
         end
         s.snapshot = snap
         return
     end
-    local db = database(s)
-    if not db then s.snapshot = nil; return end
-    -- 只复用上一次窗口里的纯数据，缓存上限就是 window_size。
-    local previous = s.snapshot
-    if previous and (previous.one ~= one or previous.two ~= two or previous.revision ~= revision) then
-        previous = nil
-    end
-    local snap = {one = one, two = two, words = {}, known = 0, revision = revision}
+    if not database(s) then s.snapshot = nil; return end
+    -- 仅保留两批同码词的分数，改码和退格可复用；每批最多 window_size 个词。
+    local reads = history_reads(s, prefix, shorter)
+    local scores, older, size = reads.scores or {}, reads.older, reads.size or 0
+    local snap = {prefix = prefix, reads = reads, words = {}, known = 0, front = words[1]}
     s.snapshot = snap
-    local entries, slots = {}, {}
-    for i, cand in ipairs(window) do
-        if length and lengths[i] == length then
-            local word = cand.text
-            local score = snap.words[word] or (previous and previous.words[word])
-            if not score then
-                score = {math.max(0, count(db:fetch(one .. word))),
-                         two and math.max(0, count(db:fetch(two .. word))) or 0}
+    local weighted = false
+    for _, word in ipairs(words) do
+        local score = snap.words[word] or scores[word] or (older and older[word])
+        if not score then
+            local raw = history_value(s.store, reads, prefix, word, group_size > 1)
+            local full = math.max(0, count(raw))
+            local short = full == 0 and shorter
+                and math.max(0, count(history_value(s.store, reads, shorter, word, group_size > 1))) or 0
+            if raw or short > 0 then
+                score = {full = full, short = short, raw = raw}
+            else
+                score = unlearned
             end
-            local a, b = score[1], score[2]
-            if not snap.words[word] and (a > 0 or b > 0) then snap.known = snap.known + 1 end
-            snap.words[word] = score
-            entries[#entries + 1] = {cand = cand, a = a, b = b, i = i, classifier = s.number and s.classifiers[word] or false}
-            slots[#slots + 1] = i
+            if size == window_size then older, scores, size = scores, {}, 0 end
+            scores[word], size = score, size + 1
         end
+        if not snap.words[word] and score.full > 0 then snap.known = snap.known + 1 end
+        if score.full > 0 or score.short > 0 then weighted = true end
+        snap.words[word] = score
     end
-    if #entries == 0 then return end
-    table.sort(entries, function(x, y)
-        if x.classifier ~= y.classifier then return x.classifier end
-        if x.b ~= y.b then return x.b > y.b end
-        if x.a ~= y.a then return x.a > y.a end
-        return x.i < y.i
-    end)
-    for i, entry in ipairs(entries) do window[slots[i]] = entry.cand end
-    snap.front = entries[1].cand.text
+    reads.scores, reads.older, reads.size = scores, older, size
+    if group_size > 1 and (weighted or s.number) then
+        local entries = {}
+        for i, word in ipairs(words) do
+            entries[i] = {cand = window[slots[i]], score = snap.words[word], i = i,
+                          classifier = s.number and s.classifiers[word] or false}
+        end
+        table.sort(entries, function(x, y)
+            if x.classifier ~= y.classifier then return x.classifier end
+            if x.score.full ~= y.score.full then return x.score.full > y.score.full end
+            if x.score.short ~= y.score.short then return x.score.short > y.score.short end
+            return x.i < y.i
+        end)
+        for i, entry in ipairs(entries) do window[slots[i]] = entry.cand end
+        snap.front = words[entries[1].i]
+    end
 end
 
-F.init = attach
+F.init = attach_reader
+---@param input Translation
 function F.func(input, env)
-    local s, ctx = env.state, env.engine.context
-    local one, two = prefixes(s)
+    local s = env.state
+    if not s or not s.mode then
+        for cand in input:iter() do yield(cand) end
+        return
+    end
+    local ctx = env.engine.context
+    local prefix, shorter = prefixes(s)
     local code = ctx.input
     local flip = s.fallback and code ~= "" and code == s.reverted
-    if s.mode and code ~= "" and (one or flip) and not wanxiang.is_special_mode(ctx) then
+    if code ~= "" and (prefix or flip) and not wanxiang.is_special_mode(ctx) then
         local window = {}
         local limit = flip and 2 or window_size
         local iter, source, control = input:iter()
@@ -593,7 +635,7 @@ function F.func(input, env)
                 window[1], window[2] = b, a
             end
         else
-            rank_window(s, window, one, two, #code)
+            rank_window(s, window, prefix, shorter, #code)
         end
         for _, cand in ipairs(window) do yield(cand) end
         if #window == limit then
