@@ -42,16 +42,8 @@ _G.WanxiangSharedState = _G.WanxiangSharedState or {
 }
 
 -- 包裹快照使用独立候选，排序流仍保留原生候选。
-local function clone_candidate(c)
-    local nc = Candidate(c.type, c.start, c._end, c.text, c.comment or "")
-    nc.preedit = c.preedit
-    nc.quality = c.quality
-    return nc
-end
-
-local function clear_array(t)
-    for i = #t, 1, -1 do t[i] = nil end
-end
+local clone_candidate = wanxiang.clone_candidate
+local clear_array = wanxiang.clear_array
 
 -- 包裹功能只需要最终前两页的独立快照；普通候选始终输出原对象。
 local function make_emitter(has_symbol, cache_limit, page_cache)
@@ -628,6 +620,8 @@ local function refresh_and_highlight(context, text, target)
     end
 end
 
+---@param key_event KeyEvent
+---@return ProcessResult
 function P.func(key_event, env)
     local noop = wanxiang.RIME_PROCESS_RESULTS.kNoop
     local accepted = wanxiang.RIME_PROCESS_RESULTS.kAccepted
@@ -716,6 +710,7 @@ function F.fini(env)
 end
 
 
+---@param input Translation
 function F.func(input, env)
     local shared = _G.WanxiangSharedState
     shared.sorter_active = true
