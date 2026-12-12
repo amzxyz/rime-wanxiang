@@ -22,6 +22,7 @@ local DB_FORMAT_VERSION = "10"
 local MERGED_SCHEMA_IDS = {"wanxiang_pro", "wanxiang", "wanxiang_lite", "wanxiang_english", "wanxiang_t9", "wanxiang_t9i"}
 local build_task_map = {}
 local runtime_initialized = false
+local shared_store  -- 同名构建库的句柄和各前缀长度信息，共用至最后一个会话退出。
 local DB_NAME = "build/replacer"
 local VALUE_SEPARATOR = "\t"
 local CANDIDATE_LIMIT = 50
@@ -145,15 +146,18 @@ local function trim_space(text)
     return s_match(text, "^%s*(.-)%s*$")
 end
 
-local function check_rule_type_list(rule, key, input_type)
+local function check_rule_type_list(rule, key, env)
     local item = rule:get(key)
     if not item then return nil end
     local list = item.type == "kList" and item:get_list()
     if not list then return nil end
+    if env.input_type == nil then
+        env.input_type = wanxiang.get_input_method_type and wanxiang.get_input_method_type(env) or "unknown"
+    end
 
     for i = 0, list.size - 1 do
         local value = list:get_value_at(i)
-        if value and value:get_string() == input_type then return true end
+        if value and value:get_string() == env.input_type then return true end
     end
     return false
 end
@@ -706,8 +710,13 @@ local function connect_db(
 end
 
 local function release_db(env)
-    env.db = nil
-    collectgarbage()
+    if env.db then
+        env.db = nil
+        shared_store.users = shared_store.users - 1
+        if shared_store.users > 0 then return end
+        shared_store = nil
+    end
+    if not shared_store then collectgarbage() end
 end
 
 local function fetch_runtime_aggregate(env, db, key)
@@ -922,11 +931,7 @@ function M.init(env)
     if wanxiang and wanxiang.version then
         current_version = wanxiang.version
     end
-    env.input_type = "unknown"
-    if wanxiang and wanxiang.get_input_method_type then
-        env.input_type = wanxiang.get_input_method_type(env)
-    end
-    
+
     local chain_val = cfg_root and cfg_root:get_value("chain")
     env.chain = chain_val and chain_val:get_bool() or false
 
@@ -941,10 +946,10 @@ function M.init(env)
             local rule = rule_item and rule_item:get_map()
             if not rule then goto continue_rule end
 
-            local is_only = check_rule_type_list(rule, "only_types", env.input_type)
+            local is_only = check_rule_type_list(rule, "only_types", env)
             if is_only == false then goto continue_rule end
 
-            local is_excluded = check_rule_type_list(rule, "exclude_types", env.input_type)
+            local is_excluded = check_rule_type_list(rule, "exclude_types", env)
             if is_excluded == true then goto continue_rule end
 
             -- 解析 triggers
@@ -1042,15 +1047,17 @@ function M.init(env)
         end
     end
     
-    local merged_tasks, scheme_sigs, union_sig = merge_build_tasks(ns)
-
     local rebuilt
-    env.db, rebuilt = connect_db(
-        current_version,
-        merged_tasks, union_sig, scheme_sigs
-    )
-    if env.db then
-        local profiles = {}
+    if not shared_store then
+        local merged_tasks, scheme_sigs, union_sig = merge_build_tasks(ns)
+        local db
+        db, rebuilt = connect_db(current_version, merged_tasks, union_sig, scheme_sigs)
+        if db then shared_store = {db = db, users = 0, profiles = {}} end
+    end
+    if shared_store then
+        env.db = shared_store.db
+        shared_store.users = shared_store.users + 1
+        local profiles = shared_store.profiles
         for _, t in ipairs(env.rules) do
             local profile = profiles[t.prefix]
             if not profile then
@@ -1077,7 +1084,6 @@ function M.init(env)
     end
 
     if rebuilt then
-        merged_tasks, scheme_sigs, union_sig = nil, nil, nil
         collectgarbage("collect")
     end
 end
