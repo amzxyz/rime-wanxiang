@@ -72,9 +72,11 @@ local mt = {
     local value = real_db[key]
 
     if type(value) == "function" then
-      return function(_, ...)
+      local method = function(_, ...)
         return value(real_db, ...)
       end
+      rawset(wrapper, key, method)
+      return method
     end
 
     return value

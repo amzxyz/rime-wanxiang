@@ -442,7 +442,7 @@ unicode:
   key: Control+u
 
 user_predict:
-  db_name: context_reorder  # 沿用已有学习记录和同步快照
+  db_name: predict  # 自动学习与手工联想共用的用户库
   max_candidates: 5  # 弹出预测每轮最多显示几项
   max_predictions: 3  # 最多连续预测几轮
   enable_fallback_reorder: false
