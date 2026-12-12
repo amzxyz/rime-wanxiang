@@ -489,18 +489,14 @@ a/
 
 ## 十二、联想空格
 
-`enable_predict_space` 是与预测候选配合使用的可选功能。
+桌面端按空格选中当前高亮的联想，数字选择当前页的联想。手机可以点选联想，数字继续输入。主方案、Pro 和两套九键默认开启 `enable_predict_space`，手机按空格会输入一个半角空格并收起联想，前词仍可参与学习。带修饰键的空格由原有快捷键处理。
 
-当当前已经没有普通编码，但仍存在联想候选菜单时，按下空格可以直接提交一个空格并结束当前联想状态。
-
-当前万象默认：
+在手机上也使用空格确认联想，可以这样设置。
 
 ```yaml
-super_processor:
-  enable_predict_space: false
+patch:
+  "super_processor/enable_predict_space": false
 ```
-
-不使用该行为时保持默认即可。
 
 ---
 
@@ -548,7 +544,7 @@ super_processor:
   enable_backspace_limit: true
   enable_seg_loop: true
   enable_tone_fallback: true
-  enable_predict_space: false
+  enable_predict_space: true
   kp_number_mode: auto
   limit_repeated: "8,40"
   select_character: "[,]"

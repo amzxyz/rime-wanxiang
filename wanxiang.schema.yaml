@@ -395,7 +395,7 @@ super_processor:
   enable_backspace_limit: true  # 开启/关闭退格限制
   enable_seg_loop: true  # 开启/关闭分词符（'）循环
   enable_tone_fallback: true  # 启用声调回退
-  enable_predict_space: false  # 启用联想空格打断，直接上屏空格并清空联想，对齐大厂，如果用原生librime-predict这个还有用留着
+  enable_predict_space: true  # 手机联想栏按空格输入空格，设为 false 可选词；桌面空格始终选词
   kp_number_mode: auto  # 小键盘模式 (auto / compose / select)
   limit_repeated: "8,40"  #格式："最大重复声母数,最大候选字数"
 
