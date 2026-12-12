@@ -1,5 +1,22 @@
 # Changelog
 
+## [18.4.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.3.0...v18.4.0) (2026-12-12)
+
+
+### ✨ 新特性
+
+* **predict:** 按组句词界学习长短上文 ([b665a19](https://github.com/amzxyz/rime-wanxiang/commit/b665a19c641db2cbb03a460d7cbb81d48d532aec))
+
+
+### 🐛 Bug 修复
+
+* **user_predict:** 恢复句末标点联想并在标点后断句 ([2aa44ec](https://github.com/amzxyz/rime-wanxiang/commit/2aa44ec6d0ef75615df8aa90c00853cf731aaff0))
+
+
+### 📖 文档
+
+* **user_predict:** 提供语气词标点联想附件与同步导入示例 ([3e89b8a](https://github.com/amzxyz/rime-wanxiang/commit/3e89b8ab8dd875e6eabc52b2a113f4f8bafb26cc))
+
 ## [18.3.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.4...v18.3.0) (2026-12-12)
 
 
