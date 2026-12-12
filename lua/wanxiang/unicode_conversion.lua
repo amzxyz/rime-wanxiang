@@ -474,6 +474,8 @@ function P.fini(env)
     env.unicode_prev_input = nil
 end
 
+---@param key KeyEvent
+---@return ProcessResult
 function P.func(key, env)
     if key:release() or not env.unicode_key or not key:eq(env.unicode_key) then
         return wanxiang.RIME_PROCESS_RESULTS.kNoop
@@ -552,6 +554,8 @@ end
 function T.fini(env)
 end
 
+---@param input string
+---@param seg Segment
 function T.func(input, seg, env)
     local payload = extract_payload(input, seg, env)
     if payload == nil then

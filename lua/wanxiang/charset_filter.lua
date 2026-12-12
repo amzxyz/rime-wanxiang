@@ -30,13 +30,8 @@ local bit_bor = bit.bor
 local bit_band = bit.band
 local bit_lshift = bit.lshift
 
-local function clear_array(t)
-    for i = #t, 1, -1 do t[i] = nil end
-end
-
-local function clear_map(t)
-    for k in pairs(t) do t[k] = nil end
-end
+local clear_array = wanxiang.clear_array
+local clear_map = wanxiang.clear_map
 
 -- 释放当前组件持有的 notifier 与 ReverseDb；init 重入和 fini 共用。
 local function release_runtime(env)
@@ -429,6 +424,7 @@ function M.fini(env)
 end
 
 -- 过滤非法字符，并在必要时生成同长度历史兜底候选。
+---@param input Translation
 function M.func(input, env)
     local ctx = env.engine.context
     local code = ctx.input or ""
