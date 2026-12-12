@@ -44,7 +44,15 @@ local function mobile_path(path)
         or path:find("/library/developer/coresimulator/devices/", 1, true)
 end
 
+---@class WanxiangFrontend
+---@field name string
+---@field mobile boolean
+---@field special_desktop boolean
+
+---@type WanxiangFrontend?
 local frontend
+
+---@return WanxiangFrontend
 function wanxiang.get_frontend_info()
     if frontend then return frontend end
     local raw = rime_api.get_distribution_code_name() or ""
@@ -90,7 +98,15 @@ function wanxiang.key_digit(code)
     if code >= 0xffb0 and code <= 0xffb9 then return code - 0xffb0 end
 end
 
--- 只在带 prediction 标签的空分段调用。返回 kNoop 的按键继续走原方案。
+---@class WanxiangPredictionKeyEnv: Env
+---@field enable_predict_space boolean?
+
+---只在带 prediction 标签的空分段调用。
+---@param key KeyEvent
+---@param env WanxiangPredictionKeyEnv
+---@param ctx Context
+---@param seg Segment
+---@return ProcessResult
 function wanxiang.handle_prediction_key(key, env, ctx, seg)
     local result = wanxiang.RIME_PROCESS_RESULTS
     local mods = key.modifier
@@ -125,8 +141,6 @@ end
 ---@param env Env
 ---@return boolean
 function wanxiang.is_pro_scheme(env)
-    -- local schema_name = env.engine.schema.schema_name
-    -- return schema_name:gsub("PRO$", "") ~= schema_name
     return env.engine.schema.schema_id == "wanxiang_pro"
 end
 
@@ -174,52 +188,69 @@ function wanxiang.is_special_mode(context)
         seg:has_tag("super_symbol") or    -- 超级符号
         seg:has_tag("wanxiang_reverse")
 end
+
+---页缓存需要独立的候选快照，显示用的 preedit 和 quality 也要保留。
+---@param candidate Candidate
+---@return Candidate
+function wanxiang.clone_candidate(candidate)
+    local copy = Candidate(candidate.type, candidate.start, candidate._end, candidate.text, candidate.comment or "")
+    copy.preedit = candidate.preedit
+    copy.quality = candidate.quality
+    return copy
+end
+
+---只清除连续的数组元素，保留表供下一轮复用。
+---@param items table?
+function wanxiang.clear_array(items)
+    if not items then return end
+    for i = #items, 1, -1 do items[i] = nil end
+end
+
+---@param items table?
+function wanxiang.clear_map(items)
+    if not items then return end
+    for key in pairs(items) do items[key] = nil end
+end
+
 ---判断文件是否存在
 function wanxiang.file_exists(filename)
-    local f = io.open(filename, "r")
-    if f ~= nil then
-        io.close(f)
-        return true
-    else
-        return false
-    end
+    local file = io.open(filename, "r")
+    if not file then return false end
+    file:close()
+    return true
 end
 
--- 判断字符是否为汉字
-function wanxiang.IsChineseCharacter(text)
-    local codepoint = utf8.codepoint(text)
-    return
-        (codepoint >= 0x4E00 and codepoint <= 0x9FFF)   -- Basic
+---统计包含部首，预测学习只接受汉字。调用方已有码位时无需重新解码 UTF-8。
+---@param codepoint integer
+---@param include_radicals? boolean
+---@return boolean
+function wanxiang.is_han_codepoint(codepoint, include_radicals)
+    return (codepoint >= 0x4E00 and codepoint <= 0x9FFF)   -- Basic
         or (codepoint >= 0x3400 and codepoint <= 0x4DBF)  -- Ext A
         or (codepoint >= 0x20000 and codepoint <= 0x2A6DF) -- Ext B
-        or (codepoint >= 0x2A700 and codepoint <= 0x2B73F) -- Ext C
-        or (codepoint >= 0x2B740 and codepoint <= 0x2B81F) -- Ext D
-        or (codepoint >= 0x2B820 and codepoint <= 0x2CEAF) -- Ext E
-        or (codepoint >= 0x2CEB0 and codepoint <= 0x2EBEF) -- Ext F
-        or (codepoint >= 0x30000 and codepoint <= 0x3134F) -- Ext G
-        or (codepoint >= 0x31350 and codepoint <= 0x323AF) -- Ext H
-        or (codepoint >= 0x2EBF0 and codepoint <= 0x2EE5F) -- Ext I
+        or (codepoint >= 0x2A700 and codepoint <= 0x2EE5F) -- Ext C–F、I 连续
+        or (codepoint >= 0x30000 and codepoint <= 0x323AF) -- Ext G–H 连续
         or (codepoint >= 0xF900  and codepoint <= 0xFAFF)  -- Compatibility
         or (codepoint >= 0x2F800 and codepoint <= 0x2FA1F) -- Compatibility Supplement
-        or (codepoint >= 0x2E80  and codepoint <= 0x2EFF)  -- Radicals Supplement
-        or (codepoint >= 0x2F00  and codepoint <= 0x2FDF)  -- Kangxi Radicals
+        or (include_radicals == true and codepoint >= 0x2E80 and codepoint <= 0x2FDF)
 end
 
----按照优先顺序获取文件：用户目录 > 系统目录
----@param filename string 相对路径
----@retur string | nil
+---@param text string
+---@return boolean
+function wanxiang.IsChineseCharacter(text)
+    return wanxiang.is_han_codepoint(utf8.codepoint(text), true)
+end
+
 -- 辅助函数：检测路径是否为绝对路径（以 / 或盘符开头）
 local function is_absolute_path(path)
     if not path then return false end
-    if path:sub(1, 1) == "/" or path:sub(1, 1) == "\\" then
-        return true
-    end
-    if path:match("^[a-zA-Z]:[\\/]") then
-        return true 
-    end
-    return false
+    local first = path:sub(1, 1)
+    return first == "/" or first == "\\" or path:match("^[a-zA-Z]:[\\/]") ~= nil
 end
 
+---优先使用用户目录，其次使用共享目录。
+---@param filename string 相对路径
+---@return string?
 function wanxiang.get_filename_with_fallback(filename)
     local _path = filename:gsub("^[\\/]+", "")
     local user_dir = rime_api.get_user_data_dir()
@@ -245,9 +276,11 @@ function wanxiang.get_filename_with_fallback(filename)
     return nil
 end
 
--- 按照优先顺序加载文件：用户目录 > 系统目录
 ---@param filename string 相对路径
----@retur file* | nil, function
+---@param mode? openmode
+---@return file*? file
+---@return fun() close
+---@return string? err
 function wanxiang.load_file_with_fallback(filename, mode)
     mode = mode or "r" -- 默认读取模式
 

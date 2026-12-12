@@ -11,6 +11,9 @@ local number_prefix = "1;#NUM" .. sep
 local max_count, window_size, group_limit = 2147483000, 50, 10
 local eligible = {phrase = true, user_phrase = true}
 local default_classifiers = "百千万亿个多只名位口头匹条群批伙张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆双对副套打串束排阵堆叠摞扎杯瓶盒包份碗锅盆桶袋罐盘次场局回趟顿番遍声项宗桩款步招年月天周岁秒分刻代期届任夜季本册篇首句段卷幅节堂门帖字行米寸尺里斤两吨克升元角毛笔"
+-- 首次装入处理器时登记一次。名称不以下划线开头，切方案时 Rime 保留编号。
+-- 属性只存编号，词、候选、数据库句柄都随 Lua 组件释放。
+local session_property = "wanxiang.user_predict.session"
 local sessions = setmetatable({}, {__mode = "v"})
 -- 只要还有会话使用同名库，就共享句柄和诗句探测结果。
 local stores = setmetatable({}, {__mode = "v"})
@@ -47,25 +50,9 @@ local function start_number(s, env)
     if not s.classifiers then s.classifiers = classifiers(env.engine.schema.config) end
 end
 
--- P/T/F 的 env 各自独立，以 Context 的私有属性关联同一输入会话。
-local function attach(env)
-    local ctx, config = env.engine.context, env.engine.schema.config
-    local id = ctx:get_property("_wanxiang_user_predict")
-    local s = sessions[id]
-    if not s then
-        serial = serial + 1
-        id = tostring(serial)
-        s = {
-            name = config:get_string("user_predict/db_name") or "context_reorder",
-            timeout = config:get_int("user_predict/context_timeout") or 5000,
-            fallback = config:get_bool("user_predict/enable_fallback_reorder"),
-            limit = config:get_int("user_predict/max_candidates") or 5,
-            rounds = config:get_int("user_predict/max_predictions") or 3,
-        }
-        sessions[id] = s
-        ctx:set_property("_wanxiang_user_predict", id)
-    end
-    env.state = s
+-- 官方 librime 先创建处理器，再创建翻译器和过滤器。后两者只在初始化时读取。
+local function attach_reader(env)
+    env.state = sessions[env.engine.context:get_property(session_property)]
 end
 
 local function database(s)
@@ -116,27 +103,13 @@ local function prefixes(s)
     return s.one, s.two
 end
 
-local function is_chinese_codepoint(cp)
-    if not cp or cp == 0 then return false end
-    return (cp >= 0x4E00 and cp <= 0x9FFF)
-        or (cp >= 0x3400 and cp <= 0x4DBF)
-        or (cp >= 0x20000 and cp <= 0x2A6DF)
-        or (cp >= 0x2A700 and cp <= 0x2B73F)
-        or (cp >= 0x2B740 and cp <= 0x2B81F)
-        or (cp >= 0x2B820 and cp <= 0x2CEAF)
-        or (cp >= 0x2CEB0 and cp <= 0x2EBEF)
-        or (cp >= 0x30000 and cp <= 0x3134F)
-        or (cp >= 0x31350 and cp <= 0x323AF)
-        or (cp >= 0x2EBF0 and cp <= 0x2EE5F)
-        or (cp >= 0xF900 and cp <= 0xFAFF)
-        or (cp >= 0x2F800 and cp <= 0x2FA1F)
-end
+local is_han_codepoint = wanxiang.is_han_codepoint
 
 local function han_length(text)
     if not text or text == "" then return nil end
     local n = 0
     for _, cp in utf8.codes(text) do
-        if not is_chinese_codepoint(cp) then return nil end
+        if not is_han_codepoint(cp) then return nil end
         n = n + 1
     end
     return n
@@ -417,9 +390,25 @@ end
 
 local P, T, F = {}, {}, {}
 function P.init(env)
-    attach(env)
-    env.enable_predict_space = env.engine.schema.config:get_bool("super_processor/enable_predict_space") ~= false
-    local s, ctx = env.state, env.engine.context
+    local config, ctx = env.engine.schema.config, env.engine.context
+    local s = {
+        name = config:get_string("user_predict/db_name") or "context_reorder",
+        timeout = config:get_int("user_predict/context_timeout") or 5000,
+        fallback = config:get_bool("user_predict/enable_fallback_reorder"),
+        limit = config:get_int("user_predict/max_candidates") or 5,
+        rounds = config:get_int("user_predict/max_predictions") or 3,
+    }
+    local id = ctx:get_property(session_property)
+    local first_use = id == ""
+    if first_use then
+        serial = serial + 1
+        id = tostring(serial)
+    end
+    s.id = id
+    env.state = s
+    sessions[id] = s
+    if first_use then ctx:set_property(session_property, id) end
+    env.enable_predict_space = config:get_bool("super_processor/enable_predict_space") ~= false
     env.commit = ctx.commit_notifier:connect(function(c) on_commit(s, c, env) end)
     env.delete = ctx.delete_notifier:connect(function(c) on_delete(s, c) end)
     env.option = ctx.option_update_notifier:connect(function(c, name)
@@ -433,6 +422,8 @@ function P.init(env)
     update_mode(env, ctx)
 end
 
+---@param key KeyEvent
+---@return ProcessResult
 function P.func(key, env)
     local s, ctx = env.state, env.engine.context
     if not s.mode then return result.kNoop end
@@ -484,6 +475,8 @@ end
 function P.fini(env)
     for _, conn in pairs({env.commit, env.delete, env.update, env.option}) do conn:disconnect() end
     local s = env.state
+    if sessions[s.id] == s then sessions[s.id] = nil end
+    s.mode = nil
     local store = s.store
     if store then
         s.store = nil
@@ -500,11 +493,14 @@ function P.fini(env)
     env.state = nil
 end
 
-T.init = attach
+T.init = attach_reader
+---@param input string
+---@param seg Segment
 function T.func(input, seg, env)
-    local menu = env.state.panel
-    if input == "" and menu and seg:has_tag(tag) then
-        for _, item in ipairs(menu) do yield(Candidate("predict", seg.start, seg._end, item.text, "")) end
+    if input ~= "" or not seg:has_tag(tag) then return end
+    local s = env.state
+    if s and s.panel then
+        for _, item in ipairs(s.panel) do yield(Candidate("predict", seg.start, seg._end, item.text, "")) end
     end
 end
 
@@ -571,13 +567,19 @@ local function rank_window(s, window, one, two, last)
     snap.front = entries[1].cand.text
 end
 
-F.init = attach
+F.init = attach_reader
+---@param input Translation
 function F.func(input, env)
-    local s, ctx = env.state, env.engine.context
+    local s = env.state
+    if not s or not s.mode then
+        for cand in input:iter() do yield(cand) end
+        return
+    end
+    local ctx = env.engine.context
     local one, two = prefixes(s)
     local code = ctx.input
     local flip = s.fallback and code ~= "" and code == s.reverted
-    if s.mode and code ~= "" and (one or flip) and not wanxiang.is_special_mode(ctx) then
+    if code ~= "" and (one or flip) and not wanxiang.is_special_mode(ctx) then
         local window = {}
         local limit = flip and 2 or window_size
         local iter, source, control = input:iter()

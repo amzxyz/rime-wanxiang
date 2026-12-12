@@ -38,15 +38,8 @@ local function should_skip(env)
     return wanxiang.is_special_mode(ctx)
 end
 
-local function clear_array(t)
-    if not t then return end
-    for i = #t, 1, -1 do t[i] = nil end
-end
-
-local function clear_table(t)
-    if not t then return end
-    for k in pairs(t) do t[k] = nil end
-end
+local clear_array = wanxiang.clear_array
+local clear_table = wanxiang.clear_map
 
 local DEFAULT_MAX_CANDIDATES = 0
 
@@ -140,6 +133,8 @@ function T.init(env)
     env.eng_translator = Component.TableTranslator(env.engine, "wanxiang_english", "table_translator")
 end
 
+---@param input string
+---@param seg Segment
 function T.func(input, seg, env)
     if (env.engine.schema.schema_id ~= "wanxiang_english"
             and not env.engine.context:get_option("english"))
@@ -626,6 +621,8 @@ function P.fini(env)
     end
 end
 
+---@param key KeyEvent
+---@return ProcessResult
 function P.func(key, env)
     if key:release() then
         return wanxiang.RIME_PROCESS_RESULTS.kNoop
@@ -754,6 +751,7 @@ function F.fini(env)
     env.format_parts = nil
 end
 
+---@param input Translation
 function F.func(input, env)
     local ctx = env.engine.context
     if should_skip(env) then
