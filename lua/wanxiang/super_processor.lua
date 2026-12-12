@@ -241,7 +241,6 @@ function M.init(env)
     env.enable_tone_fallback = true
     env.enable_limit_repeated = true
     env.enable_predict_space = true
-    env.pending_predict_space = false
     env.max_repeat = 8
     env.max_segments = 40
     env.is_t9 = false
@@ -348,12 +347,6 @@ function M.init(env)
 
     env.conn_update = context.update_notifier:connect(function(ctx)
         local input = ctx.input or ""
-        if env.pending_predict_space then
-            env.pending_predict_space = false
-            ctx:set_option("_dummy_predict_update", false)
-            ctx:clear()
-            env.engine:commit_text(" ")
-        end
         -- A. [ToneFallback] 执行声调压缩
         if env.enable_tone_fallback then
             local t_state = env.tone_state or "idle"
@@ -454,16 +447,6 @@ local function handle_quick_symbol_intercept(key, env, ctx)
     return false
 end
 
--- [Predict Space] 联想空格接力起跑点
-local function handle_predict_space(key, env, ctx)
-    if not env.enable_predict_space then return false end
-    if (not ctx:is_composing() or ctx.input == "") and ctx:has_menu() then
-        env.pending_predict_space = true
-        ctx:set_option("_dummy_predict_update", true)
-        return true 
-    end
-    return false
-end
 -- [SuperSegmentation] 处理分词符 '
 local function handle_segmentation(key, env, ctx)
     if not env.enable_seg_loop then return false end
@@ -845,15 +828,16 @@ function M.func(key, env)
     end
 
     local kc = key.keycode
+    if ctx.caret_pos == 0 and ctx.input == "" then
+        local seg = ctx.composition:back()
+        if seg and seg:has_tag("prediction") then
+            return wanxiang.handle_prediction_key(key, env, ctx, seg)
+        end
+    end
 
     -- [AuxBoundary] 空格确认时保护偶数编码边界，未命中则交还原生编辑器。
     if kc == 0x20 and handle_even_code_space(key, env, ctx) then
         return wanxiang.RIME_PROCESS_RESULTS.kAccepted
-    end
-
-    -- [Predict Space] 联想空格
-    if kc == 0x20 then
-        if handle_predict_space(key, env, ctx) then return wanxiang.RIME_PROCESS_RESULTS.kAccepted end
     end
 
     -- 2. QuickSymbol 拦截 (a-z + /)
