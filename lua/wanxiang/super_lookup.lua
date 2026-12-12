@@ -25,12 +25,7 @@ local CORRECTION_LOOKUP_LIMIT = 100
 -- 保留稍靠后的正常词条，同时避免长句/简码候选爆炸。
 local EXPLICIT_SCAN_LIMIT = 100
 
-local function clear_table(t)
-    if not t then return end
-    for k in pairs(t) do
-        t[k] = nil
-    end
-end
+local clear_table = wanxiang.clear_map
 
 -- 1. 基础工具函数 (UTF8处理 / 字符串 / 声调)
 local function alt_lua_punc(s)
@@ -1714,6 +1709,7 @@ function f.tags_match(seg, env)
     return false
 end
 
+---@param input Translation
 function f.func(input, env)
     local context = env.engine.context
     local seg = context.composition:back()
