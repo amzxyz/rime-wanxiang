@@ -213,7 +213,7 @@ patch:
 user_predict:
   max_candidates: 5
   max_predictions: 3
-  db_name: context_reorder
+  db_name: predict
   enable_fallback_reorder: false
   context_timeout: 5000
   custom_classifiers:
