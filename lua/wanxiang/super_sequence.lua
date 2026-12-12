@@ -638,8 +638,9 @@ function P.func(key_event, env)
     end
 
     local context = env.engine.context
-    if wanxiang.is_function_mode(context) or not context:has_menu() then return noop end
-    local code = context.input:sub(1, context.caret_pos)
+    local raw = context.input
+    if raw == "" or wanxiang.is_function_mode(context) or not context:has_menu() then return noop end
+    local code = raw:sub(1, context.caret_pos)
     if code == "" or is_single_lowercase_letter(code) then return accepted end
 
     local seg = context.composition:back()
@@ -729,6 +730,10 @@ function F.func(input, env)
         clear_array(page_cache)
     end
 
+    if code == "" then
+        for cand in input:iter() do yield(cand) end
+        return
+    end
     local page_size = env.engine.schema.page_size or env.page_size or 5
     local emit = make_emitter(has_symbol, page_size * 2, page_cache)
     local adjust_code = code:sub(1, context.caret_pos)
