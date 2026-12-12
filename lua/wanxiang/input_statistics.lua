@@ -206,27 +206,12 @@ local function day_id(timestamp)
     return string.format("%04d%02d%02d", date.year, date.month, date.day)
 end
 
-local function is_chinese(code)
-    return (code >= 0x4E00 and code <= 0x9FFF)
-        or (code >= 0x3400 and code <= 0x4DBF)
-        or (code >= 0x20000 and code <= 0x2A6DF)
-        or (code >= 0x2A700 and code <= 0x2B73F)
-        or (code >= 0x2B740 and code <= 0x2B81F)
-        or (code >= 0x2B820 and code <= 0x2CEAF)
-        or (code >= 0x2CEB0 and code <= 0x2EBEF)
-        or (code >= 0x30000 and code <= 0x3134F)
-        or (code >= 0x31350 and code <= 0x323AF)
-        or (code >= 0x2EBF0 and code <= 0x2EE5F)
-        or (code >= 0xF900 and code <= 0xFAFF)
-        or (code >= 0x2F800 and code <= 0x2FA1F)
-        or (code >= 0x2E80 and code <= 0x2EFF)
-        or (code >= 0x2F00 and code <= 0x2FDF)
-end
+local is_han_codepoint = wanxiang.is_han_codepoint
 
 local function chinese_length(text)
     local count = 0
     for _, code in utf8.codes(text) do
-        if is_chinese(code) then count = count + 1 end
+        if is_han_codepoint(code, true) then count = count + 1 end
     end
     return count
 end

@@ -461,19 +461,8 @@ local function format_and_autocap(cand, env)
     end
 end
 
-local function clone_candidate(c)
-    local nc = Candidate(c.type, c.start, c._end, c.text, c.comment or "")
-    nc.preedit = c.preedit
-    nc.quality = c.quality
-    return nc
-end
-
-local function clear_array(t)
-    if not t then return end
-    for i = #t, 1, -1 do
-        t[i] = nil
-    end
-end
+local clone_candidate = wanxiang.clone_candidate
+local clear_array = wanxiang.clear_array
 --  包裹映射
 local default_wrap_map = {
     -- 单字母：常用成对括号/引号（每项恰好两个字符）
@@ -704,6 +693,7 @@ function M.fini(env)
     -- _G.WanxiangSharedState 是排序器与本过滤器的通信通道，不能在这里销毁。
 end
 
+---@param input Translation
 function M.func(input, env)
     local ctx = env and env.engine and env.engine.context or nil
     local code = ctx and (ctx.input or "") or ""
