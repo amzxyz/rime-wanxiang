@@ -184,7 +184,9 @@ end
 function M.func(key, env)
     if key:release() then return wanxiang.RIME_PROCESS_RESULTS.kNoop end
 
-    if handle_select_character(key, env, env.engine.context) then
+    local ctx = env.engine.context
+    if ctx.caret_pos == 0 and ctx.input == "" then return wanxiang.RIME_PROCESS_RESULTS.kNoop end
+    if handle_select_character(key, env, ctx) then
         return wanxiang.RIME_PROCESS_RESULTS.kAccepted
     end
     if env.control_digits and env._cpc_key_handler then
