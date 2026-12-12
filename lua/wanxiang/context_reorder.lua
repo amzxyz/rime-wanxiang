@@ -348,7 +348,6 @@ function P.init(env)
     load_config(env)
     env.need_delete_refresh = false
 
-    env.is_t9 = wanxiang.get_input_method_type and wanxiang.get_input_method_type(env) == "t9" or false
     env.undo_before = {}
     env.undo_after = {}
     clear_undo(env)
@@ -504,7 +503,6 @@ end
 ---@param key KeyEvent
 ---@return ProcessResult
 function P.func(key, env)
-    env.is_t9 = wanxiang.get_input_method_type(env) == "t9"
     local ctx = env.engine.context
 
     if not ctx:get_option(OPTION_NAME) then
@@ -532,7 +530,6 @@ function P.func(key, env)
     local is_composing = ctx:is_composing()
     local is_backspace = repr == "BackSpace"
     local has_modifier = not is_backspace and (s_find(repr, "Shift", 1, true) or s_find(repr, "Control", 1, true) or s_find(repr, "Alt", 1, true))
-    local digit = not is_composing and not env.is_t9 and get_digit_key(repr) or nil
 
     -- 回头码：只记录一轮连续退格开始前的完整编码；重新打回该编码时由 F 交换前两候选。
     if is_backspace then
@@ -543,13 +540,15 @@ function P.func(key, env)
         context_state.is_backspacing = true
     elseif not has_modifier then
         context_state.is_backspacing = false
+        -- 九键数字用于拼写，只在空闲数字键开始量词上下文时判断输入方式。
+        if not is_composing and not context_state.after_number and get_digit_key(repr) then
+            context_state.after_number = wanxiang.get_input_method_type(env) ~= "t9"
+        end
     end
-
-    -- 非组词状态的数字只做状态捕获；数字实际如何上屏仍交给 Rime/前端。
-    if digit then context_state.after_number = true elseif is_backspace and not is_composing then context_state.after_number = false end
 
     -- 上屏后立即退格：撤销本次 1/2-Gram 数据库写入。
     if is_backspace and not is_composing then
+        context_state.after_number = false
         rollback_last_commit(env)
         return wanxiang.RIME_PROCESS_RESULTS.kNoop
     end
@@ -574,7 +573,6 @@ function P.fini(env)
     env.undo_after_number = nil
     env.just_committed = nil
     env.last_action_time = nil
-    env.is_t9 = nil
 
     reset_runtime_state()
     release_db(env)
