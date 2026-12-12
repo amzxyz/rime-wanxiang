@@ -216,6 +216,7 @@ user_predict:
   db_name: predict
   enable_fallback_reorder: false
   context_timeout: 5000
+  max_context_length: 8
   custom_classifiers:
     - 个只名位口人头匹条群批伙多
 ```
