@@ -29,8 +29,8 @@ switches:
   - name: charset_filter
     states: [大字集, 小字集]
     reset: 0
-  - name: context_reorder
-    states: [上下文关, 上下文开]
+  - options: [user_predict_off, user_predict_reorder, user_predict_post]
+    states: [关闭预测, 上下文调频, 弹出预测]
   - options: [raw_input, tone_display, full_pinyin]
     states: [原编码, 有声调, 无声调]
     reset: 2  #对于开关组从0开始数，第几个就reset几可设为默认
@@ -49,7 +49,7 @@ switches:
 # 输入引擎
 engine:
   processors:
-    - lua_processor@*wanxiang.context_reorder*P  #靠自己养的专属上下文调频工具
+    - lua_processor@*wanxiang.user_predict*P  # 上下文学习与预测开关
     - lua_processor@*wanxiang.super_processor  #KP小键盘、字母选词、符号快打、超强分词、重复限制、退格限制、声调回退、以词定字
     - t9_processor  #元书T9处理器
     - lua_processor@*wanxiang.super_tips  #超级提示模块：表情、简码、翻译、化学式、等等靠你想象
@@ -70,6 +70,7 @@ engine:
     - punct_segmentor  #标识符号段落〔键入标点符号用〕加上 punct 这个 tag
     - fallback_segmentor  #标识其他未标识段落，必须放在最后帮助tag模式切换后回退重新处理
   translators:
+    - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
     - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
@@ -81,7 +82,7 @@ engine:
   filters:
     - lua_filter@*wanxiang.super_lookup  #字词输入中反查辅助筛选
     - lua_filter@*wanxiang.custom_phrase  #用户自定义置顶词与简码前置
-    - lua_filter@*wanxiang.context_reorder*F  #用于输入编码后的上下文调频
+    - lua_filter@*wanxiang.user_predict*F  #用于输入编码后的上下文调频
     - lua_filter@*wanxiang.super_comment_preedit  #超级注释模块、超级preedit，支持错词提示、辅助码显示，部件组字读音注释，有声调、无声调全拼编码的转换，支持个性化配置和关闭相应的功能，详情搜索super_comment_preedit进行详细配置
     - simplifier@s2t  #简转繁
     - simplifier@s2hk  #简转港
@@ -263,8 +264,10 @@ super_processor:
   limit_repeated: "8,40"  #格式："最大重复声母数,最大候选字数"
 
 
-context_reorder:
-  db_name: context_reorder
+user_predict:
+  db_name: context_reorder  # 沿用已有学习记录和同步快照
+  max_candidates: 5  # 弹出预测每轮最多显示几项
+  max_predictions: 3  # 最多连续预测几轮
   enable_fallback_reorder: false
   context_timeout: 5000
   custom_classifiers:
