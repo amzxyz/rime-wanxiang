@@ -41,13 +41,8 @@ end
 local userdb = require("wanxiang/userdb")
 local wanxiang = require("wanxiang/wanxiang")
 
-local function clear_array(t)
-    for i = #t, 1, -1 do t[i] = nil end
-end
-
-local function clear_map(t)
-    for key in pairs(t) do t[key] = nil end
-end
+local clear_array = wanxiang.clear_array
+local clear_map = wanxiang.clear_map
 
 
 -- 固定64槽运行缓存：KV 跨 composition 持续保留。
@@ -1114,6 +1109,7 @@ local function parse_item(p, delim)
     return p, nil
 end
 
+---@param input Translation
 function M.func(input, env)
     local ctx = env.engine.context
     local input_code = ctx.input

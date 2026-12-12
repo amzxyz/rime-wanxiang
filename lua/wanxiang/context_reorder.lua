@@ -66,10 +66,7 @@ local function now_ms()
     return os_time() * 1000
 end
 
-local function clear_table(t)
-    if not t then return end
-    for k in pairs(t) do t[k] = nil end
-end
+local clear_table = wanxiang.clear_map
 
 local function clear_context_score_cache()
     clear_table(context_state.score_cache)
@@ -233,21 +230,7 @@ local function release_db(env)
     collectgarbage()
 end
 
-local function is_chinese_codepoint(cp)
-    if not cp or cp == 0 then return false end
-    return (cp >= 0x4E00 and cp <= 0x9FFF)
-        or (cp >= 0x3400 and cp <= 0x4DBF)
-        or (cp >= 0x20000 and cp <= 0x2A6DF)
-        or (cp >= 0x2A700 and cp <= 0x2B73F)
-        or (cp >= 0x2B740 and cp <= 0x2B81F)
-        or (cp >= 0x2B820 and cp <= 0x2CEAF)
-        or (cp >= 0x2CEB0 and cp <= 0x2EBEF)
-        or (cp >= 0x30000 and cp <= 0x3134F)
-        or (cp >= 0x31350 and cp <= 0x323AF)
-        or (cp >= 0x2EBF0 and cp <= 0x2EE5F)
-        or (cp >= 0xF900 and cp <= 0xFAFF)
-        or (cp >= 0x2F800 and cp <= 0x2FA1F)
-end
+local is_chinese_codepoint = wanxiang.is_han_codepoint
 
 -- 只学习真实上屏的纯中文词/短语；不按字数截断，不自动拆分，也不生成静态/虚拟下文。
 local function is_valid_token(text)
@@ -518,6 +501,8 @@ function P.init(env)
     env.delete_connection = env.engine.context.delete_notifier:connect(env.delete_cb)
 end
 
+---@param key KeyEvent
+---@return ProcessResult
 function P.func(key, env)
     env.is_t9 = wanxiang.get_input_method_type(env) == "t9"
     local ctx = env.engine.context
@@ -701,6 +686,7 @@ local function reorder_window(window, db, code2, code1, classifier_mode, target_
     end
 end
 
+---@param input Translation
 function F.func(input, env)
     local ctx = env.engine.context
 
