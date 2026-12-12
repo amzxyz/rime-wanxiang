@@ -557,17 +557,6 @@ local function aggregate_statistics(env, start_day, end_day, device_id,
     return stats.commits > 0 and stats or nil
 end
 
-local function platform_info(name, version)
-    local names = {
-        Weasel="小狼毫", trime="同文输入法", hamster3="元书输入法",
-        hamster="仓输入法", lyraime="灵韵输入法", xime="曦码输入法",
-        ["Cobra​"]="元书输入法(PC)", default="超越输入法",
-    }
-    version = tostring(version or "")
-    return names[name] or name or "",
-        version:match("^([vV]?%d+%.%d+%.%d+)") or version
-end
-
 local function ensure_titles(env)
     if env.titles then return env.titles end
     local titles = {}
@@ -621,9 +610,9 @@ local function format_summary(title, subtitle, data, env)
         data.length_3 / data.commits * 100, data.length_4 / data.commits * 100,
         data.length_5_plus / data.commits * 100,
     }
-    local software, version = platform_info(
-        SOFTWARE_NAME, rime_api.get_distribution_version()
-    )
+    local software = wanxiang.get_frontend_info().name
+    local version = tostring(rime_api.get_distribution_version() or "")
+    version = version:match("^([vV]?%d+%.%d+%.%d+)") or version
     local style = wanxiang.get_input_method_type(env)
     local zwsp = "\226\128\139"
     local header = string.format("※ %s统计 · 效率仪表盘\n", title)
