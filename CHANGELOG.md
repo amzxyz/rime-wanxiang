@@ -1,5 +1,38 @@
 # Changelog
 
+## [18.3.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.4...v18.3.0) (2026-12-12)
+
+
+### ✨ 新特性
+
+* 合并预测上下文记录并减少候选调频查询 ([c3cd80e](https://github.com/amzxyz/rime-wanxiang/commit/c3cd80ef353e4ae467db6c2e1616f0b328b27048))
+* 在万象状态面板切换上下文调频与弹出预测 ([15f0d58](https://github.com/amzxyz/rime-wanxiang/commit/15f0d587ba1d4a0a6c01a670cd097c13f4d7fe9c))
+* 按前端区分联想选词并统一设备识别 ([0479145](https://github.com/amzxyz/rime-wanxiang/commit/04791458d25ba0cd1209c4a7f495916541249073))
+* 跨会话复用预测和复写滤镜的数据库状态 ([08731bf](https://github.com/amzxyz/rime-wanxiang/commit/08731bf542c38ae521b3f0a88cc8731b131ff8eb))
+
+
+### 📚 词库更新
+
+* 词库调整 ([1ad15b1](https://github.com/amzxyz/rime-wanxiang/commit/1ad15b14efbe1405f4e3105d2900b2284f628b3d))
+* 词库调整 ([6d7c8e4](https://github.com/amzxyz/rime-wanxiang/commit/6d7c8e45bcd93404a65dd856611dc0cf34eb1468))
+* 词库调整 ([aacf394](https://github.com/amzxyz/rime-wanxiang/commit/aacf394ec597ce05a66fda4a3005b16fc63b0bc2))
+
+
+### 🐛 Bug 修复
+
+* mixed update ([bb31db8](https://github.com/amzxyz/rime-wanxiang/commit/bb31db8f773294ef5afee8873cc4cabdf39654f5))
+* qwert上屏时显示出来提示用户 ([38a6b0a](https://github.com/amzxyz/rime-wanxiang/commit/38a6b0afa88b738b4be34375ec742cefceae729b))
+* 优化九键按下1时显示的preedit ([3a05b0b](https://github.com/amzxyz/rime-wanxiang/commit/3a05b0b96d5dd0ecc68384416322cfbce0afa423))
+* 兼容分号韵母的双拼非贪婪选词与辅助码转写 ([0ef5e41](https://github.com/amzxyz/rime-wanxiang/commit/0ef5e4125b4e2a3463a2e484a7453fb0a1f0652a))
+* 减少切换方案时的预测属性通知 ([4076618](https://github.com/amzxyz/rime-wanxiang/commit/4076618a6f135abce11b416c4c9ca6c9ba3b7b54))
+* 去掉默认候选序号设置在需要的时候动态候选序号可显示出来 ([c92b4ff](https://github.com/amzxyz/rime-wanxiang/commit/c92b4ff09fefe4e7f790065de1ed5901dd254203))
+* 重构手动排序为流式候选调度，避免固定窗口预取造成的性能损耗 ([df326e0](https://github.com/amzxyz/rime-wanxiang/commit/df326e0ae7941cbc6eeb7d9f8ae1cbb0fad7cb00))
+
+
+### 🤖 持续集成
+
+* 同步词库至万象主分支和 EVO 专用分支 ([790940d](https://github.com/amzxyz/rime-wanxiang/commit/790940d55a3b55264b281eb5455c775fca13a283))
+
 ## [18.2.4](https://github.com/amzxyz/rime-wanxiang/compare/v18.2.3...v18.2.4) (2026-12-08)
 
 
