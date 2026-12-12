@@ -6,7 +6,7 @@ local off, reorder, post = "user_predict_off", "user_predict_reorder", "user_pre
 local tag = "wanxiang_predict"
 local sep = " \t" -- Rime UserDb 的编码与词条分隔符
 local backspace, escape = KeyEvent("BackSpace").keycode, KeyEvent("Escape").keycode
-local kp0, kp9 = KeyEvent("KP_0").keycode, KeyEvent("KP_9").keycode
+local enter, kp_enter = KeyEvent("Return").keycode, KeyEvent("KP_Enter").keycode
 local number_prefix = "1;#NUM" .. sep
 local max_count, window_size, group_limit = 2147483000, 50, 10
 local eligible = {phrase = true, user_phrase = true}
@@ -418,6 +418,7 @@ end
 local P, T, F = {}, {}, {}
 function P.init(env)
     attach(env)
+    env.enable_predict_space = env.engine.schema.config:get_bool("super_processor/enable_predict_space") ~= false
     local s, ctx = env.state, env.engine.context
     env.commit = ctx.commit_notifier:connect(function(c) on_commit(s, c, env) end)
     env.delete = ctx.delete_notifier:connect(function(c) on_delete(s, c) end)
@@ -442,15 +443,20 @@ function P.func(key, env)
     if key:release() then return result.kNoop end
     local code, plain = key.keycode, key.modifier == 0
     local back = plain and code == backspace
-    local digit = plain and ((code >= 0x30 and code <= 0x39) or (code >= kp0 and code <= kp9))
+    local digit = wanxiang.key_digit(code)
     local modified = not plain and (key:ctrl() or key:alt() or key:super())
-    if s.panel and has_panel(ctx) then
+    local seg = s.panel and ctx.composition:back()
+    if seg and seg:has_tag(tag) then
         if back or (plain and code == escape) then
             ctx:clear()
             if not back then s.undo = nil end
             return result.kAccepted
         end
-        if digit or (not modified and code > 0x20 and (code < 0xff00 or code > 0xffff)) then
+        local newline = plain and (code == enter or code == kp_enter)
+        if digit or code == 0x20 then
+            local action = wanxiang.handle_prediction_key(key, env, ctx, seg)
+            if action == result.kAccepted or not digit or has_panel(ctx) then return action end
+        elseif newline or (not modified and code > 0x20 and (code < 0xff00 or code > 0xffff)) then
             ctx:clear()
         else
             return result.kNoop
@@ -468,9 +474,8 @@ function P.func(key, env)
         end
     elseif not modified and (plain or not key:shift()) then
         s.backspacing, s.undo = false, nil
-        if digit and not composing then
-            if s.t9 == nil then s.t9 = wanxiang.get_input_method_type(env) == "t9" end
-            if not s.t9 then start_number(s, env) end
+        if digit and not composing and not s.number and wanxiang.get_input_method_type(env) ~= "t9" then
+            start_number(s, env)
         end
     end
     return result.kNoop

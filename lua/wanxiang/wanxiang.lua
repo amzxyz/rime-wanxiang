@@ -17,77 +17,108 @@ wanxiang.RIME_PROCESS_RESULTS = {
     kNoop = 2,     -- 表示处理器没有处理这个按键，继续传递给下一个处理器
 }
 
--- 整个生命周期内不变，缓存判断结果
-local is_mobile_device = nil
--- 判断是否为手机设备
----@author amzxyz
----@return boolean
-function wanxiang.is_mobile_device()
-    local function _is_mobile_device()
-        local dist = rime_api.get_distribution_code_name() or ""
-        local user_data_dir = rime_api.get_user_data_dir() or ""
-        local sys_dir = rime_api.get_shared_data_dir() or ""
-        -- 转换为小写以便比较
-        local lower_dist = dist:lower()
-        local lower_path = user_data_dir:lower()
-        local sys_lower_path = sys_dir:lower()
-        -- 主判断：常见移动端输入法
-        if lower_dist == "trime" or
-            lower_dist == "hamster" or
-            lower_dist == "hamster3" or
-            lower_dist == "default" or --超越
-            lower_dist == "xime" or --曦码
-            lower_dist == "lyraime" then  --灵韵
-            return true
-        end
+-- 能同时运行在手机和电脑上的前端，由 Rime 实际使用的数据目录区分。
+-- 第二列只标记移动端专用前端，跨平台标识只用于显示名称。
+local frontends = {
+    ["wanxiang.pinyin.ime"] = {"万象输入法", true},
+    ["中州鹅"] = {"中州鹅", true},
+    trime = {"同文输入法", true},
+    lyraime = {"灵韵输入法", true},
+    hamster = {"仓输入法", true},
+    hamster3 = {"元书输入法", true},
+    xime = {"曦码输入法"}, kime = {"曦码输入法", true},
+    ["xime yao"] = {"曦码·曜"}, ximeche = {"曦码·澈"},
+    rimes = {"犀术输入法"}, rimes_ios = {"犀术输入法", true},
+    rabbit = {"玉兔毫"},
+    weasel = {"小狼毫"}, squirrel = {"鼠须管"}, cobra = {"元书输入法（桌面）"},
+    ["fcitx-rime"] = {"小企鹅输入法"}, ["ibus-rime"] = {"IBus Rime"},
+}
 
-        -- 补充判断：路径中包含移动设备特征，很可以mac的运行逻辑和手机一球样
-        if lower_path:find("/android/") or
-            lower_path:find("/mobile/") or
-            lower_path:find("/sdcard/") or
-            lower_path:find("/data/storage/") or
-            lower_path:find("/storage/emulated/") then
-            return true
-        end
-
-        -- 特定平台判断（Android/Linux）
-        if jit and jit.os then
-            local os_name = jit.os:lower()
-            if os_name:find("android") then
-                return true
-            end
-        end
-
-        -- 所有检查未通过则默认为桌面设备
-        return false
-    end
-
-    if is_mobile_device == nil then
-        is_mobile_device = _is_mobile_device()
-    end
-    return is_mobile_device
+local function mobile_path(path)
+    return path:match("^/data/user/%d+/") or path:match("^/data/user_de/%d+/")
+        or path:match("^/data/data/") or path:match("^/data/storage/") or path:match("^/data/media/%d+/")
+        or path:match("^/sdcard/") or path:match("^/mnt/sdcard/") or path:match("^/storage/emulated/")
+        or path:match("^/storage/self/primary/") or path:match("^/storage/%x%x%x%x%-%x%x%x%x/")
+        or path:match("^/private/var/mobile/") or path:match("^/var/mobile/")
+        or path:match("^/private/var/containers/") or path:match("^/var/containers/")
+        or path:find("/library/developer/coresimulator/devices/", 1, true)
 end
 
-local is_special_desktop = nil
-
---- 判断是否为需要特殊处理的桌面环境（squirrel、Cobra 或 fcitx-rime+library）
----@return boolean
-function wanxiang.is_special_desktop()
-    if is_special_desktop == nil then
-        local dist = rime_api.get_distribution_code_name() or ""
-        local sys_dir = rime_api.get_shared_data_dir() or ""
-        local lower_dist = dist:lower()
-        local lower_sys = sys_dir:lower()
-
-        local exclude = false
-        if lower_dist == "squirrel" or lower_dist == "cobra" then
-            exclude = true
-        elseif lower_dist == "fcitx-rime" and lower_sys:find("library") then
-            exclude = true
+local frontend
+function wanxiang.get_frontend_info()
+    if frontend then return frontend end
+    local raw = rime_api.get_distribution_code_name() or ""
+    -- 一些 Cobra 版本在标识末尾带有零宽空格。
+    local code = raw:lower():gsub("\226\128\139", ""):match("^%s*(.-)%s*$")
+    local declared = rime_api.get_distribution_name and rime_api.get_distribution_name() or ""
+    local user = (rime_api.get_user_data_dir() or ""):lower()
+    local shared = (rime_api.get_shared_data_dir() or ""):lower()
+    local entry = frontends[code] or frontends[declared:lower()]
+    local system = jit and jit.os and jit.os:lower()
+    local mobile = (entry and entry[2]) or mobile_path(user) or mobile_path(shared)
+        or system == "android" or system == "ios" or (os.getenv and os.getenv("ANDROID_ROOT") == "/system")
+    local name = entry and entry[1]
+    if not name then
+        if declared ~= "" and declared:lower() ~= "rime" and declared:lower() ~= "default" then
+            name = declared
+        elseif user:find("app.flytype.hmos.bim", 1, true) or shared:find("app.flytype.hmos.bim", 1, true) then
+            name = "超越输入法"
+        else
+            name = code ~= "" and code ~= "default" and raw or "Rime"
         end
-        is_special_desktop = exclude
     end
-    return is_special_desktop
+    frontend = {
+        name = name,
+        mobile = not not mobile,
+        special_desktop = not mobile and (code == "squirrel" or code == "cobra"
+            or (code == "fcitx-rime" and shared:find("/library/", 1, true) ~= nil)),
+    }
+    return frontend
+end
+
+function wanxiang.is_mobile_device()
+    return wanxiang.get_frontend_info().mobile
+end
+
+function wanxiang.is_special_desktop()
+    return wanxiang.get_frontend_info().special_desktop
+end
+
+-- 普通数字键和数字小键盘共用 0 到 9 的值。
+function wanxiang.key_digit(code)
+    if code >= 0x30 and code <= 0x39 then return code - 0x30 end
+    if code >= 0xffb0 and code <= 0xffb9 then return code - 0xffb0 end
+end
+
+-- 只在带 prediction 标签的空分段调用。返回 kNoop 的按键继续走原方案。
+function wanxiang.handle_prediction_key(key, env, ctx, seg)
+    local result = wanxiang.RIME_PROCESS_RESULTS
+    local mods = key.modifier
+    -- Caps Lock 和 Num Lock 不改变空格和数字的用途。
+    if mods ~= 0 and mods ~= 2 and mods ~= 16 and mods ~= 18 then return result.kNoop end
+    local digit = wanxiang.key_digit(key.keycode)
+    if key.keycode == 0x20 then
+        if wanxiang.is_mobile_device() and env.enable_predict_space then
+            -- 先留下空格上屏记录，原生 librime-predict 刷新时才会一并收起。
+            env.engine:commit_text(" ")
+            ctx:clear()
+            return result.kAccepted
+        end
+    elseif digit then
+        if wanxiang.is_mobile_device() then
+            -- 移走空分段，原按键继续走 speller 或直接输入；避免原生预测立即重建菜单。
+            ctx.composition:pop_back()
+        else
+            -- 九键 speller 先于 selector 运行，在此按当前页选择，0 对应第十项。
+            local size = env.engine.schema.page_size
+            local offset = (digit + 9) % 10
+            if offset < size then
+                ctx:select(seg.selected_index - seg.selected_index % size + offset)
+            end
+            return result.kAccepted
+        end
+    end
+    return result.kNoop
 end
 
 --- 检测是否为万象专业版
