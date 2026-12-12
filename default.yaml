@@ -30,7 +30,9 @@ switcher:
     - s2tw
     - emoji
     - full_shape
-    - context_reorder
+    - user_predict_off
+    - user_predict_reorder
+    - user_predict_post
     - super_tips
     - charset_filter
     - chaifen_switch

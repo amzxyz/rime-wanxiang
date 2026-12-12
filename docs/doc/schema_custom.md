@@ -203,14 +203,16 @@ patch:
 
 ---
 
-## 7. 上下文调频 (context_reorder)
+## 7. 上下文调频与预测 (user_predict)
 
-控制上下文联想数量、词库寿命和特定分类调频。
+在万象状态面板选择「关闭预测」「上下文调频」或「弹出预测」。预测数量、量词和回退重输可在方案中设置。
 
 <div class="grid" markdown>
 
 ```yaml title="左：wanxiang.schema.yaml"
-context_reorder:
+user_predict:
+  max_candidates: 5
+  max_predictions: 3
   db_name: context_reorder
   enable_fallback_reorder: false
   context_timeout: 5000
@@ -221,10 +223,10 @@ context_reorder:
 ```yaml title="右：wanxiang.custom.yaml"
 patch:
   # 启用回退键后再次输入相同编码第一第二候选掉头
-  enable_fallback_reorder: true
-  
+  user_predict/enable_fallback_reorder: true
+
   # 向量词列表追加新规则
-  context_reorder/custom_classifiers/+: 
+  user_predict/custom_classifiers/+:
     - "卷幅节堂门帖"
 ```
 
