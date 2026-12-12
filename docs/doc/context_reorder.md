@@ -16,13 +16,34 @@
 
 例如上屏「测试」后弹出「一下、之后」，电脑按 `2` 选「之后」。手机可以点「之后」，也可以按空格再手动输入「依下」，让「依下」成为以后可选的联想。习惯用手机空格选词时，可将 `super_processor/enable_predict_space` 设为 `false`。
 
-### 同步学习记录和手工联想
+## 同步学习记录和手工联想
 
 自动学习记录（`A;`）和手工维护的联想（`S;`）都存放在用户目录的 `predict.userdb`。两个设备使用相同的 `user_predict/db_name`，各自保留独立的 Rime 安装 ID。先在设备 A 执行前端的「同步」，通过共享目录或自己的同步工具把文件传到设备 B，再在 B 执行「同步」。新设备第一次先选择「上下文调频」或「弹出预测」，即可接收库里的记录。
 
 Rime 合并同一编码和词条时保留 `c` 绝对值较大的一条，重复同步不会重复加权。例如一条学习记录从 `1` 变成 `-2` 表示删除，再次选中并重新学会后写为 `3`，可盖过旧设备的 `-2`。
 
-要导入手工联想，将方案中的 `lua/data/predict.userdb.txt` 复制到 **Rime 同步目录**下的 `wanxiang-poetry/predict.userdb.txt`。使用独立子目录可以避开设备自己写出的快照。编辑这份文件后点一次「同步」，已有个人记录会一起保留。如果自定义了库名，文件名和文件头的 `#@/db_name` 都要使用该库名。装有官方命令行工具时，也可以退出占用词库的输入法，在 Rime 用户目录执行 `rime_dict_manager --restore /实际路径/predict.userdb.txt`。两种方法使用同一个文件。
+### 导入语气词的标点联想 { #particle-import }
+
+这份附件收录了 12 个句末语气词，每个词配一个标点。例如「吗」接「？」，「吧」接「。」，「呀」接「！」。[下载语气词联想文件（predict.userdb.txt）](../files/wanxiang-particles/predict.userdb.txt){ download="predict.userdb.txt" }
+
+1. 在万象状态面板选择「弹出预测」。首次使用同步时，从输入法菜单执行一次「同步用户资料」，生成本机的设备目录。
+2. 打开 Rime 用户目录下的 `installation.yaml`。`sync_dir` 指向同步目录，未设置时用用户目录下的 `sync/`。在同步目录里找到与 `installation_id` 同名的文件夹，**在它旁边**新建 `wanxiang-particles`，把下载的文件按原名放进去。例如设备 ID 是 `windows` 时，目录如下。
+
+    ```text
+    sync/
+    ├── windows/                  ← 本机已有的设备目录
+    │   └── predict.userdb.txt    ← 本机同步生成的个人记录
+    └── wanxiang-particles/       ← 自己新建，与 windows 同级
+        └── predict.userdb.txt    ← 下载的附件
+    ```
+
+3. 再次执行「同步用户资料」。单独上屏「吗」后，联想栏就会出现「？」。点选才会输入问号，也可以继续打字。再次同步会保留个人记录和附件原有的权重。
+
+其他设备共用这个同步目录时，在各自的输入法里启用预测并同步，即可收到同一份附件。共享目录的配置方法见[用户词库同步教程](dicts_sync.md#4-userdb)。
+
+### 添加诗句或自定义联想 { #custom-predict }
+
+诗句示例在方案的 `lua/data/predict.userdb.txt`。按上面的目录摆法，把它放到同步目录下单独的 `wanxiang-poetry/predict.userdb.txt`，即可和语气词附件一起使用。编辑后执行一次「同步用户资料」。自定义了 `user_predict/db_name` 时，把每份附件命名为 `<库名>.userdb.txt`，并把文件头的 `#@/db_name` 改为同一个库名。装有官方命令行工具时，也可以退出占用词库的输入法，在 Rime 用户目录执行 `rime_dict_manager --restore /实际路径/predict.userdb.txt`。
 
 文件开头保留 `#@/db_name` 和 `#@/db_type` 元数据。下例各列之间是一个 Tab，其中「有路 → 就走」是自行添加片段的例子。
 
