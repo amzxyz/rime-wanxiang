@@ -12,6 +12,9 @@ local max_count, window_size, group_limit = 2147483000, 50, 10
 local eligible = {phrase = true, user_phrase = true}
 local default_classifiers = "百千万亿个多只名位口头匹条群批伙张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆双对副套打串束排阵堆叠摞扎杯瓶盒包份碗锅盆桶袋罐盘次场局回趟顿番遍声项宗桩款步招年月天周岁秒分刻代期届任夜季本册篇首句段卷幅节堂门帖字行米寸尺里斤两吨克升元角毛笔"
 local sessions = setmetatable({}, {__mode = "v"})
+-- 只要还有会话使用同名库，就共享句柄和诗句探测结果。
+local stores = setmetatable({}, {__mode = "v"})
+local classifier_sets = setmetatable({}, {__mode = "v"})
 local serial, revision = 0, 0
 
 local function now()
@@ -31,9 +34,17 @@ local function classifiers(config)
             chars = config:get_string(path) or ""
         end
     end
-    local lookup = {}
+    local lookup = classifier_sets[chars]
+    if lookup then return lookup end
+    lookup = {}
     for _, cp in utf8.codes(chars) do lookup[utf8.char(cp)] = true end
+    classifier_sets[chars] = lookup
     return lookup
+end
+
+local function start_number(s, env)
+    s.number = true
+    if not s.classifiers then s.classifiers = classifiers(env.engine.schema.config) end
 end
 
 -- P/T/F 的 env 各自独立，以 Context 的私有属性关联同一输入会话。
@@ -50,8 +61,6 @@ local function attach(env)
             fallback = config:get_bool("user_predict/enable_fallback_reorder"),
             limit = config:get_int("user_predict/max_candidates") or 5,
             rounds = config:get_int("user_predict/max_predictions") or 3,
-            classifiers = classifiers(config),
-            t9 = wanxiang.get_input_method_type(env) == "t9",
         }
         sessions[id] = s
         ctx:set_property("_wanxiang_user_predict", id)
@@ -60,11 +69,17 @@ local function attach(env)
 end
 
 local function database(s)
-    if not s.db then
+    if s.store then return s.store.db end
+    local store = stores[s.name]
+    if not store then
         local db = userdb.LevelDb(s.name)
-        if db and (db:loaded() or db:open()) then s.db = db end
+        if not db or not (db:loaded() or db:open()) then return nil end
+        store = {db = db, users = 0}
+        stores[s.name] = store
     end
-    return s.db
+    store.users = store.users + 1
+    s.store = store
+    return store.db
 end
 
 local function clear_panel(s)
@@ -127,16 +142,16 @@ local function han_length(text)
     return n
 end
 
--- Rime 同步会结束会话。每个新会话仅探测一次库中是否有静态诗句。
-local function has_verses(s, db)
-    if s.has_verses == nil then
-        s.has_verses = false
-        local rows = db:query("S;")
+-- 同步结束全部会话。重新打开库后再探测，同一打开周期只查一次。
+local function has_verses(store)
+    if store.has_verses == nil then
+        store.has_verses = false
+        local rows = store.db:query("S;")
         if rows then
-            for _ in rows:iter() do s.has_verses = true; break end
+            for _ in rows:iter() do store.has_verses = true; break end
         end
     end
-    return s.has_verses
+    return store.has_verses
 end
 
 local function offer_verse(menu, seen, first, limit, text, word, n, exact)
@@ -225,7 +240,7 @@ local function predictions(s, text)
     local menu, seen = {}, {}
     local db = database(s)
     if not db then return menu end
-    if has_verses(s, db) then
+    if has_verses(s.store) then
         add_verses(db, text, menu, seen, s.limit)
         if #menu == 0 and text ~= s.prev then
             text = s.prev
@@ -275,12 +290,12 @@ local function learn(s, word, selected, front)
     end
 end
 
-local function on_commit(s, ctx)
+local function on_commit(s, ctx, env)
     if not s.mode then return end
     local word, time = ctx:get_commit_text(), now()
     if not han_length(word) then
         reset(s)
-        s.number = word ~= nil and word:match("^%d+$") ~= nil
+        if word and word:match("^%d+$") then start_number(s, env) end
         return
     end
     local selected, index
@@ -364,8 +379,9 @@ local function undo_commit(s)
     s.undo = nil
     if s.timeout > 0 and now() - s.time > s.timeout then return end
     for key, pair in pairs(undo.writes) do
-        if s.db:fetch(key) == pair[2] then
-            if pair[1] then s.db:update(key, pair[1]) else s.db:erase(key) end
+        local db = s.store.db
+        if db:fetch(key) == pair[2] then
+            if pair[1] then db:update(key, pair[1]) else db:erase(key) end
             revision = revision + 1
         end
     end
@@ -403,7 +419,7 @@ local P, T, F = {}, {}, {}
 function P.init(env)
     attach(env)
     local s, ctx = env.state, env.engine.context
-    env.commit = ctx.commit_notifier:connect(function(c) on_commit(s, c) end)
+    env.commit = ctx.commit_notifier:connect(function(c) on_commit(s, c, env) end)
     env.delete = ctx.delete_notifier:connect(function(c) on_delete(s, c) end)
     env.option = ctx.option_update_notifier:connect(function(c, name)
         if name == off or name == reorder or name == post then
@@ -452,7 +468,10 @@ function P.func(key, env)
         end
     elseif not modified and (plain or not key:shift()) then
         s.backspacing, s.undo = false, nil
-        if digit and not s.t9 and not composing then s.number = true end
+        if digit and not composing then
+            if s.t9 == nil then s.t9 = wanxiang.get_input_method_type(env) == "t9" end
+            if not s.t9 then start_number(s, env) end
+        end
     end
     return result.kNoop
 end
@@ -460,11 +479,17 @@ end
 function P.fini(env)
     for _, conn in pairs({env.commit, env.delete, env.update, env.option}) do conn:disconnect() end
     local s = env.state
-    if s.db then
-        -- 先回收持有原生迭代器的游标，再释放最后一个会话的库引用，供同步器打开。
-        if s.has_verses ~= nil then collectgarbage("collect") end
-        s.db = nil
-        collectgarbage("collect")
+    local store = s.store
+    if store then
+        s.store = nil
+        store.users = store.users - 1
+        if store.users == 0 then
+            -- 先回收借用库的游标，再释放句柄，让原生同步器可以立即打开该库。
+            if store.has_verses ~= nil then collectgarbage("collect") end
+            stores[s.name] = nil
+            store.db = nil
+            collectgarbage("collect")
+        end
     end
     reset(s)
     env.state = nil
