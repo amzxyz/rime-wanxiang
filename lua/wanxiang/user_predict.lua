@@ -12,22 +12,22 @@ local max_count, window_size, group_limit = 2147483000, 50, 10
 local eligible = {phrase = true, user_phrase = true}
 local unlearned = {full = 0, short = 0}
 local default_classifiers = "百千万亿个多只名位口头匹条群批伙张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆双对副套打串束排阵堆叠摞扎杯瓶盒包份碗锅盆桶袋罐盘次场局回趟顿番遍声项宗桩款步招年月天周岁秒分刻代期届任夜季本册篇首句段卷幅节堂门帖字行米寸尺里斤两吨克升元角毛笔"
+local default_symbols = "，。？！～"
+local default_particles = "吧呢吗啦嘛呀恩欸哒哈哇啊哦噢咯呗哟呦哎嗯么啥谁哪里儿了的过好行对成"
 -- 首次装入处理器时登记一次。名称不以下划线开头，切方案时 Rime 保留编号。
 -- 属性只存编号，词、候选、数据库句柄都随 Lua 组件释放。
 local session_property = "wanxiang.user_predict.session"
 local sessions = setmetatable({}, {__mode = "v"})
 -- 只要还有会话使用同名库，就共享句柄和诗句探测结果。
 local stores = setmetatable({}, {__mode = "v"})
-local classifier_sets = setmetatable({}, {__mode = "v"})
+local character_sets = setmetatable({}, {__mode = "v"})
 local serial = 0
 
 local function now()
     return rime_api.get_time_ms and rime_api.get_time_ms() or os.time() * 1000
 end
 
-local function classifiers(config)
-    local path = "user_predict/custom_classifiers"
-    local chars = default_classifiers
+local function character_set(config, path, chars)
     if config:get_item(path) then
         local list = config:get_list(path)
         if list then
@@ -38,17 +38,19 @@ local function classifiers(config)
             chars = config:get_string(path) or ""
         end
     end
-    local lookup = classifier_sets[chars]
+    local lookup = character_sets[chars]
     if lookup then return lookup end
     lookup = {}
     for _, cp in utf8.codes(chars) do lookup[utf8.char(cp)] = true end
-    classifier_sets[chars] = lookup
+    character_sets[chars] = lookup
     return lookup
 end
 
 local function start_number(s, env)
     s.number = true
-    if not s.classifiers then s.classifiers = classifiers(env.engine.schema.config) end
+    if not s.classifiers then
+        s.classifiers = character_set(env.engine.schema.config, "user_predict/custom_classifiers", default_classifiers)
+    end
 end
 
 -- 官方 librime 先创建处理器，再创建翻译器和过滤器。后两者只在初始化时读取。
@@ -74,11 +76,16 @@ local function clear_panel(s)
     s.panel, s.request, s.depth = nil, nil, 0
 end
 
-local function reset(s)
+local function end_context(s)
     s.prev, s.prev_length, s.prefix, s.shorter = nil, nil, nil, nil
+    s.number, s.verse_prefix = false, nil
+end
+
+local function reset(s)
+    end_context(s)
     s.time, s.undo = nil, nil
-    s.snapshot, s.number, s.backspacing, s.reverted = nil, false, false, nil
-    s.verse_prefix, s.refresh, s.reads = nil, false, nil
+    s.snapshot, s.backspacing, s.reverted = nil, false, nil
+    s.refresh, s.reads = false, nil
     clear_panel(s)
 end
 
@@ -107,6 +114,10 @@ end
 
 local is_han_codepoint = wanxiang.is_han_codepoint
 
+local function ends_in_particle(s)
+    return not s.number and s.prev and s.particles[s.prev:sub(utf8.offset(s.prev, -1))]
+end
+
 local function han_length(text)
     if not text or text == "" then return nil end
     local n = 0
@@ -122,7 +133,8 @@ local function committed_words(ctx, text)
     local comp = ctx.composition:toSegmentation()
     local size, parts = comp.size, nil
     for i = 0, size - 1 do
-        local cand = comp:get_at(i):get_selected_candidate()
+        local seg = comp:get_at(i)
+        local cand = seg:get_selected_candidate()
         if cand then
             local genuine = cand:get_genuine()
             local sentence = genuine and genuine:to_sentence()
@@ -133,7 +145,7 @@ local function committed_words(ctx, text)
                     if part == "" then return end
                     parts[#parts + 1] = part
                 end
-            elseif size > 1 and genuine and genuine:to_phrase() and cand.text ~= "" then
+            elseif size > 1 and (seg:has_tag("punct") or (genuine and genuine:to_phrase())) and cand.text ~= "" then
                 parts = parts or {}
                 parts[#parts + 1] = cand.text
             else
@@ -246,14 +258,15 @@ end
 
 -- 每次只扫描这个上文的连续键区间，最多保留可显示的 K 项。
 -- 同一上文按次数降序，同分沿用数据库顺序。
-local function append_history(store, reads, prefix, menu, seen, limit)
+local function append_history(s, reads, prefix, menu, seen, limit)
     if not prefix or #menu >= limit then return end
     local top, room, start = {}, limit - #menu, #prefix + 1
-    reads[prefix] = scan_history(store, prefix, function(key, value)
+    reads[prefix] = scan_history(s.store, prefix, function(key, value)
         local n, last = count(value), top[room]
         if n > 0 and (not last or n > last.n) then
             local word = key:sub(start)
-            if not seen[word] then
+            if not seen[word] and word ~= "" and
+                (is_han_codepoint(utf8.codepoint(word)) or (s.symbols[word] and ends_in_particle(s))) then
                 local pos = #top + 1
                 while pos > 1 and top[pos - 1].n < n do pos = pos - 1 end
                 table.insert(top, pos, {text = word, n = n})
@@ -281,8 +294,8 @@ local function predictions(s, text, fallback)
     end
     local prefix, shorter = prefixes(s)
     local reads = history_reads(s, prefix, shorter)
-    append_history(s.store, reads, prefix, menu, seen, s.limit)
-    append_history(s.store, reads, shorter, menu, seen, s.limit)
+    append_history(s, reads, prefix, menu, seen, s.limit)
+    append_history(s, reads, shorter, menu, seen, s.limit)
     return menu
 end
 
@@ -346,7 +359,13 @@ end
 local function learn_sentence(s, parts)
     local hits = {}
     for _, word in ipairs(parts) do
-        local prefix, shorter = learning_prefixes(s, word)
+        local length = han_length(word)
+        local prefix, shorter
+        if length then
+            prefix, shorter = learning_prefixes(s, word)
+        elseif s.symbols[word] and ends_in_particle(s) then
+            prefix, shorter = prefixes(s)
+        end
         if prefix then
             local key = prefix .. word
             hits[key] = (hits[key] or 0) + 1
@@ -355,7 +374,7 @@ local function learn_sentence(s, parts)
                 hits[key] = (hits[key] or 0) + 1
             end
         end
-        advance(s, word, utf8.len(word))
+        if length then advance(s, word, length) else end_context(s) end
     end
     if not next(hits) or not database(s) then return end
     for key, times in pairs(hits) do
@@ -365,42 +384,74 @@ local function learn_sentence(s, parts)
     end
 end
 
-local function on_commit(s, ctx, env)
+local function on_commit(s, ctx, env, direct)
     if not s.mode then return end
-    local word, time = ctx:get_commit_text(), now()
+    local word, time = direct or ctx:get_commit_text(), now()
     local length = han_length(word)
-    if not length then
-        reset(s)
-        if word and word:match("^%d+$") then start_number(s, env) end
-        return
-    end
     local selected, index
-    if s.panel and has_panel(ctx) then
+    if not direct and s.panel and has_panel(ctx) then
         for i, item in ipairs(s.panel) do
             if item.text == word then selected, index = item, i; break end
         end
     end
     local depth = selected and s.depth + 1 or 1
     if s.time and s.timeout > 0 and time - s.time > s.timeout then reset(s) end
+    local parts
+    if not direct and not selected and (not length or length > 1) then
+        parts = committed_words(ctx, word)
+    end
+    -- 一个整词候选也可能自带末尾标点。
+    if not length and not parts and word ~= "" then
+        local pos = utf8.offset(word, -1)
+        local mark = word:sub(pos)
+        if s.symbols[mark] then
+            if pos == 1 then
+                parts = {mark}
+            else
+                local stem = word:sub(1, pos - 1)
+                if han_length(stem) then parts = {stem, mark} end
+            end
+        end
+    end
+    if not length and not parts then
+        reset(s)
+        if word:match("^%d+$") then start_number(s, env) end
+        return
+    end
     s.undo = {prev = s.prev, prev_length = s.prev_length, prefix = s.prefix, shorter = s.shorter, time = s.time,
               number = s.number, verse_prefix = s.verse_prefix}
-    local parts = not selected and length > 1 and committed_words(ctx, word)
     if parts then
-        learn_sentence(s, parts)
+        if selected and selected.verse then end_context(s) else learn_sentence(s, parts) end
     else
         if not (selected and selected.verse) then learn(s, word, selected, index == 1) end
         advance(s, word, length)
     end
     s.time, s.reverted, s.snapshot = time, nil, nil
     clear_panel(s)
+    if not length and not han_length(parts[#parts]) then return end
     if s.mode == post and s.limit > 0 and depth <= s.rounds then
-        local verse = selected and selected.verse or (s.verse_prefix and s.verse_prefix .. word) or word
-        s.request = {text = verse, fallback = verse ~= word and word or nil, depth = depth}
+        local tail = length and word or parts[#parts]
+        local verse = selected and selected.verse or (s.verse_prefix and s.verse_prefix .. tail) or tail
+        s.request = {text = verse, fallback = verse ~= tail and tail or nil, depth = depth}
     end
     s.verse_prefix = nil
 end
 
-local function on_update(s, ctx)
+-- 符号快打可以直接 commit_text 再 clear，只有上屏历史带有最终符号。
+local function read_direct_symbol(s, ctx, env)
+    if (not s.prev and not s.number) or ctx.input ~= "" then return end
+    local rec = ctx.commit_history:back()
+    if not rec or rec.type ~= "raw" then return end
+    local text = rec.text
+    if s.symbols[text] then
+        on_commit(s, ctx, env, text)
+    elseif text:match("^%p$") or (#text > 1 and not han_length(text) and not text:match("^%d+$")) then
+        reset(s)
+    end
+end
+
+local function on_update(s, ctx, env)
+    if not s.request then read_direct_symbol(s, ctx, env) end
     local request = s.request
     s.request = nil
     if request and ctx.input == "" and ctx.composition:empty() and s.mode == post then
@@ -489,10 +540,9 @@ local function update_mode(env, ctx)
     reset(s)
     if ctx.input == "" and has_panel(ctx) then ctx:clear() end
     -- 同步器枚举本机已有的 .userdb，首次开启后即可接收其他设备的学习记录。
-    if mode then database(s) end
-    if mode == post then
-        -- 在原生 Compose 之前插入空分段，只有弹出预测需要逐次接收更新。
-        env.update = ctx.update_notifier:connect(function(c) on_update(s, c) end, 0)
+    if mode then
+        database(s)
+        env.update = ctx.update_notifier:connect(function(c) on_update(s, c, env) end, 0)
     end
 end
 
@@ -506,6 +556,8 @@ function P.init(env)
         limit = config:get_int("user_predict/max_candidates") or 5,
         rounds = config:get_int("user_predict/max_predictions") or 3,
         max_context_length = config:get_int("user_predict/max_context_length") or 8,
+        symbols = character_set(config, "user_predict/terminal_symbols", default_symbols),
+        particles = character_set(config, "user_predict/terminal_particles", default_particles),
     }
     if s.max_context_length < 1 then s.max_context_length = 8 end
     local id = ctx:get_property(session_property)
@@ -521,6 +573,11 @@ function P.init(env)
     env.enable_predict_space = config:get_bool("super_processor/enable_predict_space") ~= false
     env.commit = ctx.commit_notifier:connect(function(c) on_commit(s, c, env) end)
     env.delete = ctx.delete_notifier:connect(function(c) on_delete(s, c) end)
+    env.unhandled = ctx.unhandled_key_notifier:connect(function(_, key)
+        local code = key.keycode
+        if s.mode and code > 0 and code < 128 and not key:release() and not key:ctrl() and
+            not key:alt() and not key:super() and string.char(code):match("^%p$") then reset(s) end
+    end)
     env.option = ctx.option_update_notifier:connect(function(c, name)
         if name == off or name == reorder or name == post then
             update_mode(env, c)
@@ -542,6 +599,7 @@ function P.func(key, env)
         ctx:refresh_non_confirmed_composition()
     end
     if key:release() then return result.kNoop end
+    read_direct_symbol(s, ctx, env)
     local code, plain = key.keycode, key.modifier == 0
     local back = plain and code == backspace
     local digit = wanxiang.key_digit(code)
@@ -583,7 +641,7 @@ function P.func(key, env)
 end
 
 function P.fini(env)
-    for _, conn in pairs({env.commit, env.delete, env.update, env.option}) do conn:disconnect() end
+    for _, conn in pairs({env.commit, env.delete, env.update, env.option, env.unhandled}) do conn:disconnect() end
     local s = env.state
     if sessions[s.id] == s then sessions[s.id] = nil end
     s.mode = nil
