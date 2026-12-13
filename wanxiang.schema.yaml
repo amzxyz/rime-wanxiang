@@ -835,7 +835,8 @@ super_comment:  # 超级注释模块，子项配置 true 开启，false 关闭
   tone_isolate: true  # 是否将数字声调从转换后拼音中隔离出来（true=隔离， false 直接参与转换）例如：nǐ3
   convert_abbrev_preedit: false  #单音节简码是否转换为全拼读音
   cand_type:
-    user_phrase: "⁺"
+    user_phrase_auto: "⁺"
+    user_phrase_manual: "⌖"
     sentence: ""
     phrase: ""
     table: ""
