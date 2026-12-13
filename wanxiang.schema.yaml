@@ -84,7 +84,7 @@ engine:
     - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
-    - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
+    - lua_translator@*wanxiang.version_display  #输入'/wx'，显示版本、语法模型自检结果和项目网址
     - lua_translator@*wanxiang.set_input_types  #输入类似'/zrm'，快速切换为自然码双拼其余阅读文档
     - lua_translator@*wanxiang.shijian  #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - lua_translator@*wanxiang.unicode_conversion*T  #通过输入大写U引导，并输入Unicode编码获得汉字输出
@@ -112,6 +112,12 @@ engine:
     - lua_filter@*wanxiang.super_filter  #先进行字符过滤后简繁转换，这样能繁体继承简体权重。本质功能相关功能见Lua文件
     - lua_filter@*wanxiang.super_sequence*F  #放去重前,接管排序索引固定,手动排序，对高亮候选 ctrl+j左移动 ctrl+k 右移动 ctrl+0 移除位移
     - uniquifier  #去重,必须在最后
+
+# /wx 自检沿用当前方案的词库和拼写映射，不读写用户词典
+grammar_check:
+  dictionary: {__include: translator/dictionary}
+  prism: {__include: translator/prism}
+  enable_user_dict: false
 
 grammar:
   language: wanxiang-lts-zh-hans

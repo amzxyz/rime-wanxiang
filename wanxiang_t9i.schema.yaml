@@ -73,7 +73,7 @@ engine:
     - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
-    - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
+    - lua_translator@*wanxiang.version_display  #输入'/wx'，显示版本、语法模型自检结果和项目网址
     - lua_translator@*wanxiang.shijian  #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - lua_translator@*wanxiang.super_calculator  #超级计算器，Lua内查看高级用法
     - lua_translator@*wanxiang.input_statistics  #一个输入统计的脚本，以日、周、月、年等维度的统计
@@ -92,6 +92,12 @@ engine:
     - lua_filter@*wanxiang.super_filter  #replacer后面，先进行转换后过滤，这样能繁体继承简体权重。本质功能相关功能见Lua文件
     - uniquifier  # 去重
 
+
+# /wx 自检沿用当前方案的词库和拼写映射，不读写用户词典
+grammar_check:
+  dictionary: {__include: translator/dictionary}
+  prism: {__include: translator/prism}
+  enable_user_dict: false
 
 grammar:
   language: wanxiang-lts-zh-hans
