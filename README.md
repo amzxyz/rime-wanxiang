@@ -121,3 +121,9 @@
         <i>用更优质的数据，接管你的候选词。</i>
     </p>
 </div>
+
+### 原生上下文预测
+
+26、14、17、18、9 键共用 `predict.userdb`。在方案选单中选「上下文调频」，会按前面选过的词调整当前候选顺序。选「弹出预测」，上屏后还可直接选下一词。例如依次选「你在」「哪里」「吃饭」，下次选「哪里」或「你在哪里」后都可以联想「吃饭」。初始为「关闭预测」。
+
+这些方案使用 EVO 内核随包提供的 `user_predictor`、`user_predict_translator` 和 `user_predict_filter`。升级到包含该插件的内核后重新部署方案。运行「同步用户资料」会合并同步目录中各设备的 `predict.userdb.txt`。手工诗句也可放在一个同级设备目录中，例如 `sync/我的诗句/predict.userdb.txt`。文件格式见[预测插件示例](https://github.com/amzxyz/librime-plugins/blob/main/user-predict/example/predict.userdb.txt)。

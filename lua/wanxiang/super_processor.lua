@@ -449,6 +449,7 @@ end
 local function handle_predict_space(key, env, ctx)
     if not env.enable_predict_space then return false end
     if (not ctx:is_composing() or ctx.input == "") and ctx:has_menu() then
+        if not ctx.composition:empty() and ctx.composition:back():has_tag("user_predict") then return false end
         env.pending_predict_space = true
         ctx:set_option("_dummy_predict_update", true)
         return true 
