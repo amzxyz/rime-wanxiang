@@ -270,6 +270,7 @@ user_predict:
   max_predictions: 3  # 最多连续预测几轮
   enable_fallback_reorder: false
   context_timeout: 5000
+  max_context_length: 8  # 自动学习的上文最多几个汉字
   custom_classifiers:
     - 个只名位口人头匹条群批伙多
     - 张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆
