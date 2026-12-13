@@ -95,79 +95,180 @@ local function has_panel(ctx)
 end
 
 -- EVO UserDB 五字段：commits,dynamic,last_tick,position,manual_stamp。
--- 预测记录只使用自动学习字段；更新时必须保留其余字段，不能写回官方 c/d/t 格式。
-local function unpack_state(value)
-    if not value then return {commits = 0, dynamic = 0, last_tick = 0, position = 0, manual_stamp = "0"} end
+-- 预测库只维护 commits；其余字段必须完整解析、保留，并按 EVO 规范序列化。
+local max_int, max_uint64 = 2147483647, "18446744073709551615"
+local max_manual_stamp = "3w5e11264sgsf"
+
+local function canonical_uint(raw, max_digits, max_value)
+    if type(raw) ~= "string" or not raw:match("^%d+$") then return nil end
+    local value = raw:gsub("^0+", "")
+    if value == "" then value = "0" end
+    if #value > max_digits or (#value == max_digits and value > max_value) then return nil end
+    return value
+end
+
+local function parse_signed_int(raw)
+    if type(raw) ~= "string" or not raw:match("^%-?%d+$") then return nil end
+    local value = tonumber(raw)
+    if not value or value % 1 ~= 0 or value < -2147483648 or value > max_int then return nil end
+    return value
+end
+
+local function parse_nonnegative_int(raw)
+    if type(raw) ~= "string" or not raw:match("^%d+$") then return nil end
+    local value = tonumber(raw)
+    if not value or value % 1 ~= 0 or value > max_int then return nil end
+    return value
+end
+
+local function canonical_dynamic(raw)
+    if type(raw) ~= "string" or
+        not (raw:match("^%-?%d+%.?%d*$") or raw:match("^%-?%d+%.?%d*[eE][+-]?%d+$")) then
+        return nil
+    end
+    local value = tonumber(raw)
+    if not value or value ~= value or value == math.huge or value == -math.huge or
+        value < 0 or value > 10000 then
+        return nil
+    end
+    -- 与 EVO UserDbState::Pack 的默认精度（6 位有效数字）保持一致。
+    return string.format("%.6g", value)
+end
+
+local function canonical_manual_stamp(raw)
+    if type(raw) ~= "string" or raw == "" or #raw > 13 or
+        not raw:match("^[0-9a-z]+$") or (#raw > 1 and raw:sub(1, 1) == "0") then
+        return nil
+    end
+    if #raw == 13 and raw > max_manual_stamp then return nil end
+    return raw
+end
+
+local function parse_state_fields(commits_raw, dynamic_raw, last_tick_raw, position_raw, manual_stamp_raw)
+    local commits = parse_signed_int(commits_raw)
+    local dynamic = canonical_dynamic(dynamic_raw)
+    local last_tick = canonical_uint(last_tick_raw, 20, max_uint64)
+    local position = parse_nonnegative_int(position_raw)
+    local manual_stamp = canonical_manual_stamp(manual_stamp_raw)
+    if commits == nil or dynamic == nil or last_tick == nil or position == nil or
+        manual_stamp == nil or (position > 0 and manual_stamp == "0") then
+        return nil
+    end
+    return {
+        commits = commits,
+        dynamic = dynamic,
+        last_tick = last_tick,
+        position = position,
+        manual_stamp = manual_stamp,
+    }
+end
+
+local function empty_state()
+    return {commits = 0, dynamic = "0", last_tick = "0", position = 0, manual_stamp = "0"}
+end
+
+local function parse_state(value)
+    if type(value) ~= "string" or #value == 0 or #value > 120 then return nil end
     local commits, dynamic, last_tick, position, manual_stamp =
-        value:match("^(-?%d+),([^,]+),(%d+),(%d+),(%w+)$")
-    if commits then
-        return {
-            commits = tonumber(commits) or 0,
-            dynamic = tonumber(dynamic) or 0,
-            last_tick = tonumber(last_tick) or 0,
-            position = tonumber(position) or 0,
-            manual_stamp = manual_stamp,
-        }
+        value:match("^([^,]+),([^,]+),([^,]+),([^,]+),([^,]+)$")
+    if not commits then return nil end
+    return parse_state_fields(commits, dynamic, last_tick, position, manual_stamp)
+end
+
+local function parse_legacy_state(value)
+    if type(value) ~= "string" then return nil end
+    local commits, dynamic, last_tick = value:match("^c=(-?%d+) d=([^ ]+) t=(%d+)$")
+    if not commits then
+        commits, dynamic, last_tick =
+            value:match("^commits=(-?%d+) dynamic=([^ ]+) last_tick=(%d+)$")
     end
-    -- 仅供迁移前读取；数据库打开时会一次性转换所有旧预测记录。
-    local c, d, t = value:match("^c=(-?%d+) d=([%d%.eE%+%-]+) t=(%d+)$")
-    if c then
-        return {commits = tonumber(c) or 0, dynamic = tonumber(d) or 0,
-                last_tick = tonumber(t) or 0, position = 0, manual_stamp = "0"}
-    end
-    return nil
+    if not commits then return nil end
+    return parse_state_fields(commits, dynamic, last_tick, "0", "0")
 end
 
 local function pack_state(state)
-    return ("%d,%s,%d,%d,%s"):format(
-        state.commits, tostring(state.dynamic), state.last_tick,
-        state.position, state.manual_stamp)
+    return string.format("%d,%s,%s,%d,%s",
+        state.commits, state.dynamic, state.last_tick, state.position, state.manual_stamp)
 end
 
 local function count(value)
-    local state = unpack_state(value)
-    return state and state.commits or 0
+    if not value then return 0 end
+    local raw = value:match("^(-?%d+),")
+    return parse_signed_int(raw) or 0
 end
 
--- 老 EVO 试验版预测库曾使用 c/d/t；在第一次打开时完整迁移，
--- 避免同步快照中残留任何不符合 userdb-v1 五字段契约的记录。
+local function compare_unsigned(a, b)
+    if #a ~= #b then return #a < #b and -1 or 1 end
+    if a == b then return 0 end
+    return a < b and -1 or 1
+end
+
+-- 首次打开时把旧 c/d/t 记录迁移为 EVO 五字段，并规范化上次试验版
+-- 已写入的五字段。迁移前先完整校验，避免留下半套无法同步的数据。
 local function migrate_legacy_values(db)
-    if db.meta_fetch and db:meta_fetch("user_predict_format") == "evo-five-field-v1" then
-        return true
-    end
-    local pending = {}
+    if not db.meta_fetch or not db.meta_update then return false end
+    if db:meta_fetch("user_predict_format") == "evo-five-field-v2" then return true end
+
+    local pending, invalid = {}, nil
+    local max_tick, max_stamp = "0", "0"
     local rows = db:query("")
     if rows then
         for key, value in rows:iter() do
-            if key:sub(1, 2) ~= "\001/" and value:match("^c=") then
-                local state = unpack_state(value)
-                if not state then return false end
-                pending[#pending + 1] = {key = key, value = pack_state(state)}
+            if key:sub(1, 2) ~= "\001/" then
+                local state = parse_state(value) or parse_legacy_state(value)
+                if not state then
+                    invalid = key
+                    break
+                end
+                local normalized = pack_state(state)
+                if normalized ~= value then
+                    pending[#pending + 1] = {key = key, value = normalized}
+                end
+                if compare_unsigned(state.last_tick, max_tick) > 0 then max_tick = state.last_tick end
+                if compare_unsigned(state.manual_stamp, max_stamp) > 0 then max_stamp = state.manual_stamp end
             end
         end
     end
     rows = nil
     collectgarbage("collect")
+    if invalid then return false end
+
     for _, item in ipairs(pending) do
         if not db:update(item.key, item.value) then return false end
     end
-    if db.meta_update and not db:meta_update("user_predict_format", "evo-five-field-v1") then
-        return false
-    end
-    return true
+
+    local raw_tick = db:meta_fetch("tick") or "0"
+    local current_tick = canonical_uint(raw_tick, 20, max_uint64)
+    if not current_tick then return false end
+    local target_tick = compare_unsigned(max_tick, current_tick) > 0 and max_tick or current_tick
+    if raw_tick ~= target_tick and not db:meta_update("tick", target_tick) then return false end
+
+    local raw_clock = db:meta_fetch("manual_clock") or "0"
+    local current_clock = canonical_manual_stamp(raw_clock)
+    if not current_clock then return false end
+    local target_clock = compare_unsigned(max_stamp, current_clock) > 0 and max_stamp or current_clock
+    if raw_clock ~= target_clock and not db:meta_update("manual_clock", target_clock) then return false end
+
+    return db:meta_update("user_predict_format", "evo-five-field-v2")
 end
 
 local function write_count(store, key, n, previous, undo)
-    local state = unpack_state(previous)
-    if previous and not state then return end
-    state = state or unpack_state(nil)
+    local state
+    if previous then
+        state = parse_state(previous)
+        if not state then return false end
+    else
+        state = empty_state()
+    end
     state.commits = n
     local value = pack_state(state)
-    if value == previous then return end
+    if value == previous then return true end
     if store.db:update(key, value) then
         store.revision = store.revision + 1
         if undo then undo[#undo + 1] = {key = key, previous = previous, value = value} end
+        return true
     end
+    return false
 end
 
 local function prefixes(s)

@@ -850,7 +850,7 @@ super_processor:
   enable_backspace_limit: true  # 开启/关闭退格限制
   enable_seg_loop: true  # 开启/关闭分词符（'）循环
   enable_tone_fallback: true  # 启用声调回退
-  enable_predict_space: false  # 启用联想空格打断，直接上屏空格并清空联想，对齐大厂，如果用原生librime-predict这个还有用留着
+  enable_predict_space: false  # 联想空格打断由 Lua 用户预测处理器处理
   limit_repeated: "8,40"  #格式："最大重复声母数,最大候选字数"
 
 unicode:
@@ -861,7 +861,6 @@ user_predict:
   max_context_length: 8
   max_candidates: 5
   max_predictions: 3
-  mobile_space: true
   enable_fallback_reorder: false
   context_timeout: 5000
   custom_classifiers:
