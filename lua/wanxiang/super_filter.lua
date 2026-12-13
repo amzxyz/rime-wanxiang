@@ -437,7 +437,13 @@ local function format_and_autocap(cand, env)
 
     local genuine = cand:get_genuine()
     local current_comment = genuine.comment or ""
-    local symbol = env.cand_type_symbols[fast_type(cand)]
+    local candidate_type = fast_type(cand)
+    local symbol = env.cand_type_symbols[candidate_type]
+    if not symbol and (candidate_type == "user_phrase_auto"
+        or candidate_type == "user_phrase_manual") then
+        -- Keep existing super_comment/cand_type/user_phrase customizations.
+        symbol = env.cand_type_symbols.user_phrase
+    end
     local comment_changed = false
 
     if symbol and symbol ~= "" and current_comment ~= "~" then

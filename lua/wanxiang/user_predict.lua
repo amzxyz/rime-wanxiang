@@ -9,7 +9,11 @@ local backspace, escape = KeyEvent("BackSpace").keycode, KeyEvent("Escape").keyc
 local enter, kp_enter = KeyEvent("Return").keycode, KeyEvent("KP_Enter").keycode
 local number_prefix = "A;#NUM" .. sep
 local max_count, window_size, group_limit = 2147483000, 50, 10
-local eligible = {phrase = true, user_phrase = true}
+local eligible = {
+    phrase = true,
+    user_phrase_auto = true,
+    user_phrase_manual = true,
+}
 local unlearned = {full = 0, short = 0}
 local default_classifiers = "百千万亿个多只名位口头匹条群批伙张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆双对副套打串束排阵堆叠摞扎杯瓶盒包份碗锅盆桶袋罐盘次场局回趟顿番遍声项宗桩款步招年月天周岁秒分刻代期届任夜季本册篇首句段卷幅节堂门帖字行米寸尺里斤两吨克升元角毛笔"
 local default_symbols = "，。？！～"
