@@ -57,6 +57,8 @@ local function attach_reader(env)
     env.state = sessions[env.engine.context]
 end
 
+local migrate_legacy_values
+
 local function database(s)
     if s.store then return s.store.db end
     local store = stores[s.name]
@@ -205,7 +207,7 @@ end
 
 -- 首次打开时把旧 c/d/t 记录迁移为 EVO 五字段，并规范化上次试验版
 -- 已写入的五字段。迁移前先完整校验，避免留下半套无法同步的数据。
-local function migrate_legacy_values(db)
+migrate_legacy_values = function(db)
     if not db.meta_fetch or not db.meta_update then return false end
     if db:meta_fetch("user_predict_format") == "evo-five-field-v2" then return true end
 
