@@ -63,6 +63,7 @@ local function database(s)
     if not store then
         local db = userdb.LevelDb(s.name)
         if not db or not (db:loaded() or db:open()) then return nil end
+        if not migrate_legacy_values(db) then return nil end
         store = {db = db, users = 0, revision = 0}
         stores[s.name] = store
     end
@@ -93,12 +94,73 @@ local function has_panel(ctx)
     return seg and seg:has_tag(tag)
 end
 
+-- EVO UserDB 五字段：commits,dynamic,last_tick,position,manual_stamp。
+-- 预测记录只使用自动学习字段；更新时必须保留其余字段，不能写回官方 c/d/t 格式。
+local function unpack_state(value)
+    if not value then return {commits = 0, dynamic = 0, last_tick = 0, position = 0, manual_stamp = "0"} end
+    local commits, dynamic, last_tick, position, manual_stamp =
+        value:match("^(-?%d+),([^,]+),(%d+),(%d+),(%w+)$")
+    if commits then
+        return {
+            commits = tonumber(commits) or 0,
+            dynamic = tonumber(dynamic) or 0,
+            last_tick = tonumber(last_tick) or 0,
+            position = tonumber(position) or 0,
+            manual_stamp = manual_stamp,
+        }
+    end
+    -- 仅供迁移前读取；数据库打开时会一次性转换所有旧预测记录。
+    local c, d, t = value:match("^c=(-?%d+) d=([%d%.eE%+%-]+) t=(%d+)$")
+    if c then
+        return {commits = tonumber(c) or 0, dynamic = tonumber(d) or 0,
+                last_tick = tonumber(t) or 0, position = 0, manual_stamp = "0"}
+    end
+    return nil
+end
+
+local function pack_state(state)
+    return ("%d,%s,%d,%d,%s"):format(
+        state.commits, tostring(state.dynamic), state.last_tick,
+        state.position, state.manual_stamp)
+end
+
 local function count(value)
-    return value and tonumber(value:match("^c=(%-?%d+)")) or 0
+    local state = unpack_state(value)
+    return state and state.commits or 0
+end
+
+-- 老 EVO 试验版预测库曾使用 c/d/t；在第一次打开时完整迁移，
+-- 避免同步快照中残留任何不符合 userdb-v1 五字段契约的记录。
+local function migrate_legacy_values(db)
+    if db.meta_fetch and db:meta_fetch("user_predict_format") == "evo-five-field-v1" then
+        return true
+    end
+    local pending = {}
+    local rows = db:query("")
+    if rows then
+        for key, value in rows:iter() do
+            if key:sub(1, 2) ~= "\001/" and value:match("^c=") then
+                local state = unpack_state(value)
+                if not state then return false end
+                pending[#pending + 1] = {key = key, value = pack_state(state)}
+            end
+        end
+    end
+    rows = nil
+    collectgarbage("collect")
+    for _, item in ipairs(pending) do
+        if not db:update(item.key, item.value) then return false end
+    end
+    if db.meta_update and not db:meta_update("user_predict_format", "evo-five-field-v1") then
+        return false
+    end
+    return true
 end
 
 local function write_count(store, key, n, previous, undo)
-    local value = ("c=%d d=0 t=0"):format(n)
+    local state = unpack_state(previous) or unpack_state(nil)
+    state.commits = n
+    local value = pack_state(state)
     if value == previous then return end
     if store.db:update(key, value) then
         store.revision = store.revision + 1
