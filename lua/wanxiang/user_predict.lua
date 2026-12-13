@@ -158,7 +158,9 @@ local function migrate_legacy_values(db)
 end
 
 local function write_count(store, key, n, previous, undo)
-    local state = unpack_state(previous) or unpack_state(nil)
+    local state = unpack_state(previous)
+    if previous and not state then return end
+    state = state or unpack_state(nil)
     state.commits = n
     local value = pack_state(state)
     if value == previous then return end
