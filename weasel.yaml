@@ -68,8 +68,25 @@ style:
     SimHei, SimSun, NSimSun, SimSun-ExtB,
     Segoe UI, SF Pro, Arial,
     Segoe UI Emoji, Noto Color Emoji, Noto Color Emoji SVG, Segoe UI Symbol
-  label_font_face: "Microsoft YaHei"  # 标签字体
-  comment_font_face: "Microsoft YaHei"  # 注释字体
+  # 标签以普通字体优先，避免候选序号被 Emoji 字体覆盖。
+  label_font_face: >-
+    Microsoft YaHei, Microsoft YaHei UI, DengXian,
+    Source Han Sans SC, Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC,
+    Sarasa Gothic SC, LXGW Neo XiHei, LXGW WenKai Screen, LXGW WenKai, LXGW WenKai GB,
+    Plangothic P1, Plangothic P2,
+    SimHei, SimSun, NSimSun, SimSun-ExtB,
+    Segoe UI, SF Pro, Arial,
+    Segoe UI Symbol, Segoe UI Emoji, Noto Color Emoji
+  # 注释需要覆盖带声调拼音、生僻汉字及数学符号，不优先匹配键帽 Emoji。
+  comment_font_face: >-
+    Cambria Math:2200:22ff,
+    Microsoft YaHei, Microsoft YaHei UI, DengXian,
+    Source Han Sans SC, Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC,
+    Sarasa Gothic SC, LXGW Neo XiHei, LXGW WenKai Screen, LXGW WenKai, LXGW WenKai GB,
+    Plangothic P1, Plangothic P2,
+    SimHei, SimSun, NSimSun, SimSun-ExtB,
+    Segoe UI, SF Pro, Arial,
+    Segoe UI Symbol, Segoe UI Emoji, Noto Color Emoji
   font_point: 13  # 全局字体字号
   label_font_point: 11  # 标签字体字号，不设定 fallback 到 font_point
   comment_font_point: 12  # 注释字体字号，不设定 fallback 到 font_point
