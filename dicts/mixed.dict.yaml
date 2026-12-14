@@ -6,18 +6,18 @@ name: mixed
 version: "LTS"
 sort: original  #字典初始排序，可選original或by_weight
 ...
-2BB
-2HH
-3AA
-3DD
-3MM
-4AA
-4BB
-4HH
-4XX
-5GG
-6GG
-7zz
+2B	2B
+2H	2H
+3A	3A
+3D	3D
+3M	3M
+4A	4A
+4B	4B
+4H	4H
+4X	4X
+5G	5G
+6G	6G
+7z	7z
 http://	http
 http://www	http
 https://	https
@@ -140,7 +140,7 @@ F6	F6
 F7	F7
 F8	F8
 F9	F9
-3D眼镜D'yǎn'jìng
+3D眼镜	3D'yǎn'jìng
 GPT-6	GPT-6
 GPT-7	GPT-7
 G杯	G'bēi
@@ -616,12 +616,12 @@ MB	zhào'zì'jié
 浙K	zhè'K
 浙L	zhè'L
 装B	zhuāng'B
-3DSDS
-80式'shì
-85式'shì
-88式'shì
-96式'shì
-99式'shì
+3DS	3DS
+80式	80'shì
+85式	85'shì
+88式	88'shì
+96式	96'shì
+99式	99'shì
 A出口	A'chū'kǒu
 A和B	A'hé'B
 A4腰	A'sì'yāo
@@ -840,7 +840,7 @@ X11	X11
 x64	x64
 x86	x86
 x86-64	x86-64
-2FAFA
+2FA	2FA
 AES-128	AES-128
 AES-256	AES-256
 ChaCha20-Poly1305	ChaCha20-Poly1305
@@ -992,16 +992,16 @@ MPa	zhào'pà
 AI短剧	AI'duǎn'jù
 周K线	zhōu'K'xiàn
 做B超	zuò'B'chāo
-2B铅笔B'qiān'bǐ
-2H铅笔H'qiān'bǐ
-3C认证C'rèn'zhèng
-4B铅笔B'qiān'bǐ
-4H铅笔H'qiān'bǐ
-720pp
-96A式A'shì
-96B式B'shì
-99A式A'shì
-99B式B'shì
+2B铅笔	2B'qiān'bǐ
+2H铅笔	2H'qiān'bǐ
+3C认证	3C'rèn'zhèng
+4B铅笔	4B'qiān'bǐ
+4H铅笔	4H'qiān'bǐ
+720p	720p
+96A式	96A'shì
+96B式	96B'shì
+99A式	99A'shì
+99B式	99B'shì
 AAA级	AAA'jí
 AB型血	AB'xíng'xuè
 AB血型	AB'xuè'xíng
@@ -1266,13 +1266,13 @@ z逆变换	z'nì'biàn'huàn
 装到C盘	zhuāng'dào'C'pán
 装到D盘	zhuāng'dào'D'pán
 装到E盘	zhuāng'dào'E'pán
-1080pp
-15式轻坦'shì'qīng'tǎn
-59式坦克'shì'tǎn'kè
-69式坦克'shì'tǎn'kè
-7-Zip-Zip
-79式坦克'shì'tǎn'kè
-88vipvip
+1080p	1080p
+15式轻坦	15'shì'qīng'tǎn
+59式坦克	59'shì'tǎn'kè
+69式坦克	69'shì'tǎn'kè
+7-Zip	7-Zip
+79式坦克	79'shì'tǎn'kè
+88vip	88vip
 ABS刹车	ABS'shā'chē
 AI大模型	AI'dà'mó'xíng
 API调用	API'diào'yòng
@@ -1622,9 +1622,9 @@ RIME方案	rime'fāng'àn
 蔚来ET5T	wèi'lái'ET'wǔ'T
 WiFi伴侣	wifi'bàn'lǚ
 尊界S800	zūn'jiè'S'bā'líng'líng
-15式轻型坦克'shì'qīng'xíng'tǎn'kè
-62式轻型坦克'shì'qīng'xíng'tǎn'kè
-63式两栖坦克'shì'liǎng'qī'tǎn'kè
+15式轻型坦克	15'shì'qīng'xíng'tǎn'kè
+62式轻型坦克	62'shì'qīng'xíng'tǎn'kè
+63式两栖坦克	63'shì'liǎng'qī'tǎn'kè
 ANSYS软件	ANSYS'ruǎn'jiàn
 BZK-005	BZK-005
 Baidu地图	Baidu'dì'tú
@@ -1699,8 +1699,8 @@ RIME输入法	rime'shū'rù'fǎ
 修复若干bug	xiū'fù'ruò'gān'bug
 仰望U7 EV	yǎng'wàng'U'qī'EV
 智能ABC双拼	zhì'néng'ABC'shuāng'pīn
-05式两栖突击车'shì'liǎng'qī'tū'jī'chē
-63A式两栖坦克A'shì'liǎng'qī'tǎn'kè
+05式两栖突击车	05'shì'liǎng'qī'tū'jī'chē
+63A式两栖坦克	63A'shì'liǎng'qī'tǎn'kè
 Android版	Android'bǎn
 Android端	Android'duān
 CEO首席执行官	CEO'shǒu'xí'zhí'xíng'guān
@@ -1753,7 +1753,7 @@ fail2ban	fail2ban
 藤子·F·不二雄	téng'zǐ'F'bú'èr'xióng
 智能ABC输入法	zhì'néng'ABC'shū'rù'fǎ
 周刊少年Jump	zhōu'kān'shào'nián'Jump
-1PasswordPassword
+1Password	1Password
 Android版本	Android'bǎn'běn
 Android系统	Android'xì'tǒng
 Android应用	Android'yìng'yòng
@@ -1795,9 +1795,9 @@ city不city	city'bù'city
 三无Marblue	sān'wú'Marblue
 仰望U7 PHEV	yǎng'wàng'U'qī'PHEV
 智能ABC双拼方案	zhì'néng'ABC'shuāng'pīn'fāng'àn
-300w clips'wàn'clips
-500w clips'wàn'clips
-800w clips'wàn'clips
+300w clips	300'wàn'clips
+500w clips	500'wàn'clips
+800w clips	800'wàn'clips
 Backspace键	Backspace'jiàn
 .gitignore	Gitignore
 iPhone 3GS	IPhone3GS
@@ -1817,7 +1817,7 @@ USB Type-C	USBType-C
 特斯拉Model Y	tè'sī'lā'Model'Y
 特斯拉Model 3	tè'sī'lā'Model'sān
 小鹏MONA M03	xǐao'péng'MONA'M'líng'sān
-1000w clips'wàn'clips
+1000w clips	1000'wàn'clips
 Bluetooth耳机	Bluetooth'ěr'jī
 Bluetooth设备	Bluetooth'shè'bèi
 GPT-5.6 Sol	GPT5.6Sol
