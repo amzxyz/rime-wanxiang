@@ -18,9 +18,10 @@ local unlearned = {full = 0, short = 0}
 local default_classifiers = "百千万亿个多只名位口头匹条群批伙张把件台部块根颗粒滴片朵面扇顶栋座所辆艘架盏支枝杆双对副套打串束排阵堆叠摞扎杯瓶盒包份碗锅盆桶袋罐盘次场局回趟顿番遍声项宗桩款步招年月天周岁秒分刻代期届任夜季本册篇首句段卷幅节堂门帖字行米寸尺里斤两吨克升元角毛笔"
 local default_symbols = "，。？！～"
 local default_particles = "吧呢吗啦嘛呀恩欸哒哈哇啊哦噢咯呗哟呦哎嗯么啥谁哪里儿了的过好行对成"
--- 同一 Context 的处理器、翻译器和滤镜共享会话状态。
--- 以 Context 对象作弱键，不写入 Context property，避免切换方案时触发属性通知。
-local sessions = setmetatable({}, {__mode = "k"})
+-- 首次装入处理器时登记一次。名称不以下划线开头，切方案时 Rime 保留编号。
+-- 属性只存编号，词、候选、数据库句柄都随 Lua 组件释放。
+local session_property = "wanxiang.user_predict.session"
+local sessions = setmetatable({}, {__mode = "v"})
 -- 只要还有会话使用同名库，就共享句柄和诗句探测结果。
 local stores = setmetatable({}, {__mode = "v"})
 local character_sets = setmetatable({}, {__mode = "v"})
@@ -58,7 +59,7 @@ end
 
 -- 官方 librime 先创建处理器，再创建翻译器和过滤器。后两者只在初始化时读取。
 local function attach_reader(env)
-    env.state = sessions[env.engine.context]
+    env.state = sessions[env.engine.context:get_property(session_property)]
 end
 
 local migrate_legacy_values
@@ -68,8 +69,14 @@ local function database(s)
     local store = stores[s.name]
     if not store then
         local db = userdb.LevelDb(s.name)
-        if not db or not (db:loaded() or db:open()) then return nil end
-        if not migrate_legacy_values(db) then return nil end
+        if not db or not (db:loaded() or db:open()) then
+            log.error("user_predict: cannot open prediction UserDB")
+            return nil
+        end
+        if not migrate_legacy_values(db) then
+            log.error("user_predict: cannot prepare five-field prediction UserDB")
+            return nil
+        end
         store = {db = db, users = 0, revision = 0}
         stores[s.name] = store
     end
@@ -198,9 +205,8 @@ local function pack_state(state)
 end
 
 local function count(value)
-    if not value then return 0 end
-    local raw = value:match("^(-?%d+),")
-    return parse_signed_int(raw) or 0
+    local state = parse_state(value)
+    return state and state.commits or 0
 end
 
 local function compare_unsigned(a, b)
@@ -210,34 +216,32 @@ local function compare_unsigned(a, b)
 end
 
 -- 首次打开时把旧 c/d/t 记录迁移为 EVO 五字段，并规范化上次试验版
--- 已写入的五字段。迁移前先完整校验，避免留下半套无法同步的数据。
+-- 已写入的五字段。无法解析的记录保留原样，不参与预测，也不阻断其余有效记录。
 migrate_legacy_values = function(db)
     if not db.meta_fetch or not db.meta_update then return false end
     if db:meta_fetch("user_predict_format") == "evo-five-field-v2" then return true end
 
-    local pending, invalid = {}, nil
+    local pending, invalid = {}, 0
     local max_tick, max_stamp = "0", "0"
     local rows = db:query("")
-    if rows then
-        for key, value in rows:iter() do
-            if key:sub(1, 2) ~= "\001/" then
-                local state = parse_state(value) or parse_legacy_state(value)
-                if not state then
-                    invalid = key
-                    break
-                end
+    if not rows then return false end
+    for key, value in rows:iter() do
+        if key:sub(1, 2) ~= "\001/" then
+            local state = parse_state(value) or parse_legacy_state(value)
+            if state then
                 local normalized = pack_state(state)
                 if normalized ~= value then
                     pending[#pending + 1] = {key = key, value = normalized}
                 end
                 if compare_unsigned(state.last_tick, max_tick) > 0 then max_tick = state.last_tick end
                 if compare_unsigned(state.manual_stamp, max_stamp) > 0 then max_stamp = state.manual_stamp end
+            else
+                invalid = invalid + 1
             end
         end
     end
     rows = nil
     collectgarbage("collect")
-    if invalid then return false end
 
     for _, item in ipairs(pending) do
         if not db:update(item.key, item.value) then return false end
@@ -255,6 +259,11 @@ migrate_legacy_values = function(db)
     local target_clock = compare_unsigned(max_stamp, current_clock) > 0 and max_stamp or current_clock
     if raw_clock ~= target_clock and not db:meta_update("manual_clock", target_clock) then return false end
 
+    if invalid > 0 then
+        -- 不删除无法识别的用户数据，也不标记迁移完成；严格的原生同步仍需有效记录。
+        log.warning(("user_predict: %d invalid UserDB records preserved; prediction skips them"):format(invalid))
+        return true
+    end
     return db:meta_update("user_predict_format", "evo-five-field-v2")
 end
 
@@ -283,38 +292,6 @@ local function prefixes(s)
 end
 
 local is_han_codepoint = wanxiang.is_han_codepoint
-
--- EVO 专用分支的 wanxiang.lua 不包含官方主分支新增的预测按键辅助函数；
--- 在本模块内实现，避免为此改动其他公共 Lua 模块。
-local function key_digit(code)
-    if code >= 0x30 and code <= 0x39 then return code - 0x30 end
-    if code >= 0xffb0 and code <= 0xffb9 then return code - 0xffb0 end
-end
-
-local function handle_prediction_key(key, env, ctx, seg)
-    local mods = key.modifier
-    if mods ~= 0 and mods ~= 2 and mods ~= 16 and mods ~= 18 then return result.kNoop end
-    local digit = key_digit(key.keycode)
-    if key.keycode == 0x20 then
-        if wanxiang.is_mobile_device() and env.enable_predict_space then
-            env.engine:commit_text(" ")
-            ctx:clear()
-            return result.kAccepted
-        end
-    elseif digit then
-        if wanxiang.is_mobile_device() then
-            ctx.composition:pop_back()
-        else
-            local size = env.engine.schema.page_size
-            local offset = (digit + 9) % 10
-            if offset < size then
-                ctx:select(seg.selected_index - seg.selected_index % size + offset)
-            end
-            return result.kAccepted
-        end
-    end
-    return result.kNoop
-end
 
 local function ends_in_particle(s)
     return not s.number and s.prev and s.particles[s.prev:sub(utf8.offset(s.prev, -1))]
@@ -762,8 +739,16 @@ function P.init(env)
         particles = character_set(config, "user_predict/terminal_particles", default_particles),
     }
     if s.max_context_length < 1 then s.max_context_length = 8 end
+    local id = ctx:get_property(session_property)
+    local first_use = id == ""
+    if first_use then
+        serial = serial + 1
+        id = tostring(serial)
+    end
+    s.id = id
     env.state = s
-    sessions[ctx] = s
+    sessions[id] = s
+    if first_use then ctx:set_property(session_property, id) end
     env.enable_predict_space = config:get_bool("super_processor/enable_predict_space") ~= false
     env.commit = ctx.commit_notifier:connect(function(c) on_commit(s, c, env) end)
     env.delete = ctx.delete_notifier:connect(function(c) on_delete(s, c) end)
@@ -796,7 +781,7 @@ function P.func(key, env)
     read_direct_symbol(s, ctx, env)
     local code, plain = key.keycode, key.modifier == 0
     local back = plain and code == backspace
-    local digit = key_digit(code)
+    local digit = wanxiang.key_digit(code)
     local modified = not plain and (key:ctrl() or key:alt() or key:super())
     local seg = s.panel and ctx.composition:back()
     if seg and seg:has_tag(tag) then
@@ -807,7 +792,7 @@ function P.func(key, env)
         end
         local newline = plain and (code == enter or code == kp_enter)
         if digit or code == 0x20 then
-            local action = handle_prediction_key(key, env, ctx, seg)
+            local action = wanxiang.handle_prediction_key(key, env, ctx, seg)
             if action == result.kAccepted or not digit or has_panel(ctx) then return action end
         elseif newline or (not modified and code > 0x20 and (code < 0xff00 or code > 0xffff)) then
             ctx:clear()
@@ -837,8 +822,7 @@ end
 function P.fini(env)
     for _, conn in pairs({env.commit, env.delete, env.update, env.option, env.unhandled}) do conn:disconnect() end
     local s = env.state
-    local ctx = env.engine.context
-    if sessions[ctx] == s then sessions[ctx] = nil end
+    if sessions[s.id] == s then sessions[s.id] = nil end
     s.mode = nil
     local store = s.store
     if store then

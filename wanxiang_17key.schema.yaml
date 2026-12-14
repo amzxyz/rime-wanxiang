@@ -662,7 +662,7 @@ super_processor:
   enable_backspace_limit: true  # 开启/关闭退格限制
   enable_seg_loop: true  # 开启/关闭分词符（'）循环
   enable_tone_fallback: true  # 启用声调回退
-  enable_predict_space: false  # 联想空格打断由 Lua 用户预测处理器处理
+  enable_predict_space: true  # 手机联想栏按空格输入空格，设为 false 可选词；桌面空格始终选词
   limit_repeated: "8,40"  #格式："最大重复声母数,最大候选字数"
 
 unicode:
