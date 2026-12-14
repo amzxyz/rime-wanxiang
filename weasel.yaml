@@ -54,9 +54,39 @@ style:
   # 全局字体
   # 格式：字体1:起始码位:结束码位:字重:字形,字体2……，字体会依次 fallback
   # 详细设定请参考 <https://github.com/rime/weasel/wiki/字體設定>
-  font_face: "Segoe UI Emoji, Microsoft YaHei, SF Pro, Noto Color Emoji"
-  label_font_face: "Microsoft YaHei"  # 标签字体
-  comment_font_face: "Microsoft YaHei"  # 注释字体
+  # 键帽 Emoji 所需码位优先匹配，避免 Emoji 字体覆盖其余普通西文和半角符号。
+  # 数学运算符单独回退；其余按系统中文、开源中文、生僻字、系统补充字体、西文及符号排列。
+  # 字体需在本机安装；若要优先使用某款中文字体，可将它移到普通字体列表最前面。
+  font_face: >-
+    Segoe UI Emoji:23:23, Segoe UI Emoji:2a:2a, Segoe UI Emoji:30:39,
+    Segoe UI Emoji:fe0f:fe0f, Segoe UI Emoji:20e3:20e3,
+    Cambria Math:2200:22ff,
+    Microsoft YaHei, Microsoft YaHei UI, DengXian,
+    Source Han Sans SC, Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC,
+    Sarasa Gothic SC, LXGW Neo XiHei, LXGW WenKai Screen, LXGW WenKai, LXGW WenKai GB,
+    Plangothic P1, Plangothic P2,
+    SimHei, SimSun, NSimSun, SimSun-ExtB,
+    Segoe UI, SF Pro, Arial,
+    Segoe UI Emoji, Noto Color Emoji, Noto Color Emoji SVG, Segoe UI Symbol
+  # 标签以普通字体优先，避免候选序号被 Emoji 字体覆盖。
+  label_font_face: >-
+    Microsoft YaHei, Microsoft YaHei UI, DengXian,
+    Source Han Sans SC, Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC,
+    Sarasa Gothic SC, LXGW Neo XiHei, LXGW WenKai Screen, LXGW WenKai, LXGW WenKai GB,
+    Plangothic P1, Plangothic P2,
+    SimHei, SimSun, NSimSun, SimSun-ExtB,
+    Segoe UI, SF Pro, Arial,
+    Segoe UI Symbol, Segoe UI Emoji, Noto Color Emoji
+  # 注释需要覆盖带声调拼音、生僻汉字及数学符号，不优先匹配键帽 Emoji。
+  comment_font_face: >-
+    Cambria Math:2200:22ff,
+    Microsoft YaHei, Microsoft YaHei UI, DengXian,
+    Source Han Sans SC, Source Han Sans CN, Noto Sans CJK SC, Noto Sans SC,
+    Sarasa Gothic SC, LXGW Neo XiHei, LXGW WenKai Screen, LXGW WenKai, LXGW WenKai GB,
+    Plangothic P1, Plangothic P2,
+    SimHei, SimSun, NSimSun, SimSun-ExtB,
+    Segoe UI, SF Pro, Arial,
+    Segoe UI Symbol, Segoe UI Emoji, Noto Color Emoji
   font_point: 13  # 全局字体字号
   label_font_point: 11  # 标签字体字号，不设定 fallback 到 font_point
   comment_font_point: 12  # 注释字体字号，不设定 fallback 到 font_point
