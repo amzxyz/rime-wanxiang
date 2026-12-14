@@ -140,6 +140,7 @@ F6	F6
 F7	F7
 F8	F8
 F9	F9
+3D眼镜	3D'yǎn'jìng
 GPT-6	GPT-6
 GPT-7	GPT-7
 G杯	G'bēi
@@ -636,6 +637,7 @@ AC号	AC'hào
 AD钙	AD'gài
 AV号	AV'hào
 AV1	AV1
+B2B	B2B
 α粒子	Alpha'lì'zǐ
 B出口	B'chū'kǒu
 B话榜	B'huà'bǎng
@@ -760,6 +762,148 @@ Z世代	Z'shì'dài
 芭比Q	bā'bǐ'Q
 8字环	bā'zì'huán
 β粒子	bèi'tǎ'lì'zǐ
+AE86	AE86
+AK47	AK47
+AK74	AK74
+amd64	amd64
+arm64	arm64
+AV1 Image File Format	AVIF
+B2C	B2C
+C2B	C2B
+C2C	C2C
+Counter-Strike 2	Counter-Strike2
+COVID-19	COVID-19
+CS2	CS2
+DNS over HTTPS/3	DNSoverHTTPS/3
+ERC-1155	ERC-1155
+ERC-20	ERC-20
+ERC-721	ERC-721
+F2A	F2A
+fcitx5	fcitx5
+g11n	g11n
+globalization	g11n
+i18n	i18n
+internationalization	i18n
+IPv4	IPv4
+IPv6	IPv6
+ISO 8601	ISO8601
+iTerm2	ITerm2
+k8s	k8s
+kubernetes	k8s
+l10n	l10n
+localization	l10n
+lock95	lock95
+lock95win	lock95win
+m17n	m17n
+M4A1	M4A1
+Manifest V2	ManifestV2
+Manifest V3	ManifestV3
+Modula-2	Modula-2
+Modula-3	Modula-3
+MP3	MP3
+MP4	MP4
+n8n	n8n
+NBA 2K	NBA2K
+Neo4j	Neo4j
+O2O	O2O
+p13n	p13n
+personalization	p13n
+P2P	P2P
+PM10	PM10
+PM2.5	PM2.5
+RFC 3339	RFC3339
+SARS-CoV-2	SARS-CoV-2
+t9n	t9n
+translation	t9n
+UTF-16	UTF-16
+UTF-8	UTF-8
+V2EX	V2EX
+V2Ray	V2Ray
+v2ray-core	v2ray-core
+v2rayA	v2rayA
+v2rayN	v2rayN
+v8 engine	v8engine
+V8 JavaScript engine	V8JavaScriptengine
+V8 JS engine	V8JSengine
+W3C	W3C
+WD-40	WD-40
+Windows 10	windows10
+Windows 11	windows11
+Windows 12	windows12
+Windows 2000	windows2000
+Windows 7	windows7
+Windows 8	windows8
+Windows 95	windows95
+Windows 98	windows98
+X11	X11
+x64	x64
+x86	x86
+x86-64	x86-64
+2FA	2FA
+AES-128	AES-128
+AES-256	AES-256
+ChaCha20-Poly1305	ChaCha20-Poly1305
+E2E	E2E
+EC2	EC2
+HTTP/2	HTTP/2
+HTTP/3	HTTP/3
+IKEv2	IKEv2
+Layer 2	Layer2
+Layer 3	Layer3
+OAuth 2.0	OAuth2.0
+OSPFv2	OSPFv2
+OSPFv3	OSPFv3
+PCIe 4.0	PCIe4.0
+PCIe 5.0	PCIe5.0
+RAID 0	RAID0
+RAID 1	RAID1
+RAID 10	RAID10
+RAID 5	RAID5
+RAID 6	RAID6
+RIPv2	RIPv2
+SHA-1	SHA-1
+SHA-256	SHA-256
+SHA-512	SHA-512
+TLS 1.2	TLS1.2
+TLS 1.3	TLS1.3
+Wi-Fi 6	Wi-Fi6
+Wi-Fi 6E	Wi-Fi6E
+Wi-Fi 7	Wi-Fi7
+X.509	X.509
+Two-Factor Authentication	2FA
+Amazon EC2	AmazonEC2
+Amazon S3	AmazonS3
+Fail2ban	Fail2ban
+Flake8	Flake8
+iperf3	iperf3
+k3s	k3s
+Route 53	Route53
+bzip2	bzip2
+ChaCha20	ChaCha20
+DDR4	DDR4
+DDR5	DDR5
+DNS64	DNS64
+ext4	ext4
+FAT32	FAT32
+ICMPv6	ICMPv6
+IPv4 address	IPv4address
+IPv4 network	IPv4network
+IPv4 routing	IPv4routing
+IPv6 address	IPv6address
+IPv6 network	IPv6network
+IPv6 routing	IPv6routing
+Layer 2 switching	Layer2switching
+Layer 3 routing	Layer3routing
+Layer 4 load balancer	Layer4loadbalancer
+Layer 7 load balancer	Layer7loadbalancer
+MD5	MD5
+NAT64	NAT64
+Poly1305	Poly1305
+POP3	POP3
+SOCKS5	SOCKS5
+SOCKS5 proxy	SOCKS5proxy
+SRv6	SRv6
+E2E test	E2Etest
 不OK	bù'OK
 查IP	chá'IP
 炒CP	chǎo'CP
@@ -876,8 +1020,6 @@ CT检查	CT'jiǎn'chá
 CT扫描	CT'sǎo'miáo
 Cmd键	Cmd'jiàn
 D之一族	D'zhī'yì'zú
-DDR4	DDR4
-DDR5	DDR5
 DJ舞曲	DJ'wǔ'qǔ
 DVD版	DVD'bǎn
 Del键	Del'jiàn
@@ -1181,7 +1323,6 @@ ETF基金	ETF'jī'jīn
 EV充电桩	EV'chōng'diàn'zhuāng
 EV电动车	EV'diàn'dòng'chē
 Emby服	Emby'fú
-FAT32	FAT32
 FEA分析	FEA'fēn'xī
 FFT变换	FFT'biàn'huàn
 GDP增速	GDP'zēng'sù
@@ -1754,3 +1895,81 @@ iPhone 14 Pro Max	IPhone14ProMax
 iPhone 13 Pro Max	IPhone13ProMax
 iPhone 12 Pro Max	IPhone12ProMax
 iPhone 11 Pro Max	IPhone11ProMax
+GPT-6 Astra	GPT-6Astra
+GPT-6 Sol	GPT-6Sol
+GPT-6 Luna	GPT-6Luna
+GPT-6.1	GPT-6.1
+GPT-6.1 Sol	GPT-6.1Sol
+GPT-6.1 Terra	GPT-6.1Terra
+GPT-6.2	GPT-6.2
+GPT-6.2 Astra	GPT-6.2Astra
+GPT-6.2 Sol	GPT-6.2Sol
+GPT-6.3	GPT-6.3
+GPT-6.3 Astra	GPT-6.3Astra
+GPT Image 2.6	GPTImage2.6
+Claude Opus 5	ClaudeOpus5
+Claude Opus 5.5	ClaudeOpus5.5
+Claude Sonnet 5.5	ClaudeSonnet5.5
+Claude Haiku 5.5	ClaudeHaiku5.5
+Claude Fable 5.1	ClaudeFable5.1
+Claude Fable 5.2	ClaudeFable5.2
+Claude Mythos 5.2	ClaudeMythos5.2
+Gemini 4	Gemini4
+Gemini 4 Argon	Gemini4Argon
+Gemini 4 Carbon	Gemini4Carbon
+Gemini 4 Hydrogen	Gemini4Hydrogen
+Gemini 4 Neon	Gemini4Neon
+Gemini 3.7 Flash	Gemini3.7Flash
+Gemini 3.8 Flash	Gemini3.8Flash
+Gemini 3.8 Live	Gemini3.8Live
+Gemini Omni 1.1 Flash	GeminiOmni1.1Flash
+Gemini Omni 1.2 Flash	GeminiOmni1.2Flash
+Nano Banana 2	NanoBanana2
+Nano Banana 2.1	NanoBanana2.1
+Nano Banana 3	NanoBanana3
+Qwen4	Qwen4
+Qwen4-Max	Qwen4Max
+Qwen4-35B-A3B	Qwen4-35B-A3B
+Qwen3.8-Max	Qwen3.8Max
+Qwen3.8-Flash-Next	Qwen3.8FlashNext
+GLM-5.4	GLM5.4
+GLM-5.3-Flash	GLM5.3Flash
+DeepSeek-V4.1-Flash	DeepSeekV4.1Flash
+DeepSeek-V4.1-Flash-1017	DeepSeekV4.1Flash1017
+DeepSeek-V4-Pro-0813	DeepSeekV4Pro0813
+Kimi K3.1 Pro	KimiK3.1Pro
+Kimi K3.1 Pro Highspeed	KimiK3.1ProHighspeed
+MiniMax-M4	MiniMaxM4
+MiniMax H3-Image	MiniMaxH3Image
+MiniMax-M3.1-Flash-Preview	MiniMaxM3.1FlashPreview
+MFlashKV	MFlashKV
+Grok 4.5	Grok4.5
+Grok 4.6	Grok4.6
+Grok 4.7	Grok4.7
+Muse Wonder	MuseWonder
+Muse Wonder 1.0	MuseWonder1.0
+Muse Spark 1.3	MuseSpark1.3
+Muse Ember	MuseEmber
+Muse Ember 1.1	MuseEmber1.1
+Mistral Large 4	MistralLarge4
+Voxtral 3	Voxtral3
+Step 5	Step5
+LongCat-2.5	LongCat2.5
+MiMo-V2.6-Pro	MiMoV2.6Pro
+MiMo-V2.6-Flash	MiMoV2.6Flash
+MiMo-V2.6-Flash-MOPD	MiMoV2.6FlashMOPD
+Hy4	Hy4
+Hy4 Flash	Hy4Flash
+ERNIE-5.5-Flash-Preview	ERNIE5.5FlashPreview
+MAI Code 2	MAICode2
+MAI Code 2 Flash	MAICode2Flash
+MAI Image 2.7	MAIImage2.7
+MiniCPM5-15B-A2.5B	MiniCPM5-15B-A2.5B
+Ling-3.2-Flash	Ling3.2Flash
+Ling-3.2-Air	Ling3.2Air
+Amazon Ergo	AmazonErgo
+Inkling 2 Mini	Inkling2Mini
+LFM3-1.7B	LFM3-1.7B
+Wan3.0-Video	Wan3.0Video
+HappyWan	HappyWan
+HappyWan-Prime	HappyWanPrime
