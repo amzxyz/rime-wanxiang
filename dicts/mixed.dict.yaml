@@ -6,18 +6,18 @@ name: mixed
 version: "LTS"
 sort: original  #字典初始排序，可選original或by_weight
 ...
-2BB
-2HH
-3AA
-3DD
-3MM
-4AA
-4BB
-4HH
-4XX
-5GG
-6GG
-7zz
+2B	2B
+2H	2H
+3A	3A
+3D	3D
+3M	3M
+4A	4A
+4B	4B
+4H	4H
+4X	4X
+5G	5G
+6G	6G
+7z	7z
 http://	http
 http://www	http
 https://	https
@@ -140,7 +140,7 @@ F6	F6
 F7	F7
 F8	F8
 F9	F9
-3D眼镜D'yǎn'jìng
+3D眼镜	3D'yǎn'jìng
 GPT-6	GPT-6
 GPT-7	GPT-7
 G杯	G'bēi
@@ -616,12 +616,12 @@ MB	zhào'zì'jié
 浙K	zhè'K
 浙L	zhè'L
 装B	zhuāng'B
-3DSDS
-80式'shì
-85式'shì
-88式'shì
-96式'shì
-99式'shì
+3DS	3DS
+80式	80'shì
+85式	85'shì
+88式	88'shì
+96式	96'shì
+99式	99'shì
 A出口	A'chū'kǒu
 A和B	A'hé'B
 A4腰	A'sì'yāo
@@ -768,7 +768,6 @@ AK74	AK74
 amd64	amd64
 arm64	arm64
 AV1 Image File Format	AVIF
-B2B	B2B
 B2C	B2C
 C2B	C2B
 C2C	C2C
@@ -840,7 +839,7 @@ X11	X11
 x64	x64
 x86	x86
 x86-64	x86-64
-2FAFA
+2FA	2FA
 AES-128	AES-128
 AES-256	AES-256
 ChaCha20-Poly1305	ChaCha20-Poly1305
@@ -862,7 +861,6 @@ RAID 10	RAID10
 RAID 5	RAID5
 RAID 6	RAID6
 RIPv2	RIPv2
-S3	S3
 SHA-1	SHA-1
 SHA-256	SHA-256
 SHA-512	SHA-512
@@ -872,7 +870,7 @@ Wi-Fi 6	Wi-Fi6
 Wi-Fi 6E	Wi-Fi6E
 Wi-Fi 7	Wi-Fi7
 X.509	X.509
-Two-Factor Authenticationfa
+Two-Factor Authentication	2FA
 Amazon EC2	AmazonEC2
 Amazon S3	AmazonS3
 Fail2ban	Fail2ban
@@ -992,16 +990,16 @@ MPa	zhào'pà
 AI短剧	AI'duǎn'jù
 周K线	zhōu'K'xiàn
 做B超	zuò'B'chāo
-2B铅笔B'qiān'bǐ
-2H铅笔H'qiān'bǐ
-3C认证C'rèn'zhèng
-4B铅笔B'qiān'bǐ
-4H铅笔H'qiān'bǐ
-720pp
-96A式A'shì
-96B式B'shì
-99A式A'shì
-99B式B'shì
+2B铅笔	2B'qiān'bǐ
+2H铅笔	2H'qiān'bǐ
+3C认证	3C'rèn'zhèng
+4B铅笔	4B'qiān'bǐ
+4H铅笔	4H'qiān'bǐ
+720p	720p
+96A式	96A'shì
+96B式	96B'shì
+99A式	99A'shì
+99B式	99B'shì
 AAA级	AAA'jí
 AB型血	AB'xíng'xuè
 AB血型	AB'xuè'xíng
@@ -1022,8 +1020,6 @@ CT检查	CT'jiǎn'chá
 CT扫描	CT'sǎo'miáo
 Cmd键	Cmd'jiàn
 D之一族	D'zhī'yì'zú
-DDR4	DDR4
-DDR5	DDR5
 DJ舞曲	DJ'wǔ'qǔ
 DVD版	DVD'bǎn
 Del键	Del'jiàn
@@ -1266,13 +1262,13 @@ z逆变换	z'nì'biàn'huàn
 装到C盘	zhuāng'dào'C'pán
 装到D盘	zhuāng'dào'D'pán
 装到E盘	zhuāng'dào'E'pán
-1080pp
-15式轻坦'shì'qīng'tǎn
-59式坦克'shì'tǎn'kè
-69式坦克'shì'tǎn'kè
-7-Zip-Zip
-79式坦克'shì'tǎn'kè
-88vipvip
+1080p	1080p
+15式轻坦	15'shì'qīng'tǎn
+59式坦克	59'shì'tǎn'kè
+69式坦克	69'shì'tǎn'kè
+7-Zip	7-Zip
+79式坦克	79'shì'tǎn'kè
+88vip	88vip
 ABS刹车	ABS'shā'chē
 AI大模型	AI'dà'mó'xíng
 API调用	API'diào'yòng
@@ -1327,7 +1323,6 @@ ETF基金	ETF'jī'jīn
 EV充电桩	EV'chōng'diàn'zhuāng
 EV电动车	EV'diàn'dòng'chē
 Emby服	Emby'fú
-FAT32	FAT32
 FEA分析	FEA'fēn'xī
 FFT变换	FFT'biàn'huàn
 GDP增速	GDP'zēng'sù
@@ -1622,9 +1617,9 @@ RIME方案	rime'fāng'àn
 蔚来ET5T	wèi'lái'ET'wǔ'T
 WiFi伴侣	wifi'bàn'lǚ
 尊界S800	zūn'jiè'S'bā'líng'líng
-15式轻型坦克'shì'qīng'xíng'tǎn'kè
-62式轻型坦克'shì'qīng'xíng'tǎn'kè
-63式两栖坦克'shì'liǎng'qī'tǎn'kè
+15式轻型坦克	15'shì'qīng'xíng'tǎn'kè
+62式轻型坦克	62'shì'qīng'xíng'tǎn'kè
+63式两栖坦克	63'shì'liǎng'qī'tǎn'kè
 ANSYS软件	ANSYS'ruǎn'jiàn
 BZK-005	BZK-005
 Baidu地图	Baidu'dì'tú
@@ -1699,8 +1694,8 @@ RIME输入法	rime'shū'rù'fǎ
 修复若干bug	xiū'fù'ruò'gān'bug
 仰望U7 EV	yǎng'wàng'U'qī'EV
 智能ABC双拼	zhì'néng'ABC'shuāng'pīn
-05式两栖突击车'shì'liǎng'qī'tū'jī'chē
-63A式两栖坦克A'shì'liǎng'qī'tǎn'kè
+05式两栖突击车	05'shì'liǎng'qī'tū'jī'chē
+63A式两栖坦克	63A'shì'liǎng'qī'tǎn'kè
 Android版	Android'bǎn
 Android端	Android'duān
 CEO首席执行官	CEO'shǒu'xí'zhí'xíng'guān
@@ -1753,7 +1748,7 @@ fail2ban	fail2ban
 藤子·F·不二雄	téng'zǐ'F'bú'èr'xióng
 智能ABC输入法	zhì'néng'ABC'shū'rù'fǎ
 周刊少年Jump	zhōu'kān'shào'nián'Jump
-1PasswordPassword
+1Password	1Password
 Android版本	Android'bǎn'běn
 Android系统	Android'xì'tǒng
 Android应用	Android'yìng'yòng
@@ -1795,9 +1790,9 @@ city不city	city'bù'city
 三无Marblue	sān'wú'Marblue
 仰望U7 PHEV	yǎng'wàng'U'qī'PHEV
 智能ABC双拼方案	zhì'néng'ABC'shuāng'pīn'fāng'àn
-300w clips'wàn'clips
-500w clips'wàn'clips
-800w clips'wàn'clips
+300w clips	300'wàn'clips
+500w clips	500'wàn'clips
+800w clips	800'wàn'clips
 Backspace键	Backspace'jiàn
 .gitignore	Gitignore
 iPhone 3GS	IPhone3GS
@@ -1817,7 +1812,7 @@ USB Type-C	USBType-C
 特斯拉Model Y	tè'sī'lā'Model'Y
 特斯拉Model 3	tè'sī'lā'Model'sān
 小鹏MONA M03	xǐao'péng'MONA'M'líng'sān
-1000w clips'wàn'clips
+1000w clips	1000'wàn'clips
 Bluetooth耳机	Bluetooth'ěr'jī
 Bluetooth设备	Bluetooth'shè'bèi
 GPT-5.6 Sol	GPT5.6Sol
@@ -1900,3 +1895,81 @@ iPhone 14 Pro Max	IPhone14ProMax
 iPhone 13 Pro Max	IPhone13ProMax
 iPhone 12 Pro Max	IPhone12ProMax
 iPhone 11 Pro Max	IPhone11ProMax
+GPT-6 Astra	GPT-6Astra
+GPT-6 Sol	GPT-6Sol
+GPT-6 Luna	GPT-6Luna
+GPT-6.1	GPT-6.1
+GPT-6.1 Sol	GPT-6.1Sol
+GPT-6.1 Terra	GPT-6.1Terra
+GPT-6.2	GPT-6.2
+GPT-6.2 Astra	GPT-6.2Astra
+GPT-6.2 Sol	GPT-6.2Sol
+GPT-6.3	GPT-6.3
+GPT-6.3 Astra	GPT-6.3Astra
+GPT Image 2.6	GPTImage2.6
+Claude Opus 5	ClaudeOpus5
+Claude Opus 5.5	ClaudeOpus5.5
+Claude Sonnet 5.5	ClaudeSonnet5.5
+Claude Haiku 5.5	ClaudeHaiku5.5
+Claude Fable 5.1	ClaudeFable5.1
+Claude Fable 5.2	ClaudeFable5.2
+Claude Mythos 5.2	ClaudeMythos5.2
+Gemini 4	Gemini4
+Gemini 4 Argon	Gemini4Argon
+Gemini 4 Carbon	Gemini4Carbon
+Gemini 4 Hydrogen	Gemini4Hydrogen
+Gemini 4 Neon	Gemini4Neon
+Gemini 3.7 Flash	Gemini3.7Flash
+Gemini 3.8 Flash	Gemini3.8Flash
+Gemini 3.8 Live	Gemini3.8Live
+Gemini Omni 1.1 Flash	GeminiOmni1.1Flash
+Gemini Omni 1.2 Flash	GeminiOmni1.2Flash
+Nano Banana 2	NanoBanana2
+Nano Banana 2.1	NanoBanana2.1
+Nano Banana 3	NanoBanana3
+Qwen4	Qwen4
+Qwen4-Max	Qwen4Max
+Qwen4-35B-A3B	Qwen4-35B-A3B
+Qwen3.8-Max	Qwen3.8Max
+Qwen3.8-Flash-Next	Qwen3.8FlashNext
+GLM-5.4	GLM5.4
+GLM-5.3-Flash	GLM5.3Flash
+DeepSeek-V4.1-Flash	DeepSeekV4.1Flash
+DeepSeek-V4.1-Flash-1017	DeepSeekV4.1Flash1017
+DeepSeek-V4-Pro-0813	DeepSeekV4Pro0813
+Kimi K3.1 Pro	KimiK3.1Pro
+Kimi K3.1 Pro Highspeed	KimiK3.1ProHighspeed
+MiniMax-M4	MiniMaxM4
+MiniMax H3-Image	MiniMaxH3Image
+MiniMax-M3.1-Flash-Preview	MiniMaxM3.1FlashPreview
+MFlashKV	MFlashKV
+Grok 4.5	Grok4.5
+Grok 4.6	Grok4.6
+Grok 4.7	Grok4.7
+Muse Wonder	MuseWonder
+Muse Wonder 1.0	MuseWonder1.0
+Muse Spark 1.3	MuseSpark1.3
+Muse Ember	MuseEmber
+Muse Ember 1.1	MuseEmber1.1
+Mistral Large 4	MistralLarge4
+Voxtral 3	Voxtral3
+Step 5	Step5
+LongCat-2.5	LongCat2.5
+MiMo-V2.6-Pro	MiMoV2.6Pro
+MiMo-V2.6-Flash	MiMoV2.6Flash
+MiMo-V2.6-Flash-MOPD	MiMoV2.6FlashMOPD
+Hy4	Hy4
+Hy4 Flash	Hy4Flash
+ERNIE-5.5-Flash-Preview	ERNIE5.5FlashPreview
+MAI Code 2	MAICode2
+MAI Code 2 Flash	MAICode2Flash
+MAI Image 2.7	MAIImage2.7
+MiniCPM5-15B-A2.5B	MiniCPM5-15B-A2.5B
+Ling-3.2-Flash	Ling3.2Flash
+Ling-3.2-Air	Ling3.2Air
+Amazon Ergo	AmazonErgo
+Inkling 2 Mini	Inkling2Mini
+LFM3-1.7B	LFM3-1.7B
+Wan3.0-Video	Wan3.0Video
+HappyWan	HappyWan
+HappyWan-Prime	HappyWanPrime
