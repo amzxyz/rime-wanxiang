@@ -62,7 +62,7 @@ switches:
 # 删除 fixed 后恢复原先记忆的选择，不会因固定设置而覆盖用户记录。
 # 本方案的独立补丁文件：wanxiang_14key.custom.yaml。
 menu:
-  page_size: ${page_size}  # 随方案运行时设置即时更新
+  page_size: ${page_size}  # 即时更新；数字选词优先，10 项时占用全部数字选词键（九键仍为编码键）
 
 runtime_settings:
   page_size:
@@ -76,6 +76,10 @@ runtime_settings:
       - {value: "4", label: "4 个"}
       - {value: "5", label: "5 个"}
       - {value: "6", label: "6 个"}
+      - {value: "7", label: "7 个"}
+      - {value: "8", label: "8 个"}
+      - {value: "9", label: "9 个"}
+      - {value: "10", label: "10 个"}
 
   input_types:
     label: 输入方式
