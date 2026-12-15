@@ -594,6 +594,7 @@ function ZH.func(input, env)
             or cand_type == "compose"
             or cand_type == "super_sym"
             or cand_type == "super_emoji"
+            or cand_type == "random_tools"
             or cand_type == "url"
             or cand_type == "version"
         then
