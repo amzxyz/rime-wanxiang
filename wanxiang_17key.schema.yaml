@@ -61,7 +61,22 @@ switches:
 # fixed 必须取自 values 中对应的 value，多选使用列表（[] 表示全部关闭）。
 # 删除 fixed 后恢复原先记忆的选择，不会因固定设置而覆盖用户记录。
 # 本方案的独立补丁文件：wanxiang_17key.custom.yaml。
+menu:
+  page_size: ${page_size}  # 随方案运行时设置即时更新
+
 runtime_settings:
+  page_size:
+    label: 候选数量
+    mode: single
+    default: "6"
+    values:
+      - {value: "1", label: "1 个"}
+      - {value: "2", label: "2 个"}
+      - {value: "3", label: "3 个"}
+      - {value: "4", label: "4 个"}
+      - {value: "5", label: "5 个"}
+      - {value: "6", label: "6 个"}
+
   input_types:
     label: 输入方式
     type: prism

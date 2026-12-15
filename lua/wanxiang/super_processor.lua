@@ -283,7 +283,6 @@ function M.init(env)
     env.bs_sequence = false
 
     -- [NumberSelector] 主键盘数字选词及功能编码
-    env.page_size = config:get_int("menu/page_size") or 6
     env.func_matchers = load_rime_regex_matchers(config, "recognizer/patterns")
 
     -- [LetterSelector] 字母选词状态位
@@ -725,14 +724,15 @@ local function handle_number_logic(key, env, ctx)
         if ctx:has_menu() then
             local d = tonumber(digit_str)
             if d == 0 then d = 10 end
-            if d and d >= 1 and d <= env.page_size then
+            local page_size = env.engine.schema.page_size
+            if d and d >= 1 and d <= page_size then
                 local comp = ctx.composition
                 if comp and not comp:empty() then
                     local seg = comp:back()
                     local menu = seg and seg.menu
                     if menu and not menu:empty() then
                         local sel_index = seg.selected_index or 0
-                        local page_start = math.floor(sel_index / env.page_size) * env.page_size
+                        local page_start = math.floor(sel_index / page_size) * page_size
                         local index = page_start + (d - 1)
                         select_with_even_code_protection(env, ctx, seg, index)
                         return true
