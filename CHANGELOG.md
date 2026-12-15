@@ -1,5 +1,21 @@
 # Changelog
 
+## [18.4.1](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.0...v18.4.1) (2026-12-15)
+
+
+### 📚 词库更新
+
+* 更新混合词库近期 AI 模型名称并修正残留错漏 ([0ea19e2](https://github.com/amzxyz/rime-wanxiang/commit/0ea19e29e4d6db65727bb934376adb6ca90e7246))
+* 词库调整 ([b8d9cb3](https://github.com/amzxyz/rime-wanxiang/commit/b8d9cb3934ecf7d1fd91ba97d7f64b3770d53b55))
+
+
+### 🐛 Bug 修复
+
+* **random_tools:** 保留随机工具候选的说明注释 ([ea16986](https://github.com/amzxyz/rime-wanxiang/commit/ea1698682792d4fdc8c48cb8a9b992422149b54f)), refs [#1336](https://github.com/amzxyz/rime-wanxiang/issues/1336)
+* 完善小狼毫字体回退配置 ([#1319](https://github.com/amzxyz/rime-wanxiang/issues/1319)) ([f3fe3a0](https://github.com/amzxyz/rime-wanxiang/commit/f3fe3a04e8c09fe0cc8c975c7af7c6111d76abcc))
+* 混合词库mixed错漏 ([8a57a1c](https://github.com/amzxyz/rime-wanxiang/commit/8a57a1ce2560e131439b2bd8cb8111ecc231890c))
+* 混合词库迁移到mixed ([215a022](https://github.com/amzxyz/rime-wanxiang/commit/215a022b42ed1da481efa172458bc27559182088))
+
 ## [18.4.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.3.0...v18.4.0) (2026-12-12)
 
 
