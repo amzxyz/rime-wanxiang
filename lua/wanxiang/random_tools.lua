@@ -447,7 +447,7 @@ local function yield_cand(seg, text, comment, quality)
         return
     end
 
-    local cand = Candidate("", seg.start, seg._end, text, comment or "")
+    local cand = Candidate("random_tools", seg.start, seg._end, text, comment or "")
     cand.quality = quality or 100
     yield(cand)
 end
