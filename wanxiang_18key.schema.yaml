@@ -952,12 +952,6 @@ tone_preedit:
   "9": "³"
   "0": "⁴"
 
-super_sequence:  # Lua 配置：手动排序的快捷键 super_sequence.lua，不要用方向键，各种冲突，一定要避免冲突
-  db_name: "sequence"
-  up: "Control+j"  # 上移
-  down: "Control+k"  # 下移
-  reset: "Control+l"  # 重置
-  pin: "Control+p"  # 置顶
 
 random_tools:
   uuid: "/uuid"
