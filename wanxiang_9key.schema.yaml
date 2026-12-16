@@ -25,7 +25,7 @@ switches:
   - name: emoji
     states: [表情关, 表情开]
   - name: english_chinese
-    states: [翻译关, 英译中]
+    states: [翻译关, 中英互译]
   - name: charset_filter
     states: [大字集, 小字集]
     reset: 0
@@ -82,6 +82,7 @@ engine:
     - lua_filter@*wanxiang.user_predict*F  # 输入编码后的上下文调频
     - lua_filter@*wanxiang.super_comment_preedit  #超级注释模块、超级preedit，支持错词提示、辅助码显示，部件组字读音注释，有声调、无声调全拼编码的转换，支持个性化配置和关闭相应的功能，详情搜索super_comment_preedit进行详细配置
     - rewriter@others
+    - rewriter@bilingual
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
@@ -247,6 +248,14 @@ abbrev:
     - completion
   fallback_on_empty: true
 
+bilingual:
+  data: $bilingual
+  option: english_chinese
+  tags: [abc]
+  mode: derive
+  candidate_type: derived
+  ascii_lowercase_fallback: true
+
 others:
   data: $others
   option: true
@@ -355,6 +364,13 @@ build:
     label: 简码派生
     files:
       - data/abbrev.txt
+
+  $bilingual:
+    type: rewrite
+    label: 中英互译
+    files:
+      - data/english_chinese.txt
+      - data/chinese_english.txt
 
   $others:
     type: rewrite

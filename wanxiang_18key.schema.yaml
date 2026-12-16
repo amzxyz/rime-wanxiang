@@ -28,7 +28,7 @@ switches:
   - name: emoji
     states: [表情关, 表情开]
   - name: english_chinese
-    states: [翻译关, 英译中]
+    states: [翻译关, 中英互译]
   - name: chaifen_switch
     states: [拆分关, 拆分开]
   - name: charset_filter
@@ -209,6 +209,7 @@ engine:
     - lua_filter@*wanxiang.auto_phrase  #无感造词,英文造词
     - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、辅助码显示，部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
     - rewriter@others
+    - rewriter@bilingual
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
@@ -217,6 +218,7 @@ engine:
     #- rewriter@abbrev
     - lua_filter@*wanxiang.super_english*F  #负责英文方案及中英混输中英文单词格式化，语句流，自动加空格等策略
     - lua_filter@*wanxiang.super_filter  #先进行字符过滤后简繁转换，这样能繁体继承简体权重。本质功能相关功能见Lua文件
+    - rewriter@chaifen
     - uniquifier  #去重,必须在最后
 
 grammar:
@@ -356,6 +358,22 @@ abbrev:
     - user_table
     - completion
   fallback_on_empty: true
+
+bilingual:
+  data: $bilingual
+  option: english_chinese
+  tags: [abc]
+  mode: derive
+  candidate_type: derived
+  ascii_lowercase_fallback: true
+
+chaifen:
+  # 复写资源与辅助码分组同名，切换辅助码时自动选用同名拆分表。
+  data: ${aux_types}
+  option: chaifen_switch
+  tags: [abc]
+  mode: comment
+  comment_template: "〔%s〕"
 
 others:
   data: $others
@@ -680,6 +698,13 @@ build:
     files:
       - data/abbrev.txt
 
+  $bilingual:
+    type: rewrite
+    label: 中英互译
+    files:
+      - data/english_chinese.txt
+      - data/chinese_english.txt
+
   $others:
     type: rewrite
     label: 其他转换
@@ -721,6 +746,34 @@ build:
   #   files:
   #     - data/t9_abbrev.txt
 
+
+  $aux_wanxiang:
+    type: rewrite
+    files: [data/chaifen/chaifen_wx.txt]
+  $aux_moqi:
+    type: rewrite
+    files: [data/chaifen/chaifen_moqi.txt]
+  $aux_yehe:
+    type: rewrite
+    files: [data/chaifen/chaifen_flypy.txt]
+  $aux_zrm:
+    type: rewrite
+    files: [data/chaifen/chaifen_zrm.txt]
+  $aux_huma:
+    type: rewrite
+    files: [data/chaifen/chaifen_tiger.txt]
+  $aux_wubi:
+    type: rewrite
+    files: [data/chaifen/chaifen_wubi.txt]
+  $aux_hanxin:
+    type: rewrite
+    files: [data/chaifen/chaifen_hanxin.txt]
+  $aux_shouyou:
+    type: rewrite
+    files: [data/chaifen/chaifen_shouyou.txt]
+  $aux_shouyou_plus:
+    type: rewrite
+    files: [data/chaifen/chaifen_shyplus.txt]
 
   $aux_code:
     type: auxiliary
