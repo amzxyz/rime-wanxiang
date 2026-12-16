@@ -1539,4 +1539,4 @@ mixed:
     - xform/^@@([A-Z]*)([A-Z])([0789]?)$/\L$1\E$2$3/
 9jian:
   __append:
-    - xlit/abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZǹǸ/222333444555666777788899992223334445556667777888999966/shared_key/
+    - xlit/abcdefghijklmnopqrstuvwxyz/22233344455566677778889999/shared_key/
