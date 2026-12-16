@@ -614,6 +614,12 @@ function ZH.func(input, env)
     local comment_delimiter_pattern = settings.comment_delimiter_pattern
 
     for cand in input:iter() do
+        -- 原生英文候选已设置显示文本、类型和预编辑。
+        if cand.type == "english" or cand.type:sub(1, 8) == "english_"
+            or cand.type == "mixed_sentence" then
+            yield(cand)
+            goto continue
+        end
         local genuine_cand = cand:get_genuine()
         local cand_type = genuine_cand.type
         if cand_type == "shijian"

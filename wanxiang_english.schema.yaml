@@ -22,6 +22,15 @@ menu:
   page_size: ${page_size}  # 即时更新；数字选词优先，10 项时占用全部数字选词键（九键仍为编码键）
 
 runtime_settings:
+  english_user_dict_mode:
+    label: 英文词学习
+    mode: single
+    default: auto
+    values:
+      - {value: auto, label: 自动学习}
+      - {value: manual, label: 仅手动造词}
+      - {value: off, label: 关闭用户词}
+
   page_size:
     label: 候选数量
     mode: single
@@ -52,7 +61,6 @@ runtime_settings:
 # 输入引擎
 engine:
   processors:
-    - lua_processor@*wanxiang.super_english*P
     - ascii_composer
     - key_binder
     - speller
@@ -68,11 +76,9 @@ engine:
     - punct_segmentor
     - fallback_segmentor
   translators:
-    - table_translator
-    - lua_translator@*wanxiang.super_english*T
+    - english_translator
     - punct_translator
   filters:
-    - lua_filter@*wanxiang.super_english*F
     - rewriter@english_chinese
     - uniquifier
 
@@ -95,7 +101,6 @@ build:
     label: 英文词库
     prism:
       $key26:
-        - derive|^(.{1,3})$|$1/|
         - derive/[.]//
         - derive/[+]//
         - derive/[-]//
@@ -104,7 +109,6 @@ build:
         - derive/^./\U$0/
         - derive/^([a-z]{2})/\U$1/
       $key14:
-        - derive|^(.{1,3})$|$1/|
         - derive/[.]//
         - derive/[+]//
         - derive/[-]//
@@ -114,7 +118,6 @@ build:
         - derive/^([a-z]{2})/\U$1/
         - xlit/qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM/qqeettuuooaaddggjjlzzccbbmQQEETTUUOOAADDGGJJLZZCCBBM/shared_key/
       $key17:
-        - derive|^(.{1,3})$|$1/|
         - derive/[.]//
         - derive/[+]//
         - derive/[-]//
@@ -124,7 +127,6 @@ build:
         - derive/^([a-z]{2})/\U$1/
         - xlit/qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM/qqeetyyiooaaddghjkkzxccbbmQQEETYYIOOAADDGHJKKZXCCBBM/shared_key/
       $key18:
-        - derive|^(.{1,3})$|$1/|
         - derive/[.]//
         - derive/[+]//
         - derive/[-]//
@@ -142,12 +144,26 @@ speller:
 
 translator:
   dictionary: $wanxiang_english
-  prism: $key26  # 保留原拼写的精确入口
-  initial_quality: 2
-  comment_type: original  # original 显示完整原码，remaining 仅显示补全的剩余编码
-  comment_format:
+  prism: ${input_types}
+  user_dict: en
+  user_dict_mode: ${english_user_dict_mode}
+  enable_completion: true
+  enable_sentence: true
+  comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
     - xform/^~.+$//
-  user_dict_mode: off
+  #英文自动加空格，除关闭外共有3种模式可供选择
+  #off: 关闭; before: 总是前加; after: 总是后加;
+  #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
+  #支持设置延时销毁加空格状态，单位秒,0不超时，大于0为超时时间，极大的保证了连续输入的体验。
+  english_spacing: smart
+  spacing_timeout: 5
+  trigger: "\\"  # 双击造词符号，选词上屏后写入英文用户词库
+  confirm_suffix: "/"  # 末尾斜杠确认英文整词
+  raw_fallback: true
+  initial_quality: 3
+  literal:  # 共键输入时仍能查实际键入的原拼写
+    dictionary: $wanxiang_english
+    prism: $key26
 key_binder:
   import_preset: default
   bindings:
@@ -163,18 +179,3 @@ recognizer:
   import_preset: default
   patterns:
     punct: "^/([0-9]|10|[A-Za-z]+)$"
-wanxiang_english:
-  dictionary: $wanxiang_english
-  prism: ${input_types}
-  user_dict: en
-  enable_completion: true
-  enable_sentence: true
-  initial_quality: 3
-  comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
-    - xform/^~.+$//
-  #英文自动加空格，除关闭外共有3种模式可供选择
-  #off: 关闭; before: 总是前加; after: 总是后加;
-  #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
-  #支持设置延时销毁加空格状态，单位秒,0不超时，大于0为超时时间，极大的保证了连续输入的体验。
-  english_spacing: smart
-  spacing_timeout: 5

@@ -67,6 +67,15 @@ menu:
   page_size: ${page_size}  # 即时更新；数字选词优先，10 项时占用全部数字选词键（九键仍为编码键）
 
 runtime_settings:
+  english_user_dict_mode:
+    label: 英文词学习
+    mode: single
+    default: auto
+    values:
+      - {value: auto, label: 自动学习}
+      - {value: manual, label: 仅手动造词}
+      - {value: off, label: 关闭用户词}
+
   page_size:
     label: 候选数量
     mode: single
@@ -175,7 +184,6 @@ engine:
     - lua_processor@*wanxiang.force_upper_aux  #自动将N-1首选数量的汉字大写辅助码施加到音节后面起到固定语句分词的作用
     - lua_processor@*wanxiang.unicode_conversion*P  # 通过ctrl+u快捷键捕获当前高亮候选转换查询unicode，重复按下可还原
     - lua_processor@*wanxiang.super_processor  #字母选词、符号快打、超强分词、重复限制、退格限制、声调回退、以词定字
-    - lua_processor@*wanxiang.super_english*P  #英文只能加空格捕获按键操作
     - lua_processor@*wanxiang.super_tips  #超级提示模块：表情、简码、翻译、化学式、等等靠你想象
     - partial_commit  #按需提交，两个功能：ctrl+数字提交句子中的前几个字，以词定字
     - ascii_composer  #处理英文模式及中英文切换
@@ -210,14 +218,13 @@ engine:
     - lua_translator@*wanxiang.input_statistics  #一个输入统计的脚本，以日、周、月、年等维度的统计
     - lua_translator@*wanxiang.random_tools  #  UUID/UUID7/ULID/随机密码
     - lua_translator@*wanxiang.super_symbols  #超级符号库：/sym.arrow.r.double→⇒  /sym?arrow 或 /sym/arrow 模糊搜索  /emoji.xxx 同理
-    - lua_translator@*wanxiang.super_english*T  #英文词汇表导入，限流，格式化
-    - table_translator@wanxiang_mixedcode  #混合编码词汇表导入
+    #- table_translator@wanxiang_mixedcode  #混合编码词汇表导入
     - reverse_lookup_translator@wanxiang_reverse  #挂接部件组字和笔画反查
   filters:
     #- lua_filter@*wanxiang.super_lookup  #字词输入中反查辅助筛选
     - lua_filter@*wanxiang.custom_phrase  #用户自定义置顶词与简码前置
     - lua_filter@*wanxiang.user_predict*F  # 输入编码后的上下文调频
-    - lua_filter@*wanxiang.auto_phrase  #无感造词,英文造词
+    - lua_filter@*wanxiang.auto_phrase  #中文造词
     - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、辅助码显示，部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
     - rewriter@others
     - rewriter@bilingual
@@ -227,7 +234,6 @@ engine:
     - rewriter@emoji
     - rewriter@sentence
     #- rewriter@abbrev
-    - lua_filter@*wanxiang.super_english*F  #负责英文方案及中英混输中英文单词格式化，语句流，自动加空格等策略
     - lua_filter@*wanxiang.super_filter  #先进行字符过滤后简繁转换，这样能繁体继承简体权重。本质功能相关功能见Lua文件
     - rewriter@chaifen
     - uniquifier  #去重,必须在最后
@@ -258,6 +264,28 @@ auxiliary_suffix_segmentor:
 # 主翻译器，拼音
 translator:
   dictionary: $wanxiang
+  mixed_english:  # 原生英文整词，跟随「英文开」
+    dictionary: $wanxiang_english
+    prism: $key26
+    user_dict: en
+    user_dict_mode: ${english_user_dict_mode}
+    enable_completion: true
+    enable_sentence: false
+    comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
+      - xform/^~.+$//
+    #英文自动加空格，除关闭外共有3种模式可供选择
+    #off: 关闭; before: 总是前加; after: 总是后加;
+    #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
+    #支持设置延时销毁加空格状态，单位秒,0不超时，大于0为超时时间，极大的保证了连续输入的体验。
+    english_spacing: smart
+    spacing_timeout: 5
+    max_candidates: 5  #英文候选输出最大候选数(适用于需要选单字组词的用户)
+    trigger: "\\"  #英文造词符号\，写一个用时双击
+    confirm_suffix: "/"  # 末尾斜杠确认英文整词
+    option: english
+    # allow_ambiguous: true  # 同码时也显示小写混输备选
+    # initial_quality: 5.0  # 英文整词基础分，词频继续参与排序
+    first_chinese_word_margin: 0.34  # 同码时仅给首个中文多音节词条留出排序余量
   charset: charset  # 原生单字准入，组句前过滤
   aux: ${aux_types}
   fuzzy: ${fuzzy_types}
@@ -295,26 +323,6 @@ abbrev_phrase:
   spelling_hints: 200
   insert_position: 6  #前置简码到候选6
   max_candidates: 1  #前置1个简码
-
-# 中文、英文、数字、符号等混合词汇
-wanxiang_english:
-  dictionary: $wanxiang_english
-  prism: $key26
-  user_dict: en
-  enable_completion: true
-  enable_sentence: false
-  initial_quality: 2.1
-  comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
-    - xform/^~.+$//
-  #以下是lua相关配置，与原生处理器无关
-  #英文自动加空格，除关闭外共有3种模式可供选择
-  #off: 关闭; before: 总是前加; after: 总是后加;
-  #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
-  #支持设置延时销毁加空格状态，单位秒,0不超时，大于0为超时时间，极大的保证了连续输入的体验。
-  english_spacing: smart
-  spacing_timeout: 5
-  max_candidates: 5  #英文候选输出最大候选数(适用于需要选单字组词的用户)
-  trigger: "\\"  #英文造词符号\，写一个用时双击
 
 wanxiang_mixedcode:
   dictionary: $wanxiang_mixedcode
@@ -365,6 +373,7 @@ abbrev:
     - table
     - user_table
     - completion
+    - english_completion
   fallback_on_empty: true
 
 bilingual:
@@ -621,7 +630,6 @@ build:
     label: 英文词库
     prism:
       $key26:
-        - derive|^(.{1,3})$|$1/|
         - derive/[.]//
         - derive/[+]//
         - derive/[-]//

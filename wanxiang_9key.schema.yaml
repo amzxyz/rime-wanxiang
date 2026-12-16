@@ -177,8 +177,7 @@ translator:
   encode_commit_history: true  # 预留历史上屏自动编码成词
   contextual_suggestions: false  #模型预测，假设模型里面有的四个字的词汇 现在智能 而首选组合 现在只能 当你输入 现在 上屏后下一次输入zhi neng就会输出，智能前提是没有权重更高的了，很明显这与你的预期“现在只能”不符。很明显实际上又要预测又要连续句子，放一起是很难优雅的。
   max_homophones: 8
-  core_word_length: 4  # >0 启用，按段学词 + 相邻段拼接
-  max_word_length: 7  # >0 启用，过长短语不记整词，只加元素权重
+  max_word_length: 7  # 限制整词入库的音节数，自动模式下超长组句仍可对符合长度的成分调频
   initial_quality: 3  #初始质量拼音的权重应该比英文大
   spelling_hints: 50  #将注释以词典code字符串形式完全暴露，通过super_comment.lua完全接管，灵活配置。
   always_show_comments: true  # Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供super_comment.lua做判断用。

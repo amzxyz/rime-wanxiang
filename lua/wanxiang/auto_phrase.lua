@@ -25,29 +25,6 @@ local function release_runtime(env)
         pcall(function() env.memory:disconnect() end)
         env.memory = nil
     end
-
-    if env.en_memory then
-        pcall(function() env.en_memory:disconnect() end)
-        env.en_memory = nil
-    end
-end
-
--- 工具：是否纯英文（ASCII 且至少 1 个字母）
-local function is_ascii_word(text)
-    if not text or text == "" then
-        return false
-    end
-    local has_alpha = false
-    for i = 1, #text do
-        local b = text:byte(i)
-        if b > 127 then
-            return false
-        end
-        if (b >= 65 and b <= 90) or (b >= 97 and b <= 122) then
-            has_alpha = true
-        end
-    end
-    return has_alpha
 end
 
 -- 判断字符是否为汉字（原逻辑）
@@ -107,11 +84,7 @@ function AP.init(env)
         env.memory = nil
     end
 
-    -- 英文：enuser（不受 add_* 开关影响，始终尝试启用）
-    env.en_memory = Memory(env.engine, env.engine.schema, "wanxiang_english")
-
-    -- 中英文任一造词启用时，都需要监听上屏事件。
-    if env.en_memory or env.memory then
+    if env.memory then
         env._commit_conn = ctx.commit_notifier:connect(function(c)
             AP.commit_handler(c, env)
         end)
@@ -188,33 +161,7 @@ function AP.commit_handler(ctx, env)
     local raw_input      = ctx.input or ""
 
     ---------------------------------------------------
-    -- ① 英文造词（保持原样，仍用硬编码 "\"）
-    ---------------------------------------------------
-    if raw_input ~= "" and raw_input:sub(-1) == "\\" and is_ascii_word(commit_text) then
-        local code_body = raw_input:gsub("\\+$", "")
-        code_body = code_body:gsub("%s+$", "")
-        local clean_commit_text = commit_text:gsub("\\+$", "")
-        if code_body ~= "" and clean_commit_text ~= "" and env.en_memory then
-            local function save_entry(code)
-                local entry = DictEntry()
-                entry.text        = clean_commit_text
-                entry.weight      = 1
-                entry.custom_code = code .. " "
-                env.en_memory:update_userdict(entry, 1, "")
-            end
-            save_entry(code_body)
-            local lower_code = string.lower(code_body)
-            if lower_code ~= code_body then
-                save_entry(lower_code)
-            end
-        end
-
-        clear_comment_cache(env)
-        return
-    end
-
-    ---------------------------------------------------
-    -- ② 中文自动造词
+    -- 中文自动造词
     ---------------------------------------------------
     -- 主 translator 用户词开启时，普通上屏由 Rime 原生机制处理；
     -- 本脚本只接管带 wanxiang_lookup 引导符的反查提交。
