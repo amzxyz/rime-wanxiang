@@ -137,8 +137,8 @@ build:
         - xlit/qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM/qwwrryuiipassffhjjlzxxvbbmQWWRRYUIIPASSFFHJJLZXXVBBM/shared_key/
 
 speller:
-  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA/\
-  initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA/
+  alphabet: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA\
+  initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA
   delimiter: " '"
 
 
@@ -149,8 +149,8 @@ translator:
   user_dict_mode: ${english_user_dict_mode}
   enable_completion: true
   enable_sentence: true
-  comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
-    - xform/^~.+$//
+  comment_format:
+    - xform/^.*$//
   #英文自动加空格，除关闭外共有3种模式可供选择
   #off: 关闭; before: 总是前加; after: 总是后加;
   #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
@@ -158,7 +158,6 @@ translator:
   english_spacing: smart
   spacing_timeout: 5
   trigger: "\\"  # 双击造词符号，选词上屏后写入英文用户词库
-  confirm_suffix: "/"  # 末尾斜杠确认英文整词
   raw_fallback: true
   initial_quality: 3
   literal:  # 共键输入时仍能查实际键入的原拼写
@@ -178,4 +177,4 @@ punctuator:
 recognizer:
   import_preset: default
   patterns:
-    punct: "^/([0-9]|10|[A-Za-z]+)$"
+    punct: "^/([0-9]|10|[A-Za-z]+)?$"

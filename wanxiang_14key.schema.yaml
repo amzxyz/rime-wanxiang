@@ -255,13 +255,13 @@ translator:
   dictionary: $wanxiang
   mixed_english:  # 原生英文整词，跟随「英文开」
     dictionary: $wanxiang_english
-    prism: $key14
+    prism: $mixed_key14
     user_dict: en
     user_dict_mode: ${english_user_dict_mode}
     enable_completion: true
     enable_sentence: false
-    comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
-      - xform/^~.+$//
+    comment_format:
+      - xform/^.*$//
     #英文自动加空格，除关闭外共有3种模式可供选择
     #off: 关闭; before: 总是前加; after: 总是后加;
     #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
@@ -270,7 +270,6 @@ translator:
     spacing_timeout: 5
     max_candidates: 5  #英文候选输出最大候选数(适用于需要选单字组词的用户)
     trigger: "\\"  #英文造词符号\，写一个用时双击
-    confirm_suffix: "/"  # 末尾斜杠确认英文整词
     option: english
     compose_mixed: true
     # initial_quality: 5.0  # 英文整词基础分，词频继续参与排序
@@ -663,7 +662,7 @@ build:
     type: dictionary
     label: 英文词库
     prism:
-      $key14:
+      $mixed_key14:
         - derive/[.]//
         - derive/[+]//
         - derive/[-]//
@@ -672,6 +671,7 @@ build:
         - derive/^./\U$0/
         - derive/^([a-z]{2})/\U$1/
         - xlit/qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM/qqeettuuooaaddggjjlzzccbbmQQEETTUUOOAADDGGJJLZZCCBBM/shared_key/
+        - derive|^(.{1,3})$|$1/|
   $wanxiang_abbrev:
     type: dictionary
     label: 简码词库
