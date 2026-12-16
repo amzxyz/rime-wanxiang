@@ -357,6 +357,8 @@ end
 -- false：简码保留；true：简码直接转换为完整拼音。
 local function render_abbreviation(typed, py, should_convert)
     if should_convert then return py end
+    -- 显式输入的大写简码须保留，不能被 zh/ch/sh 显示声母覆盖。
+    if typed:find("[A-Z]") then return typed end
 
     local initial = get_display_initial(py)
     if initial == "zh" or initial == "ch" or initial == "sh" then
