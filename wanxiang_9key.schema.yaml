@@ -78,11 +78,12 @@ engine:
     - lua_translator@*wanxiang.number_conversion  #数字、金额大写，通过输入大写R1234获得候选输出
     - reverse_lookup_translator@wanxiang_reverse  #挂接部件组字和笔画反查
   filters:
-    - lua_filter@*wanxiang.custom_phrase  #用户自定义置顶词与简码前置
     - lua_filter@*wanxiang.user_predict*F  # 输入编码后的上下文调频
     - lua_filter@*wanxiang.super_comment_preedit  #超级注释模块、超级preedit，支持错词提示、辅助码显示，部件组字读音注释，有声调、无声调全拼编码的转换，支持个性化配置和关闭相应的功能，详情搜索super_comment_preedit进行详细配置
     - rewriter@others
     - rewriter@bilingual
+    - rewriter@t9_custom_phrase
+    - rewriter@t9_abbrev
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
@@ -186,25 +187,6 @@ translator:
   #disable_user_dict_for_patterns:  #如果你开启调频，需要一并考虑这个配置是否需要，基本的6码3字不调频，你可以自定义，目前的逻辑是依然记录用户词但满足规则的不输出不被使用
   #  - "^[a-z]{1,6}"
 
-# # 自定义短语，用来置顶
-# custom_phrase:
-#   dictionary: custom_phrase
-#   prism: wanxiang_phrase_t9
-#   enable_user_dict: false
-#   enable_completion: false
-#   always_show_comments: true
-#   spelling_hints: 50
-
-# # 自定义简码，用来游走在候选任意位置
-# abbrev_phrase:
-#   dictionary: wanxiang_abbrev_t9
-#   prism: wanxiang_abbrev_t9
-#   enable_user_dict: false
-#   enable_completion: false
-#   always_show_comments: true
-#   spelling_hints: 50
-#   insert_position: 3  #前置简码到候选3
-#   max_candidates: 3  #前置3个简码
 wanxiang_reverse:
   tag: wanxiang_reverse
   dictionary: $wanxiang_reverse
@@ -290,20 +272,23 @@ s2tw:
   mode: replace
   enable_sentence: true
 
-t9_abbrev:
-  data: t9_abbrev
+t9_custom_phrase:
+  data: $t9_custom_phrase
   option: true
+  tags: [abc]
+  mode: abbrev
+  candidate_type: custom_phrase
+  insert_position: 1
+  insert_count: 1
+
+t9_abbrev:
+  data: $t9_abbrev
+  option: abbrev
   tags: [abc]
   mode: abbrev
   insert_position: 3
   insert_count: 1
-  # 首候选属于这些 type 时，全部简码提前。
-  promote_on_types:
-    - table
-    - user_table
-    - completion
-  # 上游无候选时，是否释放全部简码兜底。
-  fallback_on_empty: true
+
 t9:
   __append:
     - xform/^(.*);.*$/$1/
@@ -364,6 +349,18 @@ build:
     label: 简码派生
     files:
       - data/abbrev.txt
+
+  $t9_custom_phrase:
+    type: rewrite
+    label: 九键自定义短语
+    key_xlit: "abcdefghijklmnopqrstuvwxyz>22233344455566677778889999"
+    files: [data/t9_custom_phrase.txt]
+
+  $t9_abbrev:
+    type: rewrite
+    label: 九键简码
+    key_xlit: "abcdefghijklmnopqrstuvwxyzǹ>222333444555666777788899996"
+    files: [data/t9_abbrev.txt]
 
   $bilingual:
     type: rewrite

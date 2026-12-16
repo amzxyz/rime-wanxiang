@@ -475,10 +475,6 @@ build:
         __patch:
           - wanxiang_algebra:/模糊音
           - wanxiang_algebra:/国标双拼
-      $lxsq:
-        __patch:
-          - wanxiang_algebra:/模糊音
-          - wanxiang_algebra:/乱序17
       $ltsp:
         __patch:
           - wanxiang_algebra:/模糊音
@@ -539,10 +535,6 @@ build:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/国标双拼
-      $lxsq:
-        __patch:
-          - wanxiang_algebra:/mixed/混合派生
-          - wanxiang_algebra:/mixed/乱序17
       $ltsp:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
