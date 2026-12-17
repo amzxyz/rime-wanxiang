@@ -180,6 +180,7 @@ engine:
     - keypad_processor  #处理小键数字键盘与主键盘联动策略
     - key_binder  #在特定条件下将按键绑定到其他按键，如重定义逗号、句号为候选翻页、开关快捷键等
     - lua_processor@*wanxiang.key_binder  #绑定按键扩展能力，支持正则扩展将按键生效情景更加细化
+    - contextual_code  #按光标前文处理字符，未命中时交给后续组件
     - speller  #拼写处理器，接受字符按键，编辑输入
     - punctuator  #符号处理器，将单个字符按键直接映射为标点符号或文字
     - selector  #选字处理器，处理数字选字键〔可以换成别的哦〕、上、下候选定位、换页
@@ -843,6 +844,10 @@ recognizer:
     email: "^[A-Za-z][-_.0-9A-Za-z]*@.*$"  # email @ 之后不上屏
     url: "^(www[.]|https?:|ftp[.:]|mailto:|file:).*$"  # URL
     htj: "^/htj.*$"
+
+contextual_code:
+  __include: default:/contextual_code
+
 # 标点符号
 # punctuator 下面有三个子项：
 # 设置为一个映射，就自动上屏；设置为多个映射，如 '/' : [ '/', ÷ ] 则进行复选。

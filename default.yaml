@@ -53,6 +53,35 @@ ascii_composer:
 recognizer:
   patterns:
 
+# 上下文字符处理。before 数组按光标前的字面后缀匹配，忽略英文字母大小写。
+# accept 是按下的字符，output 是上屏内容。未命中时继续正常输入。
+contextual_code:
+  rules:
+    - {accept: ':', before: ['http', 'https', 'ftp'], output: '://'}
+    - {accept: '.', before: ['www'], output: '.'}
+    - {accept: ':', before: ['localhost', '127.0.0.1'], output: ':'}
+    # 自建邮箱如 name@mycompany.com，在下面的 before 数组中追加 '@mycompany' 即可。
+    - accept: '.'
+      output: '.'
+      # @ 后仍可选「群主」。输入 qq 再按句号键，才会按原码提交「qq.」。
+      # 随后直输 com 或 cn，打完即恢复中文。不匹配的键照常处理，已上屏的字母保留。
+      # 希望点号后也照常选词时，删除下一行即可。
+      direct_suffixes: [com, cn]
+      before: [
+        '@qq', '@foxmail', '@vip', '@vip.qq', '@exmail', '@exmail.qq',
+        '@163', '@126', '@yeah', '@188', '@netease', '@vip.163', '@vip.126', '@vip.188',
+        '@sina', '@vip.sina', '@sohu', '@vip.sohu', '@sogou', '@chinaren',
+        '@aliyun', '@alibaba', '@dingtalk', '@139', '@189', '@wo', '@21cn',
+        '@263', '@263mail', '@eyou', '@88', '@xinhuanet', '@people', '@china',
+        '@gmail', '@googlemail', '@outlook', '@hotmail', '@live', '@msn',
+        '@outlook.co', '@hotmail.co', '@live.co', '@icloud', '@me', '@mac',
+        '@yahoo', '@yahoo.co', '@ymail', '@rocketmail', '@aol', '@aim',
+        '@proton', '@protonmail', '@pm', '@tuta', '@tutanota', '@tutamail',
+        '@fastmail', '@hey', '@zoho', '@zohomail', '@gmx', '@web', '@mailbox', '@posteo',
+        '@mail', '@yandex', '@ya', '@rambler', '@bk', '@inbox', '@list',
+        '@naver', '@daum', '@hanmail', '@kakao', '@nate', '@docomo', '@ezweb', '@softbank'
+      ]
+
 # 快捷键
 key_binder:
   bindings:
