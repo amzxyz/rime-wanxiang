@@ -22,6 +22,9 @@ wanxiang.RIME_PROCESS_RESULTS = {
 local frontends = {
     ["wanxiang-ime-windows"] = {"万象输入法（Windows）", false},
     ["wanxiang-ime-android"] = {"万象输入法（Android）", true},
+    ["wanxiang-ime-macos"] = {"万象输入法（macOS）", false},
+    ["wanxiang-ime-ios"] = {"万象输入法（iOS）", true},
+    ["wanxiang-ime-linux"] = {"万象输入法（Linux）", false},
     ["中州鹅"] = {"中州鹅", true},
     trime = {"同文输入法", true},
     lyraime = {"灵韵输入法", true},
@@ -35,9 +38,14 @@ local frontends = {
     ["fcitx-rime"] = {"小企鹅输入法"}, ["ibus-rime"] = {"IBus Rime"},
 }
 
--- 两端当前发布的标识仍由各自的前端上报。
-frontends["wanxiang-ime"] = frontends["wanxiang-ime-windows"]
-frontends["wanxiang.pinyin.ime"] = frontends["wanxiang-ime-android"]
+-- 旧版前端仍能识别。没有安装 ID 时，沿用旧标识计算统计设备编号。
+local legacy_codes = {
+    ["wanxiang-ime-windows"] = "wanxiang-ime",
+    ["wanxiang-ime-android"] = "wanxiang.pinyin.ime",
+}
+for code, legacy in pairs(legacy_codes) do
+    frontends[legacy] = frontends[code]
+end
 
 local function mobile_path(path)
     return path:match("^/data/user/%d+/") or path:match("^/data/user_de/%d+/")
@@ -51,6 +59,7 @@ end
 
 ---@class WanxiangFrontend
 ---@field name string
+---@field stats_code string 仅用于输入统计的备用设备编号
 ---@field mobile boolean
 ---@field special_desktop boolean
 
@@ -60,9 +69,9 @@ local frontend
 ---@return WanxiangFrontend
 function wanxiang.get_frontend_info()
     if frontend then return frontend end
-    local raw = rime_api.get_distribution_code_name() or ""
+    local raw = rime_api.get_distribution_code_name()
     -- 一些 Cobra 版本在标识末尾带有零宽空格。
-    local code = raw:lower():gsub("\226\128\139", ""):match("^%s*(.-)%s*$")
+    local code = (raw or ""):lower():gsub("\226\128\139", ""):match("^%s*(.-)%s*$")
     local declared = rime_api.get_distribution_name and rime_api.get_distribution_name() or ""
     local user = (rime_api.get_user_data_dir() or ""):lower()
     local shared = (rime_api.get_shared_data_dir() or ""):lower()
@@ -85,6 +94,7 @@ function wanxiang.get_frontend_info()
     end
     frontend = {
         name = name,
+        stats_code = legacy_codes[code] or raw or "rime",
         mobile = not not mobile,
         special_desktop = not mobile and (code == "squirrel" or code == "cobra"
             or (code == "fcitx-rime" and shared:find("/library/", 1, true) ~= nil)),

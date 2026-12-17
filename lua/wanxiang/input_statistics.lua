@@ -2,7 +2,6 @@
 -- input_stats.lua：分设备统计 / 最近速度 / 峰速格式去重 / 历史查询
 local userdb = require("wanxiang/userdb")
 local wanxiang = require("wanxiang/wanxiang")
-local SOFTWARE_NAME = rime_api.get_distribution_code_name()
 local RECORD_SEPARATOR = " \t"
 local STATS_C_MAX = 2147483000
 local DEFAULT_CONTINUOUS_GAP_MS = 1000
@@ -72,6 +71,11 @@ local function is_device_id(value)
     return type(value) == "string" and value:match("^%x%x%x%x%x%x%x%x$") ~= nil
 end
 
+local function fallback_device_id(user_dir)
+    local code = wanxiang.get_frontend_info().stats_code
+    return stable_device_hash(user_dir and code .. "|" .. user_dir or code)
+end
+
 local function get_device_id(config)
     local configured = config:get_string("input_stats/device_id")
     local id = canonical_device_id(configured)
@@ -79,7 +83,7 @@ local function get_device_id(config)
 
     local user_dir = rime_api.get_user_data_dir()
     if not user_dir or user_dir == "" then
-        return stable_device_hash(SOFTWARE_NAME or "rime")
+        return fallback_device_id()
     end
 
     local file = io.open(user_dir:gsub("[/\\]+$", "") .. "/installation.yaml", "r")
@@ -91,14 +95,14 @@ local function get_device_id(config)
                     :gsub("^'(.*)'$", "%1")
                 file:close()
                 return canonical_device_id(value)
-                    or stable_device_hash((SOFTWARE_NAME or "rime") .. "|" .. user_dir)
+                    or fallback_device_id(user_dir)
             end
         end
         file:close()
     end
 
     -- installation.yaml 缺失时仍生成稳定键，避免所有设备退化到 00000000。
-    return stable_device_hash((SOFTWARE_NAME or "rime") .. "|" .. user_dir)
+    return fallback_device_id(user_dir)
 end
 
 -- 每个组件只保留自己的 Lua 包装器；同名底层 UserDb 由 wanxiang/userdb.lua 复用。
