@@ -17,10 +17,11 @@ wanxiang.RIME_PROCESS_RESULTS = {
     kNoop = 2,     -- 表示处理器没有处理这个按键，继续传递给下一个处理器
 }
 
--- 能同时运行在手机和电脑上的前端，由 Rime 实际使用的数据目录区分。
--- 第二列只标记移动端专用前端，跨平台标识只用于显示名称。
+-- 第二项为 true 表示移动端，false 表示桌面端。跨平台前端留空，按运行环境判断。
+-- 万象新端的 distribution_code_name 统一用 wanxiang-ime-<平台>，平台名用小写。
 local frontends = {
-    ["wanxiang.pinyin.ime"] = {"万象输入法", true},
+    ["wanxiang-ime-windows"] = {"万象输入法（Windows）", false},
+    ["wanxiang-ime-android"] = {"万象输入法（Android）", true},
     ["中州鹅"] = {"中州鹅", true},
     trime = {"同文输入法", true},
     lyraime = {"灵韵输入法", true},
@@ -33,6 +34,10 @@ local frontends = {
     weasel = {"小狼毫"}, squirrel = {"鼠须管"}, cobra = {"元书输入法（桌面）"},
     ["fcitx-rime"] = {"小企鹅输入法"}, ["ibus-rime"] = {"IBus Rime"},
 }
+
+-- 两端当前发布的标识仍由各自的前端上报。
+frontends["wanxiang-ime"] = frontends["wanxiang-ime-windows"]
+frontends["wanxiang.pinyin.ime"] = frontends["wanxiang-ime-android"]
 
 local function mobile_path(path)
     return path:match("^/data/user/%d+/") or path:match("^/data/user_de/%d+/")
@@ -62,9 +67,12 @@ function wanxiang.get_frontend_info()
     local user = (rime_api.get_user_data_dir() or ""):lower()
     local shared = (rime_api.get_shared_data_dir() or ""):lower()
     local entry = frontends[code] or frontends[declared:lower()]
-    local system = jit and jit.os and jit.os:lower()
-    local mobile = (entry and entry[2]) or mobile_path(user) or mobile_path(shared)
-        or system == "android" or system == "ios" or (os.getenv and os.getenv("ANDROID_ROOT") == "/system")
+    local mobile = entry and entry[2]
+    if mobile == nil then
+        local system = jit and jit.os and jit.os:lower()
+        mobile = mobile_path(user) or mobile_path(shared) or system == "android" or system == "ios"
+            or (os.getenv and os.getenv("ANDROID_ROOT") == "/system")
+    end
     local name = entry and entry[1]
     if not name then
         if declared ~= "" and declared:lower() ~= "rime" and declared:lower() ~= "default" then
