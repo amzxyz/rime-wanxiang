@@ -158,6 +158,8 @@ translator:
   english_spacing: smart
   spacing_timeout: 5
   trigger: "\\"  # 双击造词符号，选词上屏后写入英文用户词库
+  # 查词、补全和英文组句都没有候选时，把键入的英文按原样放入候选栏。
+  # 词库外的缩写、名称等也能直接选中上屏。
   raw_fallback: true
   initial_quality: 3
   literal:  # 共键输入时仍能查实际键入的原拼写

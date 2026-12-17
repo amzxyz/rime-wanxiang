@@ -282,7 +282,9 @@ translator:
     max_candidates: 5  #英文候选输出最大候选数(适用于需要选单字组词的用户)
     trigger: "\\"  #英文造词符号\，写一个用时双击
     option: english
-    # allow_ambiguous: true  # 同码时也显示小写混输备选
+    # 「英文开」时，小写编码已有完整中文解法，也能拼出词库支持的混输句时，允许显示混输备选。
+    # 例如全拼 woyongwan 首选「我用完」，开启后可另选「我用WAN」。默认关闭。
+    # allow_ambiguous: true
     # initial_quality: 5.0  # 英文整词基础分，词频继续参与排序
     first_chinese_word_margin: 0.34  # 同码时仅给首个中文多音节词条留出排序余量
   charset: charset  # 原生单字准入，组句前过滤
