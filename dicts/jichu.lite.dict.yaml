@@ -7042,6 +7042,7 @@ sort: by_weight
 变短	bian duan	1278
 编队	bian dui	835
 便对	bian dui	653
+变对	bian dui	289
 变钝	bian dun	490
 变多	bian duo	2867
 匾额	bian e	242
@@ -12927,6 +12928,7 @@ sort: by_weight
 插下	cha xia	814
 插线	cha xian	204
 查线	cha xian	53
+茶筅	cha xian	6
 茶香	cha xiang	1206
 茶乡	cha xiang	702
 插香	cha xiang	39
@@ -21200,6 +21202,7 @@ sort: by_weight
 错判	cuo pan	383
 错配	cuo pei	923
 错票	cuo piao	53
+错拼	cuo pin	45
 搓破	cuo po	55
 错切	cuo qie	73
 措勤	cuo qin	418
@@ -35191,8 +35194,8 @@ sort: by_weight
 费老	fei lao	94
 废了	fei le	6355
 费了	fei le	3639
-飞乐	fei le	2191
-飞了	fei le	496
+飞了	fei le	2191
+飞乐	fei le	496
 斐乐	fei le	396
 肥了	fei le	316
 飞雷	fei lei	662
@@ -136521,6 +136524,7 @@ sort: by_weight
 温良	wen liang	349
 温凉	wen liang	200
 文亮	wen liang	160
+辒辌	wen liang	17
 文林	wen lin	44
 文灵	wen ling	94
 闻令	wen ling	62
@@ -141201,6 +141205,7 @@ sort: by_weight
 下钻	xia zuan	245
 下嘴	xia zui	336
 下作	xia zuo	1024
+瞎做	xia zuo	310
 下左	xia zuo	103
 下座	xia zuo	82
 显矮	xian ai	512
@@ -235337,8 +235342,8 @@ sort: by_weight
 彻地钟	che di zhong	256
 扯电线	che dian xian	52
 撤掉吧	che diao ba	297
-扯掉了	che diao le	720
-撤掉了	che diao le	574
+撤掉了	che diao le	720
+扯掉了	che diao le	574
 车顶板	che ding ban	194
 车顶被	che ding bei	450
 车顶部	che ding bu	540
@@ -301218,7 +301223,8 @@ sort: by_weight
 恶毒地	e du de	80
 额度低	e du di	66
 额度高	e du gao	151
-恶毒了	e du le	639
+额度了	e du le	639
+恶毒了	e du le	206
 恶毒女	e du nv	729
 饿肚皮	e du pi	13
 阿堵物	e du wu	405
@@ -301937,6 +301943,7 @@ sort: by_weight
 二本率	er ben lv	374
 二本书	er ben shu	778
 二本线	er ben xian	878
+二本针	er ben zhen	36
 二泵房	er beng fang	76
 耳闭病	er bi bing	45
 尔必达	er bi da	508
@@ -342643,6 +342650,7 @@ sort: by_weight
 管理性	guan li xing	153
 管理学	guan li xue	5115
 管理严	guan li yan	986
+管理页	guan li ye	93
 管理业	guan li ye	22
 管理易	guan li yi	410
 管理用	guan li yong	882
@@ -418814,6 +418822,7 @@ sort: by_weight
 进士坊	jin shi fang	410
 金师傅	jin shi fu	734
 进士糕	jin shi gao	52
+仅适合	jin shi he	69
 进食后	jin shi hou	806
 近视后	jin shi hou	407
 金狮湖	jin shi hu	567
@@ -421914,6 +421923,7 @@ sort: by_weight
 敬事房	jing shi fang	79
 净石宫	jing shi gong	50
 警示函	jing shi han	706
+竟是和	jing shi he	179
 京使回	jing shi hui	45
 净时间	jing shi jian	405
 镜世界	jing shi jie	531
@@ -475916,6 +475926,7 @@ sort: by_weight
 没封号	mei feng hao	274
 没封好	mei feng hao	92
 美缝剂	mei feng ji	173
+美缝胶	mei feng jiao	52
 没风景	mei feng jing	814
 美风景	mei feng jing	315
 没封口	mei feng kou	454
@@ -556909,8 +556920,8 @@ sort: by_weight
 软肋了	ruan lei le	436
 朊粒病	ruan li bing	52
 软沥青	ruan li qing	117
-软连接	ruan lian jie	72
-软链接	ruan lian jie	65
+软链接	ruan lian jie	72
+软连接	ruan lian jie	65
 软联通	ruan lian tong	4
 软磷脂	ruan lin zhi	279
 软流层	ruan liu ceng	31
@@ -690738,6 +690749,7 @@ sort: by_weight
 相通吧	xiang tong ba	236
 相同步	xiang tong bu	464
 相同的	xiang tong de	1944
+相通的	xiang tong de	436
 相同点	xiang tong dian	1470
 想通过	xiang tong guo	7225
 想通后	xiang tong hou	436
@@ -724484,6 +724496,7 @@ sort: by_weight
 一本线	yi ben xian	1174
 依本韵	yi ben yun	45
 一本账	yi ben zhang	540
+一本针	yi ben zhen	36
 已崩溃	yi beng kui	500
 一比啊	yi bi a	441
 一笔吧	yi bi ba	418
@@ -958164,6 +958177,7 @@ sort: by_weight
 还差多远	hai cha duo yuan	46
 还差几分	hai cha ji fen	387
 还差几枝	hai cha ji zhi	41
+还差些啥	hai cha xie sha	66
 还差一点	hai cha yi dian	367
 还差一级	hai cha yi ji	144
 海产干货	hai chan gan huo	333
@@ -999771,6 +999785,7 @@ sort: by_weight
 驾驶安全	jia shi an quan	1071
 家世背景	jia shi bei jing	734
 架势不大	jia shi bu da	99
+加是不加	jia shi bu jia	13
 嘉实财富	jia shi cai fu	378
 驾驶舱内	jia shi cang nei	788
 驾驶操作	jia shi cao zuo	634
@@ -1199679,6 +1199694,8 @@ sort: by_weight
 似乎很难	si hu hen nan	778
 似乎很少	si hu hen shao	716
 似乎见过	si hu jian guo	338
+似乎紧张	si hu jin zhang	79
+私户进账	si hu jin zhang	41
 似乎觉得	si hu jue de	273
 死狐狸精	si hu li jing	130
 似乎没有	si hu mei you	3316
@@ -1409809,6 +1409826,7 @@ sort: by_weight
 吃的这么光	chi de zhe me guang	10
 吃点热乎的	chi dian re hu de	10
 吃掉鱼干女	chi diao yu gan nv	10
+吃都不想吃	chi dou bu xiang chi	10
 吃都吃不完	chi dou chi bu wan	10
 尺度的把握	chi du de ba wo	10
 吃饭的地儿	chi fan de di er	10
@@ -1415020,6 +1415038,7 @@ sort: by_weight
 电动吸合门	dian dong xi he men	10
 电动学电位	dian dong xue dian wei	10
 电动移位机	dian dong yi wei ji	10
+点都不想点	dian dou bu xiang dian	10
 点对点连接	dian dui dian lian jie	10
 电多极辐射	dian duo ji fu she	10
 电耳镜检查	dian er jing jian cha	10
@@ -1415752,6 +1415771,7 @@ sort: by_weight
 动动嘴皮子	dong dong zui pi zi	10
 动都不敢动	dong dou bu gan dong	10
 动都不能动	dong dou bu neng dong	10
+动都不想动	dong dou bu xiang dong	10
 动都动不了	dong dou dong bu liao	10
 东恩纳宽量	dong en na kuan liang	10
 董二袁刘传	dong er yuan liu zhuan	10
@@ -1416233,6 +1416253,7 @@ sort: by_weight
 杜德森常数	du de sen chang shu	10
 独钓寒江雪	du diao han jiang xue	10
 独栋小别墅	du dong xiao bie shu	10
+读都不想读	du dou bu xiang du	10
 度都没问题	du dou mei wen ti	10
 嘟嘟的讯号	du du de xun hao	10
 都铎式建筑	du duo shi jian zhu	10
@@ -1421317,6 +1421338,7 @@ sort: by_weight
 钙的氧化物	gai de yang hua wu	12
 钙等矿物质	gai deng kuang wu zhi	10
 盖蒂图片社	gai di tu pian she	10
+改都不想改	gai dou bu xiang gai	10
 钙尔奇片剂	gai er qi pian ji	10
 该发生的事	gai fa sheng de shi	10
 改革的办法	gai ge de ban fa	10
@@ -1424618,6 +1424640,7 @@ sort: by_weight
 观点的碰撞	guan dian de peng zhuang	10
 观点和态度	guan dian he tai du	10
 观点和想法	guan dian he xiang fa	10
+管都不想管	guan dou bu xiang guan	10
 官方还宣布	guan fang hai xuan bu	10
 管风琴教堂	guan feng qin jiao tang	10
 观复博物馆	guan fu bo wu guan	10
@@ -1426981,6 +1427004,7 @@ sort: by_weight
 核动力潜舰	he dong li qian jian	10
 河东区法院	he dong qu fa yuan	10
 何东图书馆	he dong tu shu guan	10
+喝都不想喝	he dou bu xiang he	10
 和对方沟通	he dui fang gou tong	10
 荷顿奇遇记	he dun qi yu ji	10
 和鄂尔勒克	he e er le ke	10
@@ -1429255,6 +1429279,7 @@ sort: by_weight
 换地权益书	huan di quan yi shu	10
 环东二大道	huan dong er da dao	10
 环东一大道	huan dong yi da dao	10
+换都不想换	huan dou bu xiang huan	10
 环法单车赛	huan fa dan che sai	10
 环法兰德斯	huan fa lan de si	10
 幻法双子星	huan fa shuang zi xing	10
@@ -1429848,6 +1429873,7 @@ sort: by_weight
 会德丰大厦	hui de feng da sha	10
 惠蒂尔学院	hui di er xue yuan	10
 汇点反映法	hui dian fan ying fa	10
+回都不想回	hui dou bu xiang hui	10
 回鄂尔多斯	hui e er duo si	10
 回额尔古纳	hui e er gu na	10
 回二连浩特	hui er lian hao te	10
@@ -1434233,6 +1434259,7 @@ sort: by_weight
 介电损耗角	jie dian sun hao jiao	10
 结点余空间	jie dian yu kong jian	10
 借东西要还	jie dong xi yao huan	10
+接都不想接	jie dou bu xiang jie	10
 解毒的功效	jie du de gong xiao	10
 戒毒管理局	jie du guan li ju	10
 截断平均数	jie duan ping jun shu	10
@@ -1438446,7 +1438473,6 @@ sort: by_weight
 可数加性族	ke shu jia xing zu	10
 可数无限集	ke shu wu xian ji	10
 可数性公理	ke shu xing gong li	10
-瞌睡虫羽罗	ke shui chong yu luo	10
 恪顺皇贵妃	ke shun huang gui fei	10
 可撕开鞘组	ke si kai qiao zu	10
 可送货上门	ke song huo shang men	10
@@ -1440224,6 +1440250,7 @@ sort: by_weight
 利东街商场	li dong jie shang chang	10
 锂动力电池	li dong li dian chi	10
 理都不理我	li dou bu li wo	10
+理都不想理	li dou bu xiang li	10
 粒度测定法	li du ce ding fa	10
 丽都大戏院	li du da xi yuan	10
 力度和节奏	li du he jie zou	10
@@ -1441454,6 +1441481,7 @@ sort: by_weight
 聊倒是聊过	liao dao shi liao guo	10
 聊得来的伴	liao de lai de ban	10
 辽东公孙氏	liao dong gong sun shi	10
+聊都不想聊	liao dou bu xiang liao	10
 辽国萧太后	liao guo xiao tai hou	10
 辽河北道站	liao he bei dao zhan	10
 廖化作先锋	liao hua zuo xian feng	10
@@ -1443339,6 +1443367,7 @@ sort: by_weight
 麦迪霉素片	mai di mei su pian	10
 买点和卖点	mai dian he mai dian	10
 买电子产品	mai dian zi chan pin	10
+买都不想买	mai dou bu xiang mai	10
 买都买不到	mai dou mai bu dao	10
 脉度第十七	mai du di shi qi	10
 迈尔德实验	mai er de shi yan	10
@@ -1448603,6 +1448632,7 @@ sort: by_weight
 碰丁先生传	peng ding xian sheng zhuan	10
 碰都不敢碰	peng dou bu gan peng	10
 碰都不能碰	peng dou bu neng peng	10
+碰都不想碰	peng dou bu xiang peng	10
 鹏飞九万里	peng fei jiu wan li	10
 澎湖北甲宫	peng hu bei jia gong	10
 棚户区改造	peng hu qu gai zao	10
@@ -1452412,6 +1452442,7 @@ sort: by_weight
 驱动的问题	qu dong de wen ti	10
 去动物园了	qu dong wu yuan le	10
 去动物园玩	qu dong wu yuan wan	10
+去都不想去	qu dou bu xiang qu	10
 祛痘的产品	qu dou de chan pin	10
 祛痘的方法	qu dou de fang fa	10
 祛痘祛痘印	qu dou qu dou yin	10
@@ -1464241,6 +1464272,7 @@ sort: by_weight
 体电荷密度	ti dian he mi du	12
 体电流密度	ti dian liu mi du	10
 提点刑狱司	ti dian xing yu si	10
+提都不想提	ti dou bu xiang ti	10
 题都看不懂	ti dou kan bu dong	10
 提都没提过	ti dou mei ti guo	10
 题都城南庄	ti du cheng nan zhuang	10
@@ -1465292,6 +1465324,7 @@ sort: by_weight
 烃的衍生物	ting de yan sheng wu	10
 廷蒂纳岩石	ting di na yan shi	10
 听调不听宣	ting diao bu ting xuan	10
+听都不想听	ting dou bu xiang ting	10
 听都没听过	ting dou mei ting guo	10
 停都停不住	ting dou ting bu zhu	10
 庭渡久侘歌	ting du jiu cha ge	10
@@ -1466652,6 +1466685,7 @@ sort: by_weight
 万德庄大街	wan de zhuang da jie	10
 玩点不一样	wan dian bu yi yang	10
 玩懂手机网	wan dong shou ji wang	10
+玩都不想玩	wan dou bu xiang wan	10
 丸都山故城	wan dou shan gu cheng	10
 腕度烧伤双	wan du shao shang shuang	10
 万多洛斯基	wan duo luo si ji	10
@@ -1468213,6 +1468247,7 @@ sort: by_weight
 稳定性试验	wen ding xing shi yan	10
 稳定元素岛	wen ding yuan su dao	10
 问东鸿浩运	wen dong hong hao yun	10
+问都不想问	wen dou bu xiang wen	10
 温都尔格根	wen dou er ge gen	10
 温度的变化	wen du de bian hua	10
 温度的测量	wen du de ce liang	10
@@ -1472205,6 +1472240,7 @@ sort: by_weight
 向东是大海	xiang dong shi da hai	10
 想都别想了	xiang dou bie xiang le	10
 想都不敢想	xiang dou bu gan xiang	10
+想都不想想	xiang dou bu xiang xiang	10
 想都不要想	xiang dou bu yao xiang	10
 想都不用想	xiang dou bu yong xiang	10
 想都没想到	xiang dou mei xiang dao	10
@@ -1472877,7 +1472913,6 @@ sort: by_weight
 小饼如嚼月	xiao bing ru jue yue	10
 小波包分解	xiao bo bao fen jie	10
 萧伯纳字母	xiao bo na zi mu	10
-小菜鸟泽泽	xiao cai niao ze ze	10
 小仓山房集	xiao cang shan fang ji	10
 小查与寇弟	xiao cha yu kou di	10
 小柴胡冲剂	xiao chai hu chong ji	10
@@ -1472897,7 +1472932,6 @@ sort: by_weight
 孝成赵皇后	xiao cheng zhao huang hou	10
 小城镇发展	xiao cheng zhen fa zhan	10
 小城镇建设	xiao cheng zhen jian she	10
-小虫爱基基	xiao chong ai ji ji	10
 小丑的对白	xiao chou de dui bai	10
 小丑与天鹅	xiao chou yu tian e	10
 小出保太郎	xiao chu bao tai lang	10
@@ -1472924,8 +1472958,6 @@ sort: by_weight
 孝定景皇后	xiao ding jing huang hou	10
 孝定李太后	xiao ding li tai hou	10
 小动脉硬化	xiao dong mai ying hua	10
-小豆丁叮叮	xiao dou ding ding ding	10
-小豆升值吧	xiao dou sheng zhi ba	10
 效度的错觉	xiao du de cuo jue	10
 消毒碘棉签	xiao du dian mian qian	10
 消毒和灭菌	xiao du he mie jun	10
@@ -1473744,6 +1473776,7 @@ sort: by_weight
 邪典电视剧	xie dian dian shi ju	10
 鞋店事务所	xie dian shi wu suo	10
 躞蹀御沟上	xie die yu gou shang	10
+写都不想写	xie dou bu xiang xie	10
 斜对称矩阵	xie dui chen ju zhen	10
 斜对称张量	xie dui chen zhang liang	10
 斜多项式环	xie duo xiang shi huan	10
@@ -1475761,6 +1475794,7 @@ sort: by_weight
 薛定谔之裙	xue ding e zhi qun	10
 薛定猫的谔	xue ding mao de e	10
 薛丁山征西	xue ding shan zheng xi	10
+学都不想学	xue dou bu xiang xue	10
 学而时习之	xue er shi xi zhi	10
 学而思培优	xue er si pei you	10
 学而优则仕	xue er you ze shi	10
@@ -1480776,6 +1480810,7 @@ sort: by_weight
 永定门西街	yong ding men xi jie	10
 永定门之战	yong ding men zhi zhan	10
 甬东天后宫	yong dong tian hou gong	10
+用都不想用	yong dou bu xiang yong	10
 拥堵的城市	yong du de cheng shi	10
 拥堵的道路	yong du de dao lu	10
 拥堵的交通	yong du de jiao tong	10
@@ -1490848,6 +1490883,7 @@ sort: by_weight
 做得太过分	zuo de tai guo fen	10
 做得特别好	zuo de te bie hao	10
 做得怎么样	zuo de zen me yang	10
+做都不想做	zuo dou bu xiang zuo	10
 做对的事情	zuo dui de shi qing	10
 做顿好吃的	zuo dun hao chi de	10
 做多或做空	zuo duo huo zuo kong	10
@@ -1541195,7 +1541231,6 @@ sort: by_weight
 蹦蹦跳跳的游戏	beng beng tiao tiao de you xi	10
 崩溃边缘的女人	beng kui bian yuan de nv ren	10
 崩塌滑坡泥石流	beng ta hua po ni shi liu	10
-泵为注水密封的	beng wei zhu shui mi feng de	10
 彼岸花盛开之夜	bi an hua sheng kai zhi ye	10
 彼岸花绽放之夜	bi an hua zhan fang zhi ye	10
 毕奥萨伐尔定律	bi ao sa fa er ding lv	10
