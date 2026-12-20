@@ -76,7 +76,7 @@ engine:
     - punct_segmentor
     - fallback_segmentor
   translators:
-    - english_translator
+    - english_translator@wanxiang_english
     - punct_translator
   filters:
     - rewriter@english_chinese
@@ -142,7 +142,7 @@ speller:
   delimiter: " '"
 
 
-translator:
+wanxiang_english:
   dictionary: $wanxiang_english
   prism: ${input_types}
   user_dict: en

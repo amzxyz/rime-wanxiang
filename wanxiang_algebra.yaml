@@ -337,6 +337,7 @@
     - xform/^(.)(ài|ián|üě|uě|uí|uǎn|uàng|ǘ)$/$1B/
     - xform/^(.)(í|iǎng|ǎn)$/$1N/
     - xform/^(.)(ú|iāng|iang|ěng|ǔn)$/$1M/
+    - derive/^.+$/\L$0/  # 保留原大写编码，普通键入与混合词共用小写键位
 
 小鹤双拼:
   __append:
@@ -1430,39 +1431,129 @@ mixed:
       - derive/^.+$/\L$0/
       - erase/.*[\-+'_#@\.·0-9].*$/
 
-  # 专用规则待补充，当前使用全拼。
+  # 只标记带调音节和轻声助词，保留夹在中间的英文。@ 在拼接前消耗。
   乱序17:
     __append:
-      - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜü/aaaaooooeeeeiiiiuuuuvvvvv/
-      - xform/'//
-      - derive/^([nl])ue$/$1ve/
-      - derive/'([nl])ue$/'$1ve/
-      - derive/^([jqxy])u/$1v/
-      - derive/'([jqxy])u/'$1v/
-      - derive/^.+$/\L$0/
-      - erase/.*[\-+'_#@\.·0-9].*$/
-  # 专用规则待补充，当前使用全拼。
+      - &mixed_mark xform/(^|')([a-z]*[^\x00-\x7f]+[a-z]*|ba|ma|le|la|de|me|ya|ta)(?='|$)/$1@$2/
+      - &mixed_unaccent xlit/āáǎàēéěèīíǐìōóǒòūúǔùüǖǘǚǜńňǹḿ/aaaaeeeeiiiioooouuuuvvvvvnnnm/
+      - xform/@n(g?)(?='|$)/@en$1/
+      - xform/@m(?='|$)/@me/
+      - xform/(^|')([a-zA-Z]+)(?=['\x2f]|$)/$1\U$2/
+      - xlit/QWERTYUIOPASDFGHJKLZXCVBNM/QQEETYYIOOAADDGHJKKZXCCBBM/shared_key/
+      - xform/@ch/@C/
+      - xform/@sh/@S/
+      - xform/@zh/@Z/
+      - xform/@c/@F/
+      - xform/@k/@J/
+      - xform/@p/@H/
+      - xform/@r/@N/
+      - xform/@s/@M/
+      - xform/@z/@W/
+      - xform/@([aoe])/@Q$1/
+      - xform/@([A-Za-z])(uang|ian)(?='|$)/@$1Q/
+      - xform/@([A-Za-z])(iang|ui)(?='|$)/@$1C/
+      - xform/@([A-Za-z])(ang|iao)(?='|$)/@$1Z/
+      - xform/@([A-Za-z])(iong|ao)(?='|$)/@$1B/
+      - xform/@([A-Za-z])(eng|ing)(?='|$)/@$1Y/
+      - xform/@([A-Za-z])(ong|er)(?='|$)/@$1T/
+      - xform/@([A-Za-z])(ie|uo)(?='|$)/@$1M/
+      - xform/@([A-Za-z])(uai|uan|o|v)(?='|$)/@$1X/
+      - xform/@([A-Za-z])(ai|[uv]e)(?='|$)/@$1L/
+      - xform/@([A-Za-z])an(?='|$)/@$1N/
+      - xform/@([A-Za-z])(ei|un)(?='|$)/@$1G/
+      - xform/@([A-Za-z])(en|in)(?='|$)/@$1S/
+      - xform/@([A-Za-z])(ua|ia|a)(?='|$)/@$1H/
+      - xform/@([A-Za-z])(iu|ou)(?='|$)/@$1F/
+      - xform/@([A-Za-z])e(?='|$)/@$1W/
+      - xform/@([A-Za-z])i(?='|$)/@$1J/
+      - xform/@([A-Za-z])u(?='|$)/@$1D/
+      - &mixed_join xform/@([A-Za-z]{2})(?='|$)/\L$1/
+      - &mixed_unquote xform/'//
+      - &mixed_lower derive/^.+$/\L$0/
+      - &mixed_clean erase/.*[\-+'_#@\.·0-9].*$/
   蓝天双拼:
     __append:
-      - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜü/aaaaooooeeeeiiiiuuuuvvvvv/
-      - xform/'//
-      - derive/^([nl])ue$/$1ve/
-      - derive/'([nl])ue$/'$1ve/
-      - derive/^([jqxy])u/$1v/
-      - derive/'([jqxy])u/'$1v/
-      - derive/^.+$/\L$0/
-      - erase/.*[\-+'_#@\.·0-9].*$/
-  # 专用规则待补充，当前使用全拼。
+      - *mixed_mark
+      - *mixed_unaccent
+      - xform/@n(g?)(?='|$)/@en$1/
+      - xform/@m(?='|$)/@me/
+      - derive/@([jqxy])u(?='|$)/@$1v/
+      - xform/@([aoe])(?='|$)/@$1$1/
+      - xform/@([ae])ng(?='|$)/@$1G/
+      - xform/@sh/@U/
+      - xform/@ch/@I/
+      - xform/@zh/@V/
+      - xform/@([A-Za-z])i?ong(?='|$)/@$1S/
+      - xform/@([A-Za-z])[iu]ang(?='|$)/@$1L/
+      - xform/@([A-Za-z])iao(?='|$)/@$1N/
+      - xform/@([A-Za-z])uan(?='|$)/@$1H/
+      - xform/@([A-Za-z])ian(?='|$)/@$1M/
+      - xform/@([A-Za-z])(ing|uai)(?='|$)/@$1F/
+      - xform/@([A-Za-z])eng(?='|$)/@$1Z/
+      - xform/@([A-Za-z])ang(?='|$)/@$1G/
+      - xform/@([A-Za-z])ua(?='|$)/@$1Q/
+      - xform/@([A-Za-z])iu(?='|$)/@$1T/
+      - xform/@([A-Za-z])[uv]e(?='|$)/@$1Y/
+      - xform/@([A-Za-z])uo(?='|$)/@$1O/
+      - xform/@([A-Za-z])ie(?='|$)/@$1P/
+      - xform/@([A-Za-z])ia(?='|$)/@$1K/
+      - xform/@([A-Za-z])in(?='|$)/@$1X/
+      - xform/@([A-Za-z])ui(?='|$)/@$1V/
+      - xform/@([A-Za-z])un(?='|$)/@$1B/
+      - xform/@([A-Za-z])ei(?='|$)/@$1W/
+      - xform/@([A-Za-z])ou(?='|$)/@$1R/
+      - xform/@([A-Za-z])ao(?='|$)/@$1C/
+      - xform/@([A-Za-z])ai(?='|$)/@$1D/
+      - xform/@([A-Za-z])an(?='|$)/@$1J/
+      - xform/@([A-Za-z])en(?='|$)/@$1K/
+      - *mixed_join
+      - *mixed_unquote
+      - *mixed_lower
+      - *mixed_clean
   万象双拼:
     __append:
-      - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜü/aaaaooooeeeeiiiiuuuuvvvvv/
-      - xform/'//
-      - derive/^([nl])ue$/$1ve/
-      - derive/'([nl])ue$/'$1ve/
-      - derive/^([jqxy])u/$1v/
-      - derive/'([jqxy])u/'$1v/
-      - derive/^.+$/\L$0/
-      - erase/.*[\-+'_#@\.·0-9].*$/
+      - *mixed_mark
+      - xform/@sh/@U/
+      - xform/@ch/@I/
+      - xform/@zh/@V/
+      - xform/@(ā|á|ǎ|à)/@a$1/
+      - xform/@(ō|ó|ǒ|ò)/@o$1/
+      - xform/@(ē|é|ě|è)/@e$1/
+      - xform/@([jqxy])u/@$1ü/
+      - xform/@([jqxy])ū/@$1ǖ/
+      - xform/@([jqxy])ú/@$1ǘ/
+      - xform/@([jqxy])ǔ/@$1ǚ/
+      - xform/@([jqxy])ù/@$1ǜ/
+      - xform/@([a-zA-Z])(iǎn|uan|m̀|ái|èr|üē|o|ǔ)(?='|$)/@$1A/
+      - xform/@([a-zA-Z])(uán|ià|ēn|à)(?='|$)/@$1B/
+      - xform/@([a-zA-Z])(ing|òng|ēng|ua|uǒ|ěi|īn|ḿ)(?='|$)/@$1C/
+      - xform/@([a-zA-Z])(uàn|iù|āi|ǘn|a|ā)(?='|$)/@$1D/
+      - xform/@([a-zA-Z])(iǎng|ie|ui|ài|ēi|ǔn|ü|ū)(?='|$)/@$1E/
+      - xform/@([a-zA-Z])(iang|ióng|uo|uó|üě|ěr|ǎi|í)(?='|$)/@$1F/
+      - xform/@([a-zA-Z])(iàn|uai|ěng|ǎng|ùn)(?='|$)/@$1G/
+      - xform/@([a-zA-Z])(iàng|āo|ǐn|ú|ě)(?='|$)/@$1H/
+      - xform/@([a-zA-Z])(iáng|iōng|uāng|ìng|iā|án|ūn|u)(?='|$)/@$1I/
+      - xform/@([a-zA-Z])(óng|iū|ù|ǚ)(?='|$)/@$1J/
+      - xform/@([a-zA-Z])(iǒng|uǎi|íng|āng|er|ér|òu|ǖn)(?='|$)/@$1K/
+      - xform/@([a-zA-Z])(iào|uí|óu|ǎn|i)(?='|$)/@$1L/
+      - xform/@([a-zA-Z])(iòng|eng|èng|ǐng|uì|ǚn|ǖ)(?='|$)/@$1M/
+      - xform/@([a-zA-Z])(uang|uǎng|ai|ou|un|ěn|ò|ī)(?='|$)/@$1N/
+      - xform/@([a-zA-Z])(ian|áng|ao|uī|ün|ōu|ó|ǜ)(?='|$)/@$1O/
+      - xform/@([a-zA-Z])(uàng|uān|ǒng|en|iú|én|üé|ān)(?='|$)/@$1P/
+      - xform/@([a-zA-Z])(an|uá|ào|ìn|ún|üè|ǒu|ǒ)(?='|$)/@$1Q/
+      - xform/@([a-zA-Z])(uáng|iǎo|iǔ|e|è|ō)(?='|$)/@$1R/
+      - xform/@([a-zA-Z])(iong|ang|iao|īng|ei|èn|ǎo|ǘ)(?='|$)/@$1S/
+      - xform/@([a-zA-Z])(uà|áo|ì)(?='|$)/@$1T/
+      - xform/@([a-zA-Z])(iāng|iāo|uái|ōng|ia|uā|ǎ)(?='|$)/@$1U/
+      - xform/@([a-zA-Z])(uāi|iá|iě|uò|èi|á)(?='|$)/@$1V/
+      - xform/@([a-zA-Z])(iē|uǎ|éi|ē|ǐ)(?='|$)/@$1W/
+      - xform/@([a-zA-Z])(ián|iè|uǐ|àn|é)(?='|$)/@$1X/
+      - xform/@([a-zA-Z])(iáo|uǎn|àng|ié|iǎ|ín)(?='|$)/@$1Y/
+      - xform/@([a-zA-Z])(iān|ong|uài|éng|iu|uō|ǜn)(?='|$)/@$1Z/
+      - *mixed_join
+      - *mixed_unquote
+      - *mixed_lower
+      - *mixed_clean
 
 # 在带调拼音转换为全拼、双拼编码前执行；按组记录派生路径，不额外降权。
 # an/ang 同时覆盖 ian/iang、uan/uang，en/eng 同时覆盖相应复合韵母。

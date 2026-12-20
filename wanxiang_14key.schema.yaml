@@ -208,7 +208,6 @@ engine:
     - lua_translator@*wanxiang.input_statistics  #一个输入统计的脚本，以日、周、月、年等维度的统计
     - lua_translator@*wanxiang.random_tools  #  UUID/UUID7/ULID/随机密码
     - lua_translator@*wanxiang.super_symbols  #超级符号库：/sym.arrow.r.double→⇒  /sym?arrow 或 /sym/arrow 模糊搜索  /emoji.xxx 同理
-    #- table_translator@wanxiang_mixedcode  #混合编码词汇表导入
     - reverse_lookup_translator@wanxiang_reverse  #挂接部件组字和笔画反查
   filters:
     #- lua_filter@*wanxiang.super_lookup  #字词输入中反查辅助筛选
@@ -254,27 +253,9 @@ auxiliary_suffix_segmentor:
 # 主翻译器，拼音
 translator:
   dictionary: $wanxiang
-  mixed_english:  # 原生英文整词，跟随「英文开」
-    dictionary: $wanxiang_english
-    prism: $mixed_key14
-    user_dict: en
-    user_dict_mode: ${english_user_dict_mode}
-    enable_completion: true
-    enable_sentence: false
-    comment_format:
-      - xform/^.*$//
-    #英文自动加空格，除关闭外共有3种模式可供选择
-    #off: 关闭; before: 总是前加; after: 总是后加;
-    #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
-    #支持设置延时销毁加空格状态，单位秒,0不超时，大于0为超时时间，极大的保证了连续输入的体验。
-    english_spacing: smart
-    spacing_timeout: 5
-    max_candidates: 5  #英文候选输出最大候选数(适用于需要选单字组词的用户)
-    trigger: "\\"  #英文造词符号\，写一个用时双击
-    option: english
-    compose_mixed: true
-    # initial_quality: 5.0  # 英文整词基础分，词频继续参与排序
-    first_chinese_word_margin: 0.34  # 同码时仅给首个中文多音节词条留出排序余量
+  word_sources:  # 独立词源，共用主翻译器组句
+    - wanxiang_english
+    - wanxiang_mixedcode
   charset: charset  # 原生单字准入，组句前过滤
   aux: ${aux_types}
   fuzzy: ${fuzzy_types}
@@ -314,17 +295,37 @@ abbrev_phrase:
   insert_position: 6  #前置简码到候选6
   max_candidates: 1  #前置1个简码
 
-wanxiang_mixedcode:
-  dictionary: $wanxiang_mixedcode
-  charset: charset
-  prism: ${input_types}
-  db_class: stabledb
+# 英文整词和补全跟随「英文开」，只学习英文词。
+wanxiang_english:
+  dictionary: $wanxiang_english
+  prism: $mixed_key14
+  user_dict: en
+  user_dict_mode: ${english_user_dict_mode}
   enable_completion: true
   enable_sentence: false
+  comment_format:
+    - xform/^.*$//
+  #英文自动加空格，除关闭外共有3种模式可供选择
+  #off: 关闭; before: 总是前加; after: 总是后加;
+  #smart: 智能模式连续输入英文时第二个单词前开始加空格，非输入状态的回车与空格都能打断加空格状态
+  #支持设置延时销毁加空格状态，单位秒,0不超时，大于0为超时时间，极大的保证了连续输入的体验。
+  english_spacing: smart
+  spacing_timeout: 5
+  max_candidates: 5  #英文候选输出最大候选数(适用于需要选单字组词的用户)
+  trigger: "\\"  #英文造词符号\，写一个用时双击
+  option: english
+  compose_mixed: true
+  # initial_quality: 5.0  # 英文整词基础分，词频继续参与排序
+  first_chinese_word_margin: 0.34  # 同码时仅给首个中文多音节词条留出排序余量
+
+# 固定混合词按当前输入方式整码匹配，可作为一个词参与组句。
+wanxiang_mixedcode:
+  dictionary: $wanxiang_mixedcode
+  prism: ${input_types}
+  charset: charset
+  user_dict_mode: off
   initial_quality: 2
-  comment_type: original  # original 显示完整原码，remaining 仅显示补全的剩余编码
-  comment_format:  #这里很重要如果残留带声调字母，剩余编码提示计算出错引发程序崩溃
-    - xform/.*//
+
 # 部件拆字反查
 
 wanxiang_reverse:
