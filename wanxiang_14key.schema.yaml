@@ -809,6 +809,9 @@ build:
 
 
 speller:
+  # 同一拼音的多个声调共用筛选项时，显示不带调的拼音。
+  code_choice_format:
+    - xlit/āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹḿ/aaaaeeeeiiiioooouuuuüüüünnnm/
   # table_translator翻译器，支持自动上屏。例如 “zmhu”可以自动上屏“怎么回事”
   #  auto_select: true
   #  auto_select_pattern: ^[a-z]+/|^[a-df-zA-DF-Z]\w{3}|^e\w{4}
