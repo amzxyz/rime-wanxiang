@@ -222,6 +222,9 @@ wanxiang_lookup:  #设置归属于super_lookup.lua
 
 # 拼写设定
 speller:
+  # 九键筛选栏显示无声调拼音。
+  code_choice_format:
+    - xlit/āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜńňǹḿ/aaaaeeeeiiiioooouuuuüüüünnnm/
   # table_translator翻译器，支持自动上屏。例如 “zmhu”可以自动上屏“怎么回事”
   #  auto_select: true
   #  auto_select_pattern: ^[a-z]+/|^[a-df-zA-DF-Z]\w{3}|^e\w{4}
