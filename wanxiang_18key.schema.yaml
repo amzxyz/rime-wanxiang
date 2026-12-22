@@ -808,6 +808,9 @@ build:
 
 
 speller:
+  # 单字母共键在筛选栏显示为小写。
+  code_choice_format:
+    - 'xform/^([A-Z])$/\L$1/'
   # table_translator翻译器，支持自动上屏。例如 “zmhu”可以自动上屏“怎么回事”
   #  auto_select: true
   #  auto_select_pattern: ^[a-z]+/|^[a-df-zA-DF-Z]\w{3}|^e\w{4}
