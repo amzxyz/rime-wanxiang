@@ -620,9 +620,9 @@ local function format_summary(title, subtitle, data, env)
     return header .. string.format(
         "───────────────" .. zwsp .. "\n" ..
         "📊 综合数据" .. zwsp .. "\n" ..
-        "  均速:%-5s 上屏:%d" .. zwsp .. "\n" ..
-        "  峰速:%-5s 字数:%d" .. zwsp .. "\n" ..
-        "  首选率:%-6s 次选率:%s" .. zwsp .. "\n" ..
+        "  均速:%-6s 上屏:%d" .. zwsp .. "\n" ..
+        "  峰速:%-6s 字数:%d" .. zwsp .. "\n" ..
+        "  首选:%-6s 次选:%s" .. zwsp .. "\n" ..
         "🏆 段位：%s" .. zwsp .. "\n" ..
         "───────────────" .. zwsp .. "\n" ..
         "⚡ 核心效率" .. zwsp .. "\n" ..
