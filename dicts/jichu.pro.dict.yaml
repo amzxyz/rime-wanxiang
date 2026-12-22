@@ -7996,8 +7996,8 @@ sort: by_weight
 别栏	bié;ko lán;md	12
 别浪	bié;ko làng;ud	126
 别老	bié;ko lǎo;tv	1152
-憋了	biē;dx le;vs	1278
-别了	bié;ko le;vs	615
+别了	bié;ko le;vs	1278
+憋了	biē;dx le;vs	615
 瘪了	biě;zv le;vs	348
 别理	bié;ko lǐ;wl	1470
 别离	bié;ko lí;wd	263
@@ -9407,9 +9407,9 @@ sort: by_weight
 不逞	bù;hd chěng;kz	71
 不吃	bù;hd chī;kp	11618
 不迟	bù;hd chí;sz	1004
-不齿	bù;hd chǐ;ss	901
-不啻	bú;hd chì;wk	477
-不耻	bù;hd chǐ;hs	461
+不耻	bù;hd chǐ;hs	901
+不齿	bù;hd chǐ;ss	477
+不啻	bú;hd chì;wk	461
 不持	bù;hd chí;ft	368
 补充	bǔ;ds chōng;wv	158046
 不充	bù;hd chōng;wv	439
@@ -79106,7 +79106,7 @@ sort: by_weight
 林间	lín;mm jiān;ml	776
 临建	lín;sp jiàn;vd	737
 临检	lín;sp jiǎn;mr	698
-临键	lín;sp jiàn;jv	201
+邻键	lín;re jiàn;jv	201
 临槛	lín;sp jiàn;ms	12
 临江	lín;sp jiāng;uh	386
 淋酱	lín;um jiàng;dh	58
@@ -106183,6 +106183,7 @@ sort: by_weight
 却未	què;tv wèi;hm	464
 确为	què;bg wéi;dd	371
 缺纬	quē;pv wěi;ih	103
+缺我	quē;pv wǒ;pd	100
 确无	què;bg wú;hv	857
 却无	què;tv wú;hv	771
 缺席	quē;pv xí;xj	2992
@@ -115798,7 +115799,7 @@ sort: by_weight
 石刀	shí;bk dāo;oo	16
 试刀	shì;ah dāo;oo	12
 湿到	shī;ul dào;ho	9
-是的	shì;lr de;pb	2727
+是的	shì;lr de;pb	82727
 时的	shí;lc de;pb	2181
 使得	shǐ;rh de;rl	1744
 似的	shì;rv de;pb	1395
@@ -287686,7 +287687,6 @@ sort: by_weight
 店楼下	diàn;xk lóu;mj xià;hd	724
 电路吧	diàn;lv lù;zw ba;kv	234
 电路板	diàn;lv lù;zw bǎn;mp	1771
-电路版	diàn;lv lù;zw bǎn;pp	374
 电炉厂	diàn;lv lú;qd chǎng;hp	117
 电炉钢	diàn;lv lú;qd gāng;js	297
 电路门	diàn;lv lù;zw mén;mv	180
@@ -457076,6 +457076,7 @@ sort: by_weight
 莲花城	lián;cz huā;cv chéng;th	239
 莲花池	lián;cz huā;cv chí;uv	78
 莲花岛	lián;cz huā;cv dǎo;pg	536
+炼化到	liàn;qh huà;rp dào;ho	120
 莲花灯	lián;cz huā;cv dēng;qh	598
 莲花店	lián;cz huā;cv diàn;xk	405
 莲花洞	lián;cz huā;cv dòng;us	25
@@ -729333,6 +729334,8 @@ sort: by_weight
 一会去	yí;hq huì;ri qù;ti	94
 一回去	yì;hq huí;sk qù;ti	85
 议会区	yì;ad huì;ri qū;hv	76
+移回去	yí;ep huí;sk qù;ti	70
+一会取	yí;hq huì;ri qǔ;hy	32
 一会热	yí;hq huì;ri rè;fq	47
 一回神	yì;hq huí;sk shén;dl	472
 一回生	yì;hq huí;sk shēng;pq	47
@@ -745809,6 +745812,8 @@ sort: by_weight
 又能够	yòu;yd néng;ip gòu;bp	1020
 有能力	yǒu;hy néng;ip lì;lp	22445
 有能耐	yǒu;hy néng;ip nài;hc	838
+又能为	yòu;yd néng;ip wèi;dd	71
+有能为	yǒu;hy néng;ip wéi;dd	43
 有能用	yǒu;hy néng;ip yòng;ys	652
 又能用	yòu;yd néng;ip yòng;ys	509
 又能咋	yòu;yd néng;ip zǎ;kp	472
@@ -1012947,6 +1012952,8 @@ sort: by_weight
 犟不过他	jiàng;gs bú;hd guò;cz tā;rv	59
 讲不好的	jiǎng;ah bù;hd hǎo;nz de;pb	333
 讲不讲啊	jiǎng;ah bù;hd jiǎng;ah a;ke	45
+降不降价	jiàng;ew bú;hd jiàng;ew jià;rr	35
+讲不讲价	jiǎng;ah bù;hd jiǎng;ah jià;rr	24
 讲不讲理	jiǎng;ah bù;hd jiǎng;ah lǐ;wl	441
 江布拉克	jiāng;uh bù;hj lā;fw kè;fv	414
 缰不离手	jiāng;ih bù;hd lí;wd shǒu;fs	45
@@ -1072927,6 +1072934,8 @@ sort: by_weight
 留个存档	liú;pt gè;rs cún;hz dàng;ms	50
 六个大字	liù;wb gè;rs dà;ld zì;bz	536
 留个地址	liú;pt gè;rs dì;tv zhǐ;ts	382
+留个底子	liú;pt gè;rs dǐ;xd zi;zh	75
+六个弟子	liù;wb gè;rs dì;dp zǐ;zh	32
 留个电话	liú;pt gè;rs diàn;lv huà;ap	85
 六个多月	liù;wb gè;rs duō;pd yuè;yh	657
 六个方面	liù;wb gè;rs fāng;wp miàn;hh	837
@@ -1320933,7 +1320942,8 @@ sort: by_weight
 一触即跳	yí;hq chù;go jí;xv tiào;zp	234
 溢出检查	yì;ud chū;vs jiǎn;mr chá;mh	117
 一处景点	yí;hq chù;wd jǐng;lx diǎn;sq	562
-溢出来吧	yì;ud chū;vs lái;hj ba;kv	117
+移出来吧	yí;ep chū;vs lái;hj ba;kv	117
+溢出来吧	yì;ud chū;vs lái;hj ba;kv	20
 溢出来了	yì;ud chū;vs lái;hj le;vs	52
 易初莲花	yì;lp chū;do lián;cz huā;cv	22
 一厨两卫	yì;hq chú;hc liǎng;hd wèi;vh	432
@@ -1447835,7 +1447845,6 @@ sort: by_weight
 华庄天主堂	huá;rf zhuāng;xt tiān;hl zhǔ;wt táng;st	10
 花子与安妮	huā;cv zi;zh yǔ;hh ān;bn nī;ns	10
 花踪文学奖	huā;cv zōng;zb wén;wc xué;dz jiǎng;dl	10
-花醉三千客	huā;cv zuì;sw sān;hh qiān;pf kè;bk	10
 化作绕指柔	huà;rp zuò;rp rào;ih zhǐ;fp róu;vm	10
 化作相思泪	huà;rp zuò;rp xiāng;ml sī;tx lèi;ul	10
 化作樱花树	huà;rp zuò;rp yīng;mb huā;cv shù;my	10
@@ -1508265,7 +1508274,6 @@ sort: by_weight
 周休二日制	zhōu;pk xiū;rm èr;hh rì;lh zhì;po	10
 周休三日制	zhōu;pk xiū;rm sān;hh rì;lh zhì;po	10
 周宣灵王庙	zhōu;pk xuān;bh líng;xq wáng;wh miào;xh	10
-周迅和陈坤	zhōu;pk xùn;vz hé;ek chén;eh kūn;tl	10
 昼夜勤作息	zhòu;sh yè;wd qín;cl zuò;rp xī;px	10
 舟夜书所见	zhōu;vd yè;wd shū;vd suǒ;pp jiàn;sv	10
 周易参同契	zhōu;pk yì;lp cān;ip tóng;sk qì;hl	10
@@ -1569109,6 +1569117,7 @@ sort: by_weight
 满目山河空念远	mǎn;uc mù;lh shān;gs hé;uh kōng;bh niàn;rx yuǎn;hz	10
 曼齐刻尔特战役	màn;ly qí;ws kè;wo ěr;gx tè;pt zhàn;sh yì;rj	10
 满身雪白走将来	mǎn;uc shēn;pp xuě;yx bái;pl zǒu;tr jiāng;dp lái;hj	10
+满堂花醉三千客	mǎn;uc táng;st huā;cv zuì;sw sān;hh qiān;pf kè;bk	10
 曼秀雷登薄荷膏	màn;ly xiù;ep léi;yt dēng;vh bò;cu he;cs gāo;wy	10
 满袖杨花听杜鹃	mǎn;uc xiù;ds yáng;mv huā;cv tīng;kp dù;mt juān;kn	10
 满眼风光北固楼	mǎn;uc yǎn;lx fēng;pc guāng;sv běi;sp gù;sk lóu;mj	10
