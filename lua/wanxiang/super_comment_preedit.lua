@@ -178,8 +178,8 @@ end
 local function get_az_comment(cand, env, initial_comment)
     local inner_parts = {}
 
-    -- 音形注释拆解逻辑
-    if initial_comment and initial_comment ~= "" then
+    -- 内核用前导 ~ 标记补全尾码，整条注释都属于剩余编码。
+    if initial_comment and initial_comment ~= "" and initial_comment:sub(1, 1) ~= "~" then
         local segments = {}
         for segment in initial_comment:gmatch(env.settings.comment_split_pattern) do
             segments[#segments + 1] = segment
