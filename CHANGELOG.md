@@ -1,5 +1,29 @@
 # Changelog
 
+## [18.4.2](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.1...v18.4.2) (2026-12-22)
+
+
+### 📚 词库更新
+
+* 词库调整 ([da3231e](https://github.com/amzxyz/rime-wanxiang/commit/da3231e68511fee2b72308c873249258307b96e1))
+* 词库调整 ([9802623](https://github.com/amzxyz/rime-wanxiang/commit/98026236d31a28535d30fdae96bf54171d2965e8))
+* 词库调整 ([ccfb246](https://github.com/amzxyz/rime-wanxiang/commit/ccfb246dd45ec28bdf487b6d0d68437d6c8ebd76))
+* 词库调整 ([3aa1041](https://github.com/amzxyz/rime-wanxiang/commit/3aa10417816bc3a00920c2f607c2ad87a887325e))
+* 词库调整 ([383376d](https://github.com/amzxyz/rime-wanxiang/commit/383376d72e5bbae04e3a870cf12dc6ee827733fc))
+* 词库调整 ([9fbab29](https://github.com/amzxyz/rime-wanxiang/commit/9fbab29803e73df3ab998f712e9af108eb743756))
+* 词库调整 ([d9707ef](https://github.com/amzxyz/rime-wanxiang/commit/d9707efda8840d488d6199b4b4dd0c1e7dadbe62))
+* 词库调整 ([fd18632](https://github.com/amzxyz/rime-wanxiang/commit/fd18632ccd29d2356731aa7070169f08666f1c20))
+
+
+### 🐛 Bug 修复
+
+* 修复无读音时反查可能被派生剩余编码注释占据从而显示错误读音 ([e471263](https://github.com/amzxyz/rime-wanxiang/commit/e471263d112457e3dd52acdaece9fa66cefd5ff1))
+* 修正示例错字 ([5cfe427](https://github.com/amzxyz/rime-wanxiang/commit/5cfe4279cfffa8a1f97208c5865a33bab350cc27))
+* 开放九键简拼 ([78da845](https://github.com/amzxyz/rime-wanxiang/commit/78da845a84b49f571f760ffe47770e24931ce561))
+* 混合词库 ([bba4f45](https://github.com/amzxyz/rime-wanxiang/commit/bba4f454bf5b115bd63a98d648fe58382bb4702c))
+* 统计增加首选率次选率 ([aa1a335](https://github.com/amzxyz/rime-wanxiang/commit/aa1a3350729ed4d6fa6295c01f8c3c14042cbadd))
+* 统计增加首选率次选率 ([49f92b2](https://github.com/amzxyz/rime-wanxiang/commit/49f92b2fb65b1a9776cb25a71ff5dd4eab2876da))
+
 ## [18.4.1](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.0...v18.4.1) (2026-12-15)
 
 
