@@ -24,6 +24,9 @@ local DAY_FIELDS = {
     ["commit_length/3"]="length_3",
     ["commit_length/4"]="length_4",
     ["commit_length/5_plus"]="length_5_plus",
+    ["commit_rank/first"]="first_commits",
+    ["commit_rank/second"]="second_commits",
+    ["commit_rank/other"]="other_commits",
 }
 local DEFAULT_TITLES = {
     {5000000, "⌨️·天人合一"}, {1000000, "⌨️·登峰造极"},
@@ -219,6 +222,7 @@ end
 local function new_stats()
     return {
         characters=0, commits=0,
+        first_commits=0, second_commits=0, other_commits=0,
         code_keystrokes=0, code_characters=0,
         average_characters=0, average_milliseconds=0, average_sessions=0,
         peak_speed=nil,
@@ -404,7 +408,7 @@ local function is_valid_speed_commit(env, characters, code_length)
     return characters <= math.max(4, code_length * 2)
 end
 
-local function record_stats(env, characters, code_length, candidate_type)
+local function record_stats(env, characters, code_length, candidate_type, rank)
     local timestamp_ms = monotonic_ms()
     local day = day_id()
     local prefix = DAY_PREFIX .. day .. "/"
@@ -420,7 +424,9 @@ local function record_stats(env, characters, code_length, candidate_type)
         or characters == 3 and "commit_length/3"
         or characters == 4 and "commit_length/4"
         or "commit_length/5_plus"
-    stats_add(env, prefix .. field, 1)
+    if stats_add(env, prefix .. field, 1) then
+        stats_add(env, prefix .. "commit_rank/" .. rank, 1)
+    end
 
     if is_valid_speed_commit(env, characters, code_length) then
         commit_to_speed(env, day, timestamp_ms, characters, code_length,
@@ -590,6 +596,13 @@ local function format_summary(title, subtitle, data, env)
     local average_speed = data.average_milliseconds > 0
         and math.floor(data.average_characters * 60000
             / data.average_milliseconds + 0.5) or nil
+    -- 旧记录没有候选位次。按已有位次记录的上屏总数计算。
+    local tracked_commits = data.first_commits + data.second_commits + data.other_commits
+    local first_rate, second_rate = "--", "--"
+    if tracked_commits > 0 then
+        first_rate = string.format("%.1f%%", data.first_commits / tracked_commits * 100)
+        second_rate = string.format("%.1f%%", data.second_commits / tracked_commits * 100)
+    end
     local p = {
         data.length_1 / data.commits * 100, data.length_2 / data.commits * 100,
         data.length_3 / data.commits * 100, data.length_4 / data.commits * 100,
@@ -607,8 +620,9 @@ local function format_summary(title, subtitle, data, env)
     return header .. string.format(
         "───────────────" .. zwsp .. "\n" ..
         "📊 综合数据" .. zwsp .. "\n" ..
-        "  均速:%-5s 上屏:%d" .. zwsp .. "\n" ..
-        "  峰速:%-5s 字数:%d" .. zwsp .. "\n" ..
+        "  均速:%-6s 上屏:%d" .. zwsp .. "\n" ..
+        "  峰速:%-6s 字数:%d" .. zwsp .. "\n" ..
+        "  首选:%-6s 次选:%s" .. zwsp .. "\n" ..
         "🏆 段位：%s" .. zwsp .. "\n" ..
         "───────────────" .. zwsp .. "\n" ..
         "⚡ 核心效率" .. zwsp .. "\n" ..
@@ -627,7 +641,8 @@ local function format_summary(title, subtitle, data, env)
         "◉ 前端：%s %s" .. zwsp,
         average_speed and tostring(average_speed) or "--", math.floor(data.commits),
         data.peak_speed and tostring(data.peak_speed) or "--",
-        math.floor(data.characters), user_title(env, data.lifetime_characters),
+        math.floor(data.characters), first_rate, second_rate,
+        user_title(env, data.lifetime_characters),
         average_code, phrase_rate,
         math.floor(p[1]), draw_bar(p[1]), math.floor(p[2]), draw_bar(p[2]),
         math.floor(p[3]), draw_bar(p[3]), math.floor(p[4]), draw_bar(p[4]),
@@ -704,6 +719,23 @@ local function history_report(input, env)
         or "※ 正在查询中... 请继续输入完整的年/月/日", "⏳"
 end
 
+local function commit_rank(context, candidate)
+    local composition = context.composition
+    local segment = composition:back()
+    -- 分步确认的编辑器可能在最后选中的候选后留一个空段。
+    if not candidate and segment and segment.start == segment._end then
+        local segments = composition:toSegmentation()
+        if segments.size > 1 then
+            segment = segments:get_at(segments.size - 2)
+            candidate = segment:get_selected_candidate()
+        end
+    end
+    local index = candidate and segment.selected_index
+    if index == 0 then return "first" end
+    if index == 1 then return "second" end
+    return "other"
+end
+
 local function on_commit(context, env)
     local text = context:get_commit_text()
     if not text or text == "" or text:sub(1, 1) == "/"
@@ -724,7 +756,7 @@ local function on_commit(context, env)
     if code == "" then code = env.last_observed_input or "" end
     local code_length = #code
 
-    record_stats(env, characters, code_length, candidate_type)
+    record_stats(env, characters, code_length, candidate_type, commit_rank(context, cand))
 end
 
 local function bounded_int(config, key, default, minimum, maximum)
