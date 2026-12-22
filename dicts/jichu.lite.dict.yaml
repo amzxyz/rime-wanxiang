@@ -7996,8 +7996,8 @@ sort: by_weight
 别栏	bie lan	12
 别浪	bie lang	126
 别老	bie lao	1152
-憋了	bie le	1278
-别了	bie le	615
+别了	bie le	1278
+憋了	bie le	615
 瘪了	bie le	348
 别理	bie li	1470
 别离	bie li	263
@@ -9407,9 +9407,9 @@ sort: by_weight
 不逞	bu cheng	71
 不吃	bu chi	11618
 不迟	bu chi	1004
-不齿	bu chi	901
-不啻	bu chi	477
-不耻	bu chi	461
+不耻	bu chi	901
+不齿	bu chi	477
+不啻	bu chi	461
 不持	bu chi	368
 补充	bu chong	158046
 不充	bu chong	439
@@ -79106,7 +79106,7 @@ sort: by_weight
 林间	lin jian	776
 临建	lin jian	737
 临检	lin jian	698
-临键	lin jian	201
+邻键	lin jian	201
 临槛	lin jian	12
 临江	lin jiang	386
 淋酱	lin jiang	58
@@ -106183,6 +106183,7 @@ sort: by_weight
 却未	que wei	464
 确为	que wei	371
 缺纬	que wei	103
+缺我	que wo	100
 确无	que wu	857
 却无	que wu	771
 缺席	que xi	2992
@@ -115798,7 +115799,7 @@ sort: by_weight
 石刀	shi dao	16
 试刀	shi dao	12
 湿到	shi dao	9
-是的	shi de	2727
+是的	shi de	82727
 时的	shi de	2181
 使得	shi de	1744
 似的	shi de	1395
@@ -287686,7 +287687,6 @@ sort: by_weight
 店楼下	dian lou xia	724
 电路吧	dian lu ba	234
 电路板	dian lu ban	1771
-电路版	dian lu ban	374
 电炉厂	dian lu chang	117
 电炉钢	dian lu gang	297
 电路门	dian lu men	180
@@ -457076,6 +457076,7 @@ sort: by_weight
 莲花城	lian hua cheng	239
 莲花池	lian hua chi	78
 莲花岛	lian hua dao	536
+炼化到	lian hua dao	120
 莲花灯	lian hua deng	598
 莲花店	lian hua dian	405
 莲花洞	lian hua dong	25
@@ -729333,6 +729334,8 @@ sort: by_weight
 一会去	yi hui qu	94
 一回去	yi hui qu	85
 议会区	yi hui qu	76
+移回去	yi hui qu	70
+一会取	yi hui qu	32
 一会热	yi hui re	47
 一回神	yi hui shen	472
 一回生	yi hui sheng	47
@@ -745809,6 +745812,8 @@ sort: by_weight
 又能够	you neng gou	1020
 有能力	you neng li	22445
 有能耐	you neng nai	838
+又能为	you neng wei	71
+有能为	you neng wei	43
 有能用	you neng yong	652
 又能用	you neng yong	509
 又能咋	you neng za	472
@@ -1012947,6 +1012952,8 @@ sort: by_weight
 犟不过他	jiang bu guo ta	59
 讲不好的	jiang bu hao de	333
 讲不讲啊	jiang bu jiang a	45
+降不降价	jiang bu jiang jia	35
+讲不讲价	jiang bu jiang jia	24
 讲不讲理	jiang bu jiang li	441
 江布拉克	jiang bu la ke	414
 缰不离手	jiang bu li shou	45
@@ -1072927,6 +1072934,8 @@ sort: by_weight
 留个存档	liu ge cun dang	50
 六个大字	liu ge da zi	536
 留个地址	liu ge di zhi	382
+留个底子	liu ge di zi	75
+六个弟子	liu ge di zi	32
 留个电话	liu ge dian hua	85
 六个多月	liu ge duo yue	657
 六个方面	liu ge fang mian	837
@@ -1320933,7 +1320942,8 @@ sort: by_weight
 一触即跳	yi chu ji tiao	234
 溢出检查	yi chu jian cha	117
 一处景点	yi chu jing dian	562
-溢出来吧	yi chu lai ba	117
+移出来吧	yi chu lai ba	117
+溢出来吧	yi chu lai ba	20
 溢出来了	yi chu lai le	52
 易初莲花	yi chu lian hua	22
 一厨两卫	yi chu liang wei	432
@@ -1447835,7 +1447845,6 @@ sort: by_weight
 华庄天主堂	hua zhuang tian zhu tang	10
 花子与安妮	hua zi yu an ni	10
 花踪文学奖	hua zong wen xue jiang	10
-花醉三千客	hua zui san qian ke	10
 化作绕指柔	hua zuo rao zhi rou	10
 化作相思泪	hua zuo xiang si lei	10
 化作樱花树	hua zuo ying hua shu	10
@@ -1508265,7 +1508274,6 @@ sort: by_weight
 周休二日制	zhou xiu er ri zhi	10
 周休三日制	zhou xiu san ri zhi	10
 周宣灵王庙	zhou xuan ling wang miao	10
-周迅和陈坤	zhou xun he chen kun	10
 昼夜勤作息	zhou ye qin zuo xi	10
 舟夜书所见	zhou ye shu suo jian	10
 周易参同契	zhou yi can tong qi	10
@@ -1569109,6 +1569117,7 @@ sort: by_weight
 满目山河空念远	man mu shan he kong nian yuan	10
 曼齐刻尔特战役	man qi ke er te zhan yi	10
 满身雪白走将来	man shen xue bai zou jiang lai	10
+满堂花醉三千客	man tang hua zui san qian ke	10
 曼秀雷登薄荷膏	man xiu lei deng bo he gao	10
 满袖杨花听杜鹃	man xiu yang hua ting du juan	10
 满眼风光北固楼	man yan feng guang bei gu lou	10
