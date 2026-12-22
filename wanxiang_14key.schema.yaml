@@ -518,73 +518,73 @@ build:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/全拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $zrm_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/自然码
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $flypy_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/小鹤双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $mspy_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/微软双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $sogou_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/搜狗双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $znabc_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/智能ABC
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $ziguang_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/紫光双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $pyjj_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/拼音加加
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $gbpy_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/国标双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
 
       $ltsp_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/蓝天双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $sdpy_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/首道双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $wxsp_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/万象双拼
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $zrlong_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/自然龙
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
       $hxlong_14key:
         __patch:
           - wanxiang_algebra:/mixed/混合派生
           - wanxiang_algebra:/mixed/汉心龙
-          - wanxiang_algebra:/14jian
+          - wanxiang_algebra:/14jian_混合词
   $wanxiang_reverse:
     type: dictionary
     label: 反查词库

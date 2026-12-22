@@ -948,7 +948,6 @@ mixed:
       - xform/'+/'/
       - xform/^'(.*)$/$1/
       - xform/^(.*)'$/$1/
-      - derive/^.+$/\U$0/
   全拼:
     __append:
       - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜü/aaaaooooeeeeiiiiuuuuvvvvv/
@@ -1628,6 +1627,19 @@ mixed:
     - *fold_14jian
     - xform/^@@([A-Z]*[WRYIPSFHKXVN][A-Z]*)([0789]?)$/\L$1\E$2/
     - xform/^@@([A-Z]*)([A-Z])([0789]?)$/\L$1\E$2$3/
+# 混合词完成 26 键转写后再分流。临时大写的副本避开共键映射，最后恢复为小写。
+18jian_混合词:
+  __append:
+    - &mixed_key_lower xform/^.+$/\L$0/
+    - &mixed_key_keep derive/^(.+)$/@@\U$1/
+    - *fold_18jian
+    - &mixed_key_restore xform/^@@(.+)$/\L$1/
+14jian_混合词:
+  __append:
+    - *mixed_key_lower
+    - *mixed_key_keep
+    - *fold_14jian
+    - *mixed_key_restore
 9jian:
   __append:
     - xlit/abcdefghijklmnopqrstuvwxyz/22233344455566677778889999/shared_key/
