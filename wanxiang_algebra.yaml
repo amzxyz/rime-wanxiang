@@ -2743,7 +2743,6 @@ mixed:
       - xform/'+/'/
       - xform/^'(.*)$/$1/
       - xform/^(.*)'$/$1/
-      - derive/^.+$/\U$0/
   全拼:
     __append:
       - xlit/āáǎàōóǒòēéěèīíǐìūúǔùǖǘǚǜü/aaaaooooeeeeiiiiuuuuvvvvv/
