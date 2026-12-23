@@ -7,7 +7,6 @@ repo_name: amzxyz/rime-wanxiang
 
 theme:
   name: material
-  favicon: material/leaf
   language: zh
 
   palette:
@@ -77,7 +76,7 @@ nav:
 
       - Linux:
           - Fcitx5 Linux: doc/fcitx5-linux.md
-          - IBus Rime: doc/ibus-rime.md
+          - IBus Rime: https://github.com/rime/home/wiki/RimeWithIBus
 
       - iOS:
           - Hamster 仓输入法: doc/hamster.md
