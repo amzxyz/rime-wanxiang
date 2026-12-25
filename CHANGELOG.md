@@ -1,5 +1,13 @@
 # Changelog
 
+## [18.4.3](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.2...v18.4.3) (2026-12-25)
+
+
+### 📚 词库更新
+
+* 词库调整 ([95cb5af](https://github.com/amzxyz/rime-wanxiang/commit/95cb5af0583c52dc7df2569395561b519c0c4020))
+* 词库调整 ([1cfd0b0](https://github.com/amzxyz/rime-wanxiang/commit/1cfd0b0aef6f1be3cdf31b9240370135eb77ebc0))
+
 ## [18.4.2](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.1...v18.4.2) (2026-12-22)
 
 
