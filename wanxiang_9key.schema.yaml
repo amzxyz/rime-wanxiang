@@ -214,11 +214,6 @@ wanxiang_reverse:
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
-wanxiang_lookup:  #设置归属于super_lookup.lua
-  tags: [abc]  # 检索当前tag的候选
-  key: "`"  # 输入中反查引导符，要添加到 speller/alphabet
-  lookup: [wanxiang_reverse]  #反查滤镜数据库，万象都合并为一个了
-  data_source: [db]  #对于pro版本能从注释中加载词库辅助码，详情见Pro版本，base这里无需修改。
 
 # 拼写设定
 speller:
@@ -416,7 +411,6 @@ recognizer:
   patterns:  # 再增加方案专有的：
     punct: "^/(?!/)(?:[A-Za-z]+|[!-/:-@\\[-`{-~][!-/:-~]?[A-Za-z]?|[A-Za-z][!-\\+/:-<>-@\\\\\\^-`{-~][A-Za-z]?|[ADEIKLOTUadeilotu]-[A-Za-z]?|[CEHLNPRTWYc-ehpry]=[A-Za-z]?|[AC-EG-IKLNOR-Ua-eg-iklnor-u],[A-Za-z]?|[B-GIMPS-UZb-gimpstz]\\.[A-Za-z]?|\\([)A-Za-z]\\)|--[-.]|\\\\o/|[0-9]|0[3*~]|1(?:[0-9^]|10)|2[35^]|3[458^]|45|5[68]|78|88|\\*0|<3|\\^[0-9]|_[0-9]|~0|\\((?:[0-9]|[1-4][0-9]|50)\\)?)$"
     wanxiang_reverse: "^`[A-Za-z7890;]*$"  # 响应部件拆字与笔画的反查，与 wanxiang_reverse/prefix 匹配
-    #add_user_dict: "^ac[A-Za-z/`']*$"   #引导式造词
     unicode: "^U[a-f0-9]+"  # U 作为触发前缀，响应 lua_translator@unicode，输出 Unicode 字符
     number: "^R(-|-?[0-9]+[.:]?[0-9]*)$"  # R 作为触发前缀, 响应 lua_translator@number_conversion，数字金额大写
     yr1: "^N0[1-9]?0?[1-9]?"
@@ -429,7 +423,6 @@ recognizer:
     nyr2: "^N20?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?[0-9]?"
     nyr_diff: "^N(19|20)[0-9]{6}-[0-9]{0,8}$"
     calculator: "^V.*$"  # V 作为触发前缀，计算器功能引导
-    #add_user_dict: "^ac[A-Za-z/`']*$"      #自造词引导方式
     email: "^[A-Za-z][-_.0-9A-Za-z]*@.*$"  # email @ 之后不上屏
     url: "^(www[.]|https?:|ftp[.:]|mailto:|file:).*$|^[a-z]+[.].+$"  # URL
 
@@ -458,7 +451,6 @@ key_binder:
     - {accept: 1, send_sequence: '{apostrophe}'}
     #当tab第一个字补码正确后，可以使用Ctrl+tab进行上屏并依次补码
     - {when: composing, accept: "Control+Tab", send_sequence: '{Home}{Shift+Right}{apostrophe}{Shift+Right}'}
-    - {match: "^.*`$", accept: "`", send_sequence: '{BackSpace}{Home}{`}{`}{End}'}
     - {when: composing, accept: Return, send: "Shift+Return",}  #t9没有上屏数字的必要，但preedit有可能
 
 editor:

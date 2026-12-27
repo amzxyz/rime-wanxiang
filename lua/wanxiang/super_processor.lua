@@ -291,7 +291,6 @@ function M.init(env)
 
     -- [ToneFallback] 声调容错
     env.tone_state = "idle"
-    env.lookup_key = config:get_string("wanxiang_lookup/key") or "`"
 
     -- [QuickSymbol] 符号快打
     env.qs_trigger = "^([a-z])/$"
@@ -700,9 +699,9 @@ local function handle_number_logic(key, env, ctx)
                 end
             end
 
-            -- 前缀反查（wanxiang_reverse）保留声调回退；后置反查不回退。
-            local is_postfix_lookup = input:find(env.lookup_key, 1, true)
-                and not wanxiang.is_in_radical_mode(env)
+            -- 后筛选可连续输入多个声调，保留原串交给内核。
+            local comp = ctx.composition
+            local is_postfix_lookup = not comp:empty() and comp:back():has_tag("auxiliary_suffix")
             if is_postfix_lookup or is_func_mode or is_first_cand_has_eng then
                 env.tone_state = "idle"
             else

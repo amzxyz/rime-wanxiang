@@ -209,8 +209,6 @@ engine:
     - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
-    # - script_translator@user_dict_set
-    # - script_translator@add_user_dict  #自造词之制造词汇入口
     - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
     - lua_translator@*wanxiang.shijian  #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - lua_translator@*wanxiang.unicode_conversion*T  #通过输入大写U引导，并输入Unicode编码获得汉字输出
@@ -221,10 +219,8 @@ engine:
     - lua_translator@*wanxiang.super_symbols  #超级符号库：/sym.arrow.r.double→⇒  /sym?arrow 或 /sym/arrow 模糊搜索  /emoji.xxx 同理
     - reverse_lookup_translator@wanxiang_reverse  #挂接部件组字和笔画反查
   filters:
-    #- lua_filter@*wanxiang.super_lookup  #字词输入中反查辅助筛选
     - lua_filter@*wanxiang.custom_phrase  #用户自定义置顶词与简码前置
     - lua_filter@*wanxiang.user_predict*F  # 输入编码后的上下文调频
-    - lua_filter@*wanxiang.auto_phrase  #中文造词
     - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、辅助码显示，部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
     - rewriter@others
     - rewriter@bilingual
@@ -269,9 +265,9 @@ translator:
     - wanxiang_mixedcode
   charset: charset  # 原生单字准入，组句前过滤
   aux: ${aux_types}
-  auxiliary_suffix:  # 后置辅筛，沿用已有的反查来源和顺序
-    data_source: {__include: wanxiang_lookup/data_source}
-    lookup: {__include: wanxiang_lookup/lookup}
+  auxiliary_suffix:  # 反引号后筛选，声调按当前拼音 Prism 校验
+    data_source: [aux, db]  # aux 用当前辅助码，db 查部件和笔画。匹配等长时按此顺序优先
+    lookup: [wanxiang_reverse]  # db 复用反查翻译器的拼写和补全规则
   fuzzy: ${fuzzy_types}
   user_dict: zc
   direct_aux_mode: ${direct_aux_mode}
@@ -352,14 +348,6 @@ wanxiang_reverse:
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
-wanxiang_lookup:  # 原生后筛选复用 data_source 和 lookup，其余项供 super_lookup.lua 使用
-  tags: [abc, add_user_dict]  # 检索当前tag的候选
-  key: "`"  # 输入中反查引导符，要添加到 speller/alphabet
-  lookup: [wanxiang_reverse]  # 引用上方的反查翻译器配置，沿用其拼写和补全规则
-  enable_tone: true  # 启用 Lua 声调反查
-  # aux 使用当前辅助码，db 通过反查翻译器查询部件和笔画。
-  # 消耗相同长度的拼音时，排在前面的来源优先。
-  data_source: ['aux', 'db']
 
 emoji:
   data: $emoji
@@ -794,8 +782,7 @@ recognizer:
     super_emoji: "^/emoji[.?/][A-Za-z.]+$"  # /emoji.apple.red  /emoji?keyword  /emoji/keyword
     super_sym_pre: "^/sym[.?/]?$"  # 仅 /sym /sym. /sym? /sym/ 模式提示
     super_emoji_pre: "^/emoji[.?/]?$"  # 仅 /emoji /emoji. /emoji? /emoji/ 模式提示
-    wanxiang_reverse: "^`[A-Za-z7890;]*$"  # 响应部件拆字与笔画的反查，与 radical_lookup/prefix 匹配
-    add_user_dict: "^``[A-Za-z/`']*$"  #自造词
+    wanxiang_reverse: "^`[A-Za-z7890;]*$"  # 响应部件拆字与笔画的反查，与 wanxiang_reverse/prefix 匹配
     unicode: "^U([0-9A-Fa-f]*|[xXhH][0-9A-Fa-f]*|[dD][0-9]*|[bB][01]*|[oO][0-7]*|0[xX][0-9A-Fa-f]*|0[dD][0-9]*|0[bB][01]*|0[oO][0-7]*|\\+[0-9A-Fa-f]*|c.*)$"  # U 作为触发前缀，响应 lua_translator@unicode_conversion，输出 Unicode 字符
     number: "^R(-|-?[0-9]+[.:]?[0-9]*)$"  # 脚本将自动获取第 2 个字符 R 作为触发前缀，响应 lua_translator@number_conversion，数字金额大写
     sjc: "^[/o]rc\\d+[-+=op]?$"
@@ -876,8 +863,6 @@ key_binder:
     - {when: composing, accept: "Tab", send: "Control+Right"}
     # 当tab第一个字补码正确后，可以使用Ctrl+tab进行上屏并依次补码
     - {when: composing, accept: "Control+Tab", send_sequence: '{Home}{Shift+Right}{1}{Shift+Right}'}
-    # 当输入编码后发现没有词，则通过双击``进入造词模式而且不需要删除编码，这个功能与``直接引导相呼应相配合
-    - {match: "^.*`$", accept: "`", send_sequence: '{BackSpace}{Home}{`}{`}{End}'}
     # 斜杠被占用引导符号，因此输入本身设置为双击
     - {match: "^/$", accept: "/", send_sequence: '{space}'}
     #按下快捷键将开关切换到对应状态再发送快捷键，最终执行快捷键所对应的操作
