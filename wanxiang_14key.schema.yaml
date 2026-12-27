@@ -258,6 +258,9 @@ translator:
     - wanxiang_mixedcode
   charset: charset  # 原生单字准入，组句前过滤
   aux: ${aux_types}
+  auxiliary_suffix:  # 后置辅筛，沿用已有的反查来源和顺序
+    data_source: {__include: wanxiang_lookup/data_source}
+    lookup: {__include: wanxiang_lookup/lookup}
   fuzzy: ${fuzzy_types}
   user_dict: zc
   direct_aux_mode: ${direct_aux_mode}
@@ -336,16 +339,14 @@ wanxiang_reverse:
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
-wanxiang_lookup:  #设置归属于super_lookup.lua
+wanxiang_lookup:  # 原生后筛选复用 data_source 和 lookup，其余项供 super_lookup.lua 使用
   tags: [abc, add_user_dict]  # 检索当前tag的候选
   key: "`"  # 输入中反查引导符，要添加到 speller/alphabet
-  lookup: [wanxiang_reverse]  #反查滤镜数据库，万象都合并为一个了
-  enable_tone: true  #启用声调反查
+  lookup: [wanxiang_reverse]  # 引用上方的反查翻译器配置，沿用其拼写和补全规则
+  enable_tone: true  # 启用 Lua 声调反查
+  # aux 使用当前辅助码，db 通过反查翻译器查询部件和笔画。
+  # 消耗相同长度的拼音时，排在前面的来源优先。
   data_source: ['aux', 'db']
-  #data_source: ['db', 'aux']
-  #用来配置你的反查数据来自哪里，注释aux：即词库携带的辅助编码，数据库db：即反查方案携带的两分、多分、笔画
-  #谁在前哪种权重高比如 身db dian即dm，深aux dm 就能让相应的候选排在前面
-  #但注释在前有时候与笔画的感知会有一定冲突，可针对习惯使用一类数据库即可
 
 emoji:
   data: $emoji
