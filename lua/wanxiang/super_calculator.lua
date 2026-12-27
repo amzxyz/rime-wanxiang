@@ -413,7 +413,7 @@ local function atan2(y, x)
             return -math.pi / 2
         end
     else
-        return math.atan(y / x) + (x < 0 and math.pi or 0)
+        return math.atan(y / x) + (x < 0 and (y < 0 and -math.pi or math.pi) or 0)
     end
 end
 register_method("atan2", atan2, "返回以弧度为单位的点(x,y)相对于x轴的逆时针角度")
