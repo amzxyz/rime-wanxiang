@@ -168,9 +168,9 @@ local methods_desc = {
 -- 表达式只在计算器函数表中求值，不继承宿主全局环境。
 local function compile_expression(source)
     local chunk, err
-    if loadstring then
+    if loadstring and setfenv then
         chunk, err = loadstring(source, "calculator")
-        if chunk and setfenv then
+        if chunk then
             setfenv(chunk, calc_methods)
         end
     else
