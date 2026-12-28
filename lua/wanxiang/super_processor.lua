@@ -94,20 +94,22 @@ end
 -- 从字符串解析分段长度
 local function lens_from_string(s, md, ad)
     if not s or s=="" then return nil end
-    local segs, buf = {}, {}
-    local function flush() if #buf>0 then segs[#segs+1]=table.concat(buf); buf={} end end
-    for i=1,#s do
-        local c=s:sub(i,i)
-        if c==md or c==ad or c==" " then flush()
-        else
-            local b=string.byte(c)
-            if b and ((b>=65 and b<=90) or (b>=97 and b<=122)) then buf[#buf+1]=string.char(b):lower() end
+    -- 只需每段的字母数，无需拼接小写字符串。
+    local manual, auto = md:byte(), ad:byte()
+    local lengths, n = {}, 0
+    for i = 1, #s do
+        local b = s:byte(i)
+        if b == manual or b == auto or b == 32 then
+            if n > 0 then
+                lengths[#lengths + 1] = n
+                n = 0
+            end
+        elseif (b >= 65 and b <= 90) or (b >= 97 and b <= 122) then
+            n = n + 1
         end
     end
-    flush()
-    if #segs==0 then return nil end
-    local L={}; for _,seg in ipairs(segs) do L[#L+1]=#seg end
-    return L
+    if n > 0 then lengths[#lengths + 1] = n end
+    return #lengths > 0 and lengths or nil
 end
 
 -- 获取缓存的分段长度
@@ -370,7 +372,7 @@ function M.init(env)
         end
 
         -- B. [SuperSegmentation] 缓存数据
-        local seg = ctx.composition:back()
+        local seg = input ~= "" and ctx.composition:back() or nil
         local cand = seg and seg:get_selected_candidate() or nil
         local pre = cand and cand.preedit or nil
         env.seg_last_preedit_lens = lens_from_string(pre, env.seg_manual_delim, env.seg_auto_delim)
@@ -382,18 +384,15 @@ function M.init(env)
         -- /p!、/a' 等符号命令继续输入字母时被误当成候选选择键。
         local was_active = env.ls_active
         env.ls_active = false
-        if not ctx.composition:empty() then
-            local s = ctx.composition:back()
-            local numeric_symbol = s
-                and s:has_tag("punct")
+        if seg then
+            local numeric_symbol = seg:has_tag("punct")
                 and input:match("^/%d+$") ~= nil
-            local ndate_input = s
-                and s:has_tag("shijian")
+            local ndate_input = seg:has_tag("shijian")
                 and #input >= 2
                 and #input <= 9
                 and input:match("^N%d+$") ~= nil
 
-            if s and (s:has_tag("number") or ndate_input or numeric_symbol) then
+            if seg:has_tag("number") or ndate_input or numeric_symbol then
                 env.ls_active = true
             end
         end
@@ -416,7 +415,7 @@ function M.init(env)
         env.kp_has_menu = ctx:has_menu()
 
         -- E. [QuickSymbol] 自动上屏逻辑
-        execute_quick_symbol(env, ctx, input)
+        if input ~= "" then execute_quick_symbol(env, ctx, input) end
     end)
     -- [3] 统一 Commit Notifier (记录上屏)
     env.conn_commit = context.commit_notifier:connect(function(ctx)
