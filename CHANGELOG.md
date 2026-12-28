@@ -1,5 +1,26 @@
 # Changelog
 
+## [18.4.3](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.2...v18.4.3) (2026-12-28)
+
+
+### 📚 词库更新
+
+* 词库调整 ([95cb5af](https://github.com/amzxyz/rime-wanxiang/commit/95cb5af0583c52dc7df2569395561b519c0c4020))
+* 词库调整 ([1cfd0b0](https://github.com/amzxyz/rime-wanxiang/commit/1cfd0b0aef6f1be3cdf31b9240370135eb77ebc0))
+
+
+### 🔥 性能优化
+
+* **lua:** 减少反查、自定义短语和字符集过滤的逐键开销 ([bd69cd9](https://github.com/amzxyz/rime-wanxiang/commit/bd69cd97c9988e291e97bcdd62d4dd03eab6ef4a))
+* **lua:** 跳过联想空分段的无关处理，减少逐键分配 ([df830a8](https://github.com/amzxyz/rime-wanxiang/commit/df830a85ef7cb5b3702a80a9834449d9393befb7))
+
+
+### 🐛 Bug 修复
+
+* **lua:** atan2 returned an angle outside -pi..pi for points with x &lt; 0 and y &lt; 0 ([0fa927a](https://github.com/amzxyz/rime-wanxiang/commit/0fa927aa0fd036e1e90ae9925fbd14f51c493a44))
+* **lua:** load calculator expressions through load() when setfenv is missing ([929fda9](https://github.com/amzxyz/rime-wanxiang/commit/929fda9895804cf31961cb3c327914c64bc22295))
+* **lua:** 预测组件在模块内共享会话，避免触发前端属性通知 ([a20d87f](https://github.com/amzxyz/rime-wanxiang/commit/a20d87f2f4748806d73839f2405433e321274827))
+
 ## [18.4.2](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.1...v18.4.2) (2026-12-22)
 
 
