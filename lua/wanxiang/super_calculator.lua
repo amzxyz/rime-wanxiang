@@ -3151,6 +3151,7 @@ local function execute_function_call(input, seg, func_name, params, env)
 end
 
 function T.func(input, seg, env)
+    if input == "" then return end
     local composition = env.engine.context.composition
     if composition:empty() then return end
     local segment = composition:back()

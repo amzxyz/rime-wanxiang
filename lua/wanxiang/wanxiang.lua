@@ -98,6 +98,33 @@ function wanxiang.key_digit(code)
     if code >= 0xffb0 and code <= 0xffb9 then return code - 0xffb0 end
 end
 
+---只处理输入编码的滤镜共用此判断。需要清理状态或过滤联想词的滤镜仍须运行。
+---@param seg Segment
+---@param env Env
+---@return boolean
+function wanxiang.match_input_segment(seg, env)
+    if seg._end == 0 and seg:has_tag("prediction") then return false end
+
+    -- Lua 的 tags_match 会接管原生标签匹配，仍需遵守方案给这个滤镜指定的 tags。
+    local tags = env.input_tags
+    if not tags then
+        tags = {}
+        local list = env.engine.schema.config:get_list(env.name_space .. "/tags")
+        if list then
+            for i = 0, list.size - 1 do
+                local item = list:get_value_at(i)
+                if item then tags[#tags + 1] = item:get_string() end
+            end
+        end
+        env.input_tags = tags
+    end
+    if #tags == 0 then return true end
+    for _, tag in ipairs(tags) do
+        if seg:has_tag(tag) then return true end
+    end
+    return false
+end
+
 ---@class WanxiangPredictionKeyEnv: Env
 ---@field enable_predict_space boolean?
 

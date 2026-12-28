@@ -1702,7 +1702,7 @@ end
 
 function f.tags_match(seg, env)
     for _, v in ipairs(env.tag) do
-        if seg.tags[v] then
+        if seg:has_tag(v) then
             return true
         end
     end

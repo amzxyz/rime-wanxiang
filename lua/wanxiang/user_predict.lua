@@ -747,6 +747,12 @@ local function rank_window(s, window, prefix, shorter, last)
 end
 
 F.init = attach_reader
+
+function F.tags_match(seg, env)
+    local s = env.state
+    return s ~= nil and s.mode ~= nil and wanxiang.match_input_segment(seg, env)
+end
+
 ---@param input Translation
 function F.func(input, env)
     local s = env.state
@@ -755,10 +761,15 @@ function F.func(input, env)
         return
     end
     local ctx = env.engine.context
-    local prefix, shorter = prefixes(s)
     local code = ctx.input
-    local flip = s.fallback and code ~= "" and code == s.reverted
-    if code ~= "" and (prefix or flip) and not wanxiang.is_special_mode(ctx) then
+    if code == "" then
+        s.snapshot = nil
+        for cand in input:iter() do yield(cand) end
+        return
+    end
+    local prefix, shorter = prefixes(s)
+    local flip = s.fallback and code == s.reverted
+    if (prefix or flip) and not wanxiang.is_special_mode(ctx) then
         local window = {}
         local limit = flip and 2 or window_size
         local iter, source, control = input:iter()

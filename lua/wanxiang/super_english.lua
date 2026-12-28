@@ -136,6 +136,7 @@ end
 ---@param input string
 ---@param seg Segment
 function T.func(input, seg, env)
+    if not input or input == "" then return end
     if (env.engine.schema.schema_id ~= "wanxiang_english"
             and not env.engine.context:get_option("english"))
         or env.engine.context:get_option("ascii_mode") then
@@ -144,12 +145,6 @@ function T.func(input, seg, env)
 
     -- 反查段不参与英文翻译或单字母派生，其余特殊模式正常处理。
     if seg and seg:has_tag("wanxiang_reverse") then
-        return
-    end
-
-    input = input or ""
-
-    if input == "" then
         return
     end
 
@@ -649,7 +644,7 @@ function P.func(key, env)
     return wanxiang.RIME_PROCESS_RESULTS.kNoop
 end
 
-local F = {}
+local F = { tags_match = wanxiang.match_input_segment }
 
 function F.init(env)
     local cfg = env.engine.schema.config
