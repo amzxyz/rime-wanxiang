@@ -131,10 +131,14 @@ local function emit(seg, message)
 end
 
 local function translator(input, seg, env)
+    local target_schema = schema_map[input]
+    local switch_aux = input == "/zjf" or input == "/jjf"
+    if not target_schema and not switch_aux then return end
+
     local profile, main_file = get_scheme_info(env)
     if not profile then return end
 
-    if input == "/zjf" or input == "/jjf" then
+    if switch_aux then
         if profile == "lite" or profile == "base" then
             emit(seg, "当前方案不支持辅助码")
             return
@@ -168,9 +172,6 @@ local function translator(input, seg, env)
         end
         return
     end
-
-    local target_schema = schema_map[input]
-    if not target_schema then return end
 
     if profile == "lite" and tone_required_schema[target_schema] then
         emit(seg, "Lite 词库不含声调，不支持〔" .. target_schema .. "〕")
