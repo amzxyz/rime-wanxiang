@@ -104,12 +104,16 @@ function M.func(input, env)
     if custom_translation then
         for cand in custom_translation:iter() do
             local source = whole_phrase(cand, input_end)
-            if source and cand.text and cand.text ~= "" and not reserved[cand.text] then
-                reserved[cand.text] = true
+            local text = source and cand.text
+            if text and not reserved[text] then
+                reserved[text] = true
                 custom[#custom + 1] = prepare_candidate(cand, source, "custom_phrase")
             end
         end
     end
+
+    local has_custom = #custom > 0
+    if not has_custom and not abbrev_enabled then return passthrough(input) end
 
     local selected = {}
     local abbrev_loaded = false
@@ -186,7 +190,7 @@ function M.func(input, env)
             end
         end
 
-        if cand.text and cand.text ~= "" and reserved[cand.text] then
+        if has_custom and reserved[cand.text] then
             goto continue
         end
 
