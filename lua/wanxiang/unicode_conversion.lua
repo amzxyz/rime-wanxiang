@@ -557,6 +557,7 @@ end
 ---@param input string
 ---@param seg Segment
 function T.func(input, seg, env)
+    if input == "" then return end
     local payload = extract_payload(input, seg, env)
     if payload == nil then
         return

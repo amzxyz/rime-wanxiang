@@ -537,6 +537,7 @@ local function get_number_trigger(env)
 end
 
 local function number_conversion(input, seg, env)
+    if input == "" then return end
     local trigger = get_number_trigger(env)
     if trigger == "" or input:sub(1, 1) ~= trigger then
         return
