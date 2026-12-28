@@ -61,7 +61,6 @@ end
 ---@field name string
 ---@field stats_code string 仅用于输入统计的备用设备编号
 ---@field mobile boolean
----@field special_desktop boolean
 
 ---@type WanxiangFrontend?
 local frontend
@@ -96,18 +95,12 @@ function wanxiang.get_frontend_info()
         name = name,
         stats_code = legacy_codes[code] or raw or "rime",
         mobile = not not mobile,
-        special_desktop = not mobile and (code == "squirrel" or code == "cobra"
-            or (code == "fcitx-rime" and shared:find("/library/", 1, true) ~= nil)),
     }
     return frontend
 end
 
 function wanxiang.is_mobile_device()
     return wanxiang.get_frontend_info().mobile
-end
-
-function wanxiang.is_special_desktop()
-    return wanxiang.get_frontend_info().special_desktop
 end
 
 -- 普通数字键和数字小键盘共用 0 到 9 的值。

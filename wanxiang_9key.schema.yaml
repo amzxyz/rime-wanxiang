@@ -49,7 +49,7 @@ switches:
 engine:
   processors:
     - lua_processor@*wanxiang.user_predict*P  # EVO 专用 Lua 用户预测处理器
-    - lua_processor@*wanxiang.super_processor  #KP小键盘、字母选词、符号快打、超强分词、重复限制、退格限制、声调回退、以词定字
+    - lua_processor@*wanxiang.super_processor  #KP小键盘、字母选词、符号快打、超强分词、重复限制、声调回退、以词定字
     - lua_processor@*wanxiang.super_tips  #超级提示模块：表情、简码、翻译、化学式、等等靠你想象
     - ascii_composer  #处理英文模式及中英文切换
     - recognizer  #与 matcher 搭配，处理符合特定规则的输入码，如网址、反查等 tags
@@ -478,7 +478,6 @@ super_comment:  # 超级注释模块，子项配置 true 开启，false 关闭
     user_phrase_manual: "⌖"
 
 super_processor:
-  enable_backspace_limit: false  # 开启/关闭退格限制，九键莫动
   enable_seg_loop: false  # 开启/关闭分词符（'）循环，九键莫动
   enable_tone_fallback: false  # 启用声调回退，九键莫动
   enable_predict_space: true  # 手机联想栏按空格输入空格，设为 false 可选词；桌面空格始终选词

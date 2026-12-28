@@ -1,7 +1,7 @@
 -- lua/super_processor.lua
 -- @amzxyz
 -- https://github.com/amzxyz/rime-wanxiang
--- 全能按键处理器：整合 字母选词、符号快打、超强分词、重复限制、退格限制、声调回退
+-- 全能按键处理器：整合 字母选词、符号快打、超强分词、重复限制、声调回退
 -- 
 -- 用法: 在 schema.yaml 中 engine/processors 列表添加 - lua_processor@*super_processor
 
@@ -228,7 +228,6 @@ function M.init(env)
 
     -- [1] 配置加载 (按功能模块分类)
 
-    env.enable_backspace_limit = true
     env.enable_seg_loop = true
     env.enable_tone_fallback = true
     env.enable_limit_repeated = true
@@ -245,9 +244,6 @@ function M.init(env)
     env.even_code_non_greedy = wanxiang.is_pro_scheme(env)
     if config then
         -- 基础开关加载
-        local ok_bs, bs_val = pcall(function() return config:get_bool("super_processor/enable_backspace_limit") end)
-        if ok_bs and bs_val ~= nil then env.enable_backspace_limit = bs_val end
-
         local ok_seg, seg_val = pcall(function() return config:get_bool("super_processor/enable_seg_loop") end)
         if ok_seg and seg_val ~= nil then env.enable_seg_loop = seg_val end
 
@@ -277,10 +273,6 @@ function M.init(env)
         end
 
     end
-
-    -- [BackspaceLimit]
-    env.bs_prev_len = -1
-    env.bs_sequence = false
 
     -- [NumberSelector] 主键盘数字选词及功能编码
     env.func_matchers = load_rime_regex_matchers(config, "recognizer/patterns")
@@ -527,32 +519,6 @@ local function handle_segmentation(key, env, ctx)
         return true
     end
 end
--- [Backspace Limit] 退格限制
-local function handle_backspace(key, env, ctx)
-    if not env.enable_backspace_limit then return false end
-
-    local kc = key.keycode
-    if kc ~= 0xFF08 or key:release() then
-        env.bs_sequence = false
-        env.bs_prev_len = -1
-        return false
-    end
-
-    local cur_len = ctx.input and #ctx.input or 0
-    if env.bs_sequence then
-        -- 不是移动设备，并且不属于特殊桌面环境
-        if not wanxiang.is_mobile_device() and not wanxiang.is_special_desktop() then
-            if env.bs_prev_len == 1 and cur_len == 0 then
-                return true
-            end
-        end
-        env.bs_prev_len = cur_len
-        return false
-    end
-    env.bs_sequence = true
-    env.bs_prev_len = cur_len
-    return false
-end
 -- [Limit Repeated] 重复输入限制
 local function handle_limit_repeat(key, env, ctx)
     if not env.enable_limit_repeated then return false end
@@ -751,17 +717,13 @@ local function handle_number_logic(key, env, ctx)
 end
 -- 5. 主入口函数 (Main Logic Flow)
 function M.func(key, env)
+    if key:release() then return wanxiang.RIME_PROCESS_RESULTS.kNoop end
+
     -- 类型切换不重建 Lua 组件，每次按键使用当前内核选择。
     local im_type = wanxiang.get_input_method_type(env)
     env.is_t9 = im_type == "t9"
     env.is_double_pinyin = DOUBLE_PINYIN_TYPES[im_type] == true
     local ctx = env.engine.context
-
-    -- 1. 优先处理按键释放
-    if key:release() then 
-        handle_backspace(key, env, ctx)
-        return wanxiang.RIME_PROCESS_RESULTS.kNoop 
-    end
 
     local kc = key.keycode
 
@@ -776,32 +738,27 @@ function M.func(key, env)
         return wanxiang.RIME_PROCESS_RESULTS.kAccepted
     end
 
-    -- 2. QuickSymbol 拦截 (a-z + /)
+    -- QuickSymbol 拦截 (a-z + /)
     if handle_quick_symbol_intercept(key, env, ctx) then
         return wanxiang.RIME_PROCESS_RESULTS.kAccepted
     end
 
-    -- 3. Backspace 退格防止删除已上屏内容
-    if kc == 0xFF08 then
-        if handle_backspace(key, env, ctx) then return wanxiang.RIME_PROCESS_RESULTS.kAccepted end
-    end
-
-    -- 4. 分词符 ' [SuperSegmentation] 处理分词符 '
+    -- 分词符 '
     if kc == 0x27 then
         if handle_segmentation(key, env, ctx) then return wanxiang.RIME_PROCESS_RESULTS.kAccepted end
     end
 
-    -- 5. 字母键 (a-z)[Limit Repeated] 重复输入限制
+    -- 字母键 (a-z)[Limit Repeated] 重复输入限制
     if kc >= 0x61 and kc <= 0x7A then
         if handle_limit_repeat(key, env, ctx) then return wanxiang.RIME_PROCESS_RESULTS.kAccepted end
     end
 
-    -- 6. (q-o + 特定 Tag)[Letter Selector] 字母选词
+    -- (q-o + 特定 Tag)[Letter Selector] 字母选词
     if env.ls_active and (LETTER_SEL_MAP[kc] ~= nil) then
         if handle_letter_select(key, env, ctx) then return wanxiang.RIME_PROCESS_RESULTS.kAccepted end
     end
 
-    -- 7. 主键盘数字：声调回退与选词
+    -- 主键盘数字：声调回退与选词
     if kc >= 0x30 and kc <= 0x39 then
         if handle_number_logic(key, env, ctx) then return wanxiang.RIME_PROCESS_RESULTS.kAccepted end
     else

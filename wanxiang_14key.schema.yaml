@@ -172,7 +172,7 @@ engine:
     - lua_processor@*wanxiang.user_predict*P  # EVO 专用 Lua 用户预测处理器
     - lua_processor@*wanxiang.force_upper_aux  #自动将N-1首选数量的汉字大写辅助码施加到音节后面起到固定语句分词的作用
     - lua_processor@*wanxiang.unicode_conversion*P  # 通过ctrl+u快捷键捕获当前高亮候选转换查询unicode，重复按下可还原
-    - lua_processor@*wanxiang.super_processor  #字母选词、符号快打、超强分词、重复限制、退格限制、声调回退、以词定字
+    - lua_processor@*wanxiang.super_processor  #字母选词、符号快打、超强分词、重复限制、声调回退、以词定字
     - lua_processor@*wanxiang.super_tips  #超级提示模块：表情、简码、翻译、化学式、等等靠你想象
     - partial_commit  #按需提交，两个功能：ctrl+数字提交句子中的前几个字，以词定字
     - ascii_composer  #处理英文模式及中英文切换
@@ -955,7 +955,6 @@ super_comment:  # 超级注释模块，子项配置 true 开启，false 关闭
     fallback: "~"
 
 super_processor:
-  enable_backspace_limit: true  # 开启/关闭退格限制
   enable_seg_loop: true  # 开启/关闭分词符（'）循环
   enable_tone_fallback: true  # 启用声调回退
   enable_predict_space: true  # 手机联想栏按空格输入空格，设为 false 可选词；桌面空格始终选词
