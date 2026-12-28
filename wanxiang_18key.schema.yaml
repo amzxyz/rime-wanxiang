@@ -775,6 +775,9 @@ build:
   $aux_code:
     type: auxiliary
     label: 辅助码字表
+    # source: resource_imports/auxiliary/my_aux.yaml
+    # 默认读取 aux_code.yaml。替换字表时，在对应方案的 custom.yaml 中给 build/$aux_code/source 填写相对路径。
+    # 只更换字表，沿用下方各组转写规则。移除这项补丁并重新部署即可恢复默认字表。
     aux:
       $aux_wanxiang:
         __include: wanxiang_auxiliary:/万象
