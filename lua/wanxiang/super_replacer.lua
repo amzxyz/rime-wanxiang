@@ -1126,7 +1126,7 @@ function M.func(input, env)
 
     clear_work_buffers(env)
 
-    if not ctx:is_composing() or ctx.input == "" then
+    if input_code == "" or not ctx:is_composing() then
         for cand in input:iter() do yield(cand) end
         return
     end
@@ -1138,7 +1138,7 @@ function M.func(input, env)
 
     local seg = ctx.composition:back()
     local current_seg_tags = seg and seg.tags or nil
-    if seg then input_code = s_sub(ctx.input, seg.start + 1, seg._end) end
+    if seg then input_code = s_sub(input_code, seg.start + 1, seg._end) end
 
     local active_rules = env.active_rules or {}
     local active_abbrev_rules = env.active_abbrev_rules or {}

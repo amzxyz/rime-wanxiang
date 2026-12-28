@@ -1,6 +1,7 @@
 -- @amzxyz https://github.com/amzxyz/rime-wanxiang
 -- 自动造词
-local AP = {}
+local wanxiang = require("wanxiang/wanxiang")
+local AP = { tags_match = wanxiang.match_input_segment }
 
 local function clear_comment_cache(env)
     local cache = env.comment_cache
@@ -157,15 +158,12 @@ function AP.func(input, env)
         end
     end
 
-    local use_comment_cache = env.memory ~= nil  -- 只有中文造词才需要缓存注释
-
+    if not env.memory then
+        for cand in input:iter() do yield(cand) end
+        return
+    end
     for cand in input:iter() do
-        local genuine_cand = cand:get_genuine()
-
-        if use_comment_cache then
-            AP.save_comment_cache(cand, genuine_cand, env)
-        end
-
+        AP.save_comment_cache(cand, cand:get_genuine(), env)
         yield(cand)
     end
 end
@@ -177,7 +175,8 @@ function AP.commit_handler(ctx, env)
     env.reverse_lookup_pending = false
     env.reverse_lookup_base = nil
 
-    if not ctx or not ctx.composition then
+    local raw_input = ctx and ctx.input or ""
+    if raw_input == "" or not ctx.composition then
         clear_comment_cache(env)
         return
     end
@@ -185,7 +184,6 @@ function AP.commit_handler(ctx, env)
     local segments       = ctx.composition:toSegmentation():get_segments()
     local segments_count = #segments
     local commit_text    = ctx:get_commit_text() or ""
-    local raw_input      = ctx.input or ""
 
     ---------------------------------------------------
     -- ① 英文造词（保持原样，仍用硬编码 "\"）
