@@ -1574,10 +1574,8 @@ function f.init(env)
         env.enable_tone = true
     end
 
-    env.enable_direct = config:get_bool("wanxiang_lookup/enable_direct")
-    if env.enable_direct == nil then
-        env.enable_direct = false
-    end
+    env.enable_direct = config:get_bool("wanxiang_lookup/enable_direct") == true
+        and not wanxiang.is_pro_scheme(env)
 
     local sources_list = config:get_list("wanxiang_lookup/data_source")
     env.data_sources = {}
@@ -1700,13 +1698,21 @@ function f.init(env)
     end)
 end
 
-function f.tags_match(seg, env)
+local function has_lookup_tag(seg, env)
     for _, v in ipairs(env.tag) do
-        if seg.tags[v] then
+        if seg:has_tag(v) then
             return true
         end
     end
     return false
+end
+
+function f.tags_match(seg, env)
+    -- 不走直辅且没有引导符时，只需保留切分和选词通知。
+    if not env.enable_direct and not (env.engine.context.input or ""):find(env.reverse_key, 1, true) then
+        return false
+    end
+    return has_lookup_tag(seg, env)
 end
 
 ---@param input Translation
@@ -1714,7 +1720,7 @@ function f.func(input, env)
     local context = env.engine.context
     local seg = context.composition:back()
 
-    if not seg or not f.tags_match(seg, env) or #env.data_sources == 0 then
+    if not seg or not has_lookup_tag(seg, env) or #env.data_sources == 0 then
         for cand in input:iter() do
             yield(cand)
         end
@@ -1740,7 +1746,7 @@ function f.func(input, env)
         end
         return handle_explicit_mode(input, env, ctx_input, pure_code, explicitly_fuma, s_end)
     else
-        if not env.enable_direct or wanxiang.is_pro_scheme(env) then
+        if not env.enable_direct then
             env.direct_cache = nil
             for cand in input:iter() do
                 yield(cand)

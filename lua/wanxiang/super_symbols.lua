@@ -623,7 +623,7 @@ local function try_autofill(env, context)
 end
 
 -- 标记超级符号模式，供其他模块通过 s2t_conversion 识别
-local function update_super_symbol_tag(env, context)
+local function update_super_symbol_tag(env, context, input)
     if not context or not context.composition or context.composition:empty() then
         return
     end
@@ -634,7 +634,6 @@ local function update_super_symbol_tag(env, context)
     end
 
     local runtime = get_runtime(env)
-    local input = context.input or ""
     local is_super_symbol = starts_with(input, runtime.sym_prefix) or starts_with(input, runtime.emoji_prefix)
     if is_super_symbol == segment:has_tag("super_symbol") then
         return
@@ -648,11 +647,15 @@ local function update_super_symbol_tag(env, context)
 end
 
 local function on_context_update(env, context)
-    update_super_symbol_tag(env, context)
-
     local input = context and context.input or ""
     local previous_input = env.super_symbols_last_input
     env.super_symbols_last_input = input
+    if input == "" then
+        env.super_symbols_autofill_target = nil
+        env.super_symbols_autofill_suppressed_input = nil
+        return
+    end
+    update_super_symbol_tag(env, context, input)
 
     if env.super_symbols_autofill_target and input == env.super_symbols_autofill_target then
         env.super_symbols_autofill_target = nil
@@ -717,6 +720,7 @@ function M.fini(env)
 end
 
 function M.func(input, segment, env)
+    if input == "" then return end
     local context = env.engine.context
     local runtime = get_runtime(env)
     local query = parse_query(input, runtime)

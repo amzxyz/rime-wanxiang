@@ -29,7 +29,7 @@
 
 local wanxiang = require("wanxiang/wanxiang")
 
-local M = {}
+local M = { tags_match = wanxiang.match_input_segment }
 
 local function passthrough(input)
     for cand in input:iter() do yield(cand) end
@@ -74,6 +74,8 @@ function M.init(env)
     local config = env.engine.schema.config
     env.insert_position = math.max(1, config:get_int("abbrev_phrase/insert_position") or 2)
     env.max_candidates = math.max(0, config:get_int("abbrev_phrase/max_candidates") or 3)
+    -- 转写规则随方案装载，简码开关则可以在输入过程中切换。
+    env.abbrev_supported = env.max_candidates > 0 and wanxiang.get_input_method_type(env) ~= "pinyin"
     env.special_types = { table=true, user_table=true, completion=true }
     env.custom_translator = Component.Translator(env.engine, "custom_phrase", "script_translator")
     env.abbrev_translator = nil
@@ -94,11 +96,7 @@ function M.func(input, env)
         return
     end
 
-    local input_type = wanxiang.get_input_method_type(env)
-    local abbrev_enabled =
-        context:get_option("abbrev")
-        and env.max_candidates > 0
-        and input_type ~= "pinyin"
+    local abbrev_enabled = env.abbrev_supported and context:get_option("abbrev")
     local reserved = {}
     local custom = {}
 
@@ -106,12 +104,16 @@ function M.func(input, env)
     if custom_translation then
         for cand in custom_translation:iter() do
             local source = whole_phrase(cand, input_end)
-            if source and cand.text and cand.text ~= "" and not reserved[cand.text] then
-                reserved[cand.text] = true
+            local text = source and cand.text
+            if text and not reserved[text] then
+                reserved[text] = true
                 custom[#custom + 1] = prepare_candidate(cand, source, "custom_phrase")
             end
         end
     end
+
+    local has_custom = #custom > 0
+    if not has_custom and not abbrev_enabled then return passthrough(input) end
 
     local selected = {}
     local abbrev_loaded = false
@@ -188,7 +190,7 @@ function M.func(input, env)
             end
         end
 
-        if cand.text and cand.text ~= "" and reserved[cand.text] then
+        if has_custom and reserved[cand.text] then
             goto continue
         end
 
