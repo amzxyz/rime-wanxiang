@@ -660,6 +660,8 @@ local function prepare_report(env)
 end
 
 local function standard_report(input, env)
+    -- 普通按键和联想空段仍要计速，但不需要计算报表日期。
+    if not env.report_triggers[input] then return end
     local today = day_id()
     local recent = day_id(os.time() - (env.speed_history_days - 1) * 86400)
 
@@ -801,6 +803,10 @@ local function init(env)
         total=config:get_string("input_stats/triggers/total") or "/tj",
         history=config:get_string("input_stats/triggers/history") or "/htj",
     }
+    env.report_triggers = {}
+    for name, trigger in pairs(env.triggers) do
+        if name ~= "history" then env.report_triggers[trigger] = true end
+    end
     acquire_db(env)
     env.stat_notifier = env.engine.context.commit_notifier:connect(
         function(context)
