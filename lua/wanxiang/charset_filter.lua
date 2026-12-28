@@ -112,8 +112,7 @@ local function codepoint_is_valid(env, codepoint, active_rules, cache)
     local result = cache[codepoint]
     if result ~= nil then return result end
 
-    local char = utf8_char(codepoint)
-    if not wanxiang.IsChineseCharacter(char) then
+    if not wanxiang.is_han_codepoint(codepoint, true) then
         cache[codepoint] = true
         return true
     end
@@ -287,8 +286,7 @@ function M.make_checker(schema_id, ctx, base)
             return true
         end
 
-        local char = utf8_char(codepoint)
-        if not wanxiang.IsChineseCharacter(char) then
+        if not wanxiang.is_han_codepoint(codepoint, true) then
             return true
         end
 
@@ -483,29 +481,22 @@ function M.func(input, env)
     for cand in input:iter() do
         local text = cand.text or ""
         local cand_type = cand.type or ""
-        local bypass_charset = charset_on
-            and (cand_type == "user_phrase" or cand_type == "user_table")
+        -- 多字 phrase 总会放行。首个有效候选记入历史后，不再逐字检查后续多字词。
+        local bypass = not charset_on or text == ""
+            or cand_type == "user_phrase" or cand_type == "user_table"
+            or (recorded and cand_type == "phrase" and (utf8_len(text) or 0) >= 2)
 
-        local text_len
-        local all_valid = true
-        local can_fallback = false
-
-        if charset_on and text ~= "" and not bypass_charset then
-            text_len, all_valid, can_fallback =
-                inspect_text(env, text, active_rules, cache)
-        else
-            text_len = text == "" and 0 or (utf8_len(text) or 0)
+        local text_len, all_valid, can_fallback
+        if not bypass then
+            text_len, all_valid, can_fallback = inspect_text(env, text, active_rules, cache)
         end
 
-        if not charset_on or text == "" or bypass_charset then
-            -- user_phrase / user_table 在字符集检查前完全放行。
-            output(cand, text, text_len, text ~= "")
-            has_valid = true
-        elseif all_valid then
+        if bypass or all_valid then
+            if not recorded and not text_len then text_len = utf8_len(text) or 0 end
             output(cand, text, text_len, true)
             has_valid = true
         elseif text_len >= 2 and cand_type == "phrase" then
-            -- phrase 保持原有逻辑：完成字符集检查后，多字词仍直接放行。
+            -- 含有被过滤字符的多字词可以显示，但不能用作兜底。
             output(cand, text, text_len, false)
             has_valid = true
         elseif not has_valid
@@ -527,9 +518,7 @@ function M.func(input, env)
                 end
             end
         end
-
     end
-
 end
 
 return M
