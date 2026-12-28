@@ -152,6 +152,21 @@ local methods_desc = {
     ["g"] = "十亿"
 }
 
+-- 统一表达式编译入口：兼容 LuaJIT/Lua 5.1 与标准 Lua 5.2+。
+-- 表达式只在计算器函数表中求值，不继承宿主全局环境。
+local function compile_expression(source)
+    local chunk, err
+    if loadstring and setfenv then
+        chunk, err = loadstring(source, "calculate")
+        if chunk then
+            setfenv(chunk, calc_methods)
+        end
+    else
+        chunk, err = load(source, "calculate", "t", calc_methods)
+    end
+    return chunk, err
+end
+
 local function register_method(name, method, description)
     calc_methods[name] = method
     methods_desc[name] = description
@@ -378,7 +393,7 @@ local function atan2(y, x)
             return -math.pi / 2
         end
     else
-        return math.atan(y / x) + (x < 0 and math.pi or 0)
+        return math.atan(y / x) + (x < 0 and (y < 0 and -math.pi or math.pi) or 0)
     end
 end
 register_method("atan2", atan2, "返回以弧度为单位的点(x,y)相对于x轴的逆时针角度")
@@ -3209,7 +3224,7 @@ local function execute_normal_calculation(input, seg, express, env)
     if (string.len(express) < 2) and (not calc_methods[express]) then return end
     if (string.len(express) == 2) and (express:match("^%d[^%!]$")) then return end
     local code = replaceToFactorial(express)
-    local loaded_func, load_error = load("return " .. code, "calculate", "t", calc_methods)
+    local loaded_func, load_error = compile_expression("return " .. code)
     if loaded_func then
         local success, result = pcall(loaded_func)
         if success then
@@ -3305,7 +3320,7 @@ local function execute_function_call(input, seg, func_name, params, env)
         local processed_params = smart_quote_params(params, func_name)
         local param_str = table.concat(processed_params, ", ")
         local call_str = func_name .. "(" .. param_str .. ")"
-        local loaded_func, load_error = load("return " .. call_str, "calculate", "t", calc_methods)
+        local loaded_func, load_error = compile_expression("return " .. call_str)
         if loaded_func then
             success, result = pcall(loaded_func)
         else
@@ -3362,7 +3377,7 @@ function T.func(input, seg, env)
         local express = input:gsub(T.prefix, ""):gsub("^/vs", "")
 
         local code = replaceToFactorial(express)
-        local loaded_func, load_error = load("return " .. code, "calculate", "t", calc_methods)
+        local loaded_func, load_error = compile_expression("return " .. code)
         if loaded_func and (type(methods_desc[code]) == "string") then
             yield(Candidate("calculator", seg.start, seg._end, express .. ":" .. methods_desc[code], ""))
         end
