@@ -2461,6 +2461,7 @@ end
 ---@param seg Segment
 ---@param env Env
 local function translator(input, seg, env)
+    if input == "" then return end
     local engine  = env.engine
     local context = engine.context
     local config  = engine.schema.config
