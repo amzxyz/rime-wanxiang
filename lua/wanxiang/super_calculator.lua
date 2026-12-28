@@ -168,9 +168,9 @@ local methods_desc = {
 -- 表达式只在计算器函数表中求值，不继承宿主全局环境。
 local function compile_expression(source)
     local chunk, err
-    if loadstring then
+    if loadstring and setfenv then
         chunk, err = loadstring(source, "calculator")
-        if chunk and setfenv then
+        if chunk then
             setfenv(chunk, calc_methods)
         end
     else
@@ -413,7 +413,7 @@ local function atan2(y, x)
             return -math.pi / 2
         end
     else
-        return math.atan(y / x) + (x < 0 and math.pi or 0)
+        return math.atan(y / x) + (x < 0 and (y < 0 and -math.pi or math.pi) or 0)
     end
 end
 register_method("atan2", atan2, "返回以弧度为单位的点(x,y)相对于x轴的逆时针角度")
@@ -3151,6 +3151,7 @@ local function execute_function_call(input, seg, func_name, params, env)
 end
 
 function T.func(input, seg, env)
+    if input == "" then return end
     local composition = env.engine.context.composition
     if composition:empty() then return end
     local segment = composition:back()

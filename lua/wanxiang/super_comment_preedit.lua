@@ -461,7 +461,7 @@ end
 -- ----------------------
 -- 主函数：根据优先级处理候选词的注释和preedit
 -- ----------------------
-local ZH = {}
+local ZH = { tags_match = wanxiang.match_input_segment }
 function ZH.init(env)
     local config = env.engine.schema.config
     local schema_id = env.engine.schema.schema_id or "wanxiang"
