@@ -74,7 +74,23 @@ function M.init(env)
     local config = env.engine.schema.config
     env.insert_position = math.max(1, config:get_int("abbrev_phrase/insert_position") or 2)
     env.max_candidates = math.max(0, config:get_int("abbrev_phrase/max_candidates") or 3)
-    env.special_types = { table=true, user_table=true, completion=true }
+    env.page_size = env.engine.schema.page_size
+    local promote = config:get_list("abbrev/promote_on_types")
+    env.promote_types = {}
+    if promote then
+        for i = 0, promote.size - 1 do
+            local value = promote:get_value_at(i)
+            local candidate_type = value and value:get_string()
+            if candidate_type and candidate_type ~= "" then
+                env.promote_types[candidate_type] = true
+            end
+        end
+    else
+        local candidate_type = config:get_string("abbrev/promote_on_types")
+        env.promote_types = candidate_type and candidate_type ~= "" and { [candidate_type] = true }
+            or { table = true, user_table = true, completion = true }
+    end
+    if not next(env.promote_types) then env.promote_types = nil end
     env.custom_translator = Component.Translator(env.engine, "custom_phrase", "script_translator")
     env.abbrev_translator = nil
 end
@@ -138,21 +154,9 @@ function M.func(input, env)
         end
     end
 
-    local special_checked = false
-    local special_first = false
-    local emitted = 0
-    local custom_done = false      -- custom 是否已全量输出过
-    local abbrev_done = false      -- abbrev 是否已插入过（含受限/全量两种模式）
-    local has_original = false     -- 原始候选流是否非空（仅由 input:iter() 置位）
-
-    local function emit_custom()
-        if custom_done then return end
-        custom_done = true
-        for i = 1, #custom do
-            emitted = emitted + 1
-            yield(custom[i])
-        end
-    end
+    for i = 1, #custom do yield(custom[i]) end
+    local emitted = #custom
+    local abbrev_done = false
 
     local function emit_abbrev(full_mode)
         if abbrev_done then return end
@@ -168,37 +172,53 @@ function M.func(input, env)
         end
     end
 
-    for cand in input:iter() do
-        has_original = true
-
-        if not special_checked then
-            special_checked = true
-            special_first = env.special_types and env.special_types[cand.type] == true
-            emit_custom()
-            if special_first then
-                emit_abbrev(true)
-                yield(cand)
-                goto continue
-            end
+    local function emit_original(cand)
+        if not reserved[cand.text] then
+            emitted = emitted + 1
+            yield(cand)
         end
-
-        if not special_first then
-            if not abbrev_done and emitted >= env.insert_position - 1 then
-                emit_abbrev(false)
-            end
-        end
-
-        if cand.text and cand.text ~= "" and reserved[cand.text] then
-            goto continue
-        end
-
-        emitted = emitted + 1
-        yield(cand)
-        ::continue::
     end
 
-    emit_custom()
-    emit_abbrev(not has_original or special_first)
+    local function is_correction(cand)
+        return cand.is_correction and cand.start == 0 and cand._end == input_end
+    end
+
+    local next_candidate, translation = input:iter()
+    local cand = next_candidate(translation)
+    local has_original = cand ~= nil
+    if abbrev_enabled and cand and env.promote_types
+        and (is_correction(cand) or env.promote_types[cand.type]) then
+        load_abbrev()
+        if #selected > 0 then
+            -- 在首屏内保留同码纠错，再插入简码，遇到正常候选即停止前移。
+            local deferred = {}
+            for _ = 1, env.page_size do
+                if not cand then break end
+                if is_correction(cand) then
+                    emit_original(cand)
+                elseif env.promote_types[cand.type] then
+                    deferred[#deferred + 1] = cand
+                else
+                    break
+                end
+                cand = next_candidate(translation)
+            end
+            if #deferred > 0 then
+                emit_abbrev(true)
+                for i = 1, #deferred do emit_original(deferred[i]) end
+            end
+        end
+    end
+
+    while cand do
+        if not abbrev_done and emitted >= env.insert_position - 1 then
+            emit_abbrev(false)
+        end
+        emit_original(cand)
+        cand = next_candidate(translation)
+    end
+
+    emit_abbrev(not has_original)
 end
 
 local function release_translator(translator)

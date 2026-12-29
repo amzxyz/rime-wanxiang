@@ -362,11 +362,14 @@ abbrev:
   mode: abbrev
   insert_position: 6
   insert_count: 1
+  # 同码纠错优先，简码排在这些候选前。Lua 简码滤镜也读取此处。
   promote_on_types:
     - table
     - user_table
     - completion
+    - english
     - english_completion
+    - mixed_completion
   fallback_on_empty: true
 
 bilingual:
