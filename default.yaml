@@ -15,6 +15,25 @@ menu:
   #alternative_select_labels: [ ⒈, ⒉, ⒊, ⒋, ⒌, ⒍, ⒎, ⒏, ⒐, ⒑ ]  # 修改候选项标签，Linux用这行用了加点字符
   #alternative_select_keys: ASDFGHJKL  # 这里战略性占用选字按键，如编码字符占用数字键，则需另设选字键
 
+# 无视预测开关的弹出式预测，键为一次完整上屏的文字，列表顺序即候选顺序。
+user_predict:
+  always_popup:
+    '@':
+      - qq.com
+      - 163.com
+      - gmail.com
+      - 126.com
+      - outlook.com
+      - icloud.com
+    # 命令续写示例。取消下方注释后，候选会接在单独上屏的 git 后面。
+    # 'git':
+    #   - ' status'
+    #   - ' add .'
+    #   - ' diff'
+    #   - ' commit -m '
+    #   - ' log --oneline'
+    #   - ' pull'
+
 # 万象状态面板相关
 switcher:
   caption: 「万象状态面板」

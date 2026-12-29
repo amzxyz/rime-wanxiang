@@ -927,6 +927,8 @@ unicode:
   key: Control+u
 
 user_predict:
+  always_popup:
+    __include: default:/user_predict/always_popup  # 无视预测开关，按整次上屏匹配
   db_name: predict
   max_context_length: 8
   max_candidates: 5
