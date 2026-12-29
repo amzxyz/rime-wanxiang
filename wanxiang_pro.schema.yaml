@@ -442,6 +442,8 @@ unicode:
   key: Control+u
 
 user_predict:
+  always_popup:
+    __include: default:/user_predict/always_popup  # 无视预测开关，按整次上屏匹配
   db_name: predict  # 自动学习与手工联想共用的用户库
   max_candidates: 5  # 弹出预测每轮最多显示几项
   max_predictions: 3  # 最多连续预测几轮
