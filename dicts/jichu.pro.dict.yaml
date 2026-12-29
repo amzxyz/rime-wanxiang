@@ -6227,6 +6227,7 @@ sort: by_weight
 笔答	bǐ;gv dá;gk	92
 笔袋	bǐ;gv dài;rd	534
 必带	bì;dd dài;cj	251
+逼单	bī;hz dān;ds	61
 笔胆	bǐ;gv dǎn;yl	29
 必当	bì;dd dāng;sx	201
 逼到	bī;hz dào;ho	1378
@@ -18344,7 +18345,7 @@ sort: by_weight
 储值	chǔ;ra zhí;rf	756
 初值	chū;do zhí;rf	307
 出汁	chū;vs zhī;uf	245
-处之	chù;wd zhī;dd	222
+处之	chǔ;wd zhī;dd	222
 出质	chū;vs zhì;pb	177
 初至	chū;do zhì;ht	141
 处治	chǔ;wd zhì;ui	112
@@ -18636,6 +18637,7 @@ sort: by_weight
 船缆	chuán;vj lǎn;is	64
 穿了	chuān;bp le;vs	6462
 传了	chuán;rh le;vs	2028
+串了	chuàn;ks le;vs	322
 喘了	chuǎn;kg le;vs	141
 船里	chuán;vj lǐ;lt	204
 传力	chuán;rh lì;lp	194
@@ -21237,6 +21239,7 @@ sort: by_weight
 错接	cuò;jc jiē;fw	82
 错解	cuò;jc jiě;go	53
 错金	cuò;jc jīn;jh	100
+错句	cuò;jc jù;bk	38
 错觉	cuò;jc jué;dv	11916
 错开	cuò;jc kāi;hc	1702
 错看	cuò;jc kàn;pl	3
@@ -24109,12 +24112,13 @@ sort: by_weight
 蛋汁	dàn;vo zhī;uf	363
 单值	dān;ds zhí;rf	155
 单枝	dān;ds zhī;mf	93
-蛋中	dàn;vo zhōng;ks	122
-膻中	dàn;yw zhōng;ks	97
+膻中	dàn;yw zhōng;ks	122
+单重	dān;ds zhòng;ph	97
 弹种	dàn;gd zhǒng;ek	77
 蛋重	dàn;vo zhòng;ph	63
 但终	dàn;rl zhōng;iw	61
 单种	dān;ds zhǒng;ek	48
+蛋中	dàn;vo zhōng;ks	46
 单周	dān;ds zhōu;pk	757
 儋州	dān;rg zhōu;ds	160
 丹州	dān;ph zhōu;ds	97
@@ -31067,6 +31071,7 @@ sort: by_weight
 蹲点	dūn;zd diǎn;sq	1099
 吨度	dūn;kh dù;xy	482
 顿顿	dùn;hh dùn;hh	1046
+墩墩	dūn;tw dūn;tw	211
 蹲蹲	dūn;zd dūn;zd	178
 墩儿	dūn;tw er;pv	729
 盹儿	dǔn;lh er;pv	693
@@ -47480,7 +47485,9 @@ sort: by_weight
 海沙	hǎi;up shā;ux	904
 海砂	hǎi;up shā;bx	521
 海山	hǎi;up shān;gs	474
-海扇	hǎi;up shàn;dh	427
+还删	hái;hz shān;po	455
+氦闪	hài;pr shǎn;mr	227
+海扇	hǎi;up shàn;dh	122
 海上	hǎi;up shàng;sh	6271
 还上	hái;hz shàng;sh	1259
 海商	hǎi;up shāng;wk	320
@@ -53933,6 +53940,7 @@ sort: by_weight
 怀宁	huái;xh níng;bs	31
 怀庆	huái;xh qìng;xl	734
 坏球	huài;th qiú;wh	452
+坏区	huài;th qū;hv	28
 坏人	huài;th rén;rd	11919
 怀仁	huái;xh rén;rh	94
 怀人	huái;xh rén;rd	75
@@ -79168,6 +79176,7 @@ sort: by_weight
 临牌	lín;sp pái;pp	693
 临盆	lín;sp pén;bh	154
 鳞片	lín;gj piàn;pv	1042
+临聘	lín;sp pìn;hs	262
 临平	lín;sp píng;hf	63
 临浦	lín;sp pǔ;uh	6
 拎起	līn;fr qǐ;tv	556
@@ -89266,6 +89275,7 @@ sort: by_weight
 摸他	mō;fc tā;rv	119
 摸它	mō;fc tā;bv	103
 模态	mó;mc tài;lx	1397
+末态	mò;hm tài;lx	203
 磨胎	mó;xb tāi;yi	135
 莫泰	mò;cl tài;hu	73
 磨台	mó;xb tái;ik	37
@@ -100047,7 +100057,7 @@ sort: by_weight
 气锁	qì;pv suǒ;js	109
 七索	qī;hv suǒ;fi	26
 其他	qí;cb tā;rv	422713
-其它	qí;cb tā;bv	401577
+其它	qí;cb tā;bv	4015
 气态	qì;pv tài;lx	929
 七台	qī;hv tái;ik	796
 奇台	qí;ls tái;ik	689
@@ -110949,8 +110959,6 @@ sort: by_weight
 纱剪	shā;ix jiǎn;do	43
 砂浆	shā;bx jiāng;du	173
 沙姜	shā;ux jiāng;dn	156
-杀降	shā;cm jiàng;ew	140
-沙浆	shā;ux jiāng;du	126
 砂姜	shā;bx jiāng;dn	113
 啥叫	shá;kr jiào;kv	2911
 沙角	shā;ux jiǎo;gs	2765
@@ -111202,6 +111210,7 @@ sort: by_weight
 纱线	shā;ix xiàn;ih	405
 沙箱	shā;ux xiāng;gl	358
 杀向	shā;cm xiàng;pk	241
+杀降	shā;cm xiáng;ew	140
 砂箱	shā;bx xiāng;gl	83
 纱向	shā;ix xiàng;pk	43
 傻笑	shǎ;rp xiào;gl	1178
@@ -129275,6 +129284,7 @@ sort: by_weight
 条反	tiáo;wm fǎn;py	832
 跳反	tiào;zp fǎn;py	222
 挑粪	tiāo;fp fèn;jb	598
+调分	tiáo;ap fēn;bo	303
 调峰	tiáo;ap fēng;gw	801
 条缝	tiáo;wm fèng;iw	176
 跳缝	tiào;zp fèng;iw	37
@@ -142336,7 +142346,8 @@ sort: by_weight
 贤妹	xián;sb mèi;nh	172
 衔枚	xián;rj méi;mw	137
 仙门	xiān;rg mén;mv	88
-舷门	xián;vw mén;mv	64
+陷门	xiàn;eg mén;mv	64
+舷门	xián;vw mén;mv	52
 籼米	xiān;jg mǐ;jm	392
 显密	xiǎn;lh mì;bg	353
 限免	xiàn;ex miǎn;gv	769
@@ -156864,12 +156875,12 @@ sort: by_weight
 意向	yì;wx xiàng;pk	8810
 一箱	yì;hq xiāng;gl	6512
 意象	yì;wx xiàng;gd	4019
-异响	yì;vc xiǎng;kp	3689
-已向	yǐ;vv xiàng;pk	2618
+一想	yì;hq xiǎng;mx	3574
+异响	yì;vc xiǎng;kp	3089
+臆想	yì;yw xiǎng;mx	2618
+已向	yǐ;vv xiàng;pk	1818
 异乡	yì;vc xiāng;vp	1657
-臆想	yì;yw xiǎng;mx	1221
 遗像	yí;kz xiàng;rg	857
-一想	yì;hq xiǎng;mx	574
 移项	yí;ep xiàng;hh	492
 异象	yì;vc xiàng;gd	474
 一响	yì;hq xiǎng;kp	398
@@ -170161,10 +170172,10 @@ sort: by_weight
 正学	zhèng;hh xué;dz	47
 征询	zhēng;rh xún;ab	631
 整训	zhěng;hh xùn;ap	568
-整牙	zhěng;hh yá;hp	512
+正压	zhèng;hh yā;hd	512
+整牙	zhěng;hh yá;hp	356
 正雅	zhèng;hh yǎ;hr	244
 整鸭	zhěng;hh yā;ln	195
-正压	zhèng;hh yā;hd	156
 正牙	zhèng;hh yá;hp	124
 蒸压	zhēng;cq yā;hd	57
 睁眼	zhēng;lg yǎn;lx	2823
@@ -178134,6 +178145,7 @@ sort: by_weight
 醉过	zuì;sw guò;cz	1007
 最嗨	zuì;ly hāi;ku	612
 醉汉	zuì;sw hàn;uy	785
+最夯	zuì;ly hāng;ll	82
 最好	zuì;ly hǎo;nz	115244
 最合	zuì;ly hé;rk	1575
 最黑	zuì;ly hēi;sq	301
@@ -187711,7 +187723,6 @@ sort: by_weight
 把气撒	bǎ;fv qì;pv sā;fc	648
 把骑士	bǎ;fv qí;vl shì;th	407
 把其他	bǎ;fv qí;cb tā;rv	1086
-把其它	bǎ;fv qí;cb tā;bv	680
 把乞讨	bǎ;fv qǐ;pv tǎo;ac	320
 把气体	bǎ;fv qì;pv tǐ;rm	459
 把期望	bǎ;fv qī;cy wàng;ww	477
@@ -193847,7 +193858,7 @@ sort: by_weight
 白天不	bái;pl tiān;hl bù;hd	976
 白天场	bái;pl tiān;hl chǎng;tv	43
 拜天地	bài;fh tiān;hl dì;tv	78
-白天都	bái;pl tiān;hl dū;te	814
+白天都	bái;pl tiān;hl dōu;te	814
 白天多	bái;pl tiān;hl duō;pd	783
 白天鹅	bái;pl tiān;hl é;pn	452
 拜天公	bài;fh tiān;hl gōng;bi	369
@@ -207369,7 +207380,6 @@ sort: by_weight
 比奇省	bǐ;hp qí;ls shěng;xl	360
 荸荠素	bí;cz qi;cs sù;qi	346
 比其他	bǐ;hp qí;cb tā;rv	10842
-比其它	bǐ;hp qí;cb tā;bv	1170
 比企业	bǐ;hp qǐ;rh yè;sh	698
 荸荠汁	bí;cz qi;cs zhī;uf	369
 比前代	bǐ;hp qián;do dài;rh	188
@@ -221813,8 +221823,8 @@ sort: by_weight
 不是恶	bú;hd shì;lr è;hx	47
 不是二	bú;hd shì;lr èr;hh	981
 不是饭	bú;hd shì;lr fàn;sp	1030
-不是房	bú;hd shì;lr fáng;dp	850
-不释放	bú;hd shì;py fàng;ww	498
+不释放	bú;hd shì;py fàng;ww	850
+不是放	bú;hd shì;lr fàng;ww	498
 不是非	bú;hd shì;lr fēi;ss	1413
 不施肥	bù;hd shī;wp féi;yv	414
 不是粉	bú;hd shì;lr fěn;jb	1143
@@ -238747,7 +238757,7 @@ sort: by_weight
 成天变	chéng;hd tiān;hl biàn;wy	180
 承天场	chéng;vd tiān;hl chǎng;tv	436
 成天的	chéng;hd tiān;hl de;pb	598
-成天都	chéng;hd tiān;hl dū;te	562
+成天都	chéng;hd tiān;hl dōu;te	562
 承天府	chéng;vd tiān;hl fǔ;xc	16
 承天宫	chéng;vd tiān;hl gōng;bk	220
 成天价	chéng;hd tiān;hl jià;rr	495
@@ -251906,7 +251916,6 @@ sort: by_weight
 从七十	cóng;rr qī;hv shí;fs	482
 从骑士	cóng;rr qí;vl shì;th	388
 从其他	cóng;rr qí;cb tā;rv	1969
-从其它	cóng;rr qí;cb tā;bv	756
 从气味	cóng;rr qì;pv wèi;kh	450
 从气息	cóng;rr qì;pv xī;px	315
 从企业	cóng;rr qǐ;rh yè;sh	1053
@@ -272200,7 +272209,6 @@ sort: by_weight
 但其时	dàn;rl qí;cb shí;lc	350
 但其所	dàn;rl qí;cb suǒ;pp	612
 但其他	dàn;rl qí;cb tā;rv	1138
-但其它	dàn;rl qí;cb tā;bv	600
 但其头	dàn;rl qí;cb tóu;dl	486
 但期望	dàn;rl qī;cy wàng;ww	454
 但其为	dàn;rl qí;cb wéi;dd	468
@@ -298490,7 +298498,6 @@ sort: by_weight
 堆起了	duī;tr qǐ;tv le;vs	380
 对齐时	duì;yc qí;ws shí;lc	387
 对其他	duì;yc qí;cb tā;rv	5140
-对其它	duì;yc qí;cb tā;bv	940
 对齐线	duì;yc qí;ws xiàn;ih	57
 对亲家	duì;yc qīn;wm jiā;bd	364
 对琴酒	duì;yc qín;wv jiǔ;us	207
@@ -313120,7 +313127,6 @@ sort: by_weight
 非歧视	fēi;ss qí;sf shì;ds	41
 非其所	fēi;ss qí;cb suǒ;pp	518
 非其他	fēi;ss qí;cb tā;rv	734
-非其它	fēi;ss qí;cb tā;bv	410
 废弃物	fèi;xd qì;wc wù;pb	766
 非齐性	fēi;ss qí;ws xìng;xp	4
 肺气虚	fèi;yh qì;pv xū;sh	585
@@ -326529,7 +326535,6 @@ sort: by_weight
 甘其食	gān;ch qí;cb shí;rd	38
 干砌石	gàn;hf qì;bh shí;bk	34
 干其他	gàn;hf qí;cb tā;rv	148
-干其它	gàn;hf qí;cb tā;bv	133
 肝气虚	gān;yh qì;pv xū;sh	31
 疳气证	gān;zh qì;pv zhèng;ah	45
 赶签售	gǎn;tf qiān;gh shòu;rk	68
@@ -379372,9 +379377,8 @@ sort: by_weight
 会附带	huì;ri fù;er dài;cj	670
 回复单	huí;sk fù;pw dān;ds	670
 会负担	huì;ri fù;gb dān;fl	334
-回复到	huí;sk fù;pw dào;ho	1328
-恢复到	huī;xh fù;pw dào;ho	733
-回复道	huí;sk fù;pw dào;dz	478
+恢复到	huī;xh fù;pw dào;ho	1328
+回复到	huí;sk fù;pw dào;ho	733
 会辅导	huì;ri fǔ;ch dǎo;vc	312
 恢复道	huī;xh fù;pw dào;dz	133
 恢复得	huī;xh fù;pw dé;rl	587
@@ -387882,7 +387886,7 @@ sort: by_weight
 荤笑话	hūn;cc xiào;gl hua;ap	31
 混淆了	hùn;ul xiáo;uc le;vs	1714
 混淆器	hùn;ul xiáo;uc qì;kk	9
-混小子	hùn;ul xiǎo;xd zi;zh	747
+混小子	hún;ul xiǎo;xd zi;zh	747
 浑小子	hún;ud xiǎo;xd zi;zh	410
 荤腥了	hūn;cc xīng;yl le;vs	369
 混悬剂	hùn;ul xuán;sx jì;wo	9
@@ -392717,7 +392721,6 @@ sort: by_weight
 机器手	jī;mj qì;kk shǒu;fs	603
 机器刷	jī;mj qì;kk shuā;so	486
 及其他	jí;pd qí;cb tā;rv	6264
-及其它	jí;pd qí;cb tā;bv	1256
 机器舞	jī;mj qì;kk wǔ;ps	9
 机器侠	jī;mj qì;kk xiá;rh	392
 机器油	jī;mj qì;kk yóu;us	612
@@ -409580,8 +409583,8 @@ sort: by_weight
 将陷于	jiāng;dp xiàn;eg yú;hs	350
 将鲜鱼	jiāng;dp xiān;gd yú;gh	195
 将现在	jiāng;dp xiàn;ws zài;ht	711
-将显着	jiāng;dp xiǎn;lh zhe;dl	360
 将闲置	jiāng;dp xián;mm zhì;sh	680
+将显著	jiāng;dp xiǎn;lh zhù;cl	360
 酱香饼	jiàng;dh xiāng;el bǐng;sd	594
 将香菜	jiāng;dp xiāng;el cài;cm	490
 将香草	jiāng;dp xiāng;el cǎo;cf	428
@@ -424583,7 +424586,8 @@ sort: by_weight
 旧店铺	jiù;sl diàn;xk pù;jh	160
 九点起	jiǔ;pv diǎn;sq qǐ;tv	594
 旧电器	jiù;sl diàn;lv qì;kk	399
-酒店前	jiǔ;us diàn;xk qián;do	981
+九点前	jiǔ;pv diǎn;sq qián;do	981
+酒店前	jiǔ;us diàn;xk qián;do	121
 酒店群	jiǔ;us diàn;xk qún;vd	598
 酒店人	jiǔ;us diàn;xk rén;rd	819
 旧电扇	jiù;sl diàn;lv shàn;dh	32
@@ -459994,7 +459998,7 @@ sort: by_weight
 两天半	liǎng;hd tiān;hl bàn;ds	688
 两天班	liǎng;hd tiān;hl bān;wd	452
 量天尺	liàng;lh tiān;hl chǐ;sd	75
-两天都	liǎng;hd tiān;hl dū;te	976
+两天都	liǎng;hd tiān;hl dōu;te	976
 两天后	liǎng;hd tiān;hl hòu;pk	1708
 两天假	liǎng;hd tiān;hl jiǎ;rv	163
 两天就	liǎng;hd tiān;hl jiù;wh	1346
@@ -470928,7 +470932,7 @@ sort: by_weight
 麻花线	má;xm huā;cv xiàn;ih	42
 麻花针	má;xm huā;cv zhēn;jf	103
 麻花状	má;xm huā;cv zhuàng;dl	482
-麻花钻	má;xm huā;cv zuān;js	324
+麻花钻	má;xm huā;cv zuàn;js	324
 码坏了	mǎ;bv huài;th le;vs	34
 麻黄草	má;xm huáng;cb cǎo;cf	132
 骂皇帝	mà;kh huáng;pw dì;wj	428
@@ -508640,7 +508644,6 @@ sort: by_weight
 你起诉	nǐ;rg qǐ;tv sù;ap	459
 你七岁	nǐ;rg qī;hv suì;gd	342
 你其他	nǐ;rg qí;cb tā;rv	796
-你其它	nǐ;rg qí;cb tā;bv	407
 你乞讨	nǐ;rg qǐ;pv tǎo;ac	338
 你七天	nǐ;rg qī;hv tiān;hl	338
 你起跳	nǐ;rg qǐ;tv tiào;zp	342
@@ -533829,7 +533832,6 @@ sort: by_weight
 气碎岩	qì;pv suì;bw yán;gb	45
 其他啊	qí;cb tā;rv a;ke	364
 其他吧	qí;cb tā;rv ba;kv	508
-其它吧	qí;cb tā;bv ba;kv	247
 其他班	qí;cb tā;rv bān;wd	1030
 其他版	qí;cb tā;rv bǎn;pp	695
 其他包	qí;cb tā;rv bāo;bv	792
@@ -533844,7 +533846,6 @@ sort: by_weight
 其他船	qí;cb tā;rv chuán;vj	720
 其他词	qí;cb tā;rv cí;av	770
 其他的	qí;cb tā;rv de;pb	84676
-其它的	qí;cb tā;bv de;pb	1629
 其他等	qí;cb tā;rv děng;gc	778
 其他灯	qí;cb tā;rv dēng;qh	365
 其他地	qí;cb tā;rv dì;tv	1773
@@ -533852,7 +533853,6 @@ sort: by_weight
 其他都	qí;cb tā;rv dōu;te	1584
 其他段	qí;cb tā;rv duàn;pj	391
 其他队	qí;cb tā;rv duì;er	427
-其它队	qí;cb tā;bv duì;er	384
 其他二	qí;cb tā;rv èr;hh	819
 其他方	qí;cb tā;rv fāng;wp	1624
 其他高	qí;cb tā;rv gāo;wk	1174
@@ -533862,7 +533862,6 @@ sort: by_weight
 其他画	qí;cb tā;rv huà;hs	652
 其他机	qí;cb tā;rv jī;mj	1224
 其他家	qí;cb tā;rv jiā;bd	1705
-其它家	qí;cb tā;bv jiā;bd	828
 其他就	qí;cb tā;rv jiù;wh	909
 其他酒	qí;cb tā;rv jiǔ;us	341
 其他剧	qí;cb tā;rv jù;so	720
@@ -533871,7 +533870,6 @@ sort: by_weight
 其他款	qí;cb tā;rv kuǎn;tg	796
 其他了	qí;cb tā;rv le;vs	738
 其他类	qí;cb tā;rv lèi;jl	600
-其它类	qí;cb tā;bv lèi;jl	540
 其他路	qí;cb tā;rv lù;zw	900
 其他猫	qí;cb tā;rv māo;qc	644
 其他没	qí;cb tā;rv méi;uj	1206
@@ -533893,7 +533891,6 @@ sort: by_weight
 其他省	qí;cb tā;rv shěng;xl	537
 其他事	qí;cb tā;rv shì;hs	656
 其他时	qí;cb tā;rv shí;lc	590
-其它事	qí;cb tā;bv shì;hs	531
 其他书	qí;cb tā;rv shū;vd	1089
 其他水	qí;cb tā;rv shuǐ;ud	963
 其他天	qí;cb tā;rv tiān;hl	896
@@ -533907,7 +533904,6 @@ sort: by_weight
 其他型	qí;cb tā;rv xíng;ht	819
 其他也	qí;cb tā;rv yě;vv	1066
 其他油	qí;cb tā;rv yóu;us	662
-其它与	qí;cb tā;bv yǔ;hh	585
 其他站	qí;cb tā;rv zhàn;ws	639
 其他值	qí;cb tā;rv zhí;rf	940
 其他州	qí;cb tā;rv zhōu;ds	770
@@ -579364,6 +579360,7 @@ sort: by_weight
 世间道	shì;cv jiān;ml dào;dz	387
 时间的	shí;lc jiān;ml de;pb	4004
 实践的	shí;bl jiàn;zh de;pb	1336
+世间的	shì;cv jiān;ml de;pb	220
 时间点	shí;lc jiān;ml diǎn;sq	10641
 实践点	shí;bl jiàn;zh diǎn;sq	297
 事件点	shì;hs jiàn;rp diǎn;sq	83
@@ -590695,7 +590692,8 @@ sort: by_weight
 数值错	shù;jw zhí;rf cuò;jc	39
 树脂道	shù;my zhī;yp dào;dz	270
 熟知的	shú;wq zhī;pk de;pb	1336
-数值的	shù;jw zhí;rf de;pb	821
+竖直的	shù;sh zhí;fh de;pb	821
+数值的	shù;jw zhí;rf de;pb	120
 数值低	shù;jw zhí;rf dī;rp	47
 树脂垫	shù;my zhī;yp diàn;ft	96
 树脂调	shù;my zhī;yp diào;ap	84
@@ -631580,12 +631578,12 @@ sort: by_weight
 田东路	tián;ts dōng;hd lù;zw	306
 甜豆花	tián;pc dòu;hh huā;cv	544
 甜豆浆	tián;pc dòu;hh jiāng;du	41
+天都晴	tiān;hl dōu;te qíng;lq	274
 天斗士	tiān;hl dòu;df shì;th	364
 天都城	tiān;hl dū;te chéng;th	19
 天都峰	tiān;hl dū;te fēng;gw	446
 甜度高	tián;pc dù;xy gāo;wk	286
 添堵了	tiān;uh dǔ;tt le;vs	572
-天都晴	tiān;hl dū;te qíng;lq	274
 填肚子	tián;tf dù;yt zi;zh	1048
 天对地	tiān;hl duì;yc dì;tv	423
 天多了	tiān;hl duō;pd le;vs	680
@@ -665527,7 +665525,6 @@ sort: by_weight
 我起诉	wǒ;pd qǐ;tv sù;ap	526
 我七岁	wǒ;pd qī;hv suì;gd	630
 我其他	wǒ;pd qí;cb tā;rv	927
-我其它	wǒ;pd qí;cb tā;bv	445
 我乞讨	wǒ;pd qǐ;pv tǎo;ac	351
 我七天	wǒ;pd qī;hv tiān;hl	410
 我企图	wǒ;pd qǐ;rh tú;sd	477
@@ -674074,8 +674071,9 @@ sort: by_weight
 无出口	wú;hv chū;vs kǒu;kh	6
 悟出来	wù;xh chū;vs lái;hj	458
 捂出来	wǔ;fh chū;vs lái;hj	412
-舞出了	wǔ;ps chū;vs le;vs	778
+误触了	wù;ak chù;go le;vs	778
 悟出了	wù;xh chū;vs le;vs	376
+舞出了	wǔ;ps chū;vs le;vs	92
 勿触棱	wù;bp chù;go léng;mt	374
 无处理	wú;hv chǔ;wd lǐ;wl	392
 无出路	wú;hv chū;vs lù;zw	598
@@ -684192,7 +684190,7 @@ sort: by_weight
 下件口	xià;hd jiàn;rp kǒu;kh	91
 下贱了	xià;hd jiàn;bh le;vs	338
 下箭头	xià;hd jiàn;go tóu;dl	38
-下贱相	xià;hd jiàn;bh xiāng;ml	50
+下贱相	xià;hd jiàn;bh xiàng;ml	50
 下贱样	xià;hd jiàn;bh yàng;md	76
 下睑缘	xià;hd jiǎn;lr yuán;iv	324
 下睑支	xià;hd jiǎn;lr zhī;fy	189
@@ -691530,7 +691528,6 @@ sort: by_weight
 像其他	xiàng;rg qí;cb tā;rv	715
 向其他	xiàng;pk qí;cb tā;rv	367
 想其他	xiǎng;mx qí;cb tā;rv	293
-像其它	xiàng;rg qí;cb tā;bv	234
 象棋王	xiàng;gd qí;mc wáng;wh	9
 想起我	xiǎng;mx qǐ;tv wǒ;pd	1166
 箱崎线	xiāng;gl qí;gl xiàn;ih	360
@@ -693064,6 +693061,7 @@ sort: by_weight
 响应吧	xiǎng;kp yìng;xh ba;kv	234
 响应表	xiǎng;kp yìng;xh biǎo;qd	351
 相应的	xiāng;ml yìng;xh de;pb	2187
+相应地	xiāng;ml yìng;xh de;tv	106
 响应度	xiǎng;kp yìng;xh dù;xy	53
 像婴儿	xiàng;rg yīng;bn ér;pv	688
 像英国	xiàng;rg yīng;cd guó;sd	968
@@ -736406,9 +736404,10 @@ sort: by_weight
 意志的	yì;wx zhì;tx de;pb	185
 一致地	yí;hq zhì;hw de;tv	148
 一直等	yì;hq zhí;fh děng;gc	402
-已致电	yǐ;vv zhì;hw diàn;lv	396
+一直点	yì;hq zhí;fh diǎn;sq	396
+已致电	yǐ;vv zhì;hw diàn;lv	211
+已知点	yǐ;vv zhī;pk diǎn;sq	139
 遗址点	yí;kz zhǐ;ts diǎn;sq	58
-已知点	yǐ;vv zhī;pk diǎn;sq	39
 一直掉	yì;hq zhí;fh diào;fs	648
 一直跌	yì;hq zhí;fh diē;zp	195
 一只鼎	yì;hq zhī;kb dǐng;lv	778
@@ -746054,7 +746053,6 @@ sort: by_weight
 又岂是	yòu;yd qǐ;gv shì;lr	180
 油漆刷	yóu;us qī;um shuā;so	72
 有其他	yǒu;hy qí;cb tā;rv	6732
-有其它	yǒu;hy qí;cb tā;bv	1332
 油气田	yóu;us qì;pv tián;ts	113
 油漆桶	yóu;us qī;um tǒng;mv	138
 优启通	yōu;rh qǐ;dk tōng;vz	45
@@ -746226,7 +746224,8 @@ sort: by_weight
 有缺口	yǒu;hy quē;pv kǒu;kh	182
 又缺了	yòu;yd quē;pv le;vs	464
 又缺钱	yòu;yd quē;pv qián;jh	436
-又却是	yòu;yd què;tv shì;lr	284
+有缺失	yǒu;hy quē;pv shī;pd	284
+又确实	yòu;yd què;bg shí;bl	152
 有缺陷	yǒu;hy quē;pv xiàn;eg	2468
 有确诊	yǒu;hy què;bg zhěn;ar	63
 有群众	yǒu;hy qún;vd zhòng;rr	75
@@ -760171,7 +760170,6 @@ sort: by_weight
 在起诉	zài;ht qǐ;tv sù;ap	138
 再起诉	zài;hh qǐ;tv sù;ap	124
 在其他	zài;ht qí;cb tā;rv	10384
-在其它	zài;ht qí;cb tā;bv	1156
 在其位	zài;ht qí;cb wèi;rw	314
 在其下	zài;ht qí;cb xià;hd	53
 在企业	zài;ht qǐ;rh yè;sh	3178
@@ -760317,6 +760315,8 @@ sort: by_weight
 在群里	zài;ht qún;vd lǐ;lt	1242
 再然后	zài;hh rán;pq hòu;pk	4861
 在燃烧	zài;ht rán;qp shāo;qh	578
+再让你	zài;hh ràng;as nǐ;rg	56
+在让你	zài;ht ràng;as nǐ;rg	24
 再让他	zài;hh ràng;as tā;rv	370
 再让她	zài;hh ràng;as tā;nv	230
 再让我	zài;hh ràng;as wǒ;pd	710
@@ -775466,7 +775466,7 @@ sort: by_weight
 正体字	zhèng;hh tǐ;rm zì;bz	132
 整体座	zhěng;hh tǐ;rm zuò;xt	279
 整天吃	zhěng;hh tiān;hl chī;kp	688
-整天都	zhěng;hh tiān;hl dū;te	1152
+整天都	zhěng;hh tiān;hl dōu;te	1152
 整天价	zhěng;hh tiān;hl jià;rr	297
 整天就	zhěng;hh tiān;hl jiù;wh	173
 整天哭	zhěng;hh tiān;hl kū;kd	508
@@ -803970,6 +803970,8 @@ sort: by_weight
 爱情神话	ài;py qíng;xq shén;dl huà;ap	367
 爱情诗歌	ài;py qíng;xq shī;at gē;hg	500
 爱情失事	ài;py qíng;xq shī;pd shì;hs	4
+爱情诗选	ài;py qíng;xq shī;at xuǎn;pz	34
+艾青诗选	ài;cc qīng;qy shī;at xuǎn;pz	6
 爱情誓言	ài;py qíng;xq shì;fa yán;ak	468
 爱情事业	ài;py qíng;xq shì;hs yè;sh	792
 爱情使者	ài;py qíng;xq shǐ;rh zhě;tl	252
@@ -805919,7 +805921,7 @@ sort: by_weight
 黯然不语	àn;sw rán;pq bù;hd yǔ;ah	243
 黯然惆怅	àn;sw rán;pq chóu;xp chàng;xp	162
 黯然出局	àn;sw rán;pq chū;vs jú;sk	432
-安然处之	ān;bn rán;pq chù;wd zhī;dd	16
+安然处之	ān;bn rán;pq chǔ;wd zhī;dd	16
 岸然道貌	àn;gf rán;pq dào;dz mào;pp	76
 安然度过	ān;bn rán;pq dù;xy guò;cz	157
 黯然而暝	àn;sw rán;pq ér;hs míng;ld	4
@@ -862557,7 +862559,7 @@ sort: by_weight
 初露头角	chū;do lù;yk tóu;dl jiǎo;gs	126
 出路问题	chū;vs lù;zw wèn;mk tí;lb	482
 初露峥嵘	chū;do lù;yk zhēng;gg róng;gc	41
-处乱不惊	chù;wd luàn;pv bù;hd jīng;xw	72
+处乱不惊	chǔ;wd luàn;pv bù;hd jīng;xw	72
 楚玛尔河	chǔ;mr mǎ;wv ěr;gx hé;uh	360
 出卖了你	chū;vs mài;fl le;vs nǐ;rg	554
 出卖了她	chū;vs mài;fl le;vs tā;nv	53
@@ -863958,18 +863960,18 @@ sort: by_weight
 除脂生发	chú;er zhī;yp shēng;pq fà;vd	50
 处置失当	chǔ;wd zhì;sh shī;pd dàng;sx	6
 处之泰然	chǔ;wd zhī;dd tài;hu rán;pq	88
-处之恬然	chù;wd zhī;dd tián;xp rán;pq	4
 初值条件	chū;do zhí;rf tiáo;wm jiàn;rp	41
 初治涂阳	chū;do zhì;ui tú;ur yáng;el	76
 出纸托盘	chū;vs zhǐ;ip tuō;fp pán;vh	36
 处置问题	chǔ;wd zhì;sh wèn;mk tí;lb	558
 初值问题	chū;do zhí;rf wèn;mk tí;lb	334
-处之晏如	chù;wd zhī;dd yàn;ln rú;nk	4
+处之晏如	chǔ;wd zhī;dd yàn;ln rú;nk	4
 出之烨然	chū;vs zhī;dd yè;qr rán;pq	99
 出纸异常	chū;vs zhǐ;ip yì;vc cháng;sj	36
 出之以诚	chū;vs zhī;dd yǐ;vr chéng;ah	76
 触之亦感	chù;go zhī;dd yì;wd gǎn;hx	50
-处之怡然	chù;wd zhī;dd yí;xi rán;pq	180
+处之怡然	chǔ;wd zhī;dd yí;xi rán;pq	180
+处之恬然	chǔ;wd zhī;dd yí;xp rán;pq	4
 储值用户	chǔ;ra zhí;rf yòng;ys hù;ds	3
 黜陟幽明	chù;sv zhì;es yōu;ss míng;ly	3
 处置预案	chǔ;wd zhì;sh yù;vh àn;bm	670
@@ -908758,8 +908760,8 @@ sort: by_weight
 俄汉对照	é;rp hàn;uy duì;yc zhào;lq	171
 饿汉模式	è;sp hàn;uy mó;mc shì;hd	3
 噩耗传来	è;hh hào;hp chuán;rh lái;hj	138
+恶狠狠地	è;hx hěn;qx hěn;qx de;tv	1022
 恶狠狠的	è;hx hěn;qx hěn;qx de;pb	641
-恶狠狠地	è;hx hěn;qx hěn;qx dì;tv	1022
 额横皱纹	é;bh héng;mc zhòu;gv wén;iw	45
 腭后推术	è;yk hòu;pk tuī;fr shù;md	45
 恶乎成名	è;hx hū;ps chéng;hd míng;pk	180
@@ -947132,6 +947134,7 @@ sort: by_weight
 供给弹性	gōng;rc jǐ;ir tán;gd xìng;xp	47
 供给体系	gōng;rc jǐ;ir tǐ;rm xì;pi	22
 公鸡尾巴	gōng;bi jī;yn wěi;sv ba;vv	252
+共计未付	gòng;cb jì;af wèi;hm fù;rc	51
 供给稳定	gōng;rc jǐ;ir wěn;eg dìng;br	6
 攻击武器	gōng;hw jī;hs wǔ;hd qì;kk	657
 供给系统	gōng;rc jǐ;ir xì;pi tǒng;iw	82
@@ -947149,6 +947152,7 @@ sort: by_weight
 功绩勋章	gōng;hl jì;iq xūn;kl zhāng;wf	724
 供给压力	gōng;rc jǐ;ir yā;hd lì;lp	3
 攻击延时	gōng;hw jī;hs yán;pd shí;lc	76
+共计已付	gòng;cb jì;af yǐ;vv fù;rc	63
 公祭仪式	gōng;bi jì;px yí;rd shì;hd	603
 供给引领	gōng;rc jǐ;ir yǐn;gs lǐng;rh	117
 供给营养	gōng;rc jǐ;ir yíng;ck yǎng;ds	25
@@ -976290,6 +976294,7 @@ sort: by_weight
 横裂生殖	héng;mc liè;hd shēng;pq zhí;hf	4
 恒流充电	héng;xh liú;uw chōng;wv diàn;lv	351
 恒流电源	héng;xh liú;uw diàn;lv yuán;uh	220
+恒流模式	héng;xh liú;uw mó;mc shì;hd	12
 恒流驱动	héng;xh liú;uw qū;vh dòng;hl	130
 恒流输出	héng;xh liú;uw shū;cr chū;vs	130
 衡柳铁路	héng;rg liǔ;mp tiě;jp lù;zw	468
@@ -991680,7 +991685,7 @@ sort: by_weight
 荤素搭配	hūn;cc sù;qi dā;fc pèi;sv	1022
 婚俗改革	hūn;np sú;rb gǎi;vw gé;cs	202
 浑俗和光	hún;ud sú;rb hé;ek guāng;sv	171
-混俗和光	hùn;ul sú;rb hé;ek guāng;sv	129
+混俗和光	hún;ul sú;rb hé;ek guāng;sv	129
 婚俗礼仪	hūn;np sú;rb lǐ;dv yí;rd	454
 婚俗文化	hūn;np sú;rb wén;wc huà;rp	364
 昏天暗地	hūn;pl tiān;hl àn;lw dì;tv	204
@@ -1008746,7 +1008751,6 @@ sort: by_weight
 简单并指	jiǎn;gl dān;ds bìng;dc zhǐ;fp	50
 简单并趾	jiǎn;gl dān;ds bìng;dc zhǐ;zs	4
 简单操作	jiǎn;gl dān;ds cāo;fk zuò;rp	796
-简单重复	jiǎn;gl dān;ds chóng;ph fù;pw	436
 简单抽样	jiǎn;gl dān;ds chōu;fs yàng;md	4
 简单处理	jiǎn;gl dān;ds chǔ;wd lǐ;wl	311
 简单穿搭	jiǎn;gl dān;ds chuān;bp dā;fc	207
@@ -1008883,6 +1008887,7 @@ sort: by_weight
 简单支抗	jiǎn;gl dān;ds zhī;fy kàng;fw	45
 简单知识	jiǎn;gl dān;ds zhī;pk shi;ak	472
 简单直说	jiǎn;gl dān;ds zhí;fh shuō;ad	4
+简单重复	jiǎn;gl dān;ds zhòng;ph fù;pw	436
 简单主义	jiǎn;gl dān;ds zhǔ;wt yì;dc	230
 简单装修	jiǎn;gl dān;ds zhuāng;dd xiū;rs	738
 简单总结	jiǎn;gl dān;ds zǒng;dx jié;it	878
@@ -1059794,7 +1059799,7 @@ sort: by_weight
 类调理素	lèi;jl tiáo;ap lǐ;wl sù;qi	45
 雷霆出击	léi;yt tíng;yd chū;vs jī;hs	414
 雷霆出手	léi;yt tíng;yd chū;vs shǒu;fs	171
-雷霆处之	léi;yt tíng;yd chù;wd zhī;dd	76
+雷霆处之	léi;yt tíng;yd chǔ;wd zhī;dd	76
 雷霆电闪	léi;yt tíng;yd diàn;lv shǎn;mr	117
 雷霆嘎巴	léi;yt tíng;yd gā;kh bā;vv	76
 雷霆九打	léi;yt tíng;yd jiǔ;pv dǎ;fh	4
@@ -1065361,8 +1065366,8 @@ sort: by_weight
 连接设计	lián;cz jiē;fw shè;aj jì;af	441
 连接设置	lián;cz jiē;fw shè;aj zhì;sh	562
 连接生活	lián;cz jiē;fw shēng;pq huó;up	256
-链接失败	liàn;jc jiē;fw shī;pd bài;bw	59
-连接失败	lián;cz jiē;fw shī;pd bài;bw	53
+连接失败	lián;cz jiē;fw shī;pd bài;bw	59
+链接失败	liàn;jc jiē;fw shī;pd bài;bw	53
 连接释放	lián;cz jiē;fw shì;py fàng;ww	3
 连接时间	lián;cz jiē;fw shí;lc jiān;ml	414
 连接世界	lián;cz jiē;fw shì;cv jiè;ts	608
@@ -1077432,6 +1077437,7 @@ sort: by_weight
 乱坟岗子	luàn;pv fén;tw gǎng;gc zi;zh	302
 鸾凤和鸣	luán;wn fèng;py hè;ek míng;kn	16
 乱改一气	luàn;pv gǎi;vw yí;hq qì;pv	189
+乱改一通	luàn;pv gǎi;vw yí;hq tòng;vz	32
 鸾歌凤吹	luán;wn gē;hg fèng;py chuī;kg	45
 乱逛一气	luàn;pv guàng;qz yí;hq qì;pv	4
 乱棍打死	luàn;pv gùn;ml dǎ;fh sǐ;hv	634
@@ -1080438,7 +1080444,7 @@ sort: by_weight
 麻花起针	má;xm huā;cv qǐ;tv zhēn;jf	42
 马滑霜浓	mǎ;vh huá;us shuāng;yl nóng;ud	302
 马华文学	mǎ;vh huá;rf wén;wc xué;dz	52
-麻花钻杆	má;xm huā;cv zuàn;js gǎn;mh	45
+麻花钻杆	má;xm huā;cv zuàn;js gān;mh	45
 麻黄二两	má;xm huáng;cb èr;hh liǎng;hd	45
 蚂蟥见血	mǎ;ov huáng;oc jiàn;sv xuè;ph	45
 麻黄浸膏	má;xm huáng;cb jìn;ux gāo;wy	99
@@ -1098026,7 +1098032,7 @@ sort: by_weight
 默然半晌	mò;sl rán;pq bàn;ds shǎng;lp	454
 漠然不动	mò;uc rán;pq bú;hd dòng;hl	3
 默然不语	mò;sl rán;pq bù;hd yǔ;ah	100
-漠然处之	mò;uc rán;pq chù;wd zhī;dd	3
+漠然处之	mò;uc rán;pq chǔ;wd zhī;dd	3
 漠然独行	mò;uc rán;pq dú;qo xíng;rh	4
 蓦然发现	mò;ch rán;pq fā;vd xiàn;ws	544
 魔然方案	mó;xi rán;pq fāng;wp àn;bm	45
@@ -1106644,6 +1106650,7 @@ sort: by_weight
 能工巧匠	néng;ip gōng;hh qiǎo;hh jiàng;hv	182
 能攻善守	néng;ip gōng;hw shàn;dk shǒu;bc	69
 能共享吗	néng;ip gòng;cb xiǎng;wz ma;kv	144
+能工智人	néng;ip gōng;hh zhì;pl rén;rd	10
 能够安心	néng;ip gòu;bp ān;bn xīn;xd	680
 能够按照	néng;ip gòu;bp àn;fb zhào;lq	909
 能够把握	néng;ip gòu;bp bǎ;fv wò;fs	774
@@ -1130850,7 +1130857,7 @@ sort: by_weight
 其他背痛	qí;cb tā;rv bèi;sy tòng;zs	45
 其他笔类	qí;cb tā;rv bǐ;gv lèi;jl	4
 其他币种	qí;cb tā;rv bì;pj zhǒng;ek	459
-其它病害	qí;cb tā;bv bìng;zd hài;bk	99
+其他病害	qí;cb tā;rv bìng;zd hài;bk	99
 其他病人	qí;cb tā;rv bìng;zd rén;rd	670
 其他不懂	qí;cb tā;rv bù;hd dǒng;xc	495
 其他不动	qí;cb tā;rv bú;hd dòng;hl	365
@@ -1130877,7 +1130884,6 @@ sort: by_weight
 其他朝代	qí;cb tā;rv cháo;fy dài;rh	298
 其他车辆	qí;cb tā;rv chē;cs liàng;ch	1188
 其他车型	qí;cb tā;rv chē;cs xíng;ht	864
-其它车型	qí;cb tā;bv chē;cs xíng;ht	547
 其他尘肺	qí;cb tā;rv chén;xt fèi;yh	153
 其他成分	qí;cb tā;rv chéng;hd fèn;bo	752
 其他乘客	qí;cb tā;rv chéng;pd kè;bk	860
@@ -1130907,16 +1130913,13 @@ sort: by_weight
 其他的花	qí;cb tā;rv de;pb huā;cv	471
 其他的剧	qí;cb tā;rv de;pb jù;so	423
 其他的人	qí;cb tā;rv de;pb rén;rd	939
-其它的人	qí;cb tā;bv de;pb rén;rd	558
 其他的事	qí;cb tā;rv de;pb shì;hs	1112
 其他登记	qí;cb tā;rv dēng;vh jì;av	446
 其他等级	qí;cb tā;rv děng;gc jí;ip	315
 其他地方	qí;cb tā;rv dì;tv fāng;wp	10462
-其它地方	qí;cb tā;bv dì;tv fāng;wp	1084
 其他地区	qí;cb tā;rv dì;tv qū;hv	4352
 其他地市	qí;cb tā;rv dì;tv shì;wj	91
 其他地图	qí;cb tā;rv dì;tv tú;sd	88
-其它地图	qí;cb tā;bv dì;tv tú;sd	79
 其他电力	qí;cb tā;rv diàn;lv lì;lp	382
 其他电器	qí;cb tā;rv diàn;lv qì;kk	580
 其他电气	qí;cb tā;rv diàn;lv qì;pv	308
@@ -1130934,7 +1130937,6 @@ sort: by_weight
 其他方法	qí;cb tā;rv fāng;wp fǎ;ut	1148
 其他房间	qí;cb tā;rv fáng;dp jiān;ml	752
 其他方面	qí;cb tā;rv fāng;wp miàn;hh	9715
-其它方面	qí;cb tā;bv fāng;wp miàn;hh	972
 其他房企	qí;cb tā;rv fáng;dp qǐ;rh	450
 其他方式	qí;cb tā;rv fāng;wp shì;hd	1220
 其他方向	qí;cb tā;rv fāng;wp xiàng;pk	810
@@ -1130976,9 +1130978,7 @@ sort: by_weight
 其他官员	qí;cb tā;rv guān;bh yuán;kb	716
 其他规定	qí;cb tā;rv guī;hs dìng;br	634
 其他国家	qí;cb tā;rv guó;sd jiā;bd	12466
-其它国家	qí;cb tā;bv guó;sd jiā;bd	1008
 其他国企	qí;cb tā;rv guó;sd qǐ;rh	396
-其它害虫	qí;cb tā;bv hài;bk chóng;od	194
 其他孩子	qí;cb tā;rv hái;zw zi;zh	1026
 其他行业	qí;cb tā;rv háng;rh yè;sh	6509
 其他耗材	qí;cb tā;rv hào;hp cái;mh	202
@@ -1131004,7 +1131004,6 @@ sort: by_weight
 其他技术	qí;cb tā;rv jì;ff shù;md	1130
 其他几位	qí;cb tā;rv jǐ;jv wèi;rw	932
 其他机械	qí;cb tā;rv jī;mj xiè;mh	544
-其它机械	qí;cb tā;bv jī;mj xiè;mh	285
 其他机型	qí;cb tā;rv jī;mj xíng;ht	634
 其他嘉宾	qí;cb tā;rv jiā;tk bīn;bb	729
 其他家具	qí;cb tā;rv jiā;bd jù;sb	598
@@ -1131075,7 +1131074,6 @@ sort: by_weight
 其他器件	qí;cb tā;rv qì;kk jiàn;rp	270
 其他棋牌	qí;cb tā;rv qí;mc pái;pp	189
 其他企业	qí;cb tā;rv qǐ;rh yè;sh	1551
-其它棋子	qí;cb tā;bv qí;mc zǐ;zh	180
 其他亲戚	qí;cb tā;rv qīn;wm qi;hd	711
 其他亲属	qí;cb tā;rv qīn;wm shǔ;sd	639
 其他情节	qí;cb tā;rv qíng;xq jié;cs	500
@@ -1131091,7 +1131089,7 @@ sort: by_weight
 其他权利	qí;cb tā;rv quán;my lì;eo	783
 其他权力	qí;cb tā;rv quán;my lì;lp	395
 其他人的	qí;cb tā;rv rén;rd de;pb	1454
-其它任何	qí;cb tā;bv rèn;rp hé;rh	832
+其他任何	qí;cb tā;rv rèn;rp hé;rh	832
 其他人看	qí;cb tā;rv rén;rd kàn;pl	900
 其他人啦	qí;cb tā;rv rén;rd la;kf	230
 其他人来	qí;cb tā;rv rén;rd lái;hj	855
@@ -1131149,7 +1131147,6 @@ sort: by_weight
 其他数据	qí;cb tā;rv shù;jw jù;fs	1138
 其他属性	qí;cb tā;rv shǔ;sd xìng;xp	724
 其他树种	qí;cb tā;rv shù;my zhǒng;ek	405
-其它树种	qí;cb tā;bv shù;my zhǒng;ek	163
 其他水果	qí;cb tā;rv shuǐ;ud guǒ;lm	819
 其他税种	qí;cb tā;rv shuì;ed zhǒng;ek	454
 其他说明	qí;cb tā;rv shuō;ad míng;ly	693
@@ -1131161,7 +1131158,7 @@ sort: by_weight
 其他题型	qí;cb tā;rv tí;lb xíng;ht	531
 其他条件	qí;cb tā;rv tiáo;wm jiàn;rp	1066
 其他调料	qí;cb tā;rv tiáo;ap liào;jd	50
-其它通道	qí;cb tā;bv tōng;vz dào;dz	225
+其他通道	qí;cb tā;rv tōng;vz dào;dz	225
 其他同行	qí;cb tā;rv tóng;sk háng;rh	371
 其他同事	qí;cb tā;rv tóng;sk shì;hs	1561
 其他同学	qí;cb tā;rv tóng;sk xué;dz	3470
@@ -1131205,7 +1131202,6 @@ sort: by_weight
 其他信息	qí;cb tā;rv xìn;ra xī;px	1027
 其他行程	qí;cb tā;rv xíng;rh chéng;ek	13
 其他型号	qí;cb tā;rv xíng;ht hào;kv	788
-其它型号	qí;cb tā;bv xíng;ht hào;kv	441
 其他星球	qí;cb tā;rv xīng;lq qiú;wh	878
 其他形式	qí;cb tā;rv xíng;hp shì;hd	1084
 其他姓氏	qí;cb tā;rv xìng;np shì;pv	338
@@ -1131237,7 +1131233,6 @@ sort: by_weight
 其他异味	qí;cb tā;rv yì;vc wèi;kh	436
 其他义务	qí;cb tā;rv yì;dc wù;wl	662
 其他一些	qí;cb tā;rv yì;hq xiē;sh	1332
-其它一些	qí;cb tā;bv yì;hq xiē;sh	790
 其他异性	qí;cb tā;rv yì;vc xìng;xp	693
 其他医院	qí;cb tā;rv yī;hv yuàn;eb	814
 其他银行	qí;cb tā;rv yín;jx háng;rh	1080
@@ -1182585,9 +1182580,9 @@ sort: by_weight
 生命治愈	shēng;pq mìng;rs zhì;ui yù;rx	212
 生命之源	shēng;pq mìng;rs zhī;dd yuán;uh	226
 生命之原	shēng;pq mìng;rs zhī;dd yuán;hx	117
-生命之重	shēng;pq mìng;rs zhī;dd zhòng;ph	220
-生命之中	shēng;pq mìng;rs zhī;dd zhōng;ks	198
+生命之中	shēng;pq mìng;rs zhī;dd zhōng;ks	220
 生命之种	shēng;pq mìng;rs zhī;dd zhǒng;ek	178
+生命之重	shēng;pq mìng;rs zhī;dd zhòng;ph	98
 生命之舟	shēng;pq mìng;rs zhī;dd zhōu;vd	410
 生命之柱	shēng;pq mìng;rs zhī;dd zhù;mw	270
 生命中的	shēng;pq mìng;rs zhōng;ks de;pb	1834
@@ -1198894,6 +1198889,7 @@ sort: by_weight
 是自己给	shì;lr zì;pl jǐ;vv gěi;ir	900
 是自己吗	shì;lr zì;pl jǐ;vv ma;kv	459
 是自己人	shì;lr zì;pl jǐ;vv rén;rd	436
+视自己为	shì;ds zì;pl jǐ;vv wéi;dd	20
 十字架杆	shí;fs zì;bz jià;lm gān;mh	43
 狮子假面	shī;qs zi;zh jiǎ;rv miàn;hh	162
 十字架三	shí;fs zì;bz jià;lm sān;hh	52
@@ -1224509,7 +1224505,7 @@ sort: by_weight
 滩区交通	tān;uy qū;hv jiāo;wc tōng;vz	45
 滩区迁建	tān;uy qū;hv qiān;pz jiàn;vd	45
 谈全球化	tán;aq quán;rw qiú;wh huà;rp	252
-坦然处之	tǎn;tl rán;pq chù;wd zhī;dd	450
+坦然处之	tǎn;tl rán;pq chǔ;wd zhī;dd	450
 坦然赴死	tǎn;tl rán;pq fù;td sǐ;hv	35
 坦然接受	tǎn;tl rán;pq jiē;fw shòu;py	1077
 坦然面对	tǎn;tl rán;pq miàn;hh duì;yc	958
@@ -1230263,19 +1230259,19 @@ sort: by_weight
 天东门窗	tiān;hl dōng;hd mén;mv chuāng;bh	45
 天冬酰胺	tiān;hl dōng;wd xiān;sp àn;yb	31
 甜豆腐脑	tián;pc dòu;hh fu;xr nǎo;yw	572
+天都黑了	tiān;hl dōu;te hēi;sq le;vs	170
+天都黄了	tiān;hl dōu;te huáng;cb le;vs	4
+天都亮了	tiān;hl dōu;te liàng;wj le;vs	544
+天都没黑	tiān;hl dōu;te méi;uj hēi;sq	230
+天都没亮	tiān;hl dōu;te méi;uj liàng;wj	346
+天都塌了	tiān;hl dōu;te tā;tl le;vs	52
 田都元帅	tián;ts dōu;te yuán;hv shuài;sj	464
 甜度爆表	tián;pc dù;xy bào;ql biǎo;qd	35
 天都芳庭	tiān;hl dū;te fāng;cp tíng;xd	4
 天妒风流	tiān;hl dù;nd fēng;pc liú;uw	4
-天都黑了	tiān;hl dū;te hēi;sq le;vs	170
 天妒红颜	tiān;hl dù;nd hóng;ih yán;wh	19
-天都黄了	tiān;hl dū;te huáng;cb le;vs	4
-天都亮了	tiān;hl dū;te liàng;wj le;vs	544
-天都没黑	tiān;hl dū;te méi;uj hēi;sq	230
-天都没亮	tiān;hl dū;te méi;uj liàng;wj	346
 舔犊情深	tiǎn;ph dú;pf qíng;xq shēn;ud	256
 甜度适中	tián;pc dù;xy shì;pz zhōng;ks	226
-天都塌了	tiān;hl dū;te tā;tl le;vs	52
 天都仙府	tiān;hl dū;te xiān;rg fǔ;xc	4
 天都妖尸	tiān;hl dū;te yāo;np shī;sp	52
 天都一号	tiān;hl dū;te yī;hq hào;kv	50
@@ -1230781,7 +1230777,7 @@ sort: by_weight
 天降流星	tiān;hl jiàng;ew liú;uw xīng;lq	4
 甜酱萝卜	tián;pc jiàng;dh luó;cd bo;sd	52
 天降美食	tiān;hl jiàng;ew měi;dl shí;rd	22
-天将破晓	tiān;hl jiàng;dp pò;bv xiǎo;lh	320
+天将破晓	tiān;hl jiāng;dp pò;bv xiǎo;lh	320
 天降奇兵	tiān;hl jiàng;ew qí;ls bīng;pb	35
 天降奇缘	tiān;hl jiàng;ew qí;ls yuán;iv	256
 天降舍利	tiān;hl jiàng;ew shè;rk lì;eo	99
@@ -1270295,7 +1270291,6 @@ sort: by_weight
 乌头原碱	wū;ph tóu;dl yuán;hx jiǎn;bh	130
 乌头中毒	wū;ph tóu;dl zhòng;ks dú;qd	130
 无图言屌	wú;hv tú;sd yán;ak diǎo;sj	324
-无图言吊	wú;hv tú;sd yán;ak diào;kj	65
 无土栽培	wú;hv tǔ;th zāi;fm péi;tw	383
 误吞水蛭	wù;ak tūn;hk shuǐ;ud zhì;oh	76
 误吞异物	wù;ak tūn;hk yì;vc wù;pb	306
@@ -1280629,6 +1280624,7 @@ sort: by_weight
 衔枚卧鼓	xián;rj méi;mw wò;hs gǔ;tf	50
 鲜美无比	xiān;gd měi;dl wú;hv bǐ;hp	783
 鲜美异常	xiān;gd měi;dl yì;vc cháng;sj	549
+陷门置换	xiàn;eg mén;mv zhì;sh huàn;fg	13
 仙梦无痕	xiān;rg mèng;md wú;hv hén;zd	76
 纤锰柱石	xiān;ip měng;jz zhù;mw shí;bk	45
 腺嘧啶核	xiàn;yp mì;kb dìng;kb hé;mw	297
@@ -1281558,7 +1281554,7 @@ sort: by_weight
 先说结论	xiān;pv shuō;ad jié;it lùn;ar	1174
 先说你吧	xiān;pv shuō;ad nǐ;rg ba;kv	117
 先说一句	xiān;pv shuō;ad yí;hq jù;bk	788
-险死还生	xiǎn;er sǐ;hv hái;hz shēng;pq	346
+险死还生	xiǎn;er sǐ;hv huán;hz shēng;pq	346
 弦诵不辍	xián;gw sòng;av bú;hd chuò;cy	45
 见素抱朴	xiàn;sv sù;qi bào;fb pǔ;ms	360
 限速标志	xiàn;ex sù;hz biāo;mh zhì;tx	634
@@ -1282681,12 +1282677,8 @@ sort: by_weight
 先兆中暑	xiān;pv zhào;pd zhòng;ks shǔ;ll	436
 先兆子痫	xiān;pv zhào;pd zǐ;zh xián;zm	28
 掀着被角	xiān;fp zhe;dl bèi;dv jiǎo;gs	18
-显着标志	xiǎn;lh zhe;dl biāo;mh zhì;tx	99
-显着改善	xiǎn;lh zhe;dl gǎi;vw shàn;dk	47
 掀着盖头	xiān;fp zhe;dl gài;dh tóu;dl	18
 贤者护肩	xián;sb zhě;tl hù;fd jiān;dy	45
-显着减少	xiǎn;lh zhe;dl jiǎn;dh shǎo;xp	25
-显着降低	xiǎn;lh zhe;dl jiàng;ew dī;rp	57
 掀着帘子	xiān;fp zhe;dl lián;bj zi;zh	18
 先这么地	xiān;pv zhè;wz me;pi dì;tv	130
 先这么定	xiān;pv zhè;wz me;pi dìng;br	225
@@ -1282696,25 +1282688,19 @@ sort: by_weight
 贤者面罩	xián;sb zhě;tl miàn;hh zhào;sf	45
 贤者模式	xián;sb zhě;tl mó;mc shì;hd	138
 先折哪边	xiān;pv zhé;fp nǎ;kv biān;lz	32
-显着你了	xiǎn;lh zhe;dl nǐ;rg le;vs	52
 闲着你了	xián;mm zhe;dl nǐ;rg le;vs	52
 掀着裙角	xiān;fp zhe;dl qún;dv jiǎo;gs	18
-显着上升	xiǎn;lh zhe;dl shàng;sh shēng;pc	13
 贤者时间	xián;sb zhě;tl shí;lc jiān;ml	264
 贤者时刻	xián;sb zhě;tl shí;lc kè;wo	162
 贤者手套	xián;sb zhě;tl shǒu;fs tào;li	153
-显着提高	xiǎn;lh zhe;dl tí;fl gāo;wk	28
 闲着无聊	xián;mm zhe;dl wú;hv liáo;hp	490
 闲着无事	xián;mm zhe;dl wú;hv shì;hs	41
-显着下降	xiǎn;lh zhe;dl xià;hd jiàng;ew	28
 嫌这嫌那	xián;nd zhè;wz xián;nd nà;ve	44
 先这样吧	xiān;pv zhè;wz yàng;md ba;kv	702
 先这样了	xiān;pv zhè;wz yàng;md le;vs	432
 先这样说	xiān;pv zhè;wz yàng;md shuō;ad	284
 贤者疑之	xián;sb zhě;tl yí;pv zhī;dd	202
 贤者在位	xián;sb zhě;tl zài;ht wèi;rw	171
-显着增加	xiǎn;lh zhe;dl zēng;td jiā;lk	75
-显着增长	xiǎn;lh zhe;dl zēng;td zhǎng;pd	6
 闲着占地	xián;mm zhe;dl zhàn;sk dì;tv	32
 贤者之戒	xián;sb zhě;tl zhī;dd jiè;hd	99
 贤者状态	xián;sb zhě;tl zhuàng;dl tài;lx	25
@@ -1282862,7 +1282848,7 @@ sort: by_weight
 先周首领	xiān;pv zhōu;pk shǒu;dl lǐng;rh	117
 显著变化	xiǎn;lh zhù;cl biàn;wy huà;rp	778
 显著标明	xiǎn;lh zhù;cl biāo;mh míng;ly	396
-显著标志	xiǎn;lh zhù;cl biāo;mh zhì;tx	41
+显著标志	xiǎn;lh zhù;cl biāo;mh zhì;tx	99
 显著成绩	xiǎn;lh zhù;cl chéng;hd jì;iq	13
 显著成效	xiǎn;lh zhù;cl chéng;hd xiào;ww	22
 显著地位	xiǎn;lh zhù;cl dì;tv wèi;rw	19
@@ -1282874,11 +1282860,13 @@ sort: by_weight
 先主后客	xiān;pv zhǔ;wt hòu;pk kè;bk	320
 显著回升	xiǎn;lh zhù;cl huí;sk shēng;pc	567
 县住建局	xiàn;si zhù;rw jiàn;vd jú;sk	598
+显著减少	xiǎn;lh zhù;cl jiǎn;dh shǎo;xp	25
 显著降低	xiǎn;lh zhù;cl jiàng;ew dī;rp	1083
 显著进步	xiǎn;lh zhù;cl jìn;hz bù;sp	540
 鲜煮咖啡	xiān;gd zhǔ;tq kā;kl fēi;ks	13
 显著疗效	xiǎn;lh zhù;cl liáo;zs xiào;ww	662
 先煮麻黄	xiān;pv zhǔ;tq má;xm huáng;cb	162
+显著你了	xiǎn;lh zhù;cl nǐ;rg le;vs	52
 鲜竹牛肉	xiān;gd zhú;gs niú;ps ròu;sr	230
 显著区别	xiǎn;lh zhù;cl qū;hv bié;ko	639
 显著上升	xiǎn;lh zhù;cl shàng;sh shēng;pc	724
@@ -1299549,6 +1299537,7 @@ sort: by_weight
 刑期无刑	xíng;ho qī;cy wú;hv xíng;ho	3
 星期显示	xīng;lq qī;cy xiǎn;lh shì;hx	405
 兴齐眼药	xīng;db qí;ws yǎn;lx yào;cd	220
+星期一的	xīng;lq qī;cy yī;hq de;pb	40
 星期一二	xīng;lq qī;cy yī;hq èr;hh	536
 星期一晚	xīng;lq qī;cy yī;hq wǎn;lg	598
 行其义也	xíng;rh qí;cb yì;dc yě;vv	130
@@ -1329333,7 +1329322,8 @@ sort: by_weight
 仪器操作	yí;rd qì;kk cāo;fk zuò;rp	482
 一起操作	yì;hq qǐ;tv cāo;fk zuò;rp	376
 仪器测量	yí;rd qì;kk cè;ub liáng;lh	549
-仪器测试	yí;rd qì;kk cè;ub shì;ah	486
+一起测试	yì;hq qǐ;tv cè;ub shì;ah	486
+仪器测试	yí;rd qì;kk cè;ub shì;ah	100
 仪器产品	yí;rd qì;kk chǎn;wp pǐn;kk	387
 仪器厂家	yí;rd qì;kk chǎng;hp jiā;bd	378
 一起承担	yì;hq qǐ;tv chéng;vd dān;fl	226
@@ -1375327,7 +1375317,7 @@ sort: by_weight
 这两首歌	zhè;wz liǎng;hd shǒu;dl gē;hg	801
 这两首诗	zhè;wz liǎng;hd shǒu;dl shī;at	518
 这两天的	zhè;wz liǎng;hd tiān;hl de;pb	981
-这两天都	zhè;wz liǎng;hd tiān;hl dū;te	760
+这两天都	zhè;wz liǎng;hd tiān;hl dōu;te	760
 这两天吗	zhè;wz liǎng;hd tiān;hl ma;kv	50
 这两天忙	zhè;wz liǎng;hd tiān;hl máng;xw	522
 这两天在	zhè;wz liǎng;hd tiān;hl zài;ht	850
@@ -1378810,7 +1378800,8 @@ sort: by_weight
 振锡绥疆	zhèn;fh xī;jl suí;ip jiāng;gh	130
 真希望他	zhēn;fb xī;cj wàng;ww tā;rv	639
 珍稀胃片	zhēn;wr xī;ec wèi;ty piàn;pv	90
-珍稀物品	zhēn;wr xī;ec wù;pb pǐn;kk	320
+珍惜物品	zhēn;wr xī;xc wù;pb pǐn;kk	320
+珍稀物品	zhēn;wr xī;ec wù;pb pǐn;kk	102
 珍稀物种	zhēn;wr xī;ec wù;pb zhǒng;ek	626
 珍惜现在	zhēn;wr xī;xc xiàn;ws zài;ht	904
 珍惜眼前	zhēn;wr xī;xc yǎn;lx qián;do	170
@@ -1382185,8 +1382176,8 @@ sort: by_weight
 整体走势	zhěng;hh tǐ;rm zǒu;tr shì;fl	954
 整天抱怨	zhěng;hh tiān;hl bào;fb yuàn;px	590
 整天到晚	zhěng;hh tiān;hl dào;ho wǎn;lg	306
-整天都是	zhěng;hh tiān;hl dū;te shì;lr	693
-整天都在	zhěng;hh tiān;hl dū;te zài;ht	846
+整天都是	zhěng;hh tiān;hl dōu;te shì;lr	693
+整天都在	zhěng;hh tiān;hl dōu;te zài;ht	846
 整天飞着	zhěng;hh tiān;hl fēi;vd zhe;dl	4
 整天摸鱼	zhěng;hh tiān;hl mō;fc yú;gh	207
 征天水库	zhēng;rh tiān;hl shuǐ;ud kù;xc	50
@@ -1390117,7 +1390108,6 @@ sort: by_weight
 知识宣讲	zhī;pk shi;ak xuān;bh jiǎng;ah	454
 知识宣教	zhī;pk shi;ak xuān;bh jiào;tw	351
 只是选择	zhǐ;kb shì;lr xuǎn;pz zé;fy	765
-芝士雪豹	zhī;cd shì;th xuě;yx bào;pb	25
 只是学生	zhǐ;kb shì;lr xué;dz shēng;pq	652
 只是噱头	zhǐ;kb shì;lr xué;ks tou;dl	634
 知识学习	zhī;pk shi;ak xué;dz xí;vh	940
@@ -1446379,8 +1446369,8 @@ sort: by_weight
 很好的主意	hěn;rx hǎo;nz de;pb zhú;wt yi;wx	10
 很好玩似的	hěn;rx hǎo;nz wán;wh shì;rv de;pb	10
 很黑很后台	hěn;rx hēi;sq hěn;rx hòu;pk tái;ik	10
+狠狠地教训	hěn;qx hěn;qx de;tv jiào;tw xun;ap	12
 狠狠的教训	hěn;qx hěn;qx de;pb jiào;tw xun;ap	10
-狠狠地教训	hěn;qx hěn;qx de;tv jiào;tw xun;ap	10
 狠狠的幸福	hěn;qx hěn;qx de;pb xìng;tf fú;dh	10
 恨恨那可论	hèn;xx hèn;xx nà;ve kě;hs lùn;ar	10
 很火的节目	hěn;rx huǒ;qr de;pb jié;cs mù;lh	10
@@ -1462519,7 +1462509,6 @@ sort: by_weight
 慢变子系统	màn;xl biàn;wy zǐ;zh xì;pi tǒng;iw	10
 蛮不错的嘛	mán;wo bú;hd cuò;jc de;pb ma;kx	10
 漫步的路人	màn;ul bù;sp de;pb lù;zw rén;rd	10
-漫步滴喵咪	màn;ul bù;sp dī;uw miāo;kc mī;kj	10
 漫步者音箱	màn;ul bù;sp zhě;tl yīn;wl xiāng;gl	10
 漫长的道路	màn;ul cháng;pd de;pb dào;dz lù;zw	10
 漫长的等待	màn;ul cháng;pd de;pb děng;gc dài;rt	10
@@ -1506269,7 +1506258,7 @@ sort: by_weight
 治标又治本	zhì;ui biāo;mh yòu;yd zhì;ui běn;mh	10
 治标与治本	zhì;ui biāo;mh yǔ;hh zhì;ui běn;mh	10
 直柄翻修柄	zhí;fh bǐng;mh fān;pv xiū;rs bǐng;mh	10
-直柄麻花钻	zhí;fh bǐng;mh má;xm huā;cv zuān;js	10
+直柄麻花钻	zhí;fh bǐng;mh má;xm huā;cv zuàn;js	10
 治病如狂状	zhì;ui bìng;zd rú;nk kuáng;qw zhuàng;dl	10
 致病微生物	zhì;hw bìng;zd wēi;rg shēng;pq wù;pb	10
 直播的内容	zhí;fh bō;fp de;pb nèi;sd róng;bk	10
@@ -1548493,7 +1548482,6 @@ sort: by_weight
 厦门外图集团	xià;hw mén;mv wài;ps tú;sd jí;rm tuán;sp	10
 厦门翔业集团	xià;hw mén;mv xiáng;dv yè;sh jí;rm tuán;sp	10
 厦门杏南中学	xià;hw mén;mv xìng;mk nán;ff zhōng;ks xué;dz	10
-厦门鱼肝油厂	xià;hw mén;mv yú;gh gān;yh yóu;us chǎng;hp	10
 夏目漱石小说	xià;hw mù;lh shù;uh shí;bk xiǎo;xd shuō;ad	10
 下诺夫哥罗德	xià;hd nuò;ac fū;hl gē;hs luó;sd dé;rf	10
 下诺曼底大区	xià;hd nuò;ac màn;ly dǐ;xd dà;ld qū;hv	10
@@ -1550368,8 +1550356,6 @@ sort: by_weight
 星期天的下午	xīng;lq qī;cy tiān;hl de;pb xià;hd wǔ;pf	10
 星期天的早晨	xīng;lq qī;cy tiān;hl de;pb zǎo;lf chén;ld	10
 星期五的下午	xīng;lq qī;cy wǔ;hh de;pb xià;hd wǔ;pf	10
-星期一的丰满	xīng;lq qī;cy yī;hq de;pb fēng;hs mǎn;uc	10
-星期一的早晨	xīng;lq qī;cy yī;hq de;pb zǎo;lf chén;ld	10
 型潜艇支援舰	xíng;ht qián;uh tǐng;vp zhī;fy yuán;fp jiàn;vs	10
 型轻型护卫舰	xíng;ht qīng;cv xíng;ht hù;fd wèi;vh jiàn;vs	10
 星球的外星人	xīng;lq qiú;wh de;pb wài;ps xīng;lq rén;rd	10
