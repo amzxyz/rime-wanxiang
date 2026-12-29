@@ -41,6 +41,28 @@ local function character_set(config, path, chars)
     return lookup
 end
 
+local function popup_rules(config)
+    local map = config:get_map("user_predict/always_popup")
+    if not map then return end
+    local rules = {}
+    for _, trigger in ipairs(map:keys()) do
+        local list = map:get(trigger):get_list()
+        if trigger ~= "" and list then
+            local menu, seen = {}, {}
+            for i = 0, list.size - 1 do
+                local value = list:get_value_at(i)
+                local text = value and value:get_string()
+                if text and text ~= "" and not seen[text] then
+                    menu[#menu + 1] = {text = text}
+                    seen[text] = true
+                end
+            end
+            if #menu > 0 then rules[trigger] = {menu = menu, depth = 0} end
+        end
+    end
+    if next(rules) then return rules end
+end
+
 local function start_number(s, env)
     s.number = true
     if not s.classifiers then
@@ -63,7 +85,7 @@ local function database(s)
 end
 
 local function clear_panel(s)
-    s.panel, s.request, s.depth = nil, nil, 0
+    s.panel, s.request, s.fixed_panel, s.depth = nil, nil, false, 0
 end
 
 local function end_context(s)
@@ -374,9 +396,8 @@ local function learn_sentence(s, parts)
     end
 end
 
-local function on_commit(s, ctx, env, direct)
-    if not s.mode then return end
-    local word, time = direct or ctx:get_commit_text(), now()
+local function learn_commit(s, ctx, env, word, direct)
+    local time = now()
     local length = han_length(word)
     local selected, index
     if not direct and s.panel and has_panel(ctx) then
@@ -434,35 +455,71 @@ local function read_direct_symbol(s, ctx, env)
     if not rec or rec.type ~= "raw" then return end
     local text = rec.text
     if s.symbols[text] then
-        on_commit(s, ctx, env, text)
+        learn_commit(s, ctx, env, text, true)
     elseif text:match("^%p$") or (#text > 1 and not han_length(text) and not text:match("^%d+$")) then
         reset(s)
     end
 end
 
+local function stop_updates(env)
+    if env.update then
+        env.update:disconnect()
+        env.update = nil
+    end
+end
+
 local function on_update(s, ctx, env)
-    if not s.request then read_direct_symbol(s, ctx, env) end
+    if s.mode and not s.request then read_direct_symbol(s, ctx, env) end
     local request = s.request
     s.request = nil
-    if request and ctx.input == "" and ctx.composition:empty() and s.mode == post then
-        local menu = predictions(s, request.text, request.fallback)
-        if #menu > 0 then
+    if request and ctx.input == "" and ctx.composition:empty() then
+        local menu = request.menu
+        if not menu and s.mode == post then menu = predictions(s, request.text, request.fallback) end
+        if menu and #menu > 0 then
             local seg = Segment(0, 0)
             seg.tags = {placeholder = true, prediction = true, [tag] = true}
             if ctx.composition:toSegmentation():add_segment(seg) then
-                s.panel, s.depth = menu, request.depth
+                s.panel, s.depth, s.fixed_panel = menu, request.depth, request.menu ~= nil
             end
         end
     elseif s.panel and (ctx.input ~= "" or not has_panel(ctx)) then
         clear_panel(s)
     end
+    if not s.mode and not s.panel then stop_updates(env) end
+end
+
+local function watch_updates(s, ctx, env)
+    if not env.update then
+        env.update = ctx.update_notifier:connect(function(c) on_update(s, c, env) end, 0)
+    end
+end
+
+local function on_commit(s, ctx, env)
+    if not (s.mode or s.popups) then return end
+    if s.fixed_panel and has_panel(ctx) then
+        reset(s)
+        return
+    end
+    local word = ctx:get_commit_text()
+    if s.mode then learn_commit(s, ctx, env, word) end
+
+    -- 只匹配完整的上屏文本。命中时复用空分段，关闭预测时也可点选。
+    local request = s.popups and s.popups[word]
+    if request and not ctx:get_option("ascii_mode") then
+        s.request = request
+        watch_updates(s, ctx, env)
+    end
 end
 
 local function on_delete(s, ctx)
+    local owned = s.panel and has_panel(ctx)
+    if owned and s.fixed_panel then
+        ctx:clear()
+        return
+    end
     if not s.mode then return end
     local cand = ctx:get_selected_candidate()
     if not cand then return end
-    local owned = s.panel and has_panel(ctx)
     if not owned and not eligible[cand.type] then return end
     if owned then
         for _, item in ipairs(s.panel) do
@@ -523,16 +580,13 @@ local function update_mode(env, ctx)
     end
     if s.mode == mode then return end
     s.mode = mode
-    if env.update then
-        env.update:disconnect()
-        env.update = nil
-    end
+    stop_updates(env)
     reset(s)
     if ctx.input == "" and has_panel(ctx) then ctx:clear() end
     -- 同步器枚举本机已有的 .userdb，首次开启后即可接收其他设备的学习记录。
     if mode then
         database(s)
-        env.update = ctx.update_notifier:connect(function(c) on_update(s, c, env) end, 0)
+        watch_updates(s, ctx, env)
     end
 end
 
@@ -550,6 +604,7 @@ function P.init(env)
         limit = config:get_int("user_predict/max_candidates") or 5,
         rounds = config:get_int("user_predict/max_predictions") or 3,
         max_context_length = config:get_int("user_predict/max_context_length") or 8,
+        popups = popup_rules(config),
         symbols = character_set(config, "user_predict/terminal_symbols", default_symbols),
         particles = character_set(config, "user_predict/terminal_particles", default_particles),
     }
@@ -579,7 +634,7 @@ end
 ---@return ProcessResult
 function P.func(key, env)
     local s, ctx = env.state, env.engine.context
-    if not s.mode then return result.kNoop end
+    if not (s.mode or s.panel) then return result.kNoop end
     if s.refresh then
         s.refresh = false
         ctx:refresh_non_confirmed_composition()
@@ -607,6 +662,7 @@ function P.func(key, env)
             return result.kNoop
         end
     end
+    if not s.mode then return result.kNoop end
     local composing = ctx:is_composing()
     if back then
         if not s.backspacing and composing and ctx.input ~= "" then
