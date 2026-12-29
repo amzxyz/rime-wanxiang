@@ -874,7 +874,7 @@ base:
       - xform/(.)ou(\d)$/$1Ⓢ$2/
       - xform/in(\d)$/Ⓒ$1/
       - xlit/ⓆⓌⓇⓉⓎⓊⒺⒾⓄⓅⓈⒹⒻⒼⒽⓂⒿⒸⓀⓁⓏⓍⓋⒷⓃ/qwrtyueiopsdfghmjcklzxvbn/
-      - xform/^(al|ak|ay|os)(\d?)$//
+      - xform/^(al|ak|os)(\d?)$//
       - derive/^(..)(\d)$/$1/
       - derive/^(.).+(\d)$/$1$2/
 
@@ -1371,7 +1371,7 @@ lite:
       - xform/(.)ou$/$1Ⓢ/
       - xform/in$/Ⓒ/
       - xlit/ⓆⓌⓇⓉⓎⓊⒺⒾⓄⓅⓈⒹⒻⒼⒽⓂⒿⒸⓀⓁⓏⓍⓋⒷⓃ/qwrtyueiopsdfghmjcklzxvbn/
-      - xform/^(al|ak|ay|os)$//
+      - xform/^(al|ak|os)$//
 
 
 #pro版本转写段落
@@ -3048,7 +3048,7 @@ mixed:
       - xform/('|^)((?:<v>|<i>|<u>|[aoeqghjkxbnl]))[iu]ang(?=^|$|')/$1$2<x>/
       - xform/('|^)((?:<v>|<i>|<u>|[wrtpsdfghkzcbnm]))en(?=^|$|')/$1$2<k>/
       - xform/('|^)((?:<v>|<i>|<u>|[wrtpsdfghklzcbnm]))eng(?=^|$|')/$1$2<f>/
-      - xform/('|^)((?:<v>|<i>|<u>|[wrtypsdfghklzcbnm]))ang(?=^|$|')/$1$2<y>/
+      - xform/('|^)((?:<v>|<i>|<u>|[awrtypsdfghklzcbnm]))ang(?=^|$|')/$1$2<y>/
       - xform/('|^)([qtpdjlxbnm])ian(?=^|$|')/$1$2<n>/
       - xform/('|^)((?:<v>|<i>|<u>|[wrtypsdfghklzcbnm]))an(?=^|$|')/$1$2<j>/
       - xform/('|^)([qtpdjlxbnm])iao(?=^|$|')/$1$2<p>/
