@@ -46,11 +46,13 @@ switches:
     reset: 1
 
 # 输入引擎
+panel:
+  emoji_library: ["😀", "😄", "😂", "🥹", "😍", "😎", "🤔", "😅", "😭", "😮", "👍", "👏", "🙏", "🤝", "❤️", "🌹", "🎉", "✅", "🚀", "💡"]
+
 engine:
   processors:
     - lua_processor@*wanxiang.user_predict*P  # EVO 专用 Lua 用户预测处理器
     - lua_processor@*wanxiang.super_processor  #KP小键盘、字母选词、符号快打、超强分词、重复限制、声调回退、以词定字
-    - lua_processor@*wanxiang.super_tips  #超级提示模块：表情、简码、翻译、化学式、等等靠你想象
     - ascii_composer  #处理英文模式及中英文切换
     - recognizer  #与 matcher 搭配，处理符合特定规则的输入码，如网址、反查等 tags
     - key_binder  #在特定条件下将按键绑定到其他按键，如重定义逗号、句号为候选翻页、开关快捷键等
@@ -79,7 +81,7 @@ engine:
     - lua_translator@*wanxiang.number_conversion  #数字、金额大写，通过输入大写R1234获得候选输出
     - reverse_lookup_translator@wanxiang_reverse  #挂接部件组字和笔画反查
   filters:
-    - lua_filter@*wanxiang.custom_phrase  #用户自定义置顶词与简码前置
+    - lua_filter@*wanxiang.custom_phrase  #用户自定义短语置顶
     - lua_filter@*wanxiang.user_predict*F  # 输入编码后的上下文调频
     - lua_filter@*wanxiang.super_comment_preedit  #超级注释模块、超级preedit，支持错词提示、辅助码显示，部件组字读音注释，有声调、无声调全拼编码的转换，支持个性化配置和关闭相应的功能，详情搜索super_comment_preedit进行详细配置
     - rewriter@others
@@ -87,7 +89,9 @@ engine:
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
+    - rewriter@abbrev
     - rewriter@emoji
+    - rewriter@super_tips
     - rewriter@sentence
     - lua_filter@*wanxiang.super_filter  #replacer后面，先进行转换后过滤，这样能繁体继承简体权重。本质功能相关功能见Lua文件
     - uniquifier  # 去重
@@ -195,17 +199,6 @@ custom_phrase:
   always_show_comments: true
   spelling_hints: 200
 
-# 自定义简码，用来游走在候选任意位置
-abbrev_phrase:
-  dictionary: $wanxiang_abbrev
-  prism: $t9
-  user_dict_mode: off
-  enable_completion: false
-  always_show_comments: true
-  spelling_hints: 200
-  insert_position: 3  #前置简码到候选3
-  max_candidates: 1  #前置1个简码
-
 wanxiang_reverse:
   tag: wanxiang_reverse
   dictionary: $wanxiang_reverse
@@ -228,24 +221,39 @@ speller:
   initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA987654320/
   delimiter: " '"  # 系统配置，第一位<空格>是拼音之间的分隔符；第二位<'>表示可以手动输入单引号来分割拼音。
 
+# lookup 按键查值。同一键多行时依次生成多个候选，辅助栏与主候选分别编号。
+abbrev:
+  data: $abbrev_9key
+  option: abbrev
+  tags: [abc]
+  mode: lookup
+  match_source: input
+  output: aux_menu
+  fallback_to_main: true
+  candidate_type: abbrev
+  # 只支持单一菜单的客户端沿用原插入位置。
+  insert_position: 3
+  insert_count: 1
+  promote_on_types: [table, user_table, completion, english, english_completion, mixed_completion]
+
 emoji:
   data: $emoji
   option: emoji
   tags: [abc]
-  mode: derive
+  mode: lookup
+  match_source: candidate
+  output: aux_menu
+  fallback_to_main: true
+  candidate_type: emoji
 
-abbrev:
-  data: $abbrev
-  option: true
-  tags: [abc]
-  mode: abbrev
-  insert_position: 6
-  insert_count: 1
-  promote_on_types:
-    - table
-    - user_table
-    - completion
-  fallback_on_empty: true
+super_tips:
+  data: $tips
+  option: super_tips
+  mode: lookup
+  match_source: [input, candidate]  # 先查输入码，未命中时跟随高亮候选
+  output: aux_menu
+  candidate_type: tip
+  disabled_types: []  # 可填 [表情, 化学式] 等第三列分类
 
 bilingual:
   data: $bilingual
@@ -332,14 +340,6 @@ build:
           - wanxiang_algebra:/reverse/hspzn
           - t9gongjian
 
-  $wanxiang_abbrev:
-    type: dictionary
-    label: 简码词库
-    prism:
-      $t9:
-        __patch:
-          - wanxiang_algebra:/9jian
-
   $custom_phrase:
     type: dictionary
     label: 自定义短语
@@ -360,11 +360,16 @@ build:
     files:
       - data/emoji.txt
 
-  $abbrev:
+  $abbrev_9key:
     type: rewrite
-    label: 简码派生
-    files:
-      - data/abbrev.txt
+    label: 简码
+    key_xlit: "abcdefghijklmnopqrstuvwxyz>22233344455566677778889999"
+    files: [data/abbrev.txt]
+
+  $tips:
+    type: rewrite
+    label: 提示候选
+    files: [data/tips.txt]  # 每行依次为键、候选、可选分类，以制表符分隔
 
   $bilingual:
     type: rewrite
@@ -532,17 +537,6 @@ charset:
       base: ta
       addlist: []
       blacklist: []
-
-super_tips:
-  tips_key: "comma"  # key英文单词不清楚去default找
-  files:  # 自定义数据文件列表（可选，不配置则使用默认文件）
-    - lua/data/tips_show.txt  # 仍可保留默认文件
-    #- lua/data/my_tips.txt     # 用户自定义文件
-  disabled_types:
-    - "禁用类型A"
-    - "禁用类型B"
-    # 禁用的 tips 类型，初始化 tips 数据库的时候会直接忽略相关规则，修改部署后生效
-    # 可选项为：偏旁，符号，化学式，时间，符号，组字，翻译，表情，货币，车牌, 单位
 
 #shijian:仅支持修改前缀，为了固定习惯，后两码写死，如有需求lua中修改
 #时间：osj 或者 /sj

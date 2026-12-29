@@ -2280,8 +2280,18 @@ local function generate_candidates(input, alias, seg, candidates)
     end
 end
 
--- 设置 segment 提示
+-- 日期只更新自己的提示，其他组件的提示和编辑文本均保持原样。
 local function set_segment_prompt(context, msg)
+    if context.panel_enabled then
+        if not msg or msg == "" then
+            context:clear_tip("date")
+        elseif msg:find("日期不存在", 1, true) then
+            context:set_tip("date", "无效日期", "error", 100)
+        else
+            context:set_tip("date", msg:match("^%s*〔(.*)〕$") or msg, "info", 10)
+        end
+        return
+    end
     local segment = context.composition:back()
     if segment then
         segment.prompt = msg

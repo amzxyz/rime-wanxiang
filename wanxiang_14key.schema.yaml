@@ -167,13 +167,15 @@ runtime_settings:
       - {value: off, label: 关闭}
 
 # 输入引擎
+panel:
+  emoji_library: ["😀", "😄", "😂", "🥹", "😍", "😎", "🤔", "😅", "😭", "😮", "👍", "👏", "🙏", "🤝", "❤️", "🌹", "🎉", "✅", "🚀", "💡"]
+
 engine:
   processors:
     - lua_processor@*wanxiang.user_predict*P  # EVO 专用 Lua 用户预测处理器
     - lua_processor@*wanxiang.force_upper_aux  #自动将N-1首选数量的汉字大写辅助码施加到音节后面起到固定语句分词的作用
     - lua_processor@*wanxiang.unicode_conversion*P  # 通过ctrl+u快捷键捕获当前高亮候选转换查询unicode，重复按下可还原
     - lua_processor@*wanxiang.super_processor  #字母选词、符号快打、超强分词、重复限制、声调回退、以词定字
-    - lua_processor@*wanxiang.super_tips  #超级提示模块：表情、简码、翻译、化学式、等等靠你想象
     - partial_commit  #按需提交，两个功能：ctrl+数字提交句子中的前几个字，以词定字
     - ascii_composer  #处理英文模式及中英文切换
     - recognizer  #与 matcher 搭配，处理符合特定规则的输入码，如网址、反查等 tags
@@ -208,7 +210,7 @@ engine:
     - lua_translator@*wanxiang.super_symbols  #超级符号库：/sym.arrow.r.double→⇒  /sym?arrow 或 /sym/arrow 模糊搜索  /emoji.xxx 同理
     - reverse_lookup_translator@wanxiang_reverse  #挂接部件组字和笔画反查
   filters:
-    - lua_filter@*wanxiang.custom_phrase  #用户自定义置顶词与简码前置
+    - lua_filter@*wanxiang.custom_phrase  #用户自定义短语置顶
     - lua_filter@*wanxiang.user_predict*F  # 输入编码后的上下文调频
     - lua_filter@*wanxiang.super_comment_preedit  #放其他需要注释处理器后面,会有清空注释的操作,超级注释模块，支持错词提示、辅助码显示，部件组字读音注释，支持个性化配置和关闭相应的功能，详情搜索super_comment进行详细配置
     - rewriter@others
@@ -216,9 +218,10 @@ engine:
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
+    - rewriter@abbrev
     - rewriter@emoji
+    - rewriter@super_tips
     - rewriter@sentence
-    #- rewriter@abbrev
     - lua_filter@*wanxiang.super_filter  #先进行字符过滤后简繁转换，这样能繁体继承简体权重。本质功能相关功能见Lua文件
     - rewriter@chaifen
     - uniquifier  #去重,必须在最后
@@ -283,17 +286,6 @@ custom_phrase:
   always_show_comments: true
   spelling_hints: 200
 
-# 自定义简码，用来游走在候选任意位置
-abbrev_phrase:
-  dictionary: $wanxiang_abbrev
-  prism: $key14
-  user_dict_mode: off
-  enable_completion: false
-  always_show_comments: true
-  spelling_hints: 200
-  insert_position: 6  #前置简码到候选6
-  max_candidates: 1  #前置1个简码
-
 # 英文整词和补全跟随「英文开」，只学习英文词。
 wanxiang_english:
   dictionary: $wanxiang_english
@@ -336,28 +328,40 @@ wanxiang_reverse:
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
   tips: "〔反查：拆分|笔画〕"
 
+# lookup 按键查值。同一键多行时依次生成多个候选，辅助栏与主候选分别编号。
+abbrev:
+  data: $abbrev_14key
+  option: abbrev
+  tags: [abc]
+  mode: lookup
+  match_source: input
+  output: aux_menu
+  fallback_to_main: true
+  candidate_type: abbrev
+  exclude_settings: {input_types: $pinyin_14key}  # 全拼使用自身的简拼
+  # 只支持单一菜单的客户端沿用原插入位置。
+  insert_position: 6
+  insert_count: 1
+  promote_on_types: [table, user_table, completion, english, english_completion, mixed_completion]
+
 emoji:
   data: $emoji
   option: emoji
   tags: [abc]
-  mode: derive
+  mode: lookup
+  match_source: candidate
+  output: aux_menu
+  fallback_to_main: true
+  candidate_type: emoji
 
-abbrev:
-  data: $abbrev
-  option: true
-  tags: [abc]
-  mode: abbrev
-  insert_position: 6
-  insert_count: 1
-  # 同码纠错优先，简码排在这些候选前。Lua 简码滤镜也读取此处。
-  promote_on_types:
-    - table
-    - user_table
-    - completion
-    - english
-    - english_completion
-    - mixed_completion
-  fallback_on_empty: true
+super_tips:
+  data: $tips
+  option: super_tips
+  mode: lookup
+  match_source: [input, candidate]  # 先查输入码，未命中时跟随高亮候选
+  output: aux_menu
+  candidate_type: tip
+  disabled_types: []  # 可填 [表情, 化学式] 等第三列分类
 
 bilingual:
   data: $bilingual
@@ -408,21 +412,6 @@ s2tw:
   tags: [abc]
   mode: replace
   enable_sentence: true
-
-t9_abbrev:
-  data: t9_abbrev
-  option: true
-  tags: [abc]
-  mode: abbrev
-  insert_position: 3
-  insert_count: 1
-  # 首候选属于这些 type 时，全部简码提前。
-  promote_on_types:
-    - table
-    - user_table
-    - completion
-  # 上游无候选时，是否释放全部简码兜底。
-  fallback_on_empty: true
 
 build:
   $wanxiang:
@@ -666,13 +655,6 @@ build:
         - derive/^([a-z]{2})/\U$1/
         - xlit/qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM/qqeettuuooaaddggjjlzzccbbmQQEETTUUOOAADDGGJJLZZCCBBM/shared_key/
         - derive|^(.{1,3})$|$1/|
-  $wanxiang_abbrev:
-    type: dictionary
-    label: 简码词库
-    prism:
-      $key14:
-        __patch:
-          - wanxiang_algebra:/14jian
   $custom_phrase:
     type: dictionary
     label: 自定义短语
@@ -693,11 +675,16 @@ build:
     files:
       - data/emoji.txt
 
-  $abbrev:
+  $abbrev_14key:
     type: rewrite
-    label: 简码派生
-    files:
-      - data/abbrev.txt
+    label: 简码
+    key_xlit: "qwertyuiopasdfghjklzxcvbnm>qqeettuuooaaddggjjlzzccbbm"
+    files: [data/abbrev.txt]
+
+  $tips:
+    type: rewrite
+    label: 提示候选
+    files: [data/tips.txt]  # 每行依次为键、候选、可选分类，以制表符分隔
 
   $bilingual:
     type: rewrite
@@ -738,15 +725,6 @@ build:
     label: 台湾繁体
     files:
       - data/TWVariants.txt
-
-  # 九键简码源文件尚未提供，添加文件后取消下方注释。
-  # t9_abbrev:
-  #   # jys<TAB>静夜思
-  #   # 部署后 lookup key = 597，preedit = jys。
-  #   key_xlit: "abcdefghijklmnopqrstuvwxyz>22233344455566677778889999"
-  #   files:
-  #     - data/t9_abbrev.txt
-
 
   $aux_wanxiang:
     type: rewrite
@@ -984,17 +962,6 @@ user_predict:
     - 年月天周岁秒分刻代期届任夜季
     - 本册篇首句段卷幅节堂门帖字行
     - 米寸尺里斤两吨克升元角毛笔百千万亿
-
-super_tips:
-  tips_key: "comma"  # key英文单词不清楚去default找
-  files:  # 自定义数据文件列表（可选，不配置则使用默认文件）
-    - lua/data/tips_show.txt  # 仍可保留默认文件
-    #- lua/data/my_tips.txt     # 用户自定义文件
-  disabled_types:
-    - "禁用类型A"
-    - "禁用类型B"
-    # 禁用的 tips 类型，初始化 tips 数据库的时候会直接忽略相关规则，修改部署后生效
-    # 可选项为：偏旁，符号，化学式，时间，符号，组字，翻译，表情，货币，车牌, 单位
 
 super_symbols:
   prefix_sym: "/sym"      # sym精确前缀，配合 . 触发，如 /sym.arrow.r.double

@@ -59,6 +59,10 @@ runtime_settings:
       - {value: $key18, label: 18键}
 
 # 输入引擎
+# 仅在点开表情库时读取，不参与主候选排序或按词匹配。
+panel:
+  emoji_library: ["😀", "😄", "😂", "🥹", "😍", "😎", "🤔", "😅", "😭", "😮", "👍", "👏", "🙏", "🤝", "❤️", "🌹", "🎉", "✅", "🚀", "💡"]
+
 engine:
   processors:
     - ascii_composer
