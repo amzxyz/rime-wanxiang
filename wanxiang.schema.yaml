@@ -176,7 +176,6 @@ runtime_settings:
       - {value: true, label: 开启纠错}
 
 # 输入引擎
-# 仅在点开表情库时读取，不参与主候选排序或按词匹配。
 engine:
   processors:
     - lua_processor@*wanxiang.user_predict*P  # EVO 专用 Lua 用户预测处理器
