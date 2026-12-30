@@ -573,6 +573,9 @@ package_schema_pro() {
     --exclude="/$OUT_BASE" \
     "$ROOT_DIR/" "$OUT_DIR/"
 
+  # 4.1) Pro 分包不携带 Base/Lite 专属的纯 Lua 死码纠错模块
+  rm -f "$OUT_DIR/lua/wanxiang/super_corrector.lua"
+
   # 5) default.yaml: - schema: wanxiang -> - schema: wanxiang_pro
   sed -i -E 's/^([[:space:]]*)-\s*schema:\s*wanxiang\s*$/\1- schema: wanxiang_pro/' "$OUT_DIR/default.yaml"
 }
