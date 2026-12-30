@@ -39,3 +39,15 @@ patch:
   # 取消注释以开启自动无词频造词
   #add_user_dict/enable_auto_phrase: true
 
+  # 纯 Lua 盲打死码纠错（仅 26 键全拼生效，默认仅开启乱序纠错；也可在 F4 选单实时切换“纠错关/纠错开”）
+  #super_corrector/enable: true                       # 总开关（设为 false 彻底禁用）
+  #super_corrector/transpose: true                    # 字内相邻乱序（默认开，如 zhognguo→中国、shemne→什么）
+  #super_corrector/cross_transpose: true              # 跨音节相邻乱序（默认开，如 wmoen→我们、nhiao→你好）
+  #super_corrector/single_char: true                  # 单字乱序纠错（默认开，仅4字母及以上死码，如 wnag→王、zhogn→中）
+  #super_corrector/double_error: true                 # 长句分离双错（默认开，仅8字母以上且只组合已开启的类型）
+  #super_corrector/repeat: false                      # 连击叠键删重（默认关，如 niihao→你好、zhonngguo→中国）
+  #super_corrector/extra: false                       # 邻键蹭键删多（默认关，如 nijhao→你好）
+  #super_corrector/neighbor: false                    # 6-邻键误按替换（默认关，如 wrnti→问题、nihso→你好）
+  #super_corrector/omit: false                        # 漏键补全（默认关，如 zhngguo→中国）
+  #super_corrector/yield_on_english_completion: true  # 命中英文/混输补全时让路（默认开，保护 docke→docker 等）
+
