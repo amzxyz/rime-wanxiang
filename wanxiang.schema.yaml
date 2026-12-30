@@ -25,8 +25,6 @@ switches:
     states: [中标, 英标]
   - name: full_shape
     states: [半角, 全角]
-  - name: emoji
-    states: [表情关, 表情开]
   - name: english_chinese
     states: [翻译关, 中英互译]
   - name: chaifen_switch
@@ -179,9 +177,6 @@ runtime_settings:
 
 # 输入引擎
 # 仅在点开表情库时读取，不参与主候选排序或按词匹配。
-panel:
-  emoji_library: ["😀", "😄", "😂", "🥹", "😍", "😎", "🤔", "😅", "😭", "😮", "👍", "👏", "🙏", "🤝", "❤️", "🌹", "🎉", "✅", "🚀", "💡"]
-
 engine:
   processors:
     - lua_processor@*wanxiang.user_predict*P  # EVO 专用 Lua 用户预测处理器
@@ -361,7 +356,7 @@ abbrev:
 
 emoji:
   data: $emoji
-  option: emoji
+  option: true  # 表情常开，匹配当前高亮词后显示在辅助候选栏
   tags: [abc]
   mode: lookup
   match_source: candidate

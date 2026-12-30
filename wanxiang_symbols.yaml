@@ -4,6 +4,8 @@
 # copy from /Library/Input Methods/Squirrel.app/Contents/SharedSupport/symbols.yaml
 # version: LTS
 ascii_symbol_table:
+  emoji:
+    __include: wanxiang_emoji:/emoji
   full_shape:
     ' ': {commit: '　'}
     ',': {commit: '，'}
@@ -72,6 +74,8 @@ ascii_symbol_table:
     '{' : '{'
     '}' : '}'
 symbol_table:
+  emoji:
+    __include: wanxiang_emoji:/emoji
   full_shape:
     ' ': {commit: '　'}
     ',': {commit: ，}
