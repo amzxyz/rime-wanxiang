@@ -166,7 +166,7 @@ preset_color_schemes:
     border_color: 0x18627519
     shadow_color: 0x18000000
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -202,7 +202,7 @@ preset_color_schemes:
     border_color: 0x18976a38
     shadow_color: 0x18000000
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -238,7 +238,7 @@ preset_color_schemes:
     border_color: 0x18925675
     shadow_color: 0x18000000
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -274,7 +274,7 @@ preset_color_schemes:
     border_color: 0x182e6099
     shadow_color: 0x18000000
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -310,7 +310,7 @@ preset_color_schemes:
     border_color: 0x18684ea2
     shadow_color: 0x18000000
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -346,7 +346,7 @@ preset_color_schemes:
     border_color: 0x18b6cd88
     shadow_color: 0x18000000
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -382,7 +382,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -417,7 +417,7 @@ preset_color_schemes:
     hilited_comment_text_color: 0x6c5e4d
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -452,7 +452,7 @@ preset_color_schemes:
     hilited_comment_text_color: 0xcbbeab
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -487,7 +487,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -522,7 +522,7 @@ preset_color_schemes:
     hilited_mark_color: 0xffffff
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -558,7 +558,7 @@ preset_color_schemes:
     hilited_comment_text_color: 0x6a4da3
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -607,7 +607,7 @@ preset_color_schemes:
     candidate_shadow_color: 0x00000000  #候选阴影
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -645,7 +645,7 @@ preset_color_schemes:
     hilited_mark_color: 0xab6b48
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -687,7 +687,7 @@ preset_color_schemes:
     candidate_shadow_color: 0x00000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -727,7 +727,7 @@ preset_color_schemes:
     hilited_mark_color: 0xcf4a18
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -763,7 +763,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -799,7 +799,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -835,7 +835,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -871,7 +871,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -907,7 +907,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -943,7 +943,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -979,7 +979,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1015,7 +1015,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1051,7 +1051,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1087,7 +1087,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1123,7 +1123,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1159,7 +1159,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1195,7 +1195,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1231,7 +1231,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1267,7 +1267,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1303,7 +1303,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1339,7 +1339,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1375,7 +1375,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1411,7 +1411,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1447,7 +1447,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1483,7 +1483,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1519,7 +1519,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1555,7 +1555,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1591,7 +1591,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1627,7 +1627,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1663,7 +1663,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1699,7 +1699,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1735,7 +1735,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1771,7 +1771,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1807,7 +1807,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1843,7 +1843,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1879,7 +1879,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1915,7 +1915,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1951,7 +1951,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
@@ -1987,7 +1987,7 @@ preset_color_schemes:
     shadow_color: 0x18000000
     color_format: abgr
     style:
-      font_point: 15
+      font_point: 13
       label_font_point: 10
       comment_font_point: 11
       label_format: "%s"
