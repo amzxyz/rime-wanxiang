@@ -366,669 +366,1640 @@ preset_color_schemes:
   jianchun:
     name: 简纯
     author: amzxyz
-    back_color: '0xf2f2f2'
-    border_color: '0xCE7539'
-    text_color: '0x3c647e'
-    hilited_text_color: 0xf7f9fa
-    hilited_back_color: '0x797954'
-    hilited_comment_text_color: '0xffffff'
-    hilited_candidate_text_color: '0xffffff'
-    hilited_candidate_back_color: '0xCE7539'
-    hilited_label_color: 0xe2e2e2
-    candidate_text_color: '0x000000'
-    comment_text_color: '0x000000'
-    label_color: 0x8a8278
+    back_color: 0xf7f6f5
+    border_color: 0x18ad6938
+    text_color: 0x342a22
+    hilited_text_color: 0x663819
+    hilited_back_color: 0xf6e7de
+    hilited_comment_text_color: 0x8e684f
+    hilited_candidate_text_color: 0x663819
+    hilited_candidate_back_color: 0xf6e7de
+    hilited_label_color: 0x8a6852
+    candidate_text_color: 0x342a22
+    comment_text_color: 0x786b61
+    label_color: 0x726b66
+    hilited_mark_color: 0xad6938
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   win11_light:
     name: "Win11浅色 / Win11light"
     text_color: 0x191919
-    label_color: 0x191919
-    hilited_label_color: 0x191919
+    label_color: 0x616161
+    hilited_label_color: 0x615d58
     back_color: 0xf9f9f9
-    border_color: 0x009e5a00
+    border_color: 0x18c06700
     hilited_mark_color: 0xc06700
     hilited_candidate_back_color: 0xfaedde
-    shadow_color: 0x20000000
+    shadow_color: 0x18000000
+    candidate_text_color: 0x191919
+    comment_text_color: 0x6a6257
+    hilited_text_color: 0x191919
+    hilited_back_color: 0xfaedde
+    hilited_candidate_text_color: 0x191919
+    hilited_comment_text_color: 0x6c5e4d
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   win11_dark:
     name: "Win11暗色 / Win11Dark"
     text_color: 0xf9f9f9
-    label_color: 0xf9f9f9
-    back_color: 0x2C2C2C
-    hilited_label_color: 0xf9f9f9
-    border_color: 0x002C2C2C
-    hilited_mark_color: 0xFFC24C
+    label_color: 0xb7b7b7
+    back_color: 0x2c2c2c
+    hilited_label_color: 0xc4beb8
+    border_color: 0x18ffc24c
+    hilited_mark_color: 0xffc24c
     hilited_candidate_back_color: 0x52422f
-    shadow_color: 0x20000000
+    shadow_color: 0x18000000
+    candidate_text_color: 0xf9f9f9
+    comment_text_color: 0xbeb8ac
+    hilited_text_color: 0xf9f9f9
+    hilited_back_color: 0x52422f
+    hilited_candidate_text_color: 0xf9f9f9
+    hilited_comment_text_color: 0xcbbeab
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   mac_light:
     name: "Mac 白"
     text_color: 0x000000
     back_color: 0xffffff
-    border_color: 0xe9e9e9
-    label_color: 0x888888
-    hilited_text_color: 0x000000
-    hilited_back_color: 0xffffff
+    border_color: 0x18000000
+    label_color: 0x525252
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xf56c2e
     candidate_text_color: 0x000000
-    comment_text_color: 0x888888
+    comment_text_color: 0x636363
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xe1e1e1
+    hilited_comment_text_color: 0xfffdfc
     hilited_candidate_back_color: 0xf56c2e
-    hilited_label_color: 0xffffff
+    hilited_label_color: 0xfffdfc
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   wechat:
     name: "微信／Wechat"
-    text_color: 0x424242
-    label_color: 0x888888
-    back_color: 0xFFFFFF
-    border_color: 0xFFFFFF
-    comment_text_color: 0x888888
+    text_color: 0x3c3c3c
+    label_color: 0x767676
+    back_color: 0xffffff
+    border_color: 0x183c3c3c
+    comment_text_color: 0x757575
     candidate_text_color: 0x3c3c3c
-    hilited_comment_text_color: 0xFFFFFF
+    hilited_comment_text_color: 0xfcfdfb
     hilited_back_color: 0x5c851a
-    hilited_text_color: 0xFFFFFF
-    hilited_label_color: 0xFFFFFF
+    hilited_text_color: 0xffffff
+    hilited_label_color: 0xfcfdfb
     hilited_candidate_back_color: 0x5c851a
-    shadow_color: 0x20000000
+    shadow_color: 0x18000000
+    hilited_candidate_text_color: 0xffffff
+    hilited_mark_color: 0xffffff
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   Lumk_light:
     name: "鹿鸣／Lumk light"
     author: "Lumk X <x@xx.cc>"
-    back_color: 0xF9F9F9
-    border_color: 0xE2E7F5
+    back_color: 0xf9f9f9
+    border_color: 0x187a40ec
     candidate_text_color: 0x121212
-    comment_text_color: 0x858585
-    hilited_candidate_back_color: 0xECE4FC
+    comment_text_color: 0x5f596a
+    hilited_candidate_back_color: 0xece4fc
     hilited_candidate_text_color: 0x6233bd
-    hilited_label_color: 0x7b62b1
-    hilited_mark_color: 0x7A40EC
-    label_color: 0x858482
-    text_color: 0x7b00df
-    shadow_color: 0x20000000
+    hilited_label_color: 0x6a519d
+    hilited_mark_color: 0x7a40ec
+    label_color: 0x5c5c5c
+    text_color: 0x121212
+    shadow_color: 0x18000000
+    hilited_text_color: 0x6233bd
+    hilited_back_color: 0xece4fc
+    hilited_comment_text_color: 0x6a4da3
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   amber-7:
     name: 淡白/weasel
     author: 五笔小筑 <wubixiaozhu@126.com>
     # 背景设置
     back_color: 0xffffff  # 窗口背景
-    border_color: 0xE99321  # 窗口边框
-    shadow_color: 0x00000000  # 窗口阴影
+    border_color: 0x182945b2  # 窗口边框
+    shadow_color: 0x18000000  # 窗口阴影
     # 内选区域
-    text_color: 0xc17a1b  # 文字
-    hilited_text_color: 0x2238dc  # 编码
-    hilited_back_color: 0xffffff  # 背景
+    text_color: 0x885f21  # 文字
+    hilited_text_color: 0x263c94  # 编码
+    hilited_back_color: 0xecf1fc  # 背景
     hilited_shadow_color: 0x00000000  # 阴影
     # 以下两项在 inline_preedit: false 时生效
-    nextpage_color: 0x0000FF  # 翻页箭头颜色：下一页；不设置则不显示箭头
-    prevpage_color: 0x0000FF  # 翻页箭头颜色：上一页；不设置则不显示箭头
+    nextpage_color: 0x885f21  # 翻页箭头颜色：下一页；不设置则不显示箭头
+    prevpage_color: 0x885f21  # 翻页箭头颜色：上一页；不设置则不显示箭头
     # 激活候选项
-    hilited_mark_color: 0x00000000  # 激活标签
-    hilited_label_color: 0x2021fc  #序号文字
-    hilited_candidate_text_color: 0x1c1cdb  #候选文字
-    hilited_comment_text_color: 0x000000  #提示文字
-    hilited_candidate_back_color: 0xECF1FC  #激活背景
-    hilited_candidate_border_color: 0xCFDCFD  #激活边框
+    hilited_mark_color: 0x2945b2  # 激活标签
+    hilited_label_color: 0x546296  #序号文字
+    hilited_candidate_text_color: 0x263c94  #候选文字
+    hilited_comment_text_color: 0x4f5f99  #提示文字
+    hilited_candidate_back_color: 0xecf1fc  #激活背景
+    hilited_candidate_border_color: 0x00000000  #激活边框
     hilited_candidate_shadow_color: 0x00000000  #激活阴影
     # 其它候选项
-    label_color: 0xe08d20  #序号文字
-    candidate_text_color: 0xc17a1b  #候选文字
-    comment_text_color: 0x000000  #提示文字
-    candidate_back_color: 0xffffff  #候选背景
+    label_color: 0x927b57  #序号文字
+    candidate_text_color: 0x885f21  #候选文字
+    comment_text_color: 0x887660  #提示文字
+    candidate_back_color: 0x00000000  #候选背景
     candidate_border_color: 0xffffff  #候选边框
     candidate_shadow_color: 0x00000000  #候选阴影
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   mint_light_blue:
     name: "蓝水鸭／Mint Light Blue"
     author: Mintimate <"Mintimate's Blog">
-    text_color: 0x405f98
-    back_color: 0xefefef
-    label_color: 0x7d7d7c
-    border_color: 0xefefef
-    shadow_color: 0xb4000000
-    comment_text_color: 0x7d7d7c
-    candidate_text_color: 0x424242
-    hilited_text_color: 0xab6b48
-    hilited_back_color: 0xefefef
-    hilited_candidate_back_color: 0xab6b48
-    hilited_candidate_text_color: 0xefefef
-    hilited_label_color: 0xd4d3d2
-    hilited_comment_text_color: 0xefefef
-    nextpage_color: 0x0000FF
-    prevpage_color: 0x0000FF
+    text_color: 0x503e32
+    back_color: 0xfaf3ef
+    label_color: 0x7d7066
+    border_color: 0x18ab6b48
+    shadow_color: 0x18000000
+    comment_text_color: 0x827063
+    candidate_text_color: 0x503e32
+    hilited_text_color: 0x683e20
+    hilited_back_color: 0xf5e3d7
+    hilited_candidate_back_color: 0xf5e3d7
+    hilited_candidate_text_color: 0x683e20
+    hilited_label_color: 0x856651
+    hilited_comment_text_color: 0x89664f
+    nextpage_color: 0x503e32
+    prevpage_color: 0x503e32
+    hilited_mark_color: 0xab6b48
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   win10gray:
     name: win10灰／win10gray
     author: 五笔小筑 <wubixiaozhu@126.com>
-    back_color: 0xfff4f4f4
-    shadow_color: 0xf7606060
-    border_color: 0xff305c3c
-    text_color: 0xff000000
-    hilited_text_color: 0xff000000
-    hilited_back_color: 0x4ff4f4f4
+    back_color: 0xf4f4f4
+    shadow_color: 0x18000000
+    border_color: 0x18946323
+    text_color: 0x222222
+    hilited_text_color: 0x000000
+    hilited_back_color: 0xeae3dc
     hilited_shadow_color: 0x00000000
-    hilited_mark_color: 0xffd77800
-    hilited_label_color: 0xff555555
-    hilited_candidate_text_color: 0xff000000
-    hilited_comment_text_color: 0xff555555
-    hilited_candidate_back_color: 0x4fcccccc
+    hilited_mark_color: 0x946323
+    hilited_label_color: 0x4b4946
+    hilited_candidate_text_color: 0x000000
+    hilited_comment_text_color: 0x544c42
+    hilited_candidate_back_color: 0xeae3dc
     hilited_candidate_border_color: 0x00000000
     hilited_candidate_shadow_color: 0x00000000
-    label_color: 0x818181
-    candidate_text_color: 0xff222222
-    comment_text_color: 0x818181
+    label_color: 0x656565
+    candidate_text_color: 0x222222
+    comment_text_color: 0x6a655e
     candidate_back_color: 0x00000000
     candidate_border_color: 0x00000000
     candidate_shadow_color: 0x00000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   aqua:
     name: 碧水／Aqua
     author: 佛振 <chen.sst@gmail.com>
-    text_color: 0x000000                          #默认文字颜色
-    back_color: 0xeceeee                          #候选窗背景色
-    shadow_color: 0x00000000                      #候选窗阴影色，默认全透明（无阴影）
-    border_color: 0xe0e0e0                        #候选窗边框颜色
-    hilited_text_color: 0x000000                  #编码文字颜色
-    hilited_back_color: 0xd4d4d4                  #编码背景颜色
+    text_color: 0x3e2817                          #默认文字颜色
+    back_color: 0xfdf6f2                          #候选窗背景色
+    shadow_color: 0x18000000                      #候选窗阴影色，默认全透明（无阴影）
+    border_color: 0x18cf4a18                        #候选窗边框颜色
+    hilited_text_color: 0x8f3212                  #编码文字颜色
+    hilited_back_color: 0xffe3d5                  #编码背景颜色
     hilited_shadow_color: 0x00000000              #编码背景块阴影颜色
-    hilited_candidate_text_color: 0xffffff        #高亮候选文字颜色
-    hilited_candidate_back_color: 0xfa3a0a        #高亮候选背景颜色
+    hilited_candidate_text_color: 0x8f3212        #高亮候选文字颜色
+    hilited_candidate_back_color: 0xffe3d5        #高亮候选背景颜色
     hilited_candidate_shadow_color: 0x00000000    #高亮候选背景块阴影颜色
-    candidate_text_color: 0x000000                #非高亮候选文字颜色
-    candidate_back_color: 0xeceeee                #非高亮候选背景颜色
+    candidate_text_color: 0x3e2817                #非高亮候选文字颜色
+    candidate_back_color: 0x00000000                #非高亮候选背景颜色
     candidate_shadow_color: 0x00000000            #非高亮候选背景块阴影颜色
+    label_color: 0x7b6a5d
+    comment_text_color: 0x836756
+    hilited_label_color: 0xa5624a
+    hilited_comment_text_color: 0xaa5f44
+    hilited_mark_color: 0xcf4a18
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   azure:
     name: 青天／Azure
     author: 佛振 <chen.sst@gmail.com>
-    text_color: 0xffe8ca
+    text_color: 0xfff8ee
     candidate_text_color: 0xfff8ee
     back_color: 0x8b4e01
-    border_color: 0x8b4e01
-    hilited_text_color: 0xfff8ee
-    hilited_back_color: 0x8b4e01
+    border_color: 0x187ffeff
+    hilited_text_color: 0x7ffeff
+    hilited_back_color: 0x5a3812
     hilited_candidate_text_color: 0x7ffeff
-    hilited_candidate_back_color: 0xa95e01
-    comment_text_color: 0xd1ab83
+    hilited_candidate_back_color: 0x5a3812
+    comment_text_color: 0xd1c8ab
+    label_color: 0xdac2a2
+    hilited_label_color: 0x73bfb3
+    hilited_comment_text_color: 0x74c7bc
+    hilited_mark_color: 0x7ffeff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   luna:
     name: 明月／Luna
     author: 佛振 <chen.sst@gmail.com>
-    text_color: 0x000000
-    back_color: 0xffffff
-    border_color: 0xcccccc
-    hilited_text_color: 0x000000
-    hilited_back_color: 0x7fffff
-    hilited_candidate_text_color: 0xffffff
-    hilited_candidate_back_color: 0x000000
+    text_color: 0x302118
+    back_color: 0xfbf7f6
+    border_color: 0x18705744
+    hilited_text_color: 0x502d16
+    hilited_back_color: 0xece2dc
+    hilited_candidate_text_color: 0x502d16
+    hilited_candidate_back_color: 0xece2dc
+    candidate_text_color: 0x302118
+    label_color: 0x71655f
+    comment_text_color: 0x71645c
+    hilited_label_color: 0x7f6553
+    hilited_comment_text_color: 0x7d6351
+    hilited_mark_color: 0x705744
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   ink:
     name: 墨池／Ink
     author: 佛振 <chen.sst@gmail.com>
     text_color: 0x000000
     back_color: 0xffffff
-    border_color: 0x000000
-    hilited_text_color: 0x000000
-    hilited_back_color: 0xdddddd
+    border_color: 0x18000000
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x000000
     hilited_candidate_text_color: 0xffffff
     hilited_candidate_back_color: 0x000000
+    candidate_text_color: 0x000000
+    label_color: 0x525252
+    comment_text_color: 0x636363
+    hilited_label_color: 0xadadad
+    hilited_comment_text_color: 0xb7b7b7
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   lost_temple:
     name: 孤寺／Lost Temple
     author: 佛振 <chen.sst@gmail.com>, based on ir_black
     text_color: 0xe8f3f6
     back_color: 0x444444
-    border_color: 0x444444
-    hilited_text_color: 0x82e6ca
-    hilited_back_color: 0x222222
+    border_color: 0x18e8f3f6
+    hilited_text_color: 0x000000
+    hilited_back_color: 0x82e6ca
     hilited_candidate_text_color: 0x000000
     hilited_candidate_back_color: 0x82e6ca
+    candidate_text_color: 0xe8f3f6
+    label_color: 0xb4bbbd
+    comment_text_color: 0xa5b2b0
+    hilited_label_color: 0x2a4a41
+    hilited_comment_text_color: 0x274b3f
+    hilited_mark_color: 0x145333
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   dark_temple:
     name: 暗堂／Dark Temple
     author: 佛振 <chen.sst@gmail.com>, based on ir_black
-    text_color: 0x92f6da
+    text_color: 0xd8e3e6
     candidate_text_color: 0xd8e3e6
     back_color: 0x222222
-    border_color: 0x222222
-    hilited_text_color: 0xffcf9a
-    hilited_back_color: 0x222222
+    border_color: 0x1878e8c7
+    hilited_text_color: 0x92f6da
+    hilited_back_color: 0x2b4339
     hilited_candidate_text_color: 0x92f6da
     hilited_candidate_back_color: 0x2b4339
-    comment_text_color: 0x606cff
+    comment_text_color: 0x9aacaa
     hilited_mark_color: 0x78e8c7
-    label_color: 0xa6b5af
-    hilited_label_color: 0xb0ebd8
-    hilited_comment_text_color: 0xaed3ff
+    label_color: 0x9ea5a7
+    hilited_label_color: 0x71bda6
+    hilited_comment_text_color: 0x72c2aa
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   starcraft:
     name: 星際我爭霸／StarCraft
     author: Contralisk <contralisk@gmail.com>, original artwork by Blizzard Entertainment
-    text_color: 0xccaa88
-    candidate_text_color: 0x30bb55
-    back_color: 0x000000
-    border_color: 0x1010a0
-    hilited_text_color: 0xfecb96
-    hilited_back_color: 0x000000
-    hilited_candidate_text_color: 0x60ffa8
-    hilited_candidate_back_color: 0x000000
+    text_color: 0x65dd8a
+    candidate_text_color: 0x65dd8a
+    back_color: 0x0a0e09
+    border_color: 0x1860ffa8
+    hilited_text_color: 0x7bffb0
+    hilited_back_color: 0x1c381a
+    hilited_candidate_text_color: 0x7bffb0
+    hilited_candidate_back_color: 0x1c381a
+    label_color: 0x489b61
+    comment_text_color: 0x4aa568
+    hilited_label_color: 0x5dbf80
+    hilited_comment_text_color: 0x5dc785
+    hilited_mark_color: 0x60ffa8
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   google:
     name: 谷歌／Google
     author: skoj <skoj@qq.com>
-    text_color: 0x666666
+    text_color: 0x000000
     candidate_text_color: 0x000000
-    back_color: 0xFFFFFF
-    border_color: 0xE2E2E2
-    hilited_text_color: 0x000000
-    hilited_back_color: 0xFFFFFF
-    hilited_candidate_text_color: 0xFFFFFF
-    hilited_candidate_back_color: 0xCE7539
+    back_color: 0xffffff
+    border_color: 0x18000000
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xce7539
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0xce7539
+    label_color: 0x525252
+    comment_text_color: 0x636363
+    hilited_label_color: 0xfffefd
+    hilited_comment_text_color: 0xfffefd
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   solarized_rock:
     name: 曬經石／Solarized Rock
     author: "Aben <tntaben@gmail.com>, based on Ethan Schoonover's Solarized color scheme"
     back_color: 0x362b00
-    border_color: 0x362b00
-    text_color: 0x009985
-    hilited_text_color: 0x98a12a
-    candidate_text_color: 0x969483
-    hilited_candidate_text_color: 0xffffff
-    hilited_candidate_back_color: 0x8236d3
+    border_color: 0x18b679f6
+    text_color: 0xc3c2b0
+    hilited_text_color: 0xeee6ff
+    candidate_text_color: 0xc3c2b0
+    hilited_candidate_text_color: 0xeee6ff
+    hilited_candidate_back_color: 0x493049
+    label_color: 0x969278
+    comment_text_color: 0x999085
+    hilited_back_color: 0x493049
+    hilited_label_color: 0xb9acc5
+    hilited_comment_text_color: 0xb9a6cb
+    hilited_mark_color: 0xb679f6
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   tintin:
     name: "丁丁／ Tintin"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x262626
-    back_color: 0xd99500
-    border_color: 0xd99500
-    label_color: 0x383838
-    candidate_text_color: 0x262626
-    comment_text_color: 0x383838
-    hilited_text_color: 0x2c271a
-    hilited_back_color: 0xd99500
-    hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x1b52c6
+    text_color: 0x543916
+    back_color: 0xfdf6e8
+    border_color: 0x181244a9
+    label_color: 0x877357
+    candidate_text_color: 0x543916
+    comment_text_color: 0x7b6e5f
+    hilited_text_color: 0x143d93
+    hilited_back_color: 0xf6e8cf
+    hilited_candidate_text_color: 0x143d93
+    hilited_comment_text_color: 0x435a89
+    hilited_candidate_back_color: 0xf6e8cf
+    hilited_label_color: 0x4a5d85
+    hilited_mark_color: 0x1244a9
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   dota_2:
     name: "DOTA 2"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0xffffff
+    text_color: 0xa3b9d4
     back_color: 0x120f10
-    border_color: 0x120f10
-    label_color: 0x5c758f
-    hilited_text_color: 0x1d45de
-    hilited_back_color: 0x120f10
-    candidate_text_color: 0x5f7891
-    comment_text_color: 0x5c758f
-    hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x173fd6
+    border_color: 0x186989ff
+    label_color: 0x758395
+    hilited_text_color: 0xe9f1ff
+    hilited_back_color: 0x1d2549
+    candidate_text_color: 0xa3b9d4
+    comment_text_color: 0x7484a0
+    hilited_candidate_text_color: 0xe9f1ff
+    hilited_comment_text_color: 0xa0abcc
+    hilited_candidate_back_color: 0x1d2549
+    hilited_label_color: 0xa8b0c5
+    hilited_mark_color: 0x6989ff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   brasil:
     name: "笆悉／Brasil"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x171717
-    back_color: 0x559311
-    border_color: 0x559311
-    label_color: 0x1d2316
-    hilited_text_color: 0xffffff
-    hilited_back_color: 0x7d3617
-    candidate_text_color: 0x171717
-    comment_text_color: 0x1d2316
-    hilited_candidate_text_color: 0x575757
-    hilited_comment_text_color: 0x666666
+    text_color: 0xf5fcf5
+    back_color: 0x364715
+    border_color: 0x18f5fcf5
+    label_color: 0xb8c2ad
+    hilited_text_color: 0x213824
+    hilited_back_color: 0x16c7f7
+    candidate_text_color: 0xf5fcf5
+    comment_text_color: 0xabb7a0
+    hilited_candidate_text_color: 0x213824
+    hilited_comment_text_color: 0x1c5855
     hilited_candidate_back_color: 0x16c7f7
+    hilited_label_color: 0x19595a
+    hilited_mark_color: 0x365030
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   doraemon:
     name: "銅鑼衛門／Doraemon"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x1200e5
+    text_color: 0x5f4415
     back_color: 0xffffff
-    border_color: 0xe89f00
-    label_color: 0xd39100
+    border_color: 0x185f4415
+    label_color: 0x8b7a5b
     hilited_text_color: 0xffffff
-    hilited_back_color: 0x1200e5
-    candidate_text_color: 0xb57c00
-    comment_text_color: 0xd39100
+    hilited_back_color: 0xb57c00
+    candidate_text_color: 0x5f4415
+    comment_text_color: 0x887a60
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
+    hilited_comment_text_color: 0xfefdfb
     hilited_candidate_back_color: 0xb57c00
+    hilited_label_color: 0xfefdfb
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   espagna:
     name: "埃斯巴尼亞／España"
     author: "Patricivs <ipatrickmac@me.com>"
     text_color: 0xffffff
-    back_color: 0x230dc3
-    border_color: 0x230dc3
-    label_color: 0xffffff
-    hilited_text_color: 0xffffff
-    hilited_back_color: 0x1b6e97
+    back_color: 0x271864
+    border_color: 0x1858c9ff
+    label_color: 0xbab5cd
+    hilited_text_color: 0xd9f4ff
+    hilited_back_color: 0x362b8e
     candidate_text_color: 0xffffff
-    comment_text_color: 0xffffff
-    hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x1b6e97
+    comment_text_color: 0xb0b7d2
+    hilited_candidate_text_color: 0xd9f4ff
+    hilited_comment_text_color: 0xa0bae1
+    hilited_candidate_back_color: 0x362b8e
+    hilited_label_color: 0xaab8dd
+    hilited_mark_color: 0x58c9ff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   gholabok:
     name: "胡蘿菔／Gholabok"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x121212
-    back_color: 0x2939e8
-    border_color: 0x2939e8
-    label_color: 0x141627
-    hilited_text_color: 0xffffff
-    hilited_back_color: 0x437b00
-    candidate_text_color: 0x121212
-    comment_text_color: 0x141627
-    hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x3157be
+    text_color: 0x252e4f
+    back_color: 0xeff5ff
+    border_color: 0x181737b2
+    label_color: 0x646c84
+    hilited_text_color: 0x143587
+    hilited_back_color: 0xcddfff
+    candidate_text_color: 0x252e4f
+    comment_text_color: 0x5c6789
+    hilited_candidate_text_color: 0x143587
+    hilited_comment_text_color: 0x3d5594
+    hilited_candidate_back_color: 0xcddfff
+    hilited_label_color: 0x425990
+    hilited_mark_color: 0x1737b2
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   kuma_shuzboz:
     name: "熊出沒／Kuma Shuzboz"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x000000
-    back_color: 0x2db6f8
-    border_color: 0x2db6f8
-    label_color: 0x5e5e5e
-    hilited_text_color: 0x1b6f97
-    hilited_back_color: 0xffffff
-    candidate_text_color: 0x4f4f4f
-    comment_text_color: 0x5e5e5e
-    hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x000000
+    text_color: 0x1f3649
+    back_color: 0xb7e4fb
+    border_color: 0x18044069
+    label_color: 0x496476
+    hilited_text_color: 0x0d2839
+    hilited_back_color: 0x5cc1f7
+    candidate_text_color: 0x1f3649
+    comment_text_color: 0x426075
+    hilited_candidate_text_color: 0x0d2839
+    hilited_comment_text_color: 0x1f4f6b
+    hilited_candidate_back_color: 0x5cc1f7
+    hilited_label_color: 0x23516b
+    hilited_mark_color: 0x044069
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   kuon:
     name: "琨／Kuon"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x363636
-    back_color: 0x70b33e
-    border_color: 0x70b33e
-    label_color: 0x454545
-    hilited_text_color: 0x54862e
-    hilited_back_color: 0xffffff
-    candidate_text_color: 0x363636
-    comment_text_color: 0x454545
-    hilited_candidate_text_color: 0x54862e
-    hilited_comment_text_color: 0x609a35
-    hilited_candidate_back_color: 0xffffff
+    text_color: 0x2a3f20
+    back_color: 0xebf6e9
+    border_color: 0x18456f24
+    label_color: 0x64755c
+    hilited_text_color: 0x375720
+    hilited_back_color: 0xcfe8c5
+    candidate_text_color: 0x2a3f20
+    comment_text_color: 0x617456
+    hilited_candidate_text_color: 0x375720
+    hilited_comment_text_color: 0x516b40
+    hilited_candidate_back_color: 0xcfe8c5
+    hilited_label_color: 0x536a44
+    hilited_mark_color: 0x456f24
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   macau:
     name: "澳門／Macau"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x002930
-    back_color: 0x81a300
-    border_color: 0x81a300
-    label_color: 0x383838
-    hilited_text_color: 0x5e5e5e
-    hilited_back_color: 0x00d9ff
-    candidate_text_color: 0x292929
-    comment_text_color: 0x383838
-    hilited_candidate_text_color: 0x00758a
-    hilited_comment_text_color: 0x00879e
-    hilited_candidate_back_color: 0xffffff
+    text_color: 0xf9fff1
+    back_color: 0x373e08
+    border_color: 0x1895eaff
+    label_color: 0xbbc1a6
+    hilited_text_color: 0xd6f7ff
+    hilited_back_color: 0x555d20
+    candidate_text_color: 0xf9fff1
+    comment_text_color: 0xb7c5af
+    hilited_candidate_text_color: 0xd6f7ff
+    hilited_comment_text_color: 0xb1d0c7
+    hilited_candidate_back_color: 0x555d20
+    hilited_label_color: 0xb5ccbf
+    hilited_mark_color: 0x95eaff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   nba:
     name: "NBA"
     author: "Patricivs <ipatrickmac@me.com>"
     text_color: 0xffffff
-    back_color: 0xb76a00
-    border_color: 0xb76a00
-    label_color: 0xffffff
-    hilited_text_color: 0x541ed7
-    hilited_back_color: 0xffffff
+    back_color: 0x723d12
+    border_color: 0x18ffffff
+    label_color: 0xd2c1b3
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x442189
     candidate_text_color: 0xffffff
-    comment_text_color: 0xffffff
+    comment_text_color: 0xd6c7bb
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x541ed7
+    hilited_comment_text_color: 0xcac1de
+    hilited_candidate_back_color: 0x442189
+    hilited_label_color: 0xc3b8d9
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   ps4:
     name: "遊驛四／PS4"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0xffffff
-    back_color: 0x000000
-    border_color: 0x000000
-    label_color: 0xffffff
+    text_color: 0xffede7
+    back_color: 0x28160c
+    border_color: 0x18ffd873
+    label_color: 0xbaa8a1
     hilited_text_color: 0xffffff
-    hilited_back_color: 0x575759
-    candidate_text_color: 0xffffff
-    comment_text_color: 0xffffff
+    hilited_back_color: 0x633911
+    candidate_text_color: 0xffede7
+    comment_text_color: 0xc1ad9c
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0xb57c00
+    hilited_comment_text_color: 0xd3c3ab
+    hilited_candidate_back_color: 0x633911
+    hilited_label_color: 0xcdc0b3
+    hilited_mark_color: 0xffd873
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   skype:
     name: "斯蓋普／Skype"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x383838
-    back_color: 0xefad00
-    border_color: 0xefad00
-    label_color: 0x474747
-    hilited_text_color: 0xae7e00
-    hilited_back_color: 0xffffff
-    candidate_text_color: 0x383838
-    comment_text_color: 0x474747
-    hilited_candidate_text_color: 0xae7e00
-    hilited_comment_text_color: 0xc99100
-    hilited_candidate_back_color: 0xffffff
+    text_color: 0x574213
+    back_color: 0xfff9ed
+    border_color: 0x189c7500
+    label_color: 0x857654
+    hilited_text_color: 0x715314
+    hilited_back_color: 0xfaebc9
+    candidate_text_color: 0x574213
+    comment_text_color: 0x87764c
+    hilited_candidate_text_color: 0x715314
+    hilited_comment_text_color: 0x846d38
+    hilited_candidate_back_color: 0xfaebc9
+    hilited_label_color: 0x816c40
+    hilited_mark_color: 0x9c7500
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   xbox_silver:
     name: "銀色叉盒／Xbox Silver"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x137656
+    text_color: 0x244d36
     back_color: 0xefeeee
-    border_color: 0xefeeee
-    label_color: 0x338665
-    hilited_text_color: 0x616161
-    hilited_back_color: 0x5bf0b5
-    candidate_text_color: 0x137656
-    comment_text_color: 0x168863
-    hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x418626
+    border_color: 0x18177039
+    label_color: 0x587062
+    hilited_text_color: 0x184e25
+    hilited_back_color: 0xcbe8d8
+    candidate_text_color: 0x244d36
+    comment_text_color: 0x52705e
+    hilited_candidate_text_color: 0x184e25
+    hilited_comment_text_color: 0x406d4e
+    hilited_candidate_back_color: 0xcbe8d8
+    hilited_label_color: 0x466d51
+    hilited_mark_color: 0x177039
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   youtube:
     name: "YouTube"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x000000
-    back_color: 0xdedede
-    border_color: 0xdedede
-    label_color: 0x000000
-    hilited_text_color: 0x230dc3
-    hilited_back_color: 0xffffff
-    candidate_text_color: 0x000000
-    comment_text_color: 0x000000
+    text_color: 0x272727
+    back_color: 0xf8f8f8
+    border_color: 0x18272727
+    label_color: 0x6a6a6a
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x230dc3
+    candidate_text_color: 0x272727
+    comment_text_color: 0x727272
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
+    hilited_comment_text_color: 0xdddaf6
     hilited_candidate_back_color: 0x230dc3
+    hilited_label_color: 0xd8d5f5
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   so_young:
     name: "致青春／So Young"
     author: "五磅兔 <zcunlin@foxmail.com>"
-    text_color: 0x7c33c8
+    text_color: 0x696147
     back_color: 0xe3f6fd
-    border_color: 0xd5e8ee
-    label_color: 0x848479
-    candidate_text_color: 0x7b745f
-    comment_text_color: 0xce8825
-    hilited_text_color: 0x6c6b5e
-    hilited_back_color: 0xd5e8ee
-    hilited_candidate_text_color: 0x262a2b
-    hilited_comment_text_color: 0x353a3c
-    hilited_candidate_back_color: 0x98a12a
+    border_color: 0x186d7417
+    label_color: 0x737467
+    candidate_text_color: 0x696147
+    comment_text_color: 0x72745f
+    hilited_text_color: 0x494e18
+    hilited_back_color: 0xdcebdc
+    hilited_candidate_text_color: 0x494e18
+    hilited_comment_text_color: 0x686f45
+    hilited_candidate_back_color: 0xdcebdc
+    hilited_label_color: 0x676e4b
+    hilited_mark_color: 0x6d7417
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   smurfs:
     name: "藍精靈／Smurfs"
     author: "skoj <skoj@qq.com>"
-    text_color: 0xffffff
-    back_color: 0xbf7817
-    border_color: 0xf5ede0
-    label_color: 0xf5eee4
-    hilited_text_color: 0xfdfcf8
-    hilited_back_color: 0xbf7817
+    text_color: 0xfbfbfb
+    back_color: 0x784e13
+    border_color: 0x18fff4d8
+    label_color: 0xd1c4b1
+    hilited_text_color: 0xf6f6f6
+    hilited_back_color: 0x926829
     candidate_text_color: 0xfbfbfb
-    comment_text_color: 0xf6f6f6
+    comment_text_color: 0xd6c9b5
     hilited_candidate_text_color: 0xf6f6f6
-    hilited_comment_text_color: 0xf6f6f6
-    hilited_candidate_back_color: 0x8a7645
+    hilited_comment_text_color: 0xebe3d5
+    hilited_candidate_back_color: 0x926829
+    hilited_label_color: 0xe8e1d5
+    hilited_mark_color: 0xfff4d8
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   wii:
     name: "Wii"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x575759
+    text_color: 0x4c4943
     back_color: 0xefefef
-    border_color: 0xefefef
-    label_color: 0x7d7d7c
-    hilited_text_color: 0x91741d
-    hilited_back_color: 0xefefef
-    candidate_text_color: 0x575759
-    comment_text_color: 0x7d7d7c
+    border_color: 0x184c4943
+    label_color: 0x6e6c69
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x9e7e20
+    candidate_text_color: 0x4c4943
+    comment_text_color: 0x6e6d6b
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
+    hilited_comment_text_color: 0xfdfdfb
     hilited_candidate_back_color: 0x9e7e20
+    hilited_label_color: 0xfdfdfb
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   android:
     name: "安卓／Android"
     author: "Patricivs <ipatrickmac@me.com>"
     text_color: 0xffffff
-    back_color: 0x99731c
-    border_color: 0x99731c
-    label_color: 0xead7ba
-    hilited_text_color: 0xd3f0e9
-    hilited_back_color: 0x99731c
+    back_color: 0x5c4714
+    border_color: 0x186de6c5
+    label_color: 0xcbc4b4
+    hilited_text_color: 0xdffff5
+    hilited_back_color: 0x645e27
     candidate_text_color: 0xffffff
-    comment_text_color: 0xffffff
-    hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0x337d6c
+    comment_text_color: 0xc2c7b6
+    hilited_candidate_text_color: 0xdffff5
+    hilited_comment_text_color: 0xb6d4bc
+    hilited_candidate_back_color: 0x645e27
+    hilited_label_color: 0xc0d1bb
+    hilited_mark_color: 0x6de6c5
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   cool_breeze:
     name: "清風／Cool Breeze"
     author: "skoj <skoj@qq.com>"
-    text_color: 0x0000e8
-    back_color: 0xFFFBFB
-    border_color: 0xFFAAAA
-    hilited_text_color: 0x0000CE
-    hilited_back_color: 0xFFFBFB
-    candidate_text_color: 0x008700
-    hilited_candidate_text_color: 0x6F003A
-    hilited_candidate_back_color: 0xFFD6AC
+    text_color: 0x486016
+    back_color: 0xfffbfb
+    border_color: 0x187d3048
+    hilited_text_color: 0x6f003a
+    hilited_back_color: 0xffd6ac
+    candidate_text_color: 0x486016
+    hilited_candidate_text_color: 0x6f003a
+    hilited_candidate_back_color: 0xffd6ac
+    label_color: 0x6f7c51
+    comment_text_color: 0x707450
+    hilited_label_color: 0x9d445e
+    hilited_comment_text_color: 0x99425b
+    hilited_mark_color: 0x7d3048
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   google_plus:
     name: "Google+"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0x757574
+    text_color: 0x283374
     back_color: 0xffffff
-    border_color: 0x394bdd
-    label_color: 0x898988
-    hilited_text_color: 0x3646d0
-    hilited_back_color: 0xffffff
-    candidate_text_color: 0x3646d0
-    comment_text_color: 0x898988
+    border_color: 0x18283374
+    label_color: 0x656c95
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x3646d0
+    candidate_text_color: 0x283374
+    comment_text_color: 0x686f90
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
+    hilited_comment_text_color: 0xfefeff
     hilited_candidate_back_color: 0x3646d0
+    hilited_label_color: 0xfefeff
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   modern_warfare:
     name: "現代戰爭／Modern Warfare"
     author: P1461
-    text_color: 0x14bc70
+    text_color: 0xabfedc
     back_color: 0x0a1b0d
-    border_color: 0x4bad83
-    hilited_text_color: 0xfbfdfc
-    hilited_back_color: 0x030e06
+    border_color: 0x1886faca
+    hilited_text_color: 0xabfedc
+    hilited_back_color: 0x334534
     candidate_text_color: 0xabfedc
-    comment_text_color: 0xfcfdfb
+    comment_text_color: 0x78bc9f
     hilited_candidate_text_color: 0xabfedc
-    hilited_candidate_back_color: 0x676f63
+    hilited_candidate_back_color: 0x334534
+    label_color: 0x77b59a
+    hilited_label_color: 0x85c3a6
+    hilited_comment_text_color: 0x85caaa
+    hilited_mark_color: 0x86faca
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   brisk:
     name: "輕盈／Brisk"
     author: "skoj <skoj@qq.com>"
-    text_color: 0x2238dc
+    text_color: 0x414141
     back_color: 0xffffff
-    border_color: 0x333333
-    hilited_text_color: 0x2238dc
-    hilited_back_color: 0xffffff
-    candidate_text_color: 0x575757
-    hilited_candidate_text_color: 0x2238dc
-    hilited_candidate_back_color: 0xffffff
+    border_color: 0x182337b7
+    hilited_text_color: 0x1629a8
+    hilited_back_color: 0xdae1ff
+    candidate_text_color: 0x414141
+    hilited_candidate_text_color: 0x1629a8
+    hilited_candidate_back_color: 0xdae1ff
+    label_color: 0x767676
+    comment_text_color: 0x6e707c
+    hilited_label_color: 0x45519f
+    hilited_comment_text_color: 0x414ea2
+    hilited_mark_color: 0x2337b7
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   starcraft_ii:
     name: "星際爭霸Ⅱ／StarCraft Ⅱ"
     author: "Patricivs <ipatrickmac@me.com>"
     text_color: 0xffffff
     back_color: 0x29190a
-    border_color: 0x534b46
-    label_color: 0xffffff
+    border_color: 0x18fdc661
+    label_color: 0xbbb5b1
     hilited_text_color: 0xffffff
-    hilited_back_color: 0x17100a
+    hilited_back_color: 0x593d17
     candidate_text_color: 0xffffff
-    comment_text_color: 0xffffff
+    comment_text_color: 0xc2b7a9
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
-    hilited_candidate_back_color: 0xae7e16
+    hilited_comment_text_color: 0xd0c2ab
+    hilited_candidate_back_color: 0x593d17
+    hilited_label_color: 0xcac1b5
+    hilited_mark_color: 0xfdc661
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   steam:
     name: "Steam"
     author: "Patricivs <ipatrickmac@me.com>"
-    text_color: 0xcd8c52
+    text_color: 0xffffff
     back_color: 0x141617
-    border_color: 0x353638
-    label_color: 0xffffff
-    hilited_text_color: 0xc9cfd1
-    hilited_back_color: 0x141617
+    border_color: 0x18edcb87
+    label_color: 0xb4b4b5
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x594231
     candidate_text_color: 0xffffff
-    comment_text_color: 0xa7a7a9
+    comment_text_color: 0xbab6b0
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xa7a7a9
+    hilited_comment_text_color: 0xcec4b7
     hilited_candidate_back_color: 0x594231
+    hilited_label_color: 0xcac3bd
+    hilited_mark_color: 0xedcb87
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   flypy:
     name: "小鹤飞扬／flypy"
     author: "Pal.lxk <Pal.lxk@gmail.com>"
-    text_color: 0x000000
+    text_color: 0x875715
     back_color: 0xffffff
-    border_color: 0xc6c6c6
-    label_color: 0xff8000
-    hilited_text_color: 0xe87400
-    hilited_back_color: 0xffffff
-    candidate_text_color: 0xe87400
-    comment_text_color: 0xff8000
-    hilited_candidate_text_color: 0x0000b0
-    hilited_comment_text_color: 0x0000b0
-    hilited_candidate_back_color: 0xffffff
+    border_color: 0x183515ad
+    label_color: 0x977b54
+    hilited_text_color: 0x281592
+    hilited_back_color: 0xe4e1fb
+    candidate_text_color: 0x875715
+    comment_text_color: 0x8d715d
+    hilited_candidate_text_color: 0x281592
+    hilited_comment_text_color: 0x5646a3
+    hilited_candidate_back_color: 0xe4e1fb
+    hilited_label_color: 0x5a4da2
+    hilited_mark_color: 0x3515ad
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   metroblue:
     name: "现代蓝／Metro Blue"
     author: "Prcuvu <prcuvu@gmail.com>"
     text_color: 0x000000
     back_color: 0xffffff
-    border_color: 0xd77800
-    label_color: 0x838383
-    hilited_text_color: 0x000000
-    hilited_back_color: 0xffffff
+    border_color: 0x18000000
+    label_color: 0x525252
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0xd57700
     candidate_text_color: 0x000000
-    comment_text_color: 0x000000
+    comment_text_color: 0x636363
     hilited_candidate_text_color: 0xffffff
-    hilited_comment_text_color: 0xffffff
+    hilited_comment_text_color: 0xfffefd
     hilited_candidate_back_color: 0xd57700
-    hilited_label_color: 0xffffff
+    hilited_label_color: 0xfffefd
+    hilited_mark_color: 0xffffff
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
 
   psionics:
     name: 幽能／Psionics
     author: 雨過之後、佛振
-    text_color: 0xc2c2c2
-    back_color: 0x444444
-    border_color: 0x444444
-    candidate_text_color: 0xeeeeee
-    hilited_text_color: 0xeeeeee
-    hilited_back_color: 0x444444
-    hilited_label_color: 0xfafafa
-    hilited_candidate_text_color: 0xfafafa
-    hilited_candidate_back_color: 0x8f7e00
-    comment_text_color: 0x9b9b9b
-    hilited_comment_text_color: 0xefeee1
+    text_color: 0xfafaf4
+    back_color: 0x373430
+    border_color: 0x18fcf599
+    candidate_text_color: 0xfafaf4
+    hilited_text_color: 0xffffff
+    hilited_back_color: 0x756400
+    hilited_label_color: 0xdcd7bd
+    hilited_candidate_text_color: 0xffffff
+    hilited_candidate_back_color: 0x756400
+    comment_text_color: 0xc2c1b2
+    hilited_comment_text_color: 0xe0dbb9
+    label_color: 0xbcbbb5
+    hilited_mark_color: 0xfcf599
+    shadow_color: 0x18000000
+    color_format: abgr
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
