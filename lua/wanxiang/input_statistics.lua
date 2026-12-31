@@ -612,6 +612,30 @@ local function format_summary(title, subtitle, data, env)
     local version = tostring(rime_api.get_distribution_version() or "")
     version = version:match("^([vV]?%d+%.%d+%.%d+)") or version
     local style = wanxiang.get_input_method_type(env)
+    -- 小狼毫（Weasel）会把候选文本中的换行转义为字面量，且候选窗按宽度自动折行；
+    -- 这里改用「｜」连接的单行面板，内容不变，其余前端仍沿用多行排版。
+    if software == "小狼毫" then
+        local date = (subtitle and subtitle ~= "") and (" ｜ 📅 " .. subtitle) or ""
+        return string.format(
+            "※ %s统计 · 效率仪表盘%s" ..
+            " ｜ 📊 综合数据：均速:%s 上屏:%d · 峰速:%s 字数:%d · 首选:%s 次选:%s" ..
+            " ｜ 🏆 段位：%s" ..
+            " ｜ ⚡ 核心效率：平均编码：%s 键/字 · 词组连打：%.1f %%" ..
+            " ｜ 📈 字词分布：[1] %3d%% %s · [2] %3d%% %s · [3] %3d%% %s" ..
+            " · [4] %3d%% %s · [+] %2d%% %s" ..
+            " ｜ ◉ 方案：%s · 编码：%s · 前端：%s %s",
+            title, date,
+            average_speed and tostring(average_speed) or "--", math.floor(data.commits),
+            data.peak_speed and tostring(data.peak_speed) or "--",
+            math.floor(data.characters), first_rate, second_rate,
+            user_title(env, data.lifetime_characters),
+            average_code, phrase_rate,
+            math.floor(p[1]), draw_bar(p[1]), math.floor(p[2]), draw_bar(p[2]),
+            math.floor(p[3]), draw_bar(p[3]), math.floor(p[4]), draw_bar(p[4]),
+            math.floor(p[5]), draw_bar(p[5]), env.schema_name,
+            FINGER_STYLE_MAP[style] or style, software, version
+        )
+    end
     local zwsp = "\226\128\139"
     local header = string.format("※ %s统计 · 效率仪表盘\n", title)
     if subtitle and subtitle ~= "" then
