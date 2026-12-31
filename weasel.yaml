@@ -137,7 +137,232 @@ style:
     shadow_radius: 8  # 阴影区域半径，为 0 不显示阴影；需要同时在配色方案中指定非透明的阴影颜色
     corner_radius: 8  # 候选窗口圆角半径
     round_corner: 8  # 候选背景色块圆角半径，别名 `hilited_corner_radius`
+# 渐变胶囊系列优先展示，保留当前主题选择。
+wanxiang_preset_order:
+  - capsule_morandi
+  - capsule_mist
+  - capsule_wisteria
+  - capsule_apricot
+  - capsule_rose
+  - capsule_pine
+
 preset_color_schemes:
+  capsule_morandi:
+    name: 莫兰迪绿 · 渐变胶囊
+    author: 万象拼音
+    color_format: abgr
+    back_color: 0xfdfefd
+    text_color: 0x2f351e
+    candidate_text_color: 0x2f351e
+    label_color: 0x636c52
+    comment_text_color: 0x636c52
+    hilited_text_color: 0x2f351e
+    hilited_back_color: 0xe8eedc
+    hilited_candidate_back_color: 0xe8eedc
+    hilited_candidate_text_color: 0x2f351e
+    hilited_label_color: 0x525e38
+    hilited_comment_text_color: 0x525e38
+    hilited_mark_color: 0x627519
+    border_color: 0x18627519
+    shadow_color: 0x18000000
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
+
+  capsule_mist:
+    name: 雾霭蓝 · 渐变胶囊
+    author: 万象拼音
+    color_format: abgr
+    back_color: 0xfffdfc
+    text_color: 0x493623
+    candidate_text_color: 0x493623
+    label_color: 0x826b53
+    comment_text_color: 0x826b53
+    hilited_text_color: 0x493623
+    hilited_back_color: 0xf6ebdf
+    hilited_candidate_back_color: 0xf6ebdf
+    hilited_candidate_text_color: 0x493623
+    hilited_label_color: 0x775a39
+    hilited_comment_text_color: 0x775a39
+    hilited_mark_color: 0x976a38
+    border_color: 0x18976a38
+    shadow_color: 0x18000000
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
+
+  capsule_wisteria:
+    name: 藤萝紫 · 渐变胶囊
+    author: 万象拼音
+    color_format: abgr
+    back_color: 0xfffdfe
+    text_color: 0x432c35
+    candidate_text_color: 0x432c35
+    label_color: 0x856573
+    comment_text_color: 0x856573
+    hilited_text_color: 0x432c35
+    hilited_back_color: 0xf6e6ec
+    hilited_candidate_back_color: 0xf6e6ec
+    hilited_candidate_text_color: 0x432c35
+    hilited_label_color: 0x71495c
+    hilited_comment_text_color: 0x71495c
+    hilited_mark_color: 0x925675
+    border_color: 0x18925675
+    shadow_color: 0x18000000
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
+
+  capsule_apricot:
+    name: 杏仁茶 · 渐变胶囊
+    author: 万象拼音
+    color_format: abgr
+    back_color: 0xfafeff
+    text_color: 0x283442
+    candidate_text_color: 0x283442
+    label_color: 0x4e6479
+    comment_text_color: 0x4e6479
+    hilited_text_color: 0x283442
+    hilited_back_color: 0xd7eaf7
+    hilited_candidate_back_color: 0xd7eaf7
+    hilited_candidate_text_color: 0x283442
+    hilited_label_color: 0x315173
+    hilited_comment_text_color: 0x315173
+    hilited_mark_color: 0x2e6099
+    border_color: 0x182e6099
+    shadow_color: 0x18000000
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
+
+  capsule_rose:
+    name: 蔷薇粉 · 渐变胶囊
+    author: 万象拼音
+    color_format: abgr
+    back_color: 0xfdfdff
+    text_color: 0x392f45
+    candidate_text_color: 0x392f45
+    label_color: 0x6a5e81
+    comment_text_color: 0x6a5e81
+    hilited_text_color: 0x392f45
+    hilited_back_color: 0xe7e4f6
+    hilited_candidate_back_color: 0xe7e4f6
+    hilited_candidate_text_color: 0x392f45
+    hilited_label_color: 0x534272
+    hilited_comment_text_color: 0x534272
+    hilited_mark_color: 0x684ea2
+    border_color: 0x18684ea2
+    shadow_color: 0x18000000
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
+
+  capsule_pine:
+    name: 松林夜 · 渐变胶囊
+    author: 万象拼音
+    color_format: abgr
+    back_color: 0x2a2c20
+    text_color: 0xf1f6ed
+    candidate_text_color: 0xf1f6ed
+    label_color: 0xbac2ac
+    comment_text_color: 0xbac2ac
+    hilited_text_color: 0xf1f6ed
+    hilited_back_color: 0x42482e
+    hilited_candidate_back_color: 0x42482e
+    hilited_candidate_text_color: 0xf1f6ed
+    hilited_label_color: 0xd2dcc0
+    hilited_comment_text_color: 0xd2dcc0
+    hilited_mark_color: 0xb6cd88
+    border_color: 0x18b6cd88
+    shadow_color: 0x18000000
+    style:
+      font_point: 15
+      label_font_point: 10
+      comment_font_point: 11
+      label_format: "%s"
+      layout:
+        margin_x: 12
+        margin_y: 10
+        candidate_spacing: 16
+        hilite_spacing: 10
+        hilite_padding_x: 6
+        hilite_padding_y: 6
+        corner_radius: 11
+        round_corner: 7
+        shadow_offset_x: 0
+        shadow_offset_y: 3
+        shadow_radius: 8
+
   jianchun:
     name: 简纯
     author: amzxyz
