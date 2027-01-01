@@ -22,6 +22,8 @@ switches:
     states: [中标, 英标]
   - name: full_shape
     states: [半角, 全角]
+  - name: emoji
+    states: [表情关, 表情开]
   - name: english_chinese
     states: [翻译关, 中英互译]
   - name: charset_filter
@@ -214,7 +216,7 @@ speller:
 
 emoji:
   data: $emoji
-  option: true  # 表情常开，匹配当前高亮词后显示在辅助候选栏
+  option: emoji  # 控制高亮词关联的表情候选，独立表情库不受影响
   tags: [abc]
   mode: lookup
   match_source: candidate
