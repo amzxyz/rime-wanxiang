@@ -157,6 +157,14 @@ runtime_settings:
       - {value: char, label: 逐字辅}
       - {value: word, label: 词组辅}
       - {value: off, label: 关闭}
+  enable_aux_yield:
+    label: 出简让全
+    mode: boolean
+    visible_if: {direct_aux_mode: char}
+    default: false
+    values:
+      - {value: false, label: 关闭}
+      - {value: true, label: 开启}
   user_dict_mode:
     label: 用户词学习
     mode: single
@@ -269,6 +277,7 @@ translator:
   fuzzy: ${fuzzy_types}
   user_dict: zc
   direct_aux_mode: ${direct_aux_mode}
+  enable_aux_yield: ${enable_aux_yield}  # 逐字辅追加一码后首选不变时，新次选前置
   user_dict_mode: ${user_dict_mode}  # auto / manual / off
   prism: ${input_types}
   enable_completion: true  # 启用候选词补全
