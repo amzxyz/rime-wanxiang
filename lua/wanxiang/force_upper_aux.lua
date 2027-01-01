@@ -67,6 +67,9 @@ local function lookup_aux_code(env, char)
     local aux_part = env.aux_lookup and raw_code:match("^%S+")
         or raw_code:match(";([^,]+)") or raw_code:match("^([^;]+)") or ""
     local final_code = aux_part:gsub("[^a-zA-Z]", ""):sub(1, 2):upper()
+    if env.aux_lookup and env.aux_keys then
+        final_code = env.aux_keys:apply(final_code, true)
+    end
     env.aux_cache[char] = final_code
     return final_code
 end
@@ -74,6 +77,9 @@ end
 -- 初始化
 function ForceUpperAux.init(env)
     local config = env.engine.schema.config
+    -- AuxiliaryLookup 返回注释原码，锁定时要写回当前键盘的大写键位。
+    local xlit = config:get_string("build/$aux_code/key_xlit")
+    env.aux_keys = xlit and Projection({ "xlit>" .. xlit:upper() .. ">" })
     env.trigger_key = config:get_string("force_upper_aux/hotkey") or "Tab"
     env.aux_cache = {}
     env.dict_name = config:get_resource("translator/dictionary") or "wanxiang_pro"
@@ -149,6 +155,7 @@ function ForceUpperAux.fini(env)
     env.aux_cache = nil
     env.aux_group = nil
     env.aux_lookup = nil
+    env.aux_keys = nil
     env.history_first = nil
     env.snapshot_parts = nil
 end
