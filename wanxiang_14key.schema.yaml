@@ -363,7 +363,7 @@ super_tips:
   match_source: [input, candidate]  # 先查输入码，未命中时跟随高亮候选
   output: aux_menu
   candidate_type: tip
-  disabled_types: [表情]  # 表情由主候选的 emoji 开关控制
+  disabled_types: []  # 可填 [表情, 化学式] 等第三列分类
 
 bilingual:
   data: $bilingual
