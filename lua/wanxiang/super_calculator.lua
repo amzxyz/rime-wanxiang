@@ -3371,7 +3371,7 @@ function T.func(input, seg, env)
     if composition:empty() then return end
     local segment = composition:back()
     if startsWith(input, T.prefix) or (seg:has_tag("calculator")) then
-        segment.prompt = "〔" .. T.tips .. "〕"
+        segment.prompt = T.tips
         segment.tags = segment.tags + Set({ "calculator" })
         -- 提取算式
         local express = input:gsub(T.prefix, ""):gsub("^/vs", "")

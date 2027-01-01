@@ -537,12 +537,12 @@ local function handle_limit_repeat(key, env, ctx)
     local last, rep_n = tail_rep(nxt)
 
     if last:match(INITIALS) and rep_n > env.max_repeat then
-        prompt(ctx, " 〔已超最大重复声母〕")
+        prompt(ctx, "已超最大重复声母")
         return true
     end
 
     if segs >= env.max_segments then
-        prompt(ctx, " 〔已超最大输入长度〕")
+        prompt(ctx, "已超最大输入长度")
         return true
     end
     return false

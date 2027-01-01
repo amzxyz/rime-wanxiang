@@ -2285,10 +2285,10 @@ local function set_segment_prompt(context, msg)
     if context.panel_enabled then
         if not msg or msg == "" then
             context:clear_tip("date")
-        elseif msg:find("日期不存在", 1, true) then
+        elseif msg == "日期不存在" then
             context:set_tip("date", "无效日期", "error", 100)
         else
-            context:set_tip("date", msg:match("^%s*〔(.*)〕$") or msg, "info", 10)
+            context:set_tip("date", msg, "info", 10)
         end
         return
     end
@@ -2503,7 +2503,7 @@ local function translator(input, seg, env)
                     local diff = math.abs(gregorian_ordinal(y2, m2, d2) - gregorian_ordinal(y1, m1, d1))
                     generate_candidates(input, "shijian", seg, { { tostring(diff) .. "天", "" } })
                 else
-                    set_segment_prompt(context, " 〔日期不存在〕")
+                    set_segment_prompt(context, "日期不存在")
                 end
             end
         end
@@ -2520,10 +2520,10 @@ local function translator(input, seg, env)
                 local ok = is_valid_gregorian_date(tonumber(yr), mm, dd)
 
                 if not ok then
-                    set_segment_prompt(context, " 〔日期不存在〕")
+                    set_segment_prompt(context, "日期不存在")
                 else
                     -- 合法 → 产出候选并结束
-                    set_segment_prompt(context, " 〔" .. yr .. "年" .. "〕")
+                    set_segment_prompt(context, yr .. "年")
 
                     local mm_str = string.format("%02d", mm)
                     local dd_str = string.format("%02d", dd)
@@ -2566,9 +2566,9 @@ local function translator(input, seg, env)
                 -- 公历无效但农历有效时仍保留农历->公历候选，不做一刀切。
                 if len >= 8 then
                     if not status.any_valid then
-                        set_segment_prompt(context, " 〔日期不存在〕")
+                        set_segment_prompt(context, "日期不存在")
                     elseif not status.gregorian_valid then
-                        set_segment_prompt(context, " 〔仅农历日期有效〕")
+                        set_segment_prompt(context, "仅农历日期有效")
                     else
                         set_segment_prompt(context, "")
                     end
@@ -2617,7 +2617,7 @@ local function translator(input, seg, env)
     if (command == "rq" or command == "77") then
         local now_ts = os.time()
         local today = os.date("*t", now_ts)
-        local num_year = string.format(" 〔%03d/%d〕", today.yday, IsLeap(today.year))
+        local num_year = string.format("%03d/%d", today.yday, IsLeap(today.year))
         local candidates = build_date_candidates(config, today, now_ts)
         append_candidates(candidates, build_full_lunar_variants(build_lunar_snapshot(now_ts)))
 
@@ -2657,7 +2657,7 @@ local function translator(input, seg, env)
             year = ty, month = tm, day = td, hour = base_dt.hour, min = base_dt.min, sec = base_dt.sec, isdst = nil
         })
         local target_dt = os.date("*t", target_ts)
-        local num_year = string.format(" 〔%03d/%d〕", target_dt.yday, IsLeap(target_dt.year))
+        local num_year = string.format("%03d/%d", target_dt.yday, IsLeap(target_dt.year))
         local candidates = build_date_candidates(config, target_dt, target_ts)
         append_candidates(candidates, build_full_lunar_variants(build_lunar_snapshot(target_ts)))
 
@@ -2671,7 +2671,6 @@ local function translator(input, seg, env)
         local now = os.date("*t", now_ts)
         local hour = os.date("%H", now_ts)
         local sichen = GetLunarSichen(hour, 1)
-        local time_discrpt = " 〔" .. sichen .. "〕"
         local candidates = build_configured_format_candidates(config, "time_formats", now, function()
             return {
                 { os.date("%H:%M", now_ts), "" },
@@ -2683,7 +2682,7 @@ local function translator(input, seg, env)
 
         candidates[#candidates + 1] = { sichen, "" }
         generate_candidates(input, "sj", seg, candidates)
-        set_segment_prompt(context, time_discrpt)
+        set_segment_prompt(context, sichen)
         return
     end
     -- 世界时钟功能 (/utc)
@@ -2782,7 +2781,7 @@ local function translator(input, seg, env)
     -- 农历候选项
     if (command == "nl" or command == "65") then
         local now_ts = os.time()
-        local year = "〔" .. os.date("%Y", now_ts) .. "年〕"
+        local year = os.date("%Y年", now_ts)
         local candidates = build_lunar_only_candidates(build_lunar_snapshot(now_ts))
 
         generate_candidates(input, "nl", seg, candidates)

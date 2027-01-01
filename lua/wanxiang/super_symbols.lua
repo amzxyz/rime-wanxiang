@@ -467,15 +467,15 @@ local function set_exact_prompt(context, total, limit, has_children)
         parts[#parts + 1] = ".路径"
     end
     parts[#parts + 1] = "?搜索"
-    set_segment_prompt(context, "〔" .. table.concat(parts, " • ") .. "〕")
+    set_segment_prompt(context, table.concat(parts, " • "))
 end
 
 local function set_fuzzy_prompt(context, total, limit, scope)
     local count_text = result_count_text(total, limit)
     if scope ~= "" then
-        set_segment_prompt(context, "〔" .. scope .. " • " .. count_text .. "〕")
+        set_segment_prompt(context, scope .. " • " .. count_text)
     else
-        set_segment_prompt(context, "〔" .. count_text .. "〕")
+        set_segment_prompt(context, count_text)
     end
 end
 

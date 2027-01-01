@@ -332,7 +332,7 @@ wanxiang_reverse:
   syllable_lookup: true
   enable_completion: true
   prefix: "`"  # 反查前缀（反查时前缀会消失），与 recognizer/patterns/wanxiang_reverse 匹配
-  tips: "〔反查：拆分|笔画〕"
+  tips: "反查：拆分|笔画"
 
 # lookup 按键查值。同一键多行时依次生成多个候选，辅助栏与主候选分别编号。
 abbrev:
