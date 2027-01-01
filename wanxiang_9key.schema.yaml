@@ -39,9 +39,6 @@ switches:
     reset: 0
   - name: super_tips
     reset: 1
-  - name: abbrev
-    states: [简码关, 简码开]
-    reset: 1
 
 # 输入引擎
 engine:
@@ -84,7 +81,6 @@ engine:
     - rewriter@s2t
     - rewriter@s2hk
     - rewriter@s2tw
-    - rewriter@abbrev
     - rewriter@emoji
     - rewriter@super_tips
     - rewriter@sentence
@@ -216,21 +212,6 @@ speller:
   initials: zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA987654320/
   delimiter: " '"  # 系统配置，第一位<空格>是拼音之间的分隔符；第二位<'>表示可以手动输入单引号来分割拼音。
 
-# lookup 按键查值。同一键多行时依次生成多个候选，辅助栏与主候选分别编号。
-abbrev:
-  data: $abbrev_9key
-  option: abbrev
-  tags: [abc]
-  mode: lookup
-  match_source: input
-  output: aux_menu
-  fallback_to_main: true
-  candidate_type: abbrev
-  # 只支持单一菜单的客户端沿用原插入位置。
-  insert_position: 3
-  insert_count: 1
-  promote_on_types: [table, user_table, completion, english, english_completion, mixed_completion]
-
 emoji:
   data: $emoji
   option: true  # 表情常开，匹配当前高亮词后显示在辅助候选栏
@@ -354,12 +335,6 @@ build:
     label: 表情数据
     files:
       - data/emoji.txt
-
-  $abbrev_9key:
-    type: rewrite
-    label: 简码
-    key_xlit: "abcdefghijklmnopqrstuvwxyz>22233344455566677778889999"
-    files: [data/abbrev.txt]
 
   $tips:
     type: rewrite
