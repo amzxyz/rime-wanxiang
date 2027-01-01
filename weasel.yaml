@@ -510,38 +510,18 @@ preset_color_schemes:
 
   wechat:
     name: "微信／Wechat"
-    text_color: 0x3c3c3c
-    label_color: 0x767676
-    back_color: 0xffffff
-    border_color: 0x183c3c3c
-    comment_text_color: 0x757575
+    text_color: 0x424242
+    label_color: 0x999999
+    back_color: 0xFFFFFF
+    border_color: 0xFFFFFF
+    comment_text_color: 0x999999
     candidate_text_color: 0x3c3c3c
-    hilited_comment_text_color: 0xfcfdfb
-    hilited_back_color: 0x5c851a
-    hilited_text_color: 0xffffff
-    hilited_label_color: 0xfcfdfb
-    hilited_candidate_back_color: 0x5c851a
-    shadow_color: 0x18000000
-    hilited_candidate_text_color: 0xffffff
-    hilited_mark_color: 0xffffff
-    color_format: abgr
-    style:
-      font_point: 13
-      label_font_point: 10
-      comment_font_point: 11
-      label_format: "%s"
-      layout:
-        margin_x: 12
-        margin_y: 10
-        candidate_spacing: 16
-        hilite_spacing: 10
-        hilite_padding_x: 6
-        hilite_padding_y: 6
-        corner_radius: 11
-        round_corner: 7
-        shadow_offset_x: 0
-        shadow_offset_y: 3
-        shadow_radius: 8
+    hilited_comment_text_color: 0xFFFFFF
+    hilited_back_color: 0x79af22
+    hilited_text_color: 0xFFFFFF
+    hilited_label_color: 0xFFFFFF
+    hilited_candidate_back_color: 0x79af22
+    shadow_color: 0x20000000
 
   Lumk_light:
     name: "鹿鸣／Lumk light"
