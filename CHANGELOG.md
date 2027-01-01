@@ -1,5 +1,22 @@
 # Changelog
 
+## [18.5.0](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.3...v18.5.0) (2027-01-01)
+
+
+### ✨ 新特性
+
+* **lua:** 支持按上屏文本弹出预设候选 ([1f84386](https://github.com/amzxyz/rime-wanxiang/commit/1f84386021c51b7f03f7b81ebc07c3f1a504cb5a))
+
+
+### 📚 词库更新
+
+* 词库调整 ([5d9b3a9](https://github.com/amzxyz/rime-wanxiang/commit/5d9b3a973c8ed64465bafb2154d6dc4f919315cf))
+
+
+### 🐛 Bug 修复
+
+* 恢复首道双拼零声母 ang 的 ay 编码 ([311f477](https://github.com/amzxyz/rime-wanxiang/commit/311f47785948b1d94f4a5153d183e2e66d080769))
+
 ## [18.4.3](https://github.com/amzxyz/rime-wanxiang/compare/v18.4.2...v18.4.3) (2026-12-28)
 
 
