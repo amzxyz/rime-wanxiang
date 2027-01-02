@@ -113,40 +113,35 @@ runtime_settings:
       - {value: $hxlong_14key, label: 汉心龙}
 
   # 直接和间接辅助共用所选码表，关闭后反引号筛选和拆分提示仍使用原表。
-  aux_input:
+  aux_mode:
+    migrate_from: aux_input
     label: 辅助方式
+    type: auxiliary
     mode: single
     default: off
     values:
-      - {value: aux_direct, label: 直接辅助}
-      - {value: aux_indirect, label: 间接辅助（/）}
-      - {value: off, label: 关闭}
+      - {id: aux_direct, value: "${aux_types}", label: 直接辅助}
+      - {id: aux_indirect, value: "${aux_types}_indirect", label: 间接辅助（/）}
+      - {id: off, value: "${aux_types}", label: 关闭}
 
-  aux_table:
-    type: auxiliary
-    derive:
-      aux_input:
-        aux_direct: {from: aux_types}
-        aux_indirect: {from: aux_types, suffix: _indirect}
-        off: {from: aux_types}
-
-  aux_mode:
-    derive:
-      aux_input:
-        aux_direct: {from: direct_aux_mode}
-        aux_indirect: char
-        off: off
+  effective_aux_scope:
+    select: ${aux_mode}
+    values:
+      aux_direct: ${aux_scope}
+      aux_indirect: char
+      off: off
 
   # 间接辅助时把 / 留给辅助码，避免把 ni/jy 拆成英文 Ni/ 加拼音 jy。
   english_prism:
     type: prism
-    derive:
-      aux_input:
-        aux_direct: $mixed_key14
-        aux_indirect: $mixed_key14_indirect
-        off: $mixed_key14
+    select: ${aux_mode}
+    values:
+      aux_direct: $mixed_key14
+      aux_indirect: $mixed_key14_indirect
+      off: $mixed_key14
+
   aux_types:
-    visible_if: {aux_input: [aux_direct, aux_indirect]}
+    visible_if: {aux_mode: [aux_direct, aux_indirect]}
     label: 辅助码
     type: auxiliary
     mode: single
@@ -181,9 +176,10 @@ runtime_settings:
       - {value: en_eng, label: "en / eng"}
       - {value: in_ing, label: "in / ing"}
 
-  direct_aux_mode:
+  aux_scope:
+    migrate_from: direct_aux_mode
     label: 直接辅助范围
-    visible_if: {aux_input: aux_direct}
+    visible_if: {aux_mode: aux_direct}
     mode: single
     default: char
     values:
@@ -192,7 +188,7 @@ runtime_settings:
   enable_aux_yield:
     label: 出简让全
     mode: boolean
-    visible_if: {aux_input: [aux_direct, aux_indirect]}
+    visible_if: {aux_mode: [aux_direct, aux_indirect]}
     default: false
     values:
       - {value: false, label: 关闭}
@@ -294,14 +290,14 @@ translator:
     - wanxiang_english
     - wanxiang_mixedcode
   charset: charset  # 原生单字准入，组句前过滤
-  aux: ${aux_table}
+  aux: ${aux_mode}
   auxiliary_suffix:  # 反引号后筛选，声调按当前拼音 Prism 校验
     aux: ${aux_types}
     data_source: [aux, db]  # aux 用当前辅助码，db 查部件和笔画。匹配等长时按此顺序优先
     lookup: [wanxiang_reverse]  # db 复用反查翻译器的拼写和补全规则
   fuzzy: ${fuzzy_types}
   user_dict: zc
-  direct_aux_mode: ${aux_mode}
+  direct_aux_mode: ${effective_aux_scope}
   enable_aux_yield: ${enable_aux_yield}  # 逐字辅追加一码后首选不变时，新次选前置
   user_dict_mode: ${user_dict_mode}  # auto / manual / off
   prism: ${input_types}
