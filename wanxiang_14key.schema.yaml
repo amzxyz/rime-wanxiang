@@ -112,7 +112,12 @@ runtime_settings:
       - {value: $zrlong_14key, label: 自然龙}
       - {value: $hxlong_14key, label: 汉心龙}
 
+  aux_input:
+    __include: wanxiang_auxiliary:/辅助输入
+  aux_indirect_types:
+    __include: wanxiang_auxiliary:/间接选项
   aux_types:
+    visible_if: {aux_input: aux_direct}
     label: 辅助码
     type: auxiliary
     mode: single
@@ -148,7 +153,8 @@ runtime_settings:
       - {value: in_ing, label: "in / ing"}
 
   direct_aux_mode:
-    label: 直接辅助
+    label: 直接辅助范围
+    visible_if: {aux_input: aux_direct}
     mode: single
     default: off
     # fixed: off  # 固定直接辅助模式：off 关闭、char 单字、word 词组
@@ -204,7 +210,8 @@ engine:
   translators:
     - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
-    - script_translator  #脚本翻译器，用于拼音、粤拼等基于音节表的输入方案
+    - script_translator
+    - script_translator@indirect
     - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
     - lua_translator@*wanxiang.shijian  #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - lua_translator@*wanxiang.unicode_conversion*T  #通过输入大写U引导，并输入Unicode编码获得汉字输出
@@ -254,8 +261,13 @@ partial_commit:
 auxiliary_suffix_segmentor:
   trigger: "`"
 
+# 运行时选择编码数据。反引号始终按原辅助码筛选。
+abc_segmentor:
+  extra_tags: ["${aux_input}"]
+
 # 主翻译器，拼音
 translator:
+  tags: [aux_direct, auxiliary_suffix]
   dictionary: $wanxiang
   word_sources:  # 独立词源，共用主翻译器组句
     - wanxiang_english
@@ -282,6 +294,20 @@ translator:
   spelling_hints: 200  # 将注释以词典字符串形式完全暴露，通过super_comment.lua完全接管，灵活配置。
   always_show_comments: true  # Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供super_comment_preedit.lua做判断用。
   comment_format:  #将注释以词典字符串形式完全暴露，通过super_comment.lua完全接管，灵活配置。
+
+indirect:
+  __include: translator
+  tags: [aux_indirect]
+  direct_aux_mode: char
+  word_sources: [indirect_english, wanxiang_mixedcode]
+  aux: ${aux_indirect_types}
+  auxiliary_suffix:
+    data_source: []
+
+# 间接模式下把 / 留给辅助码，避免把 ni/jy 拆成英文 Ni/ 加拼音 jy。
+indirect_english:
+  __include: wanxiang_english
+  prism: $mixed_key14_indirect
 
 # 自定义短语，用来置顶
 custom_phrase:
@@ -647,7 +673,7 @@ build:
     type: dictionary
     label: 英文词库
     prism:
-      $mixed_key14:
+      $mixed_key14_indirect:
         - derive/[.]//
         - derive/[+]//
         - derive/[-]//
@@ -656,7 +682,10 @@ build:
         - derive/^./\U$0/
         - derive/^([a-z]{2})/\U$1/
         - xlit/qwertyuiopasdfghjklzxcvbnmQWERTYUIOPASDFGHJKLZXCVBNM/qqeettuuooaaddggjjlzzccbbmQQEETTUUOOAADDGGJJLZZCCBBM/shared_key/
-        - derive|^(.{1,3})$|$1/|
+      $mixed_key14:
+        __include: build/$wanxiang_english/prism/$mixed_key14_indirect
+        __patch:
+          "@next": derive|^(.{1,3})$|$1/|
   $custom_phrase:
     type: dictionary
     label: 自定义短语
@@ -764,6 +793,7 @@ build:
     # 默认读取 aux_code.yaml。替换字表时，在对应方案的 custom.yaml 中给 build/$aux_code/source 填写相对路径。
     # 只更换字表，沿用下方各组转写规则。移除这项补丁并重新部署即可恢复默认字表。
     aux:
+      __include: wanxiang_auxiliary:/间接分组
       $aux_wanxiang:
         __include: wanxiang_auxiliary:/万象
       $aux_moqi:

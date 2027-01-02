@@ -74,8 +74,33 @@ local function lookup_aux_code(env, char)
     return final_code
 end
 
+-- 两种转写各自绑定编译好的 AUX，运行时只显示当前方式的字表。
+-- 设置页也能在方案未激活时同时修改字表与方式。按上次一致的字表判断改了哪一侧。
+local function sync_aux_selection(env)
+    local schema = env.engine.schema
+    local config = schema.config
+    local direct = config:get_resource("translator/aux")
+    local indirect = config:get_resource("indirect/aux")
+    local family = indirect and indirect:match("^(.+)_indirect$")
+    if not direct or not family or direct == family then return end
+
+    local switcher = Switcher(env.engine)
+    local user = switcher.user_config
+    local path = "var/aux_family/" .. schema.schema_id
+    local previous = user:get_string(path) or config:get_resource("runtime_settings/aux_types/default")
+    local use_indirect = direct == previous
+        or (family ~= previous and env.engine.context:setting_selected("aux_input", "aux_indirect"))
+    if config:get_string("runtime_settings/aux_types/fixed") then use_indirect = false end
+    if config:get_string("runtime_settings/aux_indirect_types/fixed") then use_indirect = true end
+    local group = use_indirect and "aux_types" or "aux_indirect_types"
+    local value = use_indirect and family or direct .. "_indirect"
+    user:set_string(path, use_indirect and family or direct)
+    env.engine:select_setting(group, {value})
+end
+
 -- 初始化
 function ForceUpperAux.init(env)
+    sync_aux_selection(env)
     local config = env.engine.schema.config
     -- AuxiliaryLookup 返回注释原码，锁定时要写回当前键盘的大写键位。
     local xlit = config:get_string("build/$aux_code/key_xlit")
