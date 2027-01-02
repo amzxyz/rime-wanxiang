@@ -115,12 +115,31 @@ runtime_settings:
       - {value: $zrlong, label: 自然龙}
       - {value: $hxlong, label: 汉心龙}
 
+  # 直接和间接辅助共用所选码表，关闭后反引号筛选和拆分提示仍使用原表。
   aux_input:
-    __include: wanxiang_auxiliary:/辅助输入
+    label: 辅助方式
+    mode: single
+    default: off
+    values:
+      - {value: aux_direct, label: 直接辅助}
+      - {value: aux_indirect, label: 间接辅助（/）}
+      - {value: off, label: 关闭}
+
   aux_table:
-    __include: wanxiang_auxiliary:/辅助表
+    type: auxiliary
+    derive:
+      aux_input:
+        aux_direct: {from: aux_types}
+        aux_indirect: {from: aux_types, suffix: _indirect}
+        off: {from: aux_types}
+
   aux_mode:
-    __include: wanxiang_auxiliary:/辅助范围
+    derive:
+      aux_input:
+        aux_direct: {from: direct_aux_mode}
+        aux_indirect: char
+        off: off
+
   # 间接辅助时把 / 留给辅助码，避免把 ni/jy 拆成英文 Ni/ 加拼音 jy。
   english_prism:
     type: prism
@@ -747,25 +766,7 @@ build:
     # 默认读取 aux_code.yaml。替换字表时，在对应方案的 custom.yaml 中给 build/$aux_code/source 填写相对路径。
     # 只更换字表，沿用下方各组转写规则。移除这项补丁并重新部署即可恢复默认字表。
     aux:
-      __include: wanxiang_auxiliary:/间接分组
-      $aux_wanxiang:
-        __include: wanxiang_auxiliary:/万象
-      $aux_moqi:
-        __include: wanxiang_auxiliary:/墨奇
-      $aux_yehe:
-        __include: wanxiang_auxiliary:/野鹤
-      $aux_zrm:
-        __include: wanxiang_auxiliary:/自然码
-      $aux_huma:
-        __include: wanxiang_auxiliary:/虎码首末
-      $aux_wubi:
-        __include: wanxiang_auxiliary:/五笔前2
-      $aux_hanxin:
-        __include: wanxiang_auxiliary:/汉心码
-      $aux_shouyou:
-        __include: wanxiang_auxiliary:/首右
-      $aux_shouyou_plus:
-        __include: wanxiang_auxiliary:/首右Plus
+      __include: wanxiang_auxiliary:/aux
 
 
 speller:
