@@ -505,6 +505,8 @@ end
 -- Resolve a fixed AUX group or the currently selected auxiliary type.
 function wanxiang.get_aux_group(env)
     local config = env.engine.schema.config
+    local base = config:get_resource("translator/auxiliary_suffix/aux")
+    if base and base ~= "" then return base end
     local group = config:get_string("translator/aux")
     local setting = group and group:match("^%$%{([%w_-]+)%}$")
     if not setting then return config:get_resource("translator/aux") end

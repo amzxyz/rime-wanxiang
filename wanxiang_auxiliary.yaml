@@ -173,28 +173,27 @@
     __patch:
       "@before 0": "xform|^(?:[^;]*;){8}([a-z]{2}(?:,[a-z]{2})*)(?:;.*)?$|:$1|"
 
-# 直接、间接各绑定一组编译后的资源。只显示当前输入方式对应的九个选项。
+# 两种输入方式共用一个辅助码选择。关闭时仍保留反引号筛选和拆分提示。
 辅助输入:
   label: 辅助方式
   mode: single
-  default: aux_direct
+  default: off
   values:
     - {value: aux_direct, label: 直接辅助}
     - {value: aux_indirect, label: 间接辅助（/）}
+    - {value: off, label: 关闭}
 
-间接选项:
-  label: 辅助码
+辅助表:
   type: auxiliary
-  mode: single
-  visible_if: {aux_input: aux_indirect}
-  default: $aux_wanxiang_indirect
-  values:
-    - {value: $aux_wanxiang_indirect, label: 万象}
-    - {value: $aux_moqi_indirect, label: 墨奇}
-    - {value: $aux_yehe_indirect, label: 野鹤}
-    - {value: $aux_zrm_indirect, label: 自然码}
-    - {value: $aux_huma_indirect, label: 虎码首末}
-    - {value: $aux_wubi_indirect, label: 五笔前2}
-    - {value: $aux_hanxin_indirect, label: 汉心码}
-    - {value: $aux_shouyou_indirect, label: 首右}
-    - {value: $aux_shouyou_plus_indirect, label: 首右Plus}
+  derive:
+    aux_input:
+      aux_direct: {from: aux_types}
+      aux_indirect: {from: aux_types, suffix: _indirect}
+      off: {from: aux_types}
+
+辅助范围:
+  derive:
+    aux_input:
+      aux_direct: {from: direct_aux_mode}
+      aux_indirect: char
+      off: off

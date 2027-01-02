@@ -114,10 +114,20 @@ runtime_settings:
 
   aux_input:
     __include: wanxiang_auxiliary:/辅助输入
-  aux_indirect_types:
-    __include: wanxiang_auxiliary:/间接选项
+  aux_table:
+    __include: wanxiang_auxiliary:/辅助表
+  aux_mode:
+    __include: wanxiang_auxiliary:/辅助范围
+  # 间接辅助时把 / 留给辅助码，避免把 ni/jy 拆成英文 Ni/ 加拼音 jy。
+  english_prism:
+    type: prism
+    derive:
+      aux_input:
+        aux_direct: $mixed_key14
+        aux_indirect: $mixed_key14_indirect
+        off: $mixed_key14
   aux_types:
-    visible_if: {aux_input: aux_direct}
+    visible_if: {aux_input: [aux_direct, aux_indirect]}
     label: 辅助码
     type: auxiliary
     mode: single
@@ -156,16 +166,14 @@ runtime_settings:
     label: 直接辅助范围
     visible_if: {aux_input: aux_direct}
     mode: single
-    default: off
-    # fixed: off  # 固定直接辅助模式：off 关闭、char 单字、word 词组
+    default: char
     values:
       - {value: char, label: 逐字辅}
       - {value: word, label: 词组辅}
-      - {value: off, label: 关闭}
   enable_aux_yield:
     label: 出简让全
     mode: boolean
-    visible_if: {direct_aux_mode: char}
+    visible_if: {aux_input: [aux_direct, aux_indirect]}
     default: false
     values:
       - {value: false, label: 关闭}
@@ -211,7 +219,6 @@ engine:
     - lua_translator@*wanxiang.user_predict*T  # 上屏后的联想候选
     - punct_translator  #配合 punct_segmentor 转换标点符号
     - script_translator
-    - script_translator@indirect
     - lua_translator@*wanxiang.version_display  #输入'/wx'，显示万象项目网址和当前版本号
     - lua_translator@*wanxiang.shijian  #农历、日期、节气、节日、时间、周、问候模板等等，触发清单看下文
     - lua_translator@*wanxiang.unicode_conversion*T  #通过输入大写U引导，并输入Unicode编码获得汉字输出
@@ -261,25 +268,21 @@ partial_commit:
 auxiliary_suffix_segmentor:
   trigger: "`"
 
-# 运行时选择编码数据。反引号始终按原辅助码筛选。
-abc_segmentor:
-  extra_tags: ["${aux_input}"]
-
 # 主翻译器，拼音
 translator:
-  tags: [aux_direct, auxiliary_suffix]
   dictionary: $wanxiang
   word_sources:  # 独立词源，共用主翻译器组句
     - wanxiang_english
     - wanxiang_mixedcode
   charset: charset  # 原生单字准入，组句前过滤
-  aux: ${aux_types}
+  aux: ${aux_table}
   auxiliary_suffix:  # 反引号后筛选，声调按当前拼音 Prism 校验
+    aux: ${aux_types}
     data_source: [aux, db]  # aux 用当前辅助码，db 查部件和笔画。匹配等长时按此顺序优先
     lookup: [wanxiang_reverse]  # db 复用反查翻译器的拼写和补全规则
   fuzzy: ${fuzzy_types}
   user_dict: zc
-  direct_aux_mode: ${direct_aux_mode}
+  direct_aux_mode: ${aux_mode}
   enable_aux_yield: ${enable_aux_yield}  # 逐字辅追加一码后首选不变时，新次选前置
   user_dict_mode: ${user_dict_mode}  # auto / manual / off
   prism: ${input_types}
@@ -294,21 +297,6 @@ translator:
   spelling_hints: 200  # 将注释以词典字符串形式完全暴露，通过super_comment.lua完全接管，灵活配置。
   always_show_comments: true  # Rime 默认在 preedit 等于 comment 时取消显示 comment，这里强制一直显示，供super_comment_preedit.lua做判断用。
   comment_format:  #将注释以词典字符串形式完全暴露，通过super_comment.lua完全接管，灵活配置。
-
-indirect:
-  __include: translator
-  tags: [aux_indirect]
-  direct_aux_mode: char
-  word_sources: [indirect_english, wanxiang_mixedcode]
-  aux: ${aux_indirect_types}
-  auxiliary_suffix:
-    data_source: []
-
-# 间接模式下把 / 留给辅助码，避免把 ni/jy 拆成英文 Ni/ 加拼音 jy。
-indirect_english:
-  __include: wanxiang_english
-  prism: $mixed_key14_indirect
-
 # 自定义短语，用来置顶
 custom_phrase:
   dictionary: $custom_phrase
@@ -321,7 +309,7 @@ custom_phrase:
 # 英文整词和补全跟随「英文开」，只学习英文词。
 wanxiang_english:
   dictionary: $wanxiang_english
-  prism: $mixed_key14
+  prism: ${english_prism}
   user_dict: en
   user_dict_mode: ${english_user_dict_mode}
   enable_completion: true
